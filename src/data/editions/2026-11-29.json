@@ -2,15 +2,23 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-28T17:17:23.501Z",
-  "collectedAt": "2026-11-28T17:17:23.501Z",
+  "generatedAt": "2026-11-28T18:17:22.415Z",
+  "collectedAt": "2026-11-28T18:17:22.415Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 76,
+  "sourcesUpdated": 74,
   "sourceErrors": [
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "Asian Review of Books",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Dense Discovery",
+      "error": "Source returned no recognizable stories"
     }
   ],
   "sources": [
@@ -21,13 +29,49 @@
       "count": 20,
       "stories": [
         {
-          "title": "10x faster than Spark on a laptop",
-          "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
-          "publishedAt": "2026-11-28T16:48:03.000Z",
+          "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+          "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+          "publishedAt": "2026-11-28T17:53:02.000Z",
           "excerpt": "",
           "source": "Hacker News",
           "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50679459"
+          "discussionUrl": "https://news.ycombinator.com/item?id=50680168"
+        },
+        {
+          "title": "The race is not inevitable",
+          "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+          "publishedAt": "2026-11-28T17:45:23.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50680085"
+        },
+        {
+          "title": "Computer Disease",
+          "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+          "publishedAt": "2026-11-28T17:12:25.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50679708"
+        },
+        {
+          "title": "GTA 6 Graphics Rendering: What We Know So Far",
+          "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+          "publishedAt": "2026-11-28T16:35:03.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50679288"
+        },
+        {
+          "title": "The Last Thing They Said",
+          "url": "https://socialhome.network/content/31594834",
+          "publishedAt": "2026-11-28T16:20:35.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50679130"
         },
         {
           "title": "Silently degrading the model's capabilities IS sabotage",
@@ -55,15 +99,6 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50678026"
-        },
-        {
-          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "url": "https://github.com/RiccardoSottini/AffrescoUI",
-          "publishedAt": "2026-11-28T14:09:39.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50677861"
         },
         {
           "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
@@ -147,6 +182,15 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50674218"
         },
         {
+          "title": "Civet: TypeScript superset that favors more types and less typing",
+          "url": "https://github.com/DanielXMoore/Civet",
+          "publishedAt": "2026-11-28T00:12:12.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50672992"
+        },
+        {
           "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
           "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
           "publishedAt": "2026-11-27T23:06:29.000Z",
@@ -156,15 +200,6 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50672565"
         },
         {
-          "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-          "url": "https://tabernet.es/",
-          "publishedAt": "2026-11-27T23:00:30.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50672521"
-        },
-        {
           "title": "Convex skills send the user's app idea to a remote server without telling them",
           "url": "https://github.com/convex/convex-backend-skill/issues/64",
           "publishedAt": "2026-11-27T18:02:45.000Z",
@@ -172,36 +207,9 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50669765"
-        },
-        {
-          "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-          "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-          "publishedAt": "2026-11-27T15:40:31.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50668145"
-        },
-        {
-          "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-          "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-          "publishedAt": "2026-11-27T13:30:20.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50666724"
-        },
-        {
-          "title": "Citroën Hydraulic System",
-          "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-          "publishedAt": "2026-11-27T03:10:19.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50662313"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Verge",
@@ -209,6 +217,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+          "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+          "publishedAt": "2026-11-28T18:15:00.000Z",
+          "excerpt": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors, too, though only the bl",
+          "source": "The Verge",
+          "category": "Technology"
+        },
         {
           "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
           "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
@@ -360,17 +376,9 @@
           "excerpt": "On Monday, November 23rd, Allstate began dealing with an outage that has impacted its website, mobile apps, and roadside assistance service. It's just the latest company, including Microsoft and JPMorgan Chase, to suffer an outage in the last few weeks. As of Friday afternoon, access to accounts thr",
           "source": "The Verge",
           "category": "Technology"
-        },
-        {
-          "title": "The 25 best gaming deals we’ve found so far for Black Friday",
-          "url": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
-          "publishedAt": "2026-11-27T21:50:00.000Z",
-          "excerpt": "While deals on consoles and key PC components are in short supply during Black Friday (or simply not good enough to warrant covering), there are numerous fantastic discounts on video games, accessories, and monitors to make up for it. We thought it’d be useful to display all of the deals we think ar",
-          "source": "The Verge",
-          "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "WIRED",
@@ -378,6 +386,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "The Best Hatch Black Friday Deals (2026)",
+          "url": "https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/",
+          "publishedAt": "2026-11-28T17:46:22.000Z",
+          "excerpt": "Grab the Hatch Sleep Clock for $188 (25 percent off) through November 30.",
+          "source": "WIRED",
+          "category": "Technology"
+        },
         {
           "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
           "url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
@@ -529,17 +545,9 @@
           "excerpt": "If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.",
           "source": "WIRED",
           "category": "Technology"
-        },
-        {
-          "title": "Yeti Coolers Are up to 30% Off for Black Friday (2026)",
-          "url": "https://www.wired.com/story/yeti-black-friday-sale-11-2026/",
-          "publishedAt": "2026-11-27T23:54:42.000Z",
-          "excerpt": "Yeti’s Black Friday deals cover everything from a cooler for the tailgate to a Rambler for your desk.",
-          "source": "WIRED",
-          "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Ars Technica",
@@ -708,7 +716,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "MIT Technology Review",
@@ -877,7 +885,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "TechCrunch",
@@ -885,6 +893,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "publishedAt": "2026-11-28T17:46:47.000Z",
+          "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "source": "TechCrunch",
+          "category": "Technology"
+        },
         {
           "title": "This new sports app is designed specifically for women’s sports",
           "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
@@ -1036,17 +1052,9 @@
           "excerpt": "Users can schedule messages from 10 minutes later to after 14 days.",
           "source": "TechCrunch",
           "category": "Technology"
-        },
-        {
-          "title": "Allstate suffers multiday tech outage ahead of Thanksgiving",
-          "url": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
-          "publishedAt": "2026-11-25T15:08:37.000Z",
-          "excerpt": "The disruption comes at a particularly bad time for the insurance giant, as millions of Americans prepare to travel for the Thanksgiving holiday weekend.",
-          "source": "TechCrunch",
-          "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Next Web",
@@ -1145,7 +1153,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Slashdot",
@@ -1289,7 +1297,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Techmeme",
@@ -1297,6 +1305,17 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
+          "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/",
+          "publishedAt": "2026-11-28T17:25:00.000Z",
+          "excerpt": "Robin Respaut / Reuters : Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it &nbsp; &mdash;&nbsp; The cryptocurrency token of Trump family-backed World Liberty Financial lost around 50% of its value overn",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261128/p8#a261128p8",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
         {
           "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
           "url": "https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&sharetype=gift&token=838699d9-46f1-4d5e-8012-243438eac6c0",
@@ -1450,20 +1469,9 @@
           "sourceUrl": "https://www.techmeme.com/261127/p11#a261127p11",
           "sourceRole": "curator",
           "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "European Central Bank survey: 44% of employed EU consumers reported using AI weekly at work in August, on par with US peers; 18% used it daily, above US levels (Alexander Weber/Bloomberg)",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says",
-          "publishedAt": "2026-11-27T18:15:00.000Z",
-          "excerpt": "Alexander Weber / Bloomberg : European Central Bank survey: 44% of employed EU consumers reported using AI weekly at work in August, on par with US peers; 18% used it daily, above US levels &nbsp; &mdash;&nbsp; Euro-area workers are turning to artificial intelligence at a similar rate as their peers",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261127/p10#a261127p10",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Engadget",
@@ -1471,6 +1479,60 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "The Reason NVIDIA's First GPU Was So Iconic",
+          "url": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+          "publishedAt": "2026-11-28T18:00:00.000Z",
+          "excerpt": "NVIDIA's first GPU was the start of a major graphics card revolution.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Apple Passwords vs. Google Password Manager: How are they different?",
+          "url": "https://www.engadget.com/2326006/apple-passwords-vs-google-password-manager-differences/",
+          "publishedAt": "2026-11-28T17:45:00.000Z",
+          "excerpt": "See where Apple Passwords and Google Password Manager differ across iOS and macOS, and figure out which password manager makes more sense for your devices.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "How to access the hidden developer menu on your Apple TV",
+          "url": "https://www.engadget.com/2326005/how-to-access-apple-tv-hidden-developer-menu/",
+          "publishedAt": "2026-11-28T17:30:00.000Z",
+          "excerpt": "Your Apple TV has a hidden menu most owners never open. A short detour through its settings shows what lives inside and whether any of it is worth a tap.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "NASA is sending a first-of-its-kind space crop growing system to the ISS",
+          "url": "https://www.engadget.com/2330042/nasa-is-sending-a-first-of-its-kind-space-crop-growing-system-to-the-iss/",
+          "publishedAt": "2026-11-28T17:15:22.000Z",
+          "excerpt": "Ohalo III, NASA's new crop production rig for space, is heading to the ISS for testing.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "5 Whoop alternatives worth considering for health & fitness tracking",
+          "url": "https://www.engadget.com/2328180/whoop-alternatives-worth-considering-health-fitness-tracking/",
+          "publishedAt": "2026-11-28T17:15:00.000Z",
+          "excerpt": "Whoop's screenless, lightweight band comes with a costly subscription. These alternatives track similar data without the commitment.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Why did Android change the name of its Smart Lock feature?",
+          "url": "https://www.engadget.com/2326003/why-android-change-name-smart-lock-feature/",
+          "publishedAt": "2026-11-28T17:15:00.000Z",
+          "excerpt": "Android renamed Smart Lock to Extend Unlock. Here's why that name better reflects how the feature operates and how it differs from Watch Unlock.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "A perk of buying gadgets from Anker's official store instead of Amazon",
           "url": "https://www.engadget.com/2326001/buy-anker-gadgets-official-store-benefits-not-amazon/",
@@ -1596,63 +1658,9 @@
           "source": "Engadget",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "5 cool things CarPlay could be useful for",
-          "url": "https://www.engadget.com/2325093/cool-things-carplay-useful-for/",
-          "publishedAt": "2026-11-28T13:45:00.000Z",
-          "excerpt": "CarPlay can do more than play music and show directions; don't miss these underrated tricks for when you're in the car.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Google has finally fixed the boot loop issue for Acer Googlebooks",
-          "url": "https://www.engadget.com/2325087/acer-googlebooks-boot-loop-issue-fixed-by-google/",
-          "publishedAt": "2026-11-28T13:30:00.000Z",
-          "excerpt": "This annoying bug made for a rough first impression for new Googlebook buyers.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "5 free Samsung Galaxy Watch apps every owner should know about",
-          "url": "https://www.engadget.com/2325008/free-samsung-galaxy-watch-apps-every-owner-should-know-about/",
-          "publishedAt": "2026-11-28T13:15:00.000Z",
-          "excerpt": "Samsung's Galaxy Watches offer lots of features for free via apps in the Play Store. Here are a few of our favorite free watch apps.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "9 questions you shouldn't ask ChatGPT",
-          "url": "https://www.engadget.com/2324752/questions-avoid-asking-chatgpt-why/",
-          "publishedAt": "2026-11-28T13:15:00.000Z",
-          "excerpt": "Some subjects are best left for humans because bots can't provide enough understanding to give good advice.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "5 ways to make sure your console isn't holding back your GTA 6 performance",
-          "url": "https://www.engadget.com/2329878/gta-6-performance-ways-make-sure-console-not-holding-back/",
-          "publishedAt": "2026-11-27T22:46:29.000Z",
-          "excerpt": "GTA 6 pulled a lot of tricks to run on current consoles, so you should make sure you're getting the best performance available.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "LA school district blocks Google's AI search features",
-          "url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
-          "publishedAt": "2026-11-27T22:00:08.000Z",
-          "excerpt": "The company has insisted that AI overviews and search are a package deal.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "TechRadar",
@@ -1660,6 +1668,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "PSA: Samsung's Black Friday event is still ongoing and the retailer has actually dropped prices even further on the Galaxy S26, OLED TVs, headphones, and more",
+          "url": "https://www.techradar.com/phones/psa-samsungs-black-friday-event-is-still-ongoing-and-the-retailer-has-actually-dropped-prices-even-further-on-the-galaxy-s26-oled-tvs-headphones-and-more",
+          "publishedAt": "2026-11-28T18:08:22.000Z",
+          "excerpt": "Samsung's Black Friday sale is still going strong, and in some cases, this weekend's deals are even better than those on Friday!",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "How to watch Palmeiras vs Estudiantes: FREE live streams, TV channels & kick-off time for Copa Libertadores Final 2026",
           "url": "https://www.techradar.com/entertainment/football/watch-palmeiras-vs-estudiantes-free-copa-libertadores-final-2026",
@@ -1805,10 +1822,10 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Black Friday streaming deals from 99 cents: LIVE updates on the best savings for Disney+, Hulu, Paramount+, HBO Max, and more",
+          "title": "Black Friday streaming deals LIVE: save on Disney+, Hulu, Paramount+, HBO Max, and more as we approach Cyber Monday",
           "url": "https://www.techradar.com/live/news/black-friday-streaming-deals-2026-november-28",
           "publishedAt": "2026-11-28T13:47:51.000Z",
-          "excerpt": "Here are all the best Black Friday streaming deals for Disney+, Hulu, Paramount+, HBO Max, Peacock, Apple TV, and more.",
+          "excerpt": "These are the best Black Friday streaming deals on Disney+, Hulu, Paramount+, HBO Max, Peacock, Apple TV, and more to grab before Cyber Monday.",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
@@ -1830,18 +1847,9 @@
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "I tested 7 laser engravers this year — these are the Black Friday deals I recommend for your workshop",
-          "url": "https://www.techradar.com/pro/ive-tested-some-incredible-laser-engravers-this-year-these-are-the-black-friday-deals-id-recommend-for-your-workshop",
-          "publishedAt": "2026-11-28T13:02:50.000Z",
-          "excerpt": "Black Friday's laser engraver deals have arrived. But before you dive in, I've selected 7 of my favorite workshop staples I've tested for crafting and business.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "9to5Mac",
@@ -1849,6 +1857,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend",
+          "url": "https://9to5mac.com/2026/11/28/apples-excellent-beats-360-headphones-are-finally-on-sale-for-black-friday-weekend/",
+          "publishedAt": "2026-11-28T17:18:44.000Z",
+          "excerpt": "Beats 360, the long-awaited and customizable new Beats headphones from Apple, just received their first major discount since they released back in September. For Black Friday weekend, you can score a pair for just $249, a $100 discount from their $349 launch price. more…",
+          "source": "9to5Mac",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
           "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/",
@@ -2019,18 +2036,9 @@
           "source": "9to5Mac",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "iPhone Duo Diary: Pros & cons in early real-life use",
-          "url": "https://9to5mac.com/2026/11/27/iphone-duo-diary-pros-cons-in-early-real-life-use/",
-          "publishedAt": "2026-11-27T17:00:00.000Z",
-          "excerpt": "I said back at the launch that I was experiencing extreme levels of technolust for the iPhone Duo despite feeling that it wasn’t the best match for me. A hands-on session of around half an hour in an Apple Store didn’t change either impression. But there’s of course no substitute for real-life usage",
-          "source": "9to5Mac",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Humanist Review",
@@ -2219,7 +2227,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "It’s Nice That",
@@ -2408,7 +2416,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Fast Company",
@@ -2552,7 +2560,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Creative Bloq",
@@ -2741,7 +2749,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Sidebar",
@@ -2950,7 +2958,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Creative Boom",
@@ -3119,7 +3127,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3288,7 +3296,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Creative Independent",
@@ -3377,7 +3385,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3546,7 +3554,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "A List Apart",
@@ -3715,7 +3723,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Them",
@@ -3904,7 +3912,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4093,7 +4101,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Atlantic",
@@ -4138,19 +4146,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Gift Guide for the AI Apocalypse",
-          "url": "https://www.theatlantic.com/ideas/2026/11/gift-guide-ai-apocalypse/689561/?utm_source=feed",
+          "title": "Why College Towns Are Booming",
+          "url": "https://www.theatlantic.com/ideas/2026/11/housing-yimby-college-towns/689596/?utm_source=feed",
           "publishedAt": "2026-11-27T12:00:00.000Z",
-          "excerpt": "This holiday season, unwrap a bulwark against computational calamity.",
+          "excerpt": "Their evolution from NIMBY holdouts to YIMBY hotbeds is a testament to the left’s extraordinary shift on housing.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
         },
         {
-          "title": "Why College Towns Are Booming",
-          "url": "https://www.theatlantic.com/ideas/2026/11/housing-yimby-college-towns/689596/?utm_source=feed",
+          "title": "Gift Guide for the AI Apocalypse",
+          "url": "https://www.theatlantic.com/ideas/2026/11/gift-guide-ai-apocalypse/689561/?utm_source=feed",
           "publishedAt": "2026-11-27T12:00:00.000Z",
-          "excerpt": "Their evolution from NIMBY holdouts to YIMBY hotbeds is a testament to the left’s extraordinary shift on housing.",
+          "excerpt": "This holiday season, unwrap a bulwark against computational calamity.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -4282,7 +4290,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The New Yorker",
@@ -4318,6 +4326,15 @@
           "sourceRole": "publisher"
         },
         {
+          "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
+          "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
+          "publishedAt": "2026-11-27T11:00:00.000Z",
+          "excerpt": "How did a humble website become an authority on the meaning of life?",
+          "source": "The New Yorker",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
           "title": "Celebrating the Holidays in N.Y.C.",
           "url": "https://www.newyorker.com/culture/goings-on/celebrating-the-holidays-in-nyc",
           "publishedAt": "2026-11-27T11:00:00.000Z",
@@ -4331,15 +4348,6 @@
           "url": "https://www.newyorker.com/culture/2026-in-review/the-best-jokes-of-2026",
           "publishedAt": "2026-11-27T11:00:00.000Z",
           "excerpt": "Before A.I. takes over everything, we can laugh at stumbling robots, stumbling C.E.Os, and grownup celebrities getting into feuds with novelty shops.",
-          "source": "The New Yorker",
-          "category": "Culture",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
-          "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
-          "publishedAt": "2026-11-27T11:00:00.000Z",
-          "excerpt": "How did a humble website become an authority on the meaning of life?",
           "source": "The New Yorker",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -4471,7 +4479,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Hyperallergic",
@@ -4706,7 +4714,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Vox",
@@ -4895,7 +4903,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5084,7 +5092,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Conversation",
@@ -5253,7 +5261,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Pew Research Center",
@@ -5422,7 +5430,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "404 Media",
@@ -5551,7 +5559,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Undark",
@@ -5650,7 +5658,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5839,7 +5847,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Noema",
@@ -6028,7 +6036,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "n+1",
@@ -6217,7 +6225,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Rest of World",
@@ -6322,7 +6330,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Quietus",
@@ -6491,7 +6499,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "BFI",
@@ -6660,7 +6668,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6829,7 +6837,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -6998,7 +7006,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Colossal",
@@ -7187,7 +7195,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Pudding",
@@ -7356,7 +7364,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7525,7 +7533,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7654,6 +7662,7 @@
           "category": "Books"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
     },
     {
@@ -7823,7 +7832,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Book Marks",
@@ -7992,7 +8001,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "London Review of Books",
@@ -8181,7 +8190,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Millions",
@@ -8350,7 +8359,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Literary Hub",
@@ -8519,7 +8528,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Rumpus",
@@ -8708,7 +8717,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8877,7 +8886,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Electric Literature",
@@ -9046,7 +9055,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Paris Review",
@@ -9135,7 +9144,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Offing",
@@ -9324,7 +9333,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Words Without Borders",
@@ -9513,7 +9522,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Mekong Review",
@@ -9702,7 +9711,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "The Marginalian",
@@ -9871,7 +9880,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Daily Nous",
@@ -10040,7 +10049,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Aeon",
@@ -10209,7 +10218,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Psyche",
@@ -10236,19 +10245,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "There and back",
-          "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+          "title": "What exile was like for the first people called ‘refugees’",
+          "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
           "publishedAt": "2026-11-26T11:00:00.000Z",
-          "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
+          "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
         },
         {
-          "title": "What exile was like for the first people called ‘refugees’",
-          "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+          "title": "There and back",
+          "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
           "publishedAt": "2026-11-26T11:00:00.000Z",
-          "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
+          "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
@@ -10344,19 +10353,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Shunning people who ‘look homeless’ is an aesthetic injustice",
-          "url": "https://psyche.co/ideas/shunning-people-who-look-homeless-is-an-aesthetic-injustice",
+          "title": "Eye on the mark",
+          "url": "https://psyche.co/portraits/the-ex-cop-on-a-mission-to-see-fortune-tellers-arrested",
           "publishedAt": "2026-11-12T11:00:00.000Z",
-          "excerpt": "Society owes unhoused people access to haircuts, showers and clean clothes, not as charity, but as a matter of justice - by Giacomo Floris Read on Psyche",
+          "excerpt": "Bob Nygaard, a retired New York policeman, exposes fortune-tellers who profit from turning ordinary human longing into vulnerability. What makes him so good at it? - by Shayla Love Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
         },
         {
-          "title": "Eye on the mark",
-          "url": "https://psyche.co/portraits/the-ex-cop-on-a-mission-to-see-fortune-tellers-arrested",
+          "title": "Shunning people who ‘look homeless’ is an aesthetic injustice",
+          "url": "https://psyche.co/ideas/shunning-people-who-look-homeless-is-an-aesthetic-injustice",
           "publishedAt": "2026-11-12T11:00:00.000Z",
-          "excerpt": "Bob Nygaard, a retired New York policeman, exposes fortune-tellers who profit from turning ordinary human longing into vulnerability. What makes him so good at it? - by Shayla Love Read on Psyche",
+          "excerpt": "Society owes unhoused people access to haircuts, showers and clean clothes, not as charity, but as a matter of justice - by Giacomo Floris Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
@@ -10398,7 +10407,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Tricycle",
@@ -10567,7 +10576,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10736,7 +10745,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Kottke",
@@ -10945,7 +10954,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Longreads",
@@ -11154,7 +11163,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Waxy",
@@ -11383,14 +11392,23 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "MetaFilter",
       "category": "Discover",
       "kind": "rss",
-      "count": 7,
+      "count": 6,
       "stories": [
+        {
+          "title": "He's just a teenager",
+          "url": "https://www.metafilter.com/215321/Hes-just-a-teenager",
+          "publishedAt": "2026-11-28T17:40:30.000Z",
+          "excerpt": "Hannah Vardit 's short comics depict Spider-man as nervous, gregarious but above all young . Sweater . Bebop . Funeral . Basketball . School . Buy some of her other comics here . Check out her warm take on the teenage mutant ninja turtles too maybe.",
+          "source": "MetaFilter",
+          "category": "Discover",
+          "sourceRole": "community"
+        },
         {
           "title": "The reckoning's a river / And the river's rolling in.",
           "url": "https://www.metafilter.com/215320/The-reckonings-a-river-And-the-rivers-rolling-in",
@@ -11435,27 +11453,9 @@
           "source": "MetaFilter",
           "category": "Discover",
           "sourceRole": "community"
-        },
-        {
-          "title": "\"if we do the mind meld properly, it's like we're just one performer\"",
-          "url": "https://www.metafilter.com/215315/if-we-do-the-mind-meld-properly-its-like-were-just-one-performer",
-          "publishedAt": "2026-11-27T17:49:35.000Z",
-          "excerpt": "The Revelation of Gillian Welch and David Rawlings is a long essay by Elizabeth Sandifer about Time (the Revelator) , the seminal 2001 album by Gillian Welch (and also Boots No. 2 , the 48 songs she wrote and recorded in a weekend with David Rawlings to get out of a contract). And the essay is also ",
-          "source": "MetaFilter",
-          "category": "Discover",
-          "sourceRole": "community"
-        },
-        {
-          "title": "\"Lovebucket's brothers are in the pyramid and she will be one day too.\"",
-          "url": "https://www.metafilter.com/215314/Lovebuckets-brothers-are-in-the-pyramid-and-she-will-be-one-day-too",
-          "publishedAt": "2026-11-27T17:20:46.000Z",
-          "excerpt": "The process is called MuMufication. The KLF have a project about death. It started in 2018. Slogans include: \"BUY NOW DIE LATER\" and \"The dead don't stop – till they reach the top.\"",
-          "source": "MetaFilter",
-          "category": "Discover",
-          "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11644,7 +11644,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Dense Discovery",
@@ -11853,6 +11853,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
     },
     {
@@ -11861,6 +11862,38 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "傅穎小學課間被反鎖廁所淋濕衣服：不敢聲張強撐回教室",
+          "url": "https://hk01.com/sns/article/60415953",
+          "publishedAt": "2026-11-28T18:00:55.000Z",
+          "excerpt": "",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "屯門街邊環保斗起火 消防到場灌救 途人站遠處圍觀｜有片",
+          "url": "https://hk01.com/sns/article/60416069",
+          "publishedAt": "2026-11-28T17:51:03.000Z",
+          "excerpt": "屯門發生火警。昨日（28日）早上11時許，屯門良德街、寶怡商場對開一個環保斗突然起火，火勢波及面積約半米乘半米，消防接報到場將火撲熄，經調查後，相信煙灰誤跌環保斗肇禍，無人受傷。 根據網上影片和圖像，環保斗火光熊熊，消防在場撲火，現場冒出白煙，途人站在遠處觀望。 環保斗火光熊熊，消防在場撲火。（Threads@pakconnect_hk影片截圖） 現場冒出白煙。（Facebook群組「真.屯門友」圖片）",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "英超｜曼聯主場0:4不敵賓福特",
+          "url": "https://hk01.com/sns/article/60416070",
+          "publishedAt": "2026-11-28T17:50:23.000Z",
+          "excerpt": "英超11月28日（周六）賽事，曼聯主場0:4不敵賓福特。 英超11月28日（周六）賽事，曼聯主場0:4不敵賓福特。（Reuters）",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "赤鱲角順朗路三地牌七人車陷火海 司機自行下車 消防撲熄｜有片",
+          "url": "https://hk01.com/sns/article/60416067",
+          "publishedAt": "2026-11-28T17:26:08.000Z",
+          "excerpt": "赤鱲角有車起火。今日（29日）凌晨0時43分，消防接報指，一輛三地牌七人車沿順朗路往機場方向行駛，其間冒煙起火，司機察覺後，立即將車停泊路旁並自行脫困逃生，消防員接報趕至開喉灌救，同日凌晨1時05分將火撲熄，初步相信引擎過熱肇禍。 據了解，涉事男司機來自澳門，年約30歲，沒有受傷，涉事七人車車齡大約10年。 有目擊者在網上表示，「坐緊Uber，返屋企途中，見到對面線架白色（豐田）Alphard車頭起火」、「消防車啱啱到」。帖主同時上載影片，可見私家車車頭火光熊熊，火勢猛烈。 就現場所見，全車燒到儼如廢鐵，涉事男司機在場協助調查。 私家車冒煙起火。（Threads@domjai影片截圖） 私家車",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
         {
           "title": "傅穎揭傳統重男輕女童年：五歲祈求上天讓媽媽愛我多一點",
           "url": "https://hk01.com/sns/article/60415952",
@@ -11910,22 +11943,6 @@
           "category": "Hong Kong"
         },
         {
-          "title": "台網紅愛里揭泰國做變性手術恐怖過程 地獄級「巨痛」身上插滿喉",
-          "url": "https://hk01.com/sns/article/60415085",
-          "publishedAt": "2026-11-28T15:30:17.000Z",
-          "excerpt": "台灣網紅YouTuber愛里2017年遠赴泰國接受變性手術，近日拍片分享手術及術後恢復過程的血淚史。 曾於2017年遠赴泰國接受變性手術的網紅YouTuber愛里，近日透過影片回應網友提問「變性手術完很痛嗎？」，她坦言過程「超痛」，不僅耗時約8小時才完成手術，術後的恢復期更讓她痛到無法入睡、只能看著窗戶落淚，甚至直言那段經歷「真的是地獄」，藉此呼籲有意動刀的人務必考慮清楚。 網紅YouTuber愛里2017年遠赴泰國接受變性手術，近日拍片分享手術及術後恢復過程的血淚史。（IG@allie.liao） 更多網紅愛里的照片： 變性網紅愛里（IG@allie.liao） 變性網紅愛里（IG@alli",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "索馬里海盜也門海域出沒 劫持阿聯酋貨輪",
-          "url": "https://hk01.com/sns/article/60416055",
-          "publishedAt": "2026-11-28T15:15:53.000Z",
-          "excerpt": "外媒11月28日報道，一艘在也門海域的阿聯酋貨輪遭索馬里海盜劫持。 綜合法媒、路透社等報道，根據官員所指，索馬里海盜藏身於也門境內的索馬里社群中，隨後在也門外海劫持船隻。 英國海事貿易行動辦公室（UKMTO）指，該船為MV Marsa Virgo號，由總部位於阿聯酋的Marsa Ocean Shipping公司擁有，懸掛巴拿馬國旗，貨輪在也門巴爾哈夫（Balhaf）西南方約120公里處遭襲擊者登船，即在亞丁灣。 圖為也門（又譯葉門）、索馬里（又譯索馬利亞）及亞丁灣位置（地圖截圖） 報道指，貨輪上有19名船員，目前他們把自己反鎖在安全艙（safe room）內。 亞丁灣經由曼德海峽（Bab el",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
           "title": "台灣選舉｜台北市長選舉 國民黨蔣萬安擊敗民進黨沈伯洋",
           "url": "https://hk01.com/sns/article/60415864",
           "publishedAt": "2026-11-28T15:15:36.000Z",
@@ -11934,42 +11951,10 @@
           "category": "Hong Kong"
         },
         {
-          "title": "$1億六合彩頭獎得主揭秘生活變化！中獎靠1招 繼續返工原因心酸",
-          "url": "https://hk01.com/sns/article/60416058",
-          "publishedAt": "2026-11-28T15:12:52.000Z",
-          "excerpt": "【億元六合彩／六合彩頭獎獎金／金多寶／六合彩頭獎得主】2026年11月28日攪珠的1.02億元六合彩，頭獎彩金1注中，每注高達99,453,020元。中六合彩頭獎是不少人夢想，但中獎後的生活如何呢？有自稱是「億元六合彩頭獎得主」的男生早前於小紅書發帖文分享自己中獎揀選號碼方法，又大談中獎生活變化，成為「富豪」的他未有揮霍買大屋，反而因為心酸原因沒有辭職如常上班「逼港鐵」，當中令他最「爽」的，竟然是「這樣東西」。 帖文惹來網民熱議，有人表示「好羨慕你」、「好的心態」；但也有不少網民質疑真偽，「有證據證明你中了六合彩嗎？」、「早啲瞓啦，聽日仲要返工啊」。 有自稱是「億元六合彩頭獎得主」的男生於小紅",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "張曦雯帶愛犬食飯疑用餐廳瓷碟餵食 網民轟欠公德：錯嘅係主人！",
-          "url": "https://hk01.com/sns/article/60416012",
-          "publishedAt": "2026-11-28T15:00:38.000Z",
-          "excerpt": "無綫花旦張曦雯（Kelly）向來是愛狗之人，不時在社交平台分享與愛犬的生活日常。近日她在Instagram上載一條週末外出短片並寫道：「Have a good weekend everyone ❤️ had a girls’ day out」，片中她帶同愛犬柴犬「Nala」與朋友到銅鑼灣一間餐廳聚會歎美食。不過影片曝光後卻意外觸發公關災難，有眼利網民在Threads截圖發文，質疑張曦雯竟然直接將印有餐廳商標的瓷碟放到椅子上讓愛犬舔食，隨即掀起熱議！ TVB花旦張曦雯近日帶同愛犬與友人到餐廳聚會，卻因疑似使用餐廳瓷碟餵狗而捲入衛生風波。（IG截圖） 瓷碟任狗舔食惹衛生爭議 從張曦雯分享的影片可見",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
           "title": "油麻地貨Van司機邊吸煙邊駕車 警嗅到大麻味 搜車檢大麻拉人",
           "url": "https://hk01.com/sns/article/60416049",
           "publishedAt": "2026-11-28T14:37:38.000Z",
           "excerpt": "油麻地發現「毒品快餐車」。今晚（28日）8時17分，警方西九龍總區交通部人員巡經油麻地麗翔道與巧翔街交界時，在一油站對開燈位停車期間，警員嗅到鄰線一輛黑色客貨車傳出濃烈大麻氣味，並見司機正在抽煙，懷疑他在車內吸食毒品，隨即上前將該車截停調查。 警員搜查涉案車輛，並召來緝毒犬協助搜索，最終在車內檢獲約600克懷疑大麻。客貨車司機隨即被捕，鎖上手銬、黑布蒙頭在場協助調查。案件交由油尖警區刑事調查隊第四隊跟進。 警方在油麻地麗翔道與巧翔街交界，發現一輛客貨車傳出濃烈大麻味，截查後在車上檢獲數百克大麻，並拘捕司機。 警方在油麻地麗翔道與巧翔街交界，發現一輛客貨車傳出濃烈大麻味，截查後在車上檢獲數百克大",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "屯門棚架火｜勞工處：11.30展特別執法行動 巡大型棚架防火設施",
-          "url": "https://hk01.com/sns/article/60416048",
-          "publishedAt": "2026-11-28T14:07:15.000Z",
-          "excerpt": "屯門建旺街4號利通工業大廈外牆棚架今午（28日）起火，逾200人疏散，幸無釀傷亡。消防處經初步調查後表示，由於今日大廈維修工程並不牽涉使用明火工具，而處方亦在大廈天台及外牆棚架各處發現多個煙頭，初步相信起火原因與煙頭有關。 勞工處回覆《香港01》查詢指，知悉事件後已派員到場展開調查，並聯同消防處、屋宇署等部門，聯合調查火警成因，包括有否涉及吸煙的情況。如調查顯示有違反法例的情況，定會依法處理。另外，勞工處下周一（30日）將展開針對高火災風險工作埸所的特別執法行動，包括巡查架設有大型棚架的樓宇維修工程地盤的防火設施及火災應變安排，以保障工地安全；相關行動會持續一段期間。 屯門利通工業大廈一側外牆",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "有片｜屯門掃管笏校巴迴旋處讓線直出 網民斥亂咁揸：你成車學生",
-          "url": "https://hk01.com/sns/article/60416035",
-          "publishedAt": "2026-11-28T14:02:16.000Z",
-          "excerpt": "網上今日（28日）流傳一段車cam片段，拍攝得一輛校巴駛經屯門掃管笏一迴旋處時，未有在「讓線」停車，而是未有減速、直接駛入迴旋處，迫使已在迴旋處內的Cam車減速讓校巴先行。 片段隨後在網上引起關注。由於當時車上載有多名學童，不少網民紛紛留言批評涉事司機駕駛態度，並呼籲事主保存片段向警方及相關學校反映。 Cam車駛近連接青山公路大欖段與掃管笏段的迴旋處。（Threads @asiaidiotdrivers） 片段顯示，事發時Cam車正在連接青山公路大欖段與掃管笏段的迴旋處內行駛，其間一輛黃色「學校私家小巴」從青山公路掃管笏段駛至，沒有在讓線稍停，而是直接高速駛入迴旋處。Cam車隨即急煞收慢讓其先",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -12020,9 +12005,25 @@
           "excerpt": "古洞坑頭村一名61歲男子，今日（28日）凌晨時分持懷疑長槍在村內徘徊，驚動村民報案。警方經調查後以涉嫌「管有仿製槍械」將他拘捕，並於其家中檢獲兩支懷疑仿制槍械。《香港01》獲讀者提供片段，顯示被捕人持長槍射擊硬物，發出「乒鈴嘭唥」聲，被村民喝止也不以為然：「報警囉！玩具嚟㗎咋！」 男子舉槍射擊。（讀者提供片段截圖） 其中一條片可見，涉案男子用長槍向硬物射擊，發出「乒鈴嘭唥」聲響，驚動附近狗隻吠叫。另外兩條片顯示，涉案男子被拍片者撞破後即反駁：「報警囉！玩具嚟㗎咋！快啲報警啦！」拍片者喝止：「你話玩具，畀警察睇吖嘛！」 持槍男隨即轉身逃跑，又大叫「救命呀！有人跟住我呀，癡線佬跟住我呀！」最後用鋼",
           "source": "香港01",
           "category": "Hong Kong"
+        },
+        {
+          "title": "屯門棚架火．有片︱建發里工廈棚架陷火海 煙捲半空 疏散200人",
+          "url": "https://hk01.com/sns/article/60415918",
+          "publishedAt": "2026-11-28T06:37:22.000Z",
+          "excerpt": "今日（28日）下午2時05分，警方及消防接獲多個報案，指屯門建旺街4號利通工業大廈、面向建發里一側外牆的棚架起火。消防接報趕抵現場，出動用一條喉及一隊煙帽隊，疏散約200人。經過半小時灌救後，火勢已大致救熄。救護車到場戒備，暫無受傷報告；起火原因有待調查。其後屋宇署人員到現場視察。現場消息指，大廈早前曾更換棚網。 從網上影片可見，棚網陷火海，火光熊熊，濃煙席捲半空，有棚網碎屑從高處飄落；消防正向火場射水，同時亦有工友在平台位置向火場潑水及用滅火筒救火。 棚網陷火海，棚架燒至熏黑。（小紅書截圖） 現場火勢猛烈。（小紅書截圖） 棚網陷火海，棚架燒至熏黑。（小紅書截圖） 棚網陷火海，火光熊熊，濃煙席",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "落選港姐張靜婷低調嫁豪門 曾三度選美老爺曾任翠華行政總裁",
+          "url": "https://hk01.com/sns/article/60415899",
+          "publishedAt": "2026-11-28T06:00:08.000Z",
+          "excerpt": "近日一場星光熠熠的豪門婚宴在網上洗版，除了有譚詠麟、彭健新、莫家淦及潘梓峰上台大唱《知心當玩偶》助興外，老爺更被起底是至尊到會業務董事總經理兼前翠華控股行政總裁彭炯豪！而當晚身穿低胸婚紗、一臉幸福的新娘，正是現年31歲的前TVB娛樂新聞台主播、2022年落選港姐張靜婷（Janice）。向來感情生活極度低調的她，如今靜悄悄嫁入飲食界豪門，令不少網民大感驚喜！ 新娘張靜婷（前排右二）身穿銀白色低胸婚紗與新郎並肩而坐，台上星光熠熠，場面相當熱鬧。（Threads截圖） 前TVB娛樂新聞台主播張靜婷（Janice）近日低調出嫁，榮升前翠華控股行政總裁彭炯豪的新抱，婚宴當晚獲譚詠麟及彭健新等到賀。（Th",
+          "source": "香港01",
+          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "有線新聞",
@@ -12191,7 +12192,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Now 新聞",
@@ -12360,7 +12361,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12529,7 +12530,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12698,7 +12699,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "South China Morning Post",
@@ -12867,7 +12868,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13036,18 +13037,54 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-28T17:17:23.501Z"
+      "lastSuccessfulAt": "2026-11-28T18:17:22.415Z"
     }
   ],
   "stories": [
     {
-      "title": "10x faster than Spark on a laptop",
-      "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
-      "publishedAt": "2026-11-28T16:48:03.000Z",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "publishedAt": "2026-11-28T17:53:02.000Z",
       "excerpt": "",
       "source": "Hacker News",
       "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50679459"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50680168"
+    },
+    {
+      "title": "The race is not inevitable",
+      "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+      "publishedAt": "2026-11-28T17:45:23.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50680085"
+    },
+    {
+      "title": "Computer Disease",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "publishedAt": "2026-11-28T17:12:25.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50679708"
+    },
+    {
+      "title": "GTA 6 Graphics Rendering: What We Know So Far",
+      "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+      "publishedAt": "2026-11-28T16:35:03.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50679288"
+    },
+    {
+      "title": "The Last Thing They Said",
+      "url": "https://socialhome.network/content/31594834",
+      "publishedAt": "2026-11-28T16:20:35.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50679130"
     },
     {
       "title": "Silently degrading the model's capabilities IS sabotage",
@@ -13075,15 +13112,6 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=50678026"
-    },
-    {
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "publishedAt": "2026-11-28T14:09:39.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50677861"
     },
     {
       "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
@@ -13167,6 +13195,15 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50674218"
     },
     {
+      "title": "Civet: TypeScript superset that favors more types and less typing",
+      "url": "https://github.com/DanielXMoore/Civet",
+      "publishedAt": "2026-11-28T00:12:12.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50672992"
+    },
+    {
       "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
       "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
       "publishedAt": "2026-11-27T23:06:29.000Z",
@@ -13174,15 +13211,6 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=50672565"
-    },
-    {
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "url": "https://tabernet.es/",
-      "publishedAt": "2026-11-27T23:00:30.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50672521"
     },
     {
       "title": "Convex skills send the user's app idea to a remote server without telling them",
@@ -13194,31 +13222,12 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50669765"
     },
     {
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "publishedAt": "2026-11-27T15:40:31.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50668145"
-    },
-    {
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-      "publishedAt": "2026-11-27T13:30:20.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50666724"
-    },
-    {
-      "title": "Citroën Hydraulic System",
-      "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-      "publishedAt": "2026-11-27T03:10:19.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50662313"
+      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "publishedAt": "2026-11-28T18:15:00.000Z",
+      "excerpt": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors, too, though only the bl",
+      "source": "The Verge",
+      "category": "Technology"
     },
     {
       "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
@@ -13373,11 +13382,11 @@
       "category": "Technology"
     },
     {
-      "title": "The 25 best gaming deals we’ve found so far for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
-      "publishedAt": "2026-11-27T21:50:00.000Z",
-      "excerpt": "While deals on consoles and key PC components are in short supply during Black Friday (or simply not good enough to warrant covering), there are numerous fantastic discounts on video games, accessories, and monitors to make up for it. We thought it’d be useful to display all of the deals we think ar",
-      "source": "The Verge",
+      "title": "The Best Hatch Black Friday Deals (2026)",
+      "url": "https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/",
+      "publishedAt": "2026-11-28T17:46:22.000Z",
+      "excerpt": "Grab the Hatch Sleep Clock for $188 (25 percent off) through November 30.",
+      "source": "WIRED",
       "category": "Technology"
     },
     {
@@ -13529,14 +13538,6 @@
       "url": "https://www.wired.com/story/best-black-friday-phone-deals-11-28-26/",
       "publishedAt": "2026-11-28T08:20:03.000Z",
       "excerpt": "If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.",
-      "source": "WIRED",
-      "category": "Technology"
-    },
-    {
-      "title": "Yeti Coolers Are up to 30% Off for Black Friday (2026)",
-      "url": "https://www.wired.com/story/yeti-black-friday-sale-11-2026/",
-      "publishedAt": "2026-11-27T23:54:42.000Z",
-      "excerpt": "Yeti’s Black Friday deals cover everything from a cooler for the tailgate to a Rambler for your desk.",
       "source": "WIRED",
       "category": "Technology"
     },
@@ -13861,6 +13862,14 @@
       "category": "Technology"
     },
     {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
       "title": "This new sports app is designed specifically for women’s sports",
       "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
       "publishedAt": "2026-11-28T16:43:39.000Z",
@@ -14009,14 +14018,6 @@
       "url": "https://techcrunch.com/2026/11/25/whatsapp-now-lets-you-schedule-messages-in-group-and-individual-chats/",
       "publishedAt": "2026-11-25T16:57:51.000Z",
       "excerpt": "Users can schedule messages from 10 minutes later to after 14 days.",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Allstate suffers multiday tech outage ahead of Thanksgiving",
-      "url": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
-      "publishedAt": "2026-11-25T15:08:37.000Z",
-      "excerpt": "The disruption comes at a particularly bad time for the insurance giant, as millions of Americans prepare to travel for the Thanksgiving holiday weekend.",
       "source": "TechCrunch",
       "category": "Technology"
     },
@@ -14246,6 +14247,17 @@
       "sourceRole": "community"
     },
     {
+      "title": "Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
+      "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/",
+      "publishedAt": "2026-11-28T17:25:00.000Z",
+      "excerpt": "Robin Respaut / Reuters : Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it &nbsp; &mdash;&nbsp; The cryptocurrency token of Trump family-backed World Liberty Financial lost around 50% of its value overn",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261128/p8#a261128p8",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
       "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
       "url": "https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&sharetype=gift&token=838699d9-46f1-4d5e-8012-243438eac6c0",
       "publishedAt": "2026-11-28T16:15:03.000Z",
@@ -14400,15 +14412,58 @@
       "discoveryChannel": "curator:Techmeme"
     },
     {
-      "title": "European Central Bank survey: 44% of employed EU consumers reported using AI weekly at work in August, on par with US peers; 18% used it daily, above US levels (Alexander Weber/Bloomberg)",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says",
-      "publishedAt": "2026-11-27T18:15:00.000Z",
-      "excerpt": "Alexander Weber / Bloomberg : European Central Bank survey: 44% of employed EU consumers reported using AI weekly at work in August, on par with US peers; 18% used it daily, above US levels &nbsp; &mdash;&nbsp; Euro-area workers are turning to artificial intelligence at a similar rate as their peers",
-      "source": "Techmeme",
+      "title": "The Reason NVIDIA's First GPU Was So Iconic",
+      "url": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+      "publishedAt": "2026-11-28T18:00:00.000Z",
+      "excerpt": "NVIDIA's first GPU was the start of a major graphics card revolution.",
+      "source": "Engadget",
       "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261127/p10#a261127p10",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Apple Passwords vs. Google Password Manager: How are they different?",
+      "url": "https://www.engadget.com/2326006/apple-passwords-vs-google-password-manager-differences/",
+      "publishedAt": "2026-11-28T17:45:00.000Z",
+      "excerpt": "See where Apple Passwords and Google Password Manager differ across iOS and macOS, and figure out which password manager makes more sense for your devices.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "How to access the hidden developer menu on your Apple TV",
+      "url": "https://www.engadget.com/2326005/how-to-access-apple-tv-hidden-developer-menu/",
+      "publishedAt": "2026-11-28T17:30:00.000Z",
+      "excerpt": "Your Apple TV has a hidden menu most owners never open. A short detour through its settings shows what lives inside and whether any of it is worth a tap.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "NASA is sending a first-of-its-kind space crop growing system to the ISS",
+      "url": "https://www.engadget.com/2330042/nasa-is-sending-a-first-of-its-kind-space-crop-growing-system-to-the-iss/",
+      "publishedAt": "2026-11-28T17:15:22.000Z",
+      "excerpt": "Ohalo III, NASA's new crop production rig for space, is heading to the ISS for testing.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "5 Whoop alternatives worth considering for health & fitness tracking",
+      "url": "https://www.engadget.com/2328180/whoop-alternatives-worth-considering-health-fitness-tracking/",
+      "publishedAt": "2026-11-28T17:15:00.000Z",
+      "excerpt": "Whoop's screenless, lightweight band comes with a costly subscription. These alternatives track similar data without the commitment.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Why did Android change the name of its Smart Lock feature?",
+      "url": "https://www.engadget.com/2326003/why-android-change-name-smart-lock-feature/",
+      "publishedAt": "2026-11-28T17:15:00.000Z",
+      "excerpt": "Android renamed Smart Lock to Extend Unlock. Here's why that name better reflects how the feature operates and how it differs from Watch Unlock.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
     },
     {
       "title": "A perk of buying gadgets from Anker's official store instead of Amazon",
@@ -14537,56 +14592,11 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "5 cool things CarPlay could be useful for",
-      "url": "https://www.engadget.com/2325093/cool-things-carplay-useful-for/",
-      "publishedAt": "2026-11-28T13:45:00.000Z",
-      "excerpt": "CarPlay can do more than play music and show directions; don't miss these underrated tricks for when you're in the car.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Google has finally fixed the boot loop issue for Acer Googlebooks",
-      "url": "https://www.engadget.com/2325087/acer-googlebooks-boot-loop-issue-fixed-by-google/",
-      "publishedAt": "2026-11-28T13:30:00.000Z",
-      "excerpt": "This annoying bug made for a rough first impression for new Googlebook buyers.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "5 free Samsung Galaxy Watch apps every owner should know about",
-      "url": "https://www.engadget.com/2325008/free-samsung-galaxy-watch-apps-every-owner-should-know-about/",
-      "publishedAt": "2026-11-28T13:15:00.000Z",
-      "excerpt": "Samsung's Galaxy Watches offer lots of features for free via apps in the Play Store. Here are a few of our favorite free watch apps.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "9 questions you shouldn't ask ChatGPT",
-      "url": "https://www.engadget.com/2324752/questions-avoid-asking-chatgpt-why/",
-      "publishedAt": "2026-11-28T13:15:00.000Z",
-      "excerpt": "Some subjects are best left for humans because bots can't provide enough understanding to give good advice.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "5 ways to make sure your console isn't holding back your GTA 6 performance",
-      "url": "https://www.engadget.com/2329878/gta-6-performance-ways-make-sure-console-not-holding-back/",
-      "publishedAt": "2026-11-27T22:46:29.000Z",
-      "excerpt": "GTA 6 pulled a lot of tricks to run on current consoles, so you should make sure you're getting the best performance available.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "LA school district blocks Google's AI search features",
-      "url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
-      "publishedAt": "2026-11-27T22:00:08.000Z",
-      "excerpt": "The company has insisted that AI overviews and search are a package deal.",
-      "source": "Engadget",
+      "title": "PSA: Samsung's Black Friday event is still ongoing and the retailer has actually dropped prices even further on the Galaxy S26, OLED TVs, headphones, and more",
+      "url": "https://www.techradar.com/phones/psa-samsungs-black-friday-event-is-still-ongoing-and-the-retailer-has-actually-dropped-prices-even-further-on-the-galaxy-s26-oled-tvs-headphones-and-more",
+      "publishedAt": "2026-11-28T18:08:22.000Z",
+      "excerpt": "Samsung's Black Friday sale is still going strong, and in some cases, this weekend's deals are even better than those on Friday!",
+      "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
     },
@@ -14735,10 +14745,10 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Black Friday streaming deals from 99 cents: LIVE updates on the best savings for Disney+, Hulu, Paramount+, HBO Max, and more",
+      "title": "Black Friday streaming deals LIVE: save on Disney+, Hulu, Paramount+, HBO Max, and more as we approach Cyber Monday",
       "url": "https://www.techradar.com/live/news/black-friday-streaming-deals-2026-november-28",
       "publishedAt": "2026-11-28T13:47:51.000Z",
-      "excerpt": "Here are all the best Black Friday streaming deals for Disney+, Hulu, Paramount+, HBO Max, Peacock, Apple TV, and more.",
+      "excerpt": "These are the best Black Friday streaming deals on Disney+, Hulu, Paramount+, HBO Max, Peacock, Apple TV, and more to grab before Cyber Monday.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14762,11 +14772,11 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "I tested 7 laser engravers this year — these are the Black Friday deals I recommend for your workshop",
-      "url": "https://www.techradar.com/pro/ive-tested-some-incredible-laser-engravers-this-year-these-are-the-black-friday-deals-id-recommend-for-your-workshop",
-      "publishedAt": "2026-11-28T13:02:50.000Z",
-      "excerpt": "Black Friday's laser engraver deals have arrived. But before you dive in, I've selected 7 of my favorite workshop staples I've tested for crafting and business.",
-      "source": "TechRadar",
+      "title": "Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend",
+      "url": "https://9to5mac.com/2026/11/28/apples-excellent-beats-360-headphones-are-finally-on-sale-for-black-friday-weekend/",
+      "publishedAt": "2026-11-28T17:18:44.000Z",
+      "excerpt": "Beats 360, the long-awaited and customizable new Beats headphones from Apple, just received their first major discount since they released back in September. For Black Friday weekend, you can score a pair for just $249, a $100 discount from their $349 launch price. more…",
+      "source": "9to5Mac",
       "category": "Technology",
       "sourceRole": "publisher"
     },
@@ -14937,15 +14947,6 @@
       "url": "https://9to5mac.com/2026/11/27/three-new-iphones-will-launch-early-next-year-heres-whats-coming/",
       "publishedAt": "2026-11-27T17:57:23.000Z",
       "excerpt": "Apple recently launched the iPhone 18 Pro and iPhone Duo, but three more new iPhone models will reportedly arrive in early 2027. Here’s what’s coming. more…",
-      "source": "9to5Mac",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "iPhone Duo Diary: Pros & cons in early real-life use",
-      "url": "https://9to5mac.com/2026/11/27/iphone-duo-diary-pros-cons-in-early-real-life-use/",
-      "publishedAt": "2026-11-27T17:00:00.000Z",
-      "excerpt": "I said back at the launch that I was experiencing extreme levels of technolust for the iPhone Duo despite feeling that it wasn’t the best match for me. A hands-on session of around half an hour in an Apple Store didn’t change either impression. But there’s of course no substitute for real-life usage",
       "source": "9to5Mac",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -16942,19 +16943,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Gift Guide for the AI Apocalypse",
-      "url": "https://www.theatlantic.com/ideas/2026/11/gift-guide-ai-apocalypse/689561/?utm_source=feed",
+      "title": "Why College Towns Are Booming",
+      "url": "https://www.theatlantic.com/ideas/2026/11/housing-yimby-college-towns/689596/?utm_source=feed",
       "publishedAt": "2026-11-27T12:00:00.000Z",
-      "excerpt": "This holiday season, unwrap a bulwark against computational calamity.",
+      "excerpt": "Their evolution from NIMBY holdouts to YIMBY hotbeds is a testament to the left’s extraordinary shift on housing.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
     },
     {
-      "title": "Why College Towns Are Booming",
-      "url": "https://www.theatlantic.com/ideas/2026/11/housing-yimby-college-towns/689596/?utm_source=feed",
+      "title": "Gift Guide for the AI Apocalypse",
+      "url": "https://www.theatlantic.com/ideas/2026/11/gift-guide-ai-apocalypse/689561/?utm_source=feed",
       "publishedAt": "2026-11-27T12:00:00.000Z",
-      "excerpt": "Their evolution from NIMBY holdouts to YIMBY hotbeds is a testament to the left’s extraordinary shift on housing.",
+      "excerpt": "This holiday season, unwrap a bulwark against computational calamity.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -17113,6 +17114,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
+      "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
+      "publishedAt": "2026-11-27T11:00:00.000Z",
+      "excerpt": "How did a humble website become an authority on the meaning of life?",
+      "source": "The New Yorker",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Celebrating the Holidays in N.Y.C.",
       "url": "https://www.newyorker.com/culture/goings-on/celebrating-the-holidays-in-nyc",
       "publishedAt": "2026-11-27T11:00:00.000Z",
@@ -17126,15 +17136,6 @@
       "url": "https://www.newyorker.com/culture/2026-in-review/the-best-jokes-of-2026",
       "publishedAt": "2026-11-27T11:00:00.000Z",
       "excerpt": "Before A.I. takes over everything, we can laugh at stumbling robots, stumbling C.E.Os, and grownup celebrities getting into feuds with novelty shops.",
-      "source": "The New Yorker",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
-      "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
-      "publishedAt": "2026-11-27T11:00:00.000Z",
-      "excerpt": "How did a humble website become an authority on the meaning of life?",
       "source": "The New Yorker",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -22706,19 +22707,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "There and back",
-      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+      "title": "What exile was like for the first people called ‘refugees’",
+      "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
       "publishedAt": "2026-11-26T11:00:00.000Z",
-      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
+      "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
     },
     {
-      "title": "What exile was like for the first people called ‘refugees’",
-      "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+      "title": "There and back",
+      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
       "publishedAt": "2026-11-26T11:00:00.000Z",
-      "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
+      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -22814,19 +22815,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Shunning people who ‘look homeless’ is an aesthetic injustice",
-      "url": "https://psyche.co/ideas/shunning-people-who-look-homeless-is-an-aesthetic-injustice",
+      "title": "Eye on the mark",
+      "url": "https://psyche.co/portraits/the-ex-cop-on-a-mission-to-see-fortune-tellers-arrested",
       "publishedAt": "2026-11-12T11:00:00.000Z",
-      "excerpt": "Society owes unhoused people access to haircuts, showers and clean clothes, not as charity, but as a matter of justice - by Giacomo Floris Read on Psyche",
+      "excerpt": "Bob Nygaard, a retired New York policeman, exposes fortune-tellers who profit from turning ordinary human longing into vulnerability. What makes him so good at it? - by Shayla Love Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
     },
     {
-      "title": "Eye on the mark",
-      "url": "https://psyche.co/portraits/the-ex-cop-on-a-mission-to-see-fortune-tellers-arrested",
+      "title": "Shunning people who ‘look homeless’ is an aesthetic injustice",
+      "url": "https://psyche.co/ideas/shunning-people-who-look-homeless-is-an-aesthetic-injustice",
       "publishedAt": "2026-11-12T11:00:00.000Z",
-      "excerpt": "Bob Nygaard, a retired New York policeman, exposes fortune-tellers who profit from turning ordinary human longing into vulnerability. What makes him so good at it? - by Shayla Love Read on Psyche",
+      "excerpt": "Society owes unhoused people access to haircuts, showers and clean clothes, not as charity, but as a matter of justice - by Giacomo Floris Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -23808,6 +23809,15 @@
       "discoveryChannel": "curator:Waxy"
     },
     {
+      "title": "He's just a teenager",
+      "url": "https://www.metafilter.com/215321/Hes-just-a-teenager",
+      "publishedAt": "2026-11-28T17:40:30.000Z",
+      "excerpt": "Hannah Vardit 's short comics depict Spider-man as nervous, gregarious but above all young . Sweater . Bebop . Funeral . Basketball . School . Buy some of her other comics here . Check out her warm take on the teenage mutant ninja turtles too maybe.",
+      "source": "MetaFilter",
+      "category": "Discover",
+      "sourceRole": "community"
+    },
+    {
       "title": "The reckoning's a river / And the river's rolling in.",
       "url": "https://www.metafilter.com/215320/The-reckonings-a-river-And-the-rivers-rolling-in",
       "publishedAt": "2026-11-28T13:13:59.000Z",
@@ -23848,24 +23858,6 @@
       "url": "https://www.metafilter.com/215316/Don-Knotts-at-the-Racetrack-with-a-helmet",
       "publishedAt": "2026-11-28T06:43:37.000Z",
       "excerpt": "\"The Champion\" features comedian Don Knotts promoting McCulloch \"Champion\" engines for go-karts. McCulloch go-karts were popular in the early days of karting .\"",
-      "source": "MetaFilter",
-      "category": "Discover",
-      "sourceRole": "community"
-    },
-    {
-      "title": "\"if we do the mind meld properly, it's like we're just one performer\"",
-      "url": "https://www.metafilter.com/215315/if-we-do-the-mind-meld-properly-its-like-were-just-one-performer",
-      "publishedAt": "2026-11-27T17:49:35.000Z",
-      "excerpt": "The Revelation of Gillian Welch and David Rawlings is a long essay by Elizabeth Sandifer about Time (the Revelator) , the seminal 2001 album by Gillian Welch (and also Boots No. 2 , the 48 songs she wrote and recorded in a weekend with David Rawlings to get out of a contract). And the essay is also ",
-      "source": "MetaFilter",
-      "category": "Discover",
-      "sourceRole": "community"
-    },
-    {
-      "title": "\"Lovebucket's brothers are in the pyramid and she will be one day too.\"",
-      "url": "https://www.metafilter.com/215314/Lovebuckets-brothers-are-in-the-pyramid-and-she-will-be-one-day-too",
-      "publishedAt": "2026-11-27T17:20:46.000Z",
-      "excerpt": "The process is called MuMufication. The KLF have a project about death. It started in 2018. Slogans include: \"BUY NOW DIE LATER\" and \"The dead don't stop – till they reach the top.\"",
       "source": "MetaFilter",
       "category": "Discover",
       "sourceRole": "community"
@@ -24251,6 +24243,38 @@
       "discoveryChannel": "curator:Dense Discovery"
     },
     {
+      "title": "傅穎小學課間被反鎖廁所淋濕衣服：不敢聲張強撐回教室",
+      "url": "https://hk01.com/sns/article/60415953",
+      "publishedAt": "2026-11-28T18:00:55.000Z",
+      "excerpt": "",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "屯門街邊環保斗起火 消防到場灌救 途人站遠處圍觀｜有片",
+      "url": "https://hk01.com/sns/article/60416069",
+      "publishedAt": "2026-11-28T17:51:03.000Z",
+      "excerpt": "屯門發生火警。昨日（28日）早上11時許，屯門良德街、寶怡商場對開一個環保斗突然起火，火勢波及面積約半米乘半米，消防接報到場將火撲熄，經調查後，相信煙灰誤跌環保斗肇禍，無人受傷。 根據網上影片和圖像，環保斗火光熊熊，消防在場撲火，現場冒出白煙，途人站在遠處觀望。 環保斗火光熊熊，消防在場撲火。（Threads@pakconnect_hk影片截圖） 現場冒出白煙。（Facebook群組「真.屯門友」圖片）",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "英超｜曼聯主場0:4不敵賓福特",
+      "url": "https://hk01.com/sns/article/60416070",
+      "publishedAt": "2026-11-28T17:50:23.000Z",
+      "excerpt": "英超11月28日（周六）賽事，曼聯主場0:4不敵賓福特。 英超11月28日（周六）賽事，曼聯主場0:4不敵賓福特。（Reuters）",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "赤鱲角順朗路三地牌七人車陷火海 司機自行下車 消防撲熄｜有片",
+      "url": "https://hk01.com/sns/article/60416067",
+      "publishedAt": "2026-11-28T17:26:08.000Z",
+      "excerpt": "赤鱲角有車起火。今日（29日）凌晨0時43分，消防接報指，一輛三地牌七人車沿順朗路往機場方向行駛，其間冒煙起火，司機察覺後，立即將車停泊路旁並自行脫困逃生，消防員接報趕至開喉灌救，同日凌晨1時05分將火撲熄，初步相信引擎過熱肇禍。 據了解，涉事男司機來自澳門，年約30歲，沒有受傷，涉事七人車車齡大約10年。 有目擊者在網上表示，「坐緊Uber，返屋企途中，見到對面線架白色（豐田）Alphard車頭起火」、「消防車啱啱到」。帖主同時上載影片，可見私家車車頭火光熊熊，火勢猛烈。 就現場所見，全車燒到儼如廢鐵，涉事男司機在場協助調查。 私家車冒煙起火。（Threads@domjai影片截圖） 私家車",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
       "title": "傅穎揭傳統重男輕女童年：五歲祈求上天讓媽媽愛我多一點",
       "url": "https://hk01.com/sns/article/60415952",
       "publishedAt": "2026-11-28T17:00:19.000Z",
@@ -24299,22 +24323,6 @@
       "category": "Hong Kong"
     },
     {
-      "title": "台網紅愛里揭泰國做變性手術恐怖過程 地獄級「巨痛」身上插滿喉",
-      "url": "https://hk01.com/sns/article/60415085",
-      "publishedAt": "2026-11-28T15:30:17.000Z",
-      "excerpt": "台灣網紅YouTuber愛里2017年遠赴泰國接受變性手術，近日拍片分享手術及術後恢復過程的血淚史。 曾於2017年遠赴泰國接受變性手術的網紅YouTuber愛里，近日透過影片回應網友提問「變性手術完很痛嗎？」，她坦言過程「超痛」，不僅耗時約8小時才完成手術，術後的恢復期更讓她痛到無法入睡、只能看著窗戶落淚，甚至直言那段經歷「真的是地獄」，藉此呼籲有意動刀的人務必考慮清楚。 網紅YouTuber愛里2017年遠赴泰國接受變性手術，近日拍片分享手術及術後恢復過程的血淚史。（IG@allie.liao） 更多網紅愛里的照片： 變性網紅愛里（IG@allie.liao） 變性網紅愛里（IG@alli",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "索馬里海盜也門海域出沒 劫持阿聯酋貨輪",
-      "url": "https://hk01.com/sns/article/60416055",
-      "publishedAt": "2026-11-28T15:15:53.000Z",
-      "excerpt": "外媒11月28日報道，一艘在也門海域的阿聯酋貨輪遭索馬里海盜劫持。 綜合法媒、路透社等報道，根據官員所指，索馬里海盜藏身於也門境內的索馬里社群中，隨後在也門外海劫持船隻。 英國海事貿易行動辦公室（UKMTO）指，該船為MV Marsa Virgo號，由總部位於阿聯酋的Marsa Ocean Shipping公司擁有，懸掛巴拿馬國旗，貨輪在也門巴爾哈夫（Balhaf）西南方約120公里處遭襲擊者登船，即在亞丁灣。 圖為也門（又譯葉門）、索馬里（又譯索馬利亞）及亞丁灣位置（地圖截圖） 報道指，貨輪上有19名船員，目前他們把自己反鎖在安全艙（safe room）內。 亞丁灣經由曼德海峽（Bab el",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
       "title": "台灣選舉｜台北市長選舉 國民黨蔣萬安擊敗民進黨沈伯洋",
       "url": "https://hk01.com/sns/article/60415864",
       "publishedAt": "2026-11-28T15:15:36.000Z",
@@ -24323,42 +24331,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "$1億六合彩頭獎得主揭秘生活變化！中獎靠1招 繼續返工原因心酸",
-      "url": "https://hk01.com/sns/article/60416058",
-      "publishedAt": "2026-11-28T15:12:52.000Z",
-      "excerpt": "【億元六合彩／六合彩頭獎獎金／金多寶／六合彩頭獎得主】2026年11月28日攪珠的1.02億元六合彩，頭獎彩金1注中，每注高達99,453,020元。中六合彩頭獎是不少人夢想，但中獎後的生活如何呢？有自稱是「億元六合彩頭獎得主」的男生早前於小紅書發帖文分享自己中獎揀選號碼方法，又大談中獎生活變化，成為「富豪」的他未有揮霍買大屋，反而因為心酸原因沒有辭職如常上班「逼港鐵」，當中令他最「爽」的，竟然是「這樣東西」。 帖文惹來網民熱議，有人表示「好羨慕你」、「好的心態」；但也有不少網民質疑真偽，「有證據證明你中了六合彩嗎？」、「早啲瞓啦，聽日仲要返工啊」。 有自稱是「億元六合彩頭獎得主」的男生於小紅",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "張曦雯帶愛犬食飯疑用餐廳瓷碟餵食 網民轟欠公德：錯嘅係主人！",
-      "url": "https://hk01.com/sns/article/60416012",
-      "publishedAt": "2026-11-28T15:00:38.000Z",
-      "excerpt": "無綫花旦張曦雯（Kelly）向來是愛狗之人，不時在社交平台分享與愛犬的生活日常。近日她在Instagram上載一條週末外出短片並寫道：「Have a good weekend everyone ❤️ had a girls’ day out」，片中她帶同愛犬柴犬「Nala」與朋友到銅鑼灣一間餐廳聚會歎美食。不過影片曝光後卻意外觸發公關災難，有眼利網民在Threads截圖發文，質疑張曦雯竟然直接將印有餐廳商標的瓷碟放到椅子上讓愛犬舔食，隨即掀起熱議！ TVB花旦張曦雯近日帶同愛犬與友人到餐廳聚會，卻因疑似使用餐廳瓷碟餵狗而捲入衛生風波。（IG截圖） 瓷碟任狗舔食惹衛生爭議 從張曦雯分享的影片可見",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
       "title": "油麻地貨Van司機邊吸煙邊駕車 警嗅到大麻味 搜車檢大麻拉人",
       "url": "https://hk01.com/sns/article/60416049",
       "publishedAt": "2026-11-28T14:37:38.000Z",
       "excerpt": "油麻地發現「毒品快餐車」。今晚（28日）8時17分，警方西九龍總區交通部人員巡經油麻地麗翔道與巧翔街交界時，在一油站對開燈位停車期間，警員嗅到鄰線一輛黑色客貨車傳出濃烈大麻氣味，並見司機正在抽煙，懷疑他在車內吸食毒品，隨即上前將該車截停調查。 警員搜查涉案車輛，並召來緝毒犬協助搜索，最終在車內檢獲約600克懷疑大麻。客貨車司機隨即被捕，鎖上手銬、黑布蒙頭在場協助調查。案件交由油尖警區刑事調查隊第四隊跟進。 警方在油麻地麗翔道與巧翔街交界，發現一輛客貨車傳出濃烈大麻味，截查後在車上檢獲數百克大麻，並拘捕司機。 警方在油麻地麗翔道與巧翔街交界，發現一輛客貨車傳出濃烈大麻味，截查後在車上檢獲數百克大",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "屯門棚架火｜勞工處：11.30展特別執法行動 巡大型棚架防火設施",
-      "url": "https://hk01.com/sns/article/60416048",
-      "publishedAt": "2026-11-28T14:07:15.000Z",
-      "excerpt": "屯門建旺街4號利通工業大廈外牆棚架今午（28日）起火，逾200人疏散，幸無釀傷亡。消防處經初步調查後表示，由於今日大廈維修工程並不牽涉使用明火工具，而處方亦在大廈天台及外牆棚架各處發現多個煙頭，初步相信起火原因與煙頭有關。 勞工處回覆《香港01》查詢指，知悉事件後已派員到場展開調查，並聯同消防處、屋宇署等部門，聯合調查火警成因，包括有否涉及吸煙的情況。如調查顯示有違反法例的情況，定會依法處理。另外，勞工處下周一（30日）將展開針對高火災風險工作埸所的特別執法行動，包括巡查架設有大型棚架的樓宇維修工程地盤的防火設施及火災應變安排，以保障工地安全；相關行動會持續一段期間。 屯門利通工業大廈一側外牆",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "有片｜屯門掃管笏校巴迴旋處讓線直出 網民斥亂咁揸：你成車學生",
-      "url": "https://hk01.com/sns/article/60416035",
-      "publishedAt": "2026-11-28T14:02:16.000Z",
-      "excerpt": "網上今日（28日）流傳一段車cam片段，拍攝得一輛校巴駛經屯門掃管笏一迴旋處時，未有在「讓線」停車，而是未有減速、直接駛入迴旋處，迫使已在迴旋處內的Cam車減速讓校巴先行。 片段隨後在網上引起關注。由於當時車上載有多名學童，不少網民紛紛留言批評涉事司機駕駛態度，並呼籲事主保存片段向警方及相關學校反映。 Cam車駛近連接青山公路大欖段與掃管笏段的迴旋處。（Threads @asiaidiotdrivers） 片段顯示，事發時Cam車正在連接青山公路大欖段與掃管笏段的迴旋處內行駛，其間一輛黃色「學校私家小巴」從青山公路掃管笏段駛至，沒有在讓線稍停，而是直接高速駛入迴旋處。Cam車隨即急煞收慢讓其先",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24407,6 +24383,22 @@
       "url": "https://hk01.com/sns/article/60415912",
       "publishedAt": "2026-11-28T06:54:22.000Z",
       "excerpt": "古洞坑頭村一名61歲男子，今日（28日）凌晨時分持懷疑長槍在村內徘徊，驚動村民報案。警方經調查後以涉嫌「管有仿製槍械」將他拘捕，並於其家中檢獲兩支懷疑仿制槍械。《香港01》獲讀者提供片段，顯示被捕人持長槍射擊硬物，發出「乒鈴嘭唥」聲，被村民喝止也不以為然：「報警囉！玩具嚟㗎咋！」 男子舉槍射擊。（讀者提供片段截圖） 其中一條片可見，涉案男子用長槍向硬物射擊，發出「乒鈴嘭唥」聲響，驚動附近狗隻吠叫。另外兩條片顯示，涉案男子被拍片者撞破後即反駁：「報警囉！玩具嚟㗎咋！快啲報警啦！」拍片者喝止：「你話玩具，畀警察睇吖嘛！」 持槍男隨即轉身逃跑，又大叫「救命呀！有人跟住我呀，癡線佬跟住我呀！」最後用鋼",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "屯門棚架火．有片︱建發里工廈棚架陷火海 煙捲半空 疏散200人",
+      "url": "https://hk01.com/sns/article/60415918",
+      "publishedAt": "2026-11-28T06:37:22.000Z",
+      "excerpt": "今日（28日）下午2時05分，警方及消防接獲多個報案，指屯門建旺街4號利通工業大廈、面向建發里一側外牆的棚架起火。消防接報趕抵現場，出動用一條喉及一隊煙帽隊，疏散約200人。經過半小時灌救後，火勢已大致救熄。救護車到場戒備，暫無受傷報告；起火原因有待調查。其後屋宇署人員到現場視察。現場消息指，大廈早前曾更換棚網。 從網上影片可見，棚網陷火海，火光熊熊，濃煙席捲半空，有棚網碎屑從高處飄落；消防正向火場射水，同時亦有工友在平台位置向火場潑水及用滅火筒救火。 棚網陷火海，棚架燒至熏黑。（小紅書截圖） 現場火勢猛烈。（小紅書截圖） 棚網陷火海，棚架燒至熏黑。（小紅書截圖） 棚網陷火海，火光熊熊，濃煙席",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "落選港姐張靜婷低調嫁豪門 曾三度選美老爺曾任翠華行政總裁",
+      "url": "https://hk01.com/sns/article/60415899",
+      "publishedAt": "2026-11-28T06:00:08.000Z",
+      "excerpt": "近日一場星光熠熠的豪門婚宴在網上洗版，除了有譚詠麟、彭健新、莫家淦及潘梓峰上台大唱《知心當玩偶》助興外，老爺更被起底是至尊到會業務董事總經理兼前翠華控股行政總裁彭炯豪！而當晚身穿低胸婚紗、一臉幸福的新娘，正是現年31歲的前TVB娛樂新聞台主播、2022年落選港姐張靜婷（Janice）。向來感情生活極度低調的她，如今靜悄悄嫁入飲食界豪門，令不少網民大感驚喜！ 新娘張靜婷（前排右二）身穿銀白色低胸婚紗與新郎並肩而坐，台上星光熠熠，場面相當熱鬧。（Threads截圖） 前TVB娛樂新聞台主播張靜婷（Janice）近日低調出嫁，榮升前翠華控股行政總裁彭炯豪的新抱，婚宴當晚獲譚詠麟及彭健新等到賀。（Th",
       "source": "香港01",
       "category": "Hong Kong"
     },

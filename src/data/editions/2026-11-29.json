@@ -2,15 +2,27 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T01:17:22.970Z",
-  "collectedAt": "2026-11-29T01:17:22.970Z",
+  "generatedAt": "2026-11-29T02:09:29.121Z",
+  "collectedAt": "2026-11-29T02:09:29.121Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 76,
+  "sourcesUpdated": 73,
   "sourceErrors": [
+    {
+      "source": "Hacker News",
+      "error": "HTTP 502"
+    },
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "Asian Review of Books",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Dense Discovery",
+      "error": "Source returned no recognizable stories"
     }
   ],
   "sources": [
@@ -201,6 +213,7 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50676723"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
     },
     {
@@ -370,7 +383,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "WIRED",
@@ -378,6 +391,22 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
+          "url": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
+          "publishedAt": "2026-11-29T02:00:38.000Z",
+          "excerpt": "From the breathable Aeron to the Embody we’ve used for more than five years, save 30 percent on these WIRED-tested home office upgrades.",
+          "source": "WIRED",
+          "category": "Technology"
+        },
+        {
+          "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
+          "url": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+          "publishedAt": "2026-11-29T01:59:08.000Z",
+          "excerpt": "Keychron makes some of the best keyboards you can buy, and many of our favorite models are on sale for Black Friday right now.",
+          "source": "WIRED",
+          "category": "Technology"
+        },
         {
           "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
           "url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
@@ -521,25 +550,9 @@
           "excerpt": "Designed for a two-year mission, the Neil Gehrels Swift Observatory saw thousands of gamma-ray bursts and stars being torn apart by black holes over 22 years before burning up in Earth’s atmosphere.",
           "source": "WIRED",
           "category": "Technology"
-        },
-        {
-          "title": "Best Black Friday Robot Vacuum Deals from Roborock (2026): Up to 60% Off",
-          "url": "https://www.wired.com/story/black-friday-robot-vacuum-deals-11-28-2026/",
-          "publishedAt": "2026-11-28T10:50:44.000Z",
-          "excerpt": "A few of the best robot vacuums I’ve tested from the brand are at their lowest prices ever.",
-          "source": "WIRED",
-          "category": "Technology"
-        },
-        {
-          "title": "29 Best Black Friday Deals Under $100 (2026)",
-          "url": "https://www.wired.com/story/best-black-friday-deals-under-100-11-28-2026/",
-          "publishedAt": "2026-11-28T10:25:39.000Z",
-          "excerpt": "Here are the best Black Friday discounts we’ve found so far on WIRED-tested gear.",
-          "source": "WIRED",
-          "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Ars Technica",
@@ -708,7 +721,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "MIT Technology Review",
@@ -877,7 +890,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "TechCrunch",
@@ -1046,7 +1059,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Next Web",
@@ -1145,7 +1158,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Slashdot",
@@ -1289,7 +1302,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Techmeme",
@@ -1463,7 +1476,7 @@
           "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Engadget",
@@ -1471,6 +1484,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "5 charging mistakes that could ruin your phone's battery life",
+          "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
+          "publishedAt": "2026-11-29T01:30:00.000Z",
+          "excerpt": "Avoid these habits to get the most out of your phone's battery.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "The pros and cons of using mechanical vs. membrane keyboards",
           "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
@@ -1641,18 +1663,9 @@
           "source": "Engadget",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "5 noteworthy iOS 27 features you can't get on older iPhones",
-          "url": "https://www.engadget.com/2326029/ios-27-features-not-on-older-iphones/",
-          "publishedAt": "2026-11-28T19:45:00.000Z",
-          "excerpt": "From Siri AI to camera tools, some features are restricted to newer models.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "TechRadar",
@@ -1660,6 +1673,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "The BOSGAME E5 Plus is a mini PC with dual 2.5G LAN and triple-display support - and at $199.99, it’s remarkably cheap too",
+          "url": "https://www.techradar.com/pro/this-cyber-monday-the-bosgame-e5-plus-is-a-mini-pc-with-dual-2-5g-lan-and-triple-display-support-and-at-usd199-99-its-remarkably-cheap-too",
+          "publishedAt": "2026-11-29T02:00:00.000Z",
+          "excerpt": "This is a tempting budget-friendly desktop option for everyday office work, web browsing, and streaming ahead of Cyber Monday.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Bad news, budget fans: Asus co-CEO says basic PCs will only offer 8GB RAM going forward as rising memory prices bite",
           "url": "https://www.techradar.com/pro/bad-news-budget-fans-asus-co-ceo-says-basic-pcs-will-only-offer-8gb-ram-going-forward-as-rising-memory-prices-bite",
@@ -1679,15 +1701,6 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Quordle hints and answers for Sunday, November 29 (game #1770)",
-          "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-29-november-2026",
-          "publishedAt": "2026-11-29T00:00:00.000Z",
-          "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
           "title": "NYT Connections hints and answers for Sunday, November 29 (game #1267)",
           "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-29-november-2026",
           "publishedAt": "2026-11-29T00:00:00.000Z",
@@ -1701,6 +1714,15 @@
           "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-29-november-2026",
           "publishedAt": "2026-11-29T00:00:00.000Z",
           "excerpt": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Quordle hints and answers for Sunday, November 29 (game #1770)",
+          "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-29-november-2026",
+          "publishedAt": "2026-11-29T00:00:00.000Z",
+          "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
@@ -1830,18 +1852,9 @@
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "PSA: Samsung's Black Friday event is still ongoing and the retailer has actually dropped prices even further on the Galaxy S26, OLED TVs, headphones, and more",
-          "url": "https://www.techradar.com/phones/psa-samsungs-black-friday-event-is-still-ongoing-and-the-retailer-has-actually-dropped-prices-even-further-on-the-galaxy-s26-oled-tvs-headphones-and-more",
-          "publishedAt": "2026-11-28T18:08:22.000Z",
-          "excerpt": "Samsung's Black Friday sale is still going strong, and in some cases, this weekend's deals are even better than those on Friday!",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "9to5Mac",
@@ -2030,7 +2043,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Humanist Review",
@@ -2219,7 +2232,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "It’s Nice That",
@@ -2408,7 +2421,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Fast Company",
@@ -2552,7 +2565,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Creative Bloq",
@@ -2633,19 +2646,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "From drab to dazzling: How Spotify's ads department found its sense of fun",
-          "url": "https://www.creativebloq.com/news/from-drab-to-dazzling-how-spotifys-ads-department-found-its-sense-of-fun",
+          "title": "From Greek myths to Disney and Silksong, artist Lisanne Koeteeuw reveals her inspirations",
+          "url": "https://www.creativebloq.com/features/from-greek-myths-to-disney-and-silksong-artist-lisanne-koeteeuw-reveals-her-inspirations",
           "publishedAt": "2026-11-28T09:00:00.000Z",
-          "excerpt": "Human After All turned a 'drab B2B world' into a 'cultural kaleidoscope'.",
+          "excerpt": "The in-demand concept artist talks about her character design work and the creative spirit.",
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
         },
         {
-          "title": "From Greek myths to Disney and Silksong, artist Lisanne Koeteeuw reveals her inspirations",
-          "url": "https://www.creativebloq.com/features/from-greek-myths-to-disney-and-silksong-artist-lisanne-koeteeuw-reveals-her-inspirations",
+          "title": "From drab to dazzling: How Spotify's ads department found its sense of fun",
+          "url": "https://www.creativebloq.com/news/from-drab-to-dazzling-how-spotifys-ads-department-found-its-sense-of-fun",
           "publishedAt": "2026-11-28T09:00:00.000Z",
-          "excerpt": "The in-demand concept artist talks about her character design work and the creative spirit.",
+          "excerpt": "Human After All turned a 'drab B2B world' into a 'cultural kaleidoscope'.",
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
@@ -2741,7 +2754,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Sidebar",
@@ -2950,7 +2963,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Creative Boom",
@@ -3119,7 +3132,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3288,7 +3301,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Creative Independent",
@@ -3377,7 +3390,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3546,7 +3559,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "A List Apart",
@@ -3715,7 +3728,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Them",
@@ -3904,7 +3917,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4093,7 +4106,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Atlantic",
@@ -4111,19 +4124,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "The Houthis Are the Future of Warfare",
-          "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
+          "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
+          "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
           "publishedAt": "2026-11-28T12:00:00.000Z",
-          "excerpt": "The fate of the Saudis holds lessons for the U.S.",
+          "excerpt": "Conservative advocacy groups are turning to an 1866 statute to say that scholarships and other efforts to help minority groups are no longer legal.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
         },
         {
-          "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
-          "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
+          "title": "The Houthis Are the Future of Warfare",
+          "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
           "publishedAt": "2026-11-28T12:00:00.000Z",
-          "excerpt": "Conservative advocacy groups are turning to an 1866 statute to say that scholarships and other efforts to help minority groups are no longer legal.",
+          "excerpt": "The fate of the Saudis holds lessons for the U.S.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -4282,7 +4295,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The New Yorker",
@@ -4318,6 +4331,15 @@
           "sourceRole": "publisher"
         },
         {
+          "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
+          "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
+          "publishedAt": "2026-11-27T11:00:00.000Z",
+          "excerpt": "How did a humble website become an authority on the meaning of life?",
+          "source": "The New Yorker",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
           "title": "Celebrating the Holidays in N.Y.C.",
           "url": "https://www.newyorker.com/culture/goings-on/celebrating-the-holidays-in-nyc",
           "publishedAt": "2026-11-27T11:00:00.000Z",
@@ -4331,15 +4353,6 @@
           "url": "https://www.newyorker.com/culture/2026-in-review/the-best-jokes-of-2026",
           "publishedAt": "2026-11-27T11:00:00.000Z",
           "excerpt": "Before A.I. takes over everything, we can laugh at stumbling robots, stumbling C.E.Os, and grownup celebrities getting into feuds with novelty shops.",
-          "source": "The New Yorker",
-          "category": "Culture",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
-          "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
-          "publishedAt": "2026-11-27T11:00:00.000Z",
-          "excerpt": "How did a humble website become an authority on the meaning of life?",
           "source": "The New Yorker",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -4471,7 +4484,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Hyperallergic",
@@ -4706,7 +4719,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Vox",
@@ -4895,7 +4908,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5084,7 +5097,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Conversation",
@@ -5253,7 +5266,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Pew Research Center",
@@ -5422,7 +5435,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "404 Media",
@@ -5551,7 +5564,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Undark",
@@ -5650,7 +5663,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5839,7 +5852,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Noema",
@@ -6028,7 +6041,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "n+1",
@@ -6217,7 +6230,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Rest of World",
@@ -6322,7 +6335,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Quietus",
@@ -6491,7 +6504,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "BFI",
@@ -6660,7 +6673,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6829,7 +6842,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -6998,7 +7011,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Colossal",
@@ -7187,7 +7200,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Pudding",
@@ -7356,7 +7369,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7525,7 +7538,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7654,6 +7667,7 @@
           "category": "Books"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
     },
     {
@@ -7823,7 +7837,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Book Marks",
@@ -7992,7 +8006,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "London Review of Books",
@@ -8181,7 +8195,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Millions",
@@ -8350,7 +8364,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Literary Hub",
@@ -8519,7 +8533,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Rumpus",
@@ -8708,7 +8722,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8877,7 +8891,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Electric Literature",
@@ -9046,7 +9060,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Paris Review",
@@ -9135,7 +9149,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Offing",
@@ -9324,7 +9338,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Words Without Borders",
@@ -9513,7 +9527,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Mekong Review",
@@ -9702,7 +9716,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "The Marginalian",
@@ -9871,7 +9885,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Daily Nous",
@@ -10040,7 +10054,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Aeon",
@@ -10209,7 +10223,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Psyche",
@@ -10398,7 +10412,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Tricycle",
@@ -10567,7 +10581,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10736,7 +10750,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Kottke",
@@ -10945,7 +10959,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Longreads",
@@ -11154,7 +11168,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Waxy",
@@ -11383,7 +11397,7 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "MetaFilter",
@@ -11482,7 +11496,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11671,7 +11685,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Dense Discovery",
@@ -11880,6 +11894,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
     },
     {
@@ -11889,10 +11904,74 @@
       "count": 20,
       "stories": [
         {
-          "title": "騙了數百萬人眼淚！老人半夜闖收容所攬愛犬共眠？真相惹網民怒轟",
-          "url": "https://hk01.com/sns/article/60411861",
-          "publishedAt": "2026-11-29T01:10:20.000Z",
-          "excerpt": "在AI（人工智能）盛行的年代，有圖有片也未必有真相！近日1則關於《老人半夜剪斷門鎖闖入動物收容所，只為與被沒收的愛犬共眠》的故事，在各國社交媒體及短片平台，包括Facebook、IG、Threads、TikTok、YouTube及X上瘋傳。 故事講述名叫「David」（或其他名字）的伯伯，因患病或年老問題而無力撫養狗狗，被迫把相伴多年的愛犬送到動物收容所。但David無法忍受孤獨，終於在深夜潛入收容所，找到愛犬後剪開動物籠的鐵鎖，他不偷分毫，只為了躺在冰冷的地上緊緊抱住愛犬。David這個舉動感動了警員與社區，大家出錢出力幫助他與愛犬團聚。 網傳故事講述伯伯送走愛犬後，因無法忍受孤獨，終於在深",
+          "title": "租置計劃｜黃偉綸：調研明年中完成 不論結果 現屆政府不會重推",
+          "url": "https://hk01.com/sns/article/60416099",
+          "publishedAt": "2026-11-29T02:02:34.000Z",
+          "excerpt": "房委會租者置其屋計劃的調研正在進行當中。財政司副司長兼署理房屋局長黃偉綸昨日（28日）表示，調研估計要明年中才完成，但無論結果如何，本屆政府都不會重推租置，即留待下屆政府作決定。 財政司副司長兼署理房屋局長黃偉綸。（資料圖片） 房委會租者置其屋計劃的調研正在進行當中。圖為現時租置計劃下的華貴邨。（資料圖片） 黃偉綸接受now新聞台節目《大鳴大放》訪問時稱，租置計劃雖自2005年起已停止納入新屋邨，但計劃現時涵蓋的39個屋邨的租戶，仍可選擇購買其現居單位，政府仍在研究是否需要加推。他強調這方面要小心考慮，又透露房署上月已展開大型問卷調查，涉及公屋租戶、分間單位租戶及私樓業主等約1.4萬戶，蒐集各",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "大城小檔｜油麻地碩果僅存手工秤檔 88歲何老太獨守延續父親手藝",
+          "url": "https://hk01.com/sns/article/60415840",
+          "publishedAt": "2026-11-29T02:00:57.000Z",
+          "excerpt": "",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "腰痠背痛/膝蓋痛竟是臀肌出問題 醫教3簡單動作 坐著也能訓練",
+          "url": "https://hk01.com/sns/article/60388588",
+          "publishedAt": "2026-11-29T02:00:54.000Z",
+          "excerpt": "35歲OL（辦公室女職員）長期腰痠背痛、膝蓋疼痛，連身體都歪了，問題竟然在臀肌！醫師表示，經常久坐恐導致臀肌力量不足，長期恐造成骨盆前傾、腰痛、膝關節退化等問題，透過治療搭配復健訓練臀肌，避免導致全身性的健康危機。 一名35歲的女性上班族長期飽受腰痠背痛、膝蓋疼痛之苦，向台灣聯新國際醫院復健科主任朱怡妍就醫，醫師在門診中發現個案在走路時身體會左右搖擺，進一步檢查時發現她體幹歪斜，且平躺在診療床時亦無法使力抬臀，即使嘗試收縮臀部肌肉，仍呈現鬆軟狀態，診斷為「臀肌失憶症」。 相關文章： 關節炎｜葱蒜活血鯖魚合桃抗炎4類食物護筋骨 洋葱芥蘭潤滑關節? 👇👇👇 減少關節發炎的食物（01製圖） 減",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "馮志豪｜愛國教育如何真正打動Z世代？",
+          "url": "https://hk01.com/sns/article/60415581",
+          "publishedAt": "2026-11-29T02:00:46.000Z",
+          "excerpt": "馮志豪教授專欄 立法會早前質詢披露，教育局將於本學年把《憲法》和《基本法》學生校園大使培訓計劃推展至全港所有公帑資助中小學，並增設陝西延安革命紀念館為第二個內地愛國主義教育基地，亦會配合明年香港回歸祖國30周年，加強青少年國民教育工作。從校園大使計劃的擴展，到內地學習基地的增加，可以看到有關工作正逐步鋪開。對教育工作者來說，下一步更值得關注的，不是活動數目增加了多少，而是這些安排如何真正進入學生的理解與經驗之中。活動可以統籌，課程可以規劃，但身份認同和情感連結始終不是單靠制度設計便可自然形成。教育能否產生作用，仍取決於學生怎樣接觸、怎樣感受，以及怎樣把這些經驗轉化為自己的認識。 青少年抗拒的往",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "A24《一切如你所見》衝擊奧斯卡!直擊「滴血騙局」主角入獄前34天",
+          "url": "https://hk01.com/sns/article/60415743",
+          "publishedAt": "2026-11-29T02:00:41.000Z",
+          "excerpt": "【電影/紀錄片/一切如你所見】「你真的認為自己完全沒有做錯？」「我知道我沒有犯任何罪。」這段對話出自今年最受熱議的紀錄片《一切如你所見》（You Can See Everything）。問話的是以冷面幽默見稱的加拿大鬼才導演尼芬菲爾達（Nathan Fielder），回答的是矽谷「滴血騙局」主角、Theranos創辦人伊莉莎白霍姆斯（Elizabeth Holmes）。鏡頭貼近她的臉，那雙出名不眨眼的大眼睛直望前方，語氣真摯，甚至帶點無辜。觀眾愈看，愈不知道應該相信甚麼。 今時今日，我們總以為「眼見為實」，只要鏡頭夠多、曝光夠足，真相理應無所遁形。《一切如你所見》卻把這個假設徹底粉碎。這部由菲",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "內地高校畢業生薪酬榜出爐 清華13245元居首 9所｢雙非｣擠進前50",
+          "url": "https://hk01.com/sns/article/60416013",
+          "publishedAt": "2026-11-29T02:00:15.000Z",
+          "excerpt": "近期，中國薪酬網發布《2026年全國高校畢業生薪酬排行榜TOP100》，統計全國主要高校2025屆畢業生入職滿一年的平均月薪。榜單顯示，清華大學以平均月薪13245元（人民幣，下同）居榜首，上海交通大學（13200元）及北京大學（12947元）緊隨其後。榜單亦出現「雙非」（非985、非211院校）逆襲現象，有9所「雙非」高校成功躋身前50名。 清華大學以平均月薪13245元（人民幣，下同）居榜首。（清華大學） 中國薪酬網發布《2026年全國高校畢業生薪酬排行榜TOP100》，統計全國主要高校2025屆畢業生入職滿一年的平均月薪。（互聯網圖片） 據榜單統計，躋身前十名的其餘七所高校依次為浙江大學",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "用滑板識朋友 香港「板仔」踩到去澳洲：想豐富見識應多出國看看",
+          "url": "https://hk01.com/sns/article/60415761",
+          "publishedAt": "2026-11-29T02:00:14.000Z",
+          "excerpt": "滑板這項運動今年在香港越來越受歡迎，香港有兩名滑板愛好者早前獲澳洲非牟利藝術機構Big hART邀請，前往澳洲參與獲「澳中基金會」（NFACR）資助的「Skate of Mind」的文化交流活動。他們兩人都不約而同地表示，澳洲行讓他們大開眼界及獲益良多。 運動攝影師馮洛衡（Lawrence）以及滑板導師蘇健俊（Brian）今年8月獲邀前往澳洲約兩星期，分別在達爾文（Darwin）及悉尼（Sydney）與當地好手一同在澳洲的街道和滑板場上進行切磋交流，在達爾文期間亦有教授當地小孩滑板技術。 2026年11月27日，滑板攝影師馮洛衡（Lawrence）表示，滑板已經是澳洲人生活的一部份，表示當地人",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "大城小檔｜油麻地碩果僅存手工秤檔 88歲何老太獨守延續父親手藝",
+          "url": "https://hk01.com/sns/article/60410203",
+          "publishedAt": "2026-11-29T02:00:11.000Z",
+          "excerpt": "香港地萬家燈火，大舖小店滿佈；但繁華鬧市一角，總見小人物的身影。屹立油麻地多年的手工秤檔「利和秤號」，原本扎根上海街，但兩年前因業主收舖，搬至一街之隔的文明里。 時代變遷，電子磅早成主流，手工秤這門老手藝逐漸凋零，但88歲的何老太仍獨守檔口，守護着一個近96年的招牌，為的只是想延續父親的心血，「希望我老竇所學嘅嘢流傳耐啲。」 手工秤這門老手藝凋零，88歲何老太仍獨守檔口，守護着一個近96年的招牌，延續父親心血，「希望我老竇所學嘅嘢流傳耐啲。」(左朗星攝） 街頭秤檔成絕響 「利和」碩果僅存 「利和」這個名字，承載着何老太父親的期盼，「老竇諗住有和氣又有利，即係賺到錢又有和氣。」這門手藝的源頭，要",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "屯門棚架火｜孫玉菡：高度關注火警 正從速調查 明起特別巡查",
+          "url": "https://hk01.com/sns/article/60416090",
+          "publishedAt": "2026-11-29T01:53:24.000Z",
+          "excerpt": "屯門建旺街4號利通工業大廈外牆棚架昨午（28日）起火，逾200人疏散，幸無釀傷亡。消防處在大廈天台及外牆棚架發現多個煙頭，初步相信起火原因與煙頭有關。勞工及福利局局長孫玉菡今日（29日）出席活動後回應事件，表示政府高度關注火警，勞工處正從速調查，一旦掌握證據，包括若發現承建商未有採取合理措施，當局定必嚴肅跟進，並毫不猶豫執法。他續指，勞工處明日（30日）起將展開特別巡查行動，針對全港有大型棚架維修工程的地盤，確保落實全面禁煙規定。 勞工及福利局局長孫玉菡今日（29日）出席活動後回應屯門火警，表示政府高度關注，勞工處正從速調查，當局定必嚴肅跟進，並毫不猶豫執法。（資料圖片） 全面禁煙實施4個月 ",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -11905,90 +11984,10 @@
           "category": "Hong Kong"
         },
         {
-          "title": "袁記雲餃上市、市值挑戰40億 創始人體育生背景一招防「鬼打鬼」",
-          "url": "https://hk01.com/sns/article/60416084",
-          "publishedAt": "2026-11-29T01:00:31.000Z",
-          "excerpt": "袁記雲餃母企袁記食品（3364）正在招股，有望成為本港「餃子第一股」。這個以門店數量計為中國最大的中式快餐企業，打著「手工現包現煮」旗號近年快速冒起，並早已進軍香港，為市民熟悉。翻開公司招股文件，袁記食品的搵銀模式，也逐一公開。 袁記雲餃母企袁記食品（3364）正在招股，集資最多4.6億元。﹙袁記官網圖片﹚ 緊握加盟商供應鏈 收入長做長有 袁記食品去年收入按年升9.1%至約28億元人民幣，而利潤則按年升40%至2億元。今年首五個月，收入按年升39.8%至13.06億元人民幣，期內利潤升175.6%至約1.57億元人民幣。 公司發展能如此快，不難預計，主要是借運營袁記雲餃品牌的加盟模式與標準化的",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "洪金寶專訪｜拍戲5日奪芳心 婚後要求太太息影︰我不是要娶明星",
-          "url": "https://hk01.com/sns/article/60415884",
-          "publishedAt": "2026-11-29T01:00:31.000Z",
-          "excerpt": "洪金寶在電影中拳拳到肉，是霸氣十足的「大哥大」。當卸下明星光環，回到家中，他就是一位口硬心軟、極具情趣的「大細路」。洪金寶與太太高麗虹於1995年結為夫妻，至今相依相伴約30載，人前人後一直恩愛非常。回想當日如何決心追求，怎樣用5日時間奪取芳心，大哥大依然談得眉開眼笑。而對於太太婚後息影，大哥大坦承是自己要求，希望太太婚後可以一直在自己身邊，形影不離。「我要娶一個老婆，不是娶個明星，如果你想繼續做明星，我們就不結婚。」結果高麗虹沒半分眷戀鎂光燈下生活，從一而終做一個人妻典範。 洪金寶回想當日如何決心追求，怎樣用5日時間奪取芳心，大哥大依然談得眉開眼笑。（蕭堃桁、王海圖 攝） 洪金寶當日要求太太",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "中美俄峰會：已劃定多極新世界的底線與規矩",
-          "url": "https://hk01.com/sns/article/60415198",
-          "publishedAt": "2026-11-29T01:00:23.000Z",
-          "excerpt": "如果跳出短期地緣摩擦的噪音與外交辭令，從國際體系演進的底層邏輯來審視，2026年11月在深圳舉行的中美俄三國首腦峰會及其發表的《中俄美元首和平宣言》（簡稱《和平宣言》），其戰略意義遠不止於一次針對全球「無序多極化」的緊急校準—— 更重要的是，無論從形式還是實質來看，這都標誌着三個最具決定性力量的超級大國，正式開始聯手籌劃多極世界的頂層設計與實施藍圖。 冷戰結束後的「美國單極時刻」正在落幕，但世界並未自動步入秩序井然的多極時代，反而陷入了既有的國際秩序不可逆地走向瓦解、而新規則尚未建立的危險混沌期：地區熱戰延宕，冷戰核軍控條約悉數失效，傳統多邊機構在撕裂中空轉，全球經濟也在貿易壁壘與人工智能（A",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "深圳新興職業「陪行山」時薪達百元 揭開都市人「社恐」孤獨密碼",
-          "url": "https://hk01.com/sns/article/60414441",
-          "publishedAt": "2026-11-29T01:00:15.000Z",
-          "excerpt": "在深圳，山與海不是遙不可及的遠方，而是這座城市近在咫尺的一部分。從梧桐山的雲海到梅沙尖的日出，從連接山海的鯤鵬徑到大鵬半島的郊野山脊，每到週末，鬱鬱葱葱的山道上總擠滿了急於甩掉一週疲憊的年輕人。 曾一度火上熱搜的「泰山陪爬」，不知不覺間也在深圳的山野裏悄然紮根。 在很多人看來，深圳的山海拔不高，公園遍地，在網上隨便刷刷就能找到免費的「戶外搭子」，為什麼偏偏有人願意花錢請人陪自己爬山？ 在內地社交媒體上，可以看到有人提供「陪爬」服務。（截取自小紅書） 殊不知，一次收費從100元到500元（人民幣，下同）不等的陪爬，主打的就是一個「情緒價值」與「安全陪伴」。 在這座習慣了高效與邊界感的大都市裏，這",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "珍惜生命｜大埔安老院69歲男子自縊 昏迷送院搶救不治",
-          "url": "https://hk01.com/sns/article/60416087",
-          "publishedAt": "2026-11-29T00:57:24.000Z",
-          "excerpt": "今日（29日）清晨5時02分，警方接獲大埔廣福道152-172號一間安老院舍的職員報案，指懷疑一名男院友企圖自殺。 人員接報到場，發現69歲男子在上址一房間以衣服上吊，遂將他解下。事主昏迷被送往雅麗氏何妙齡那打素醫院搶救，其後被證實死亡。警方於現場沒有檢獲遺書。據了解，事主生前受情緒病困擾。 男子昏迷被送往大埔那打素醫院搶救。（資料圖片） 求助網站和熱線： 即睇3分鐘情緒自救法 呼吸間即可放鬆身心 「情緒通」精神健康支援熱線及WhatsApp ：18111 香港撒瑪利亞防止自殺會熱線：23892222 醫院管理局精神健康專線：24667350 東華三院芷若園熱線︰18281 撒瑪利亞會熱線︰2",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "美國洛杉磯外海發生5級地震 機場玻璃碎裂 航班緊急中止降落",
-          "url": "https://hk01.com/sns/article/60416085",
-          "publishedAt": "2026-11-29T00:49:28.000Z",
-          "excerpt": "美國加州南部外海發生5級地震，洛杉磯地區震感明顯，機場部分玻璃窗被震碎，一架即將着陸的客機緊急中止降落。 法媒報道，美國地質調查局（USGS）說，地震發生於周六（11月28日），震央位於洛杉磯附近的曼哈頓海灘市（Manhattan Beach）外海，隨後發生多次餘震。 圖為2026年11月28日，加州南部發生5級地震後，洛杉磯國際機場客運大樓內有玻璃碎裂。（X/@ScopeReport_ 截圖） 地震導致汽車警報器響起，洛杉磯國際機場部分玻璃窗破裂，一座煉油廠也因啟動自動安全防護程序而冒出滾滾濃煙。目前尚無人員受傷或重大損失的報告。 WATCH: Shattered windows seen ",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "台灣選舉｜國台辦：政治格局怎變化都阻擋不了必然統一的歷史大勢",
-          "url": "https://hk01.com/sns/article/60416086",
-          "publishedAt": "2026-11-29T00:45:08.000Z",
-          "excerpt": "2026年台灣「九合一」選舉結果出爐，國台辦發言人張晗29日表示，無論台灣政治格局怎麼變化，都改變不了兩岸關係向前發展的方向和趨勢，更阻擋不了祖國必須統一、也必然統一的歷史大勢。 張晗表示，要和平、要發展、要交流、要合作是台灣主流民意，兩岸同胞對加強兩岸交流合作、維護台海和平穩定有共同期盼。無論台灣政治格局怎麼變化，都改變不了兩岸關係向前發展的方向和趨勢，更阻擋不了祖國必須統一、也必然統一的歷史大勢。 張晗表示，我們將繼續堅持一個中國原則和「九二共識」，團結廣大台灣同胞，深化兩岸交流合作、融合發展，堅決打擊「台獨」分裂勢力，反對外部勢力干涉，堅定推動兩岸關係和平發展、推進祖國統一大業。 蔣萬安",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "天氣｜今日天晴乾燥 日間最高氣溫24度 本周中後期日間相當溫暖",
-          "url": "https://hk01.com/sns/article/60416063",
-          "publishedAt": "2026-11-28T21:52:25.000Z",
-          "excerpt": "天文台表示，今日（11月29日）天晴乾燥，日間最高氣溫約24度，最高紫外線指數大約是6，強度屬於高，晚上部份時間多雲。吹和緩東北風，東風逐漸增強。天文台展望未來一兩日大致天晴，本周中後期日間相當溫暖。 圖為截至11月29日凌晨5時40分，天文台顯示各區氣溫。（天文台網頁圖片） 今早新界部份地區輻射冷卻較為明顯 氣溫降至12度或以下 天文台指出，一股達強風程度的東北季候風會在今日（11月29日）繼續為華南帶來晴朗及乾燥的天氣，內陸地區日夜溫差頗大，預料季候風會在本周初逐漸緩和，同時高空反氣旋會為華南帶來大致良好的天氣。 本港方面，由於天朗氣清及風勢較弱，今早新界部分地區輻射冷卻較為明顯，氣溫降至",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "理大3處有鼠蹤包括飯堂內 老鼠橫行陪食 目擊者呻：反胃｜有片",
-          "url": "https://hk01.com/sns/article/60416078",
-          "publishedAt": "2026-11-28T20:31:29.000Z",
-          "excerpt": "本港多處地方有鼠患問題，連大學校園都淪陷。Threads昨日（28日）流傳多段影片，顯示有老鼠在餐廳內當眾走來走去，有女聲指出「老鼠喺度」。帖主指出事發現場是紅磡育才道11號香港理工大學主校園內的校園餐廳「花園理」（U GARDEN），「坐咗喺隔離食飯，一直以為係雀仔」，「食完一望，X你老X，迪士尼」，形容「𠵱家有少少反胃」。 帖文引來許多網民討論，「可能呢餐飯係佢煮，出嚟睇下你覺得點啫」、「嘔心」，更有網民上載影片和圖像，顯示U GARDEN多個碗隨意放在地下，以及有一隻老鼠在香港理工大學文康大樓外奔跑，亦有網民聲稱在校園韓國餐廳外拍攝到另一隻老鼠，同時上載照片。 帖主指出香港理工大學校園",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "屯門超市老鼠出沒 爬上切肉砧板 目擊者慨嘆：鼠不勝數｜有片",
-          "url": "https://hk01.com/sns/article/60416073",
-          "publishedAt": "2026-11-28T18:34:48.000Z",
-          "excerpt": "購買食材除了新鮮之外，消費者還會留意環境衞生。Threads昨晚（28日）流傳一段影片，可見超市鮮肉部有一隻老鼠出沒，牠沿着工作枱爬上一塊用作處理肉類的大型圓形木砧板，其後更在砧板上走動及停留，附近亦有兩包已包裝好的肉類，食物環境衞生狀況令人擔憂。從影片所見，現場貼有「新鮮腩排」等字眼和每磅計算的價錢牌。 帖主慨嘆「無辦法相信，屯門真係鼠不勝數」，沒有交代拍攝日期及地點。 屯門一間超市鮮肉部有一隻老鼠出沒，牠沿着工作枱爬上一塊用作處理肉類的大型圓形木砧板，其後更在砧板上走動及停留。（Threads@tongyuen_meow影片截圖） 根據香港法例第132X章《食物業規例》第5(3)(a)條及",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "台灣選舉｜台北市長選舉 國民黨蔣萬安擊敗民進黨沈伯洋",
-          "url": "https://hk01.com/sns/article/60415864",
-          "publishedAt": "2026-11-28T15:15:36.000Z",
-          "excerpt": "台灣「九合一」選舉周六（28日）登場，投票已經結束，全台各投票所於下午4時起陸續開票，《香港01》為大家跟進選舉結果。 台灣九合一地方選舉結果。（香港01） 23：30 雲林縣長戰況膠著，國民黨雲林縣長候選張嘉郡一度先自行宣布當選，但據台灣中央選舉委員會結果顯示，民進黨雲林縣長候選人劉建國以178357票，險勝張嘉郡173票。張嘉郡已經申請驗票。 22：00 國民黨所提「廢除非核家園」公投同意票跨過1/4門檻，獲得通過。依據中選會截至晚間10時許開票結果，同意票741萬3384張、不同意票454萬7019張。 國民黨主席鄭麗文表示，台灣必須立刻在最短的時間之內，全面重新啟動核能，讓全世界對台灣",
+          "title": "張曦雯帶愛犬食飯疑用餐廳瓷碟餵食 網民轟欠公德：錯嘅係主人！",
+          "url": "https://hk01.com/sns/article/60416012",
+          "publishedAt": "2026-11-28T15:00:38.000Z",
+          "excerpt": "無綫花旦張曦雯（Kelly）向來是愛狗之人，不時在社交平台分享與愛犬的生活日常。近日她在Instagram上載一條週末外出短片並寫道：「Have a good weekend everyone ❤️ had a girls’ day out」，片中她帶同愛犬柴犬「Nala」與朋友到銅鑼灣一間餐廳聚會歎美食。不過影片曝光後卻意外觸發公關災難，有眼利網民在Threads截圖發文，質疑張曦雯竟然直接將印有餐廳商標的瓷碟放到椅子上讓愛犬舔食，隨即掀起熱議！ TVB花旦張曦雯近日帶同愛犬與友人到餐廳聚會，卻因疑似使用餐廳瓷碟餵狗而捲入衛生風波。（IG截圖） 瓷碟任狗舔食惹衛生爭議 從張曦雯分享的影片可見",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -12033,10 +12032,26 @@
           "category": "Hong Kong"
         },
         {
+          "title": "有片｜董明珠直播爆粗鬧員工 不滿咖啡提前備好、助理取手袋慢",
+          "url": "https://hk01.com/sns/article/60415978",
+          "publishedAt": "2026-11-28T10:30:23.000Z",
+          "excerpt": "向來作風強硬的格力電器董事長董明珠，近日陪同長城汽車董事長魏建軍參觀珠海總部並進行線上直播時，因不滿員工提前備好咖啡而跳過現場演示，以及嫌助理取手袋動作太慢，直接在鏡頭前訓斥員工，片段隨即引發網民熱議。 格力電器董事長董明珠。（網上照片） 董明珠陪同長城汽車董事長魏建軍並開啟線上直播。（互聯網圖片） 董明珠訓斥女職員提前做好咖啡。（互聯網圖片） 嫌咖啡提前沖好無法體驗 當面斥責女職員 11月26日，長城汽車董事長魏建軍到訪珠海格力電器總部參觀交流，董明珠全程陪同並開啟線上直播，吸引逾十萬網民觀看。 據網傳影片，兩人參觀體驗格力智能咖啡機械人時，董明珠熱情向魏建軍介紹：「這是咖啡機，喝一杯咖啡吧",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
           "title": "屯門棚架火︱工人述逃生經過指未聞警鐘響 消防：因無人啟動鐘掣",
           "url": "https://hk01.com/sns/article/60415963",
           "publishedAt": "2026-11-28T09:53:28.000Z",
           "excerpt": "屯門建旺街4號利通工業大廈外牆棚架今午（28日）起火，消防升起雲梯、動用一條喉及一隊煙帽隊灌救，約35分鐘後將火救熄。涉事大廈多層均屬於一間洗衣廠，起火後有逾200名工人自行疏散，各人坐滿石排頭遊樂場足球場看台。有工人透露當時「外面竹棚著火，啲煙滾入去」，其間未有聽到火警鐘鳴響，他與工友在廠長帶領下有序疏散。他又指，廠方上月剛進行過火警演習。 消防處回覆《香港01》查詢時表示，本月3日曾巡查涉事大廈，確定其消防裝置及設備在有效操作狀態；今日現場資料顯示，事發時沒有人啟動手動火警鐘掣，所以火警鐘並沒有響起。 工人指事發突然，濃煙湧入車間後，由廠長等人安排及帶隊有序撤離。（羅日昇攝） 有工人向《香",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "楊蘭蘭涉醉駕案開審 羈押記錄揭神秘丈夫｢Xu Ma｣事發當日突現身",
+          "url": "https://hk01.com/sns/article/60415935",
+          "publishedAt": "2026-11-28T07:59:34.000Z",
+          "excerpt": "澳洲悉尼華裔女子楊蘭蘭（LanLan Yang）涉嫌醉駕勞斯萊斯撞致他人重傷一案，11月27日在悉尼唐寧中心地方法院正式開審。英媒《每日郵報》（Daily Mail）指，一直保持神秘的楊蘭蘭終於親身出庭。此外，一份警方羈押記錄，揭露她有一位名為Xu Ma的「丈夫」，在車禍發生後僅兩小時即獲准與她面對面接觸。 一直保持神秘的楊蘭蘭終於親身出庭。（網絡圖片） 楊蘭蘭（LanLan Yang）涉嫌醉駕勞斯萊斯撞致他人重傷一案11月27日在悉尼唐寧中心地方法院正式開審。（網絡圖片） 神秘丈夫Xu Ma曝光 事發當日凌晨5時半獲准探視 據英媒 《每日郵報》（Daily Mail） ，24歲（案發時23歲",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -12049,7 +12064,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "有線新聞",
@@ -12057,6 +12072,54 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "家國天下｜傳統棋藝邁向競技化 本港發展配套仍有改善空間",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529143/%E5%AE%B6%E5%9C%8B%E5%A4%A9%E4%B8%8B-%E5%82%B3%E7%B5%B1%E6%A3%8B%E8%97%9D%E9%82%81%E5%90%91%E7%AB%B6%E6%8A%80%E5%8C%96-%E6%9C%AC%E6%B8%AF%E7%99%BC%E5%B1%95%E9%85%8D%E5%A5%97%E4%BB%8D",
+          "publishedAt": "2026-11-29T01:51:34.000Z",
+          "excerpt": "【有線新聞】下棋一直被視為消閒活動，但棋藝運動近年逐漸走向競技化，成為不同大型運動的比賽項目，但是業內人士指要",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "沙特職業足球聯賽 艾納斯1比0勝艾哈森",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529138/%E6%B2%99%E7%89%B9%E8%81%B7%E6%A5%AD%E8%B6%B3%E7%90%83%E8%81%AF%E8%B3%BD-%E8%89%BE%E7%B4%8D%E6%96%AF1%E6%AF%940%E5%8B%9D%E8%89%BE%E5%93%88%E6%A3%AE",
+          "publishedAt": "2026-11-29T01:41:32.000Z",
+          "excerpt": "【有線新聞】沙特職業足球聯賽，艾納斯作客一球小勝艾哈森。 深藍的艾納斯早段多謝門柱幫忙，力保不失，擋住艾哈森的",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "台灣選舉｜國台辦：島內政局變化阻擋不了祖國統一大勢",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529127/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89-%E5%9C%8B%E5%8F%B0%E8%BE%A6-%E5%B3%B6%E5%85%A7%E6%94%BF%E5%B1%80%E8%AE%8A%E5%8C%96%E9%98%BB%E6%93%8B%E4%B8%8D%E4%BA%86%E7%A5%96%E5%9C%8B%E7%B5%B1",
+          "publishedAt": "2026-11-29T01:41:06.000Z",
+          "excerpt": "【有線新聞】在北京，國台辦稱注意到台灣選舉的有關情況，強調要和平、要發展、要交流、要合作是島內主流民意，兩岸同",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "財智商傳｜鄭恩賜：強積金「全自由行」增打工仔管理彈性 年內完成「懶人基金」檢討",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/529135/%E8%B2%A1%E6%99%BA%E5%95%86%E5%82%B3-%E9%84%AD%E6%81%A9%E8%B3%9C-%E5%BC%B7%E7%A9%8D%E9%87%91-%E5%85%A8%E8%87%AA%E7%94%B1%E8%A1%8C-%E5%A2%9E%E6%89%93%E5%B7%A5%E4%BB%94",
+          "publishedAt": "2026-11-29T01:35:37.000Z",
+          "excerpt": "【有線新聞】積金局行政總監鄭恩賜認為強積金「全自由行」有助增加打工仔自行管理強積金的彈性，又指今年內將完成「懶",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "內塔尼亞胡提組聯合政府 艾森科特先任以色列總理",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529129/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E6%8F%90%E7%B5%84%E8%81%AF%E5%90%88%E6%94%BF%E5%BA%9C-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%85%88%E4%BB%BB%E4%BB%A5%E8%89%B2%E5%88%97%E7%B8%BD",
+          "publishedAt": "2026-11-29T01:09:32.000Z",
+          "excerpt": "【有線新聞】以色列看守總理內塔尼亞胡向獲授權組閣的政治對手艾森科特提出組建聯合政府，並由艾森科特先出任總理。",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "美國洛杉磯5級地震 錄逾40次餘震 機場客運大樓損毀",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529132/%E7%BE%8E%E5%9C%8B%E6%B4%9B%E6%9D%89%E7%A3%AF5%E7%B4%9A%E5%9C%B0%E9%9C%87-%E9%8C%84%E9%80%BE40%E6%AC%A1%E9%A4%98%E9%9C%87-%E6%A9%9F%E5%A0%B4%E5%AE%A2%E9%81%8B%E5%A4%A7%E6%A8%93",
+          "publishedAt": "2026-11-29T01:05:04.000Z",
+          "excerpt": "【有線新聞】美國加州洛杉磯發生5級地震，是當地自2014年以來最強的一次。 閉路電視拍到住宅單位內猛烈搖晃，洛",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "英國男私密照勒索少女逼自殘、傷害動物 最小受害者僅12歲 囚14年半",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529114/%E8%8B%B1%E5%9C%8B%E7%94%B7%E7%A7%81%E5%AF%86%E7%85%A7%E5%8B%92%E7%B4%A2%E5%B0%91%E5%A5%B3%E9%80%BC%E8%87%AA%E6%AE%98-%E5%82%B7%E5%AE%B3%E5%8B%95%E7%89%A9-%E6%9C%80%E5%B0%8F%E5%8F%97",
@@ -12168,57 +12231,9 @@
           "excerpt": "【有線新聞】勞工顧問委員會僱員代表選舉結束。 選舉結果出爐，建造業總工會理事長周思傑以684票當選，他亦是得票",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "台灣選舉結果陸續出爐 陳玉珍宣布當選金門縣長",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/529063/%E5%8F%B0%E7%81%A3%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89-%E7%B5%90%E6%9E%9C%E9%99%B8%E7%BA%8C%E5%87%BA%E7%88%90-%E9%99%B3%E7%8E%89%E7%8F%8D%E5%AE%A3%E5%B8%83%E7%95%B6%E9%81%B8",
-          "publishedAt": "2026-11-28T10:49:52.000Z",
-          "excerpt": "【有線新聞】台灣選舉結果陸續出爐，其中陳玉珍率先宣布當選金門縣長。 在蔣萬安競選總部外，大批支持者聚集等候點票",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "資料外洩｜專家料黑客攻擊可持續數月至數年 籲加以警惕 市民促立法提高罰額",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529052/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E5%B0%88%E5%AE%B6%E6%96%99%E9%BB%91%E5%AE%A2%E6%94%BB%E6%93%8A%E5%8F%AF%E6%8C%81%E7%BA%8C%E6%95%B8%E6%9C%88%E8%87%B3%E6%95%B8%E5%B9%B4-%E7%B1%B2",
-          "publishedAt": "2026-11-28T10:38:10.000Z",
-          "excerpt": "【有線新聞】近月至少20宗資料外洩事故，涉及大學、醫院、零售、航空等不同領域，有市民感到無奈。網絡安全專家提醒",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "資料外洩｜孫東：近日網絡攻擊非常嚴重 政府、業界需共同做好風險管理",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529056/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E5%AD%AB%E6%9D%B1-%E8%BF%91%E6%97%A5%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E9%9D%9E%E5%B8%B8%E5%9A%B4%E9%87%8D-%E6%94%BF%E5%BA%9C",
-          "publishedAt": "2026-11-28T10:13:32.000Z",
-          "excerpt": "【有線新聞】創新科技及工業局局長孫東在一個論壇中提到，近日網絡攻擊非常嚴重，政府和業界要共同努力做好風險管理。",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "私隱公署接保柏香港資料外洩通報 涉逾7200人身份證、保單號碼、索償資料等",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529043/%E7%A7%81%E9%9A%B1%E5%85%AC%E7%BD%B2%E6%8E%A5%E4%BF%9D%E6%9F%8F%E9%A6%99%E6%B8%AF%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%80%9A%E5%A0%B1-%E6%B6%89%E9%80%BE7200%E4%BA%BA%E8%BA%AB%E4%BB%BD",
-          "publishedAt": "2026-11-28T09:57:27.000Z",
-          "excerpt": "【有線新聞】私隱專員公署上周五（20日）接獲保險公司保柏香港（Bupa）的資料外洩事故通報。 初步資料顯示，事",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "中國太空站舉行航天員在軌交接儀式",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/529039/%E4%B8%AD%E5%9C%8B%E5%A4%AA%E7%A9%BA%E7%AB%99%E8%88%89%E8%A1%8C%E8%88%AA%E5%A4%A9%E5%93%A1%E5%9C%A8%E8%BB%8C%E4%BA%A4%E6%8E%A5%E5%84%80%E5%BC%8F",
-          "publishedAt": "2026-11-28T09:17:55.000Z",
-          "excerpt": "【有線新聞】中國太空站航天員在軌交接順利完成。 神舟二十三號航天員與神舟二十四號航天員在中國太空站舉行在軌交接",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "建造業議會App伺服器遭未經授權存取 涉約50萬註冊工人個人資料",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529029/%E5%BB%BA%E9%80%A0%E6%A5%AD%E8%AD%B0%E6%9C%83app%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-%E6%B6%89%E7%B4%8450%E8%90%AC%E8%A8%BB%E5%86%8A%E5%B7%A5%E4%BA%BA%E5%80%8B",
-          "publishedAt": "2026-11-28T08:37:57.000Z",
-          "excerpt": "【有線新聞】建造業議會應用程式伺服器遭未經授權存取，涉及約50萬註冊工人個人資料。 牽涉的個人資料包括姓名、出",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Now 新聞",
@@ -12226,6 +12241,14 @@
       "kind": "nownews",
       "count": 20,
       "stories": [
+        {
+          "title": "招聘啟事｜Now新聞台誠聘以下職位",
+          "url": "https://news.now.com/home/local/player?newsId=446579",
+          "publishedAt": "2026-11-29T01:40:00.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "一語千金｜港深創科園：科研機構可用存放香港園區數據進行研究",
           "url": "https://news.now.com/home/local/player?newsId=671328",
@@ -12377,17 +12400,9 @@
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "中九龍繞道西行不設出口往東九龍 土拓署指能提速及分流",
-          "url": "https://news.now.com/home/local/player?newsId=671292",
-          "publishedAt": "2026-11-28T10:06:38.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12556,7 +12571,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12564,6 +12579,22 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "孫玉菡稱關注屯門工廈棚網火警 倘違法將毫不疑猶採取執法行動",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1879636-20261129.htm",
+          "publishedAt": "2026-11-29T01:30:59.000Z",
+          "excerpt": "勞工及福利局局長孫玉菡表示，政府高度關注昨日屯門工廈外牆棚網的火警，強調只要掌握證據，包括倘承建商無採取合理的禁煙措施，當局會毫不疑猶採取執法行動。 孫玉菡出席一個活動後說，今年7月17日通過全港地盤禁煙的法例，至今已經4個月，期間勞工處巡查了約七千個地盤，對個人或未有採取合理禁煙措施的承建商採取執法行動，政府將從嚴執法，從速調查今次屯門工廈棚網的火警。 他說地盤禁煙，不論為人為己都需要做，一個煙頭都可以造成火災。勞工處明日起會展開針對有大型棚架的高火災風險工作場所作特別巡查行動，確保地盤全禁煙落實得更好。 編輯：黃佩珊",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "屯門工廈棚架火警料由煙頭造成 鄧炳強重申法例不容許地盤吸煙",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1879634-20261129.htm",
+          "publishedAt": "2026-11-29T01:11:39.000Z",
+          "excerpt": "屯門利通工業大廈昨日有外牆棚架的棚網起火，保安局局長鄧炳強表示，經初步調查，相信火警由煙頭造成。他說，現場的棚網合格，會再進一步檢查，消防快速應變小隊抵達現場後亦確認，工廈的火警警報及消防系統操作正常。他提醒工程人員風高物燥，地盤吸煙非常危險，法例亦不容許在地盤吸煙。 因應宏福苑火災成立的獨立委員會提出的120項建議，其中29項由保安局主導。鄧炳強出席一個電台節目時表示，當中一項是打擊圍標，其他28項與消防有關，當中11項已完成，包括改善投訴措施等。其餘的17項，有7項與立法建議有關，均已提交立法會，期望盡快通過法例，餘下10項與科技有關，例如增設新手機平台及引入滅火新科技等，估計明年會完成。",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "東涌綫頭班車起恢復正常服務 延綫第三次道岔安裝工序順利完成",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1879628-20261129.htm",
@@ -12707,25 +12738,9 @@
           "excerpt": "屯門建發里2號一幢工業大廈有外牆的棚網起火，火警已被大致救熄。消防灌救期間，有200人被疏散到安全地方。 火警發生在下午約2時。消防派出一條喉及一隊煙帽隊灌救。 編輯：陳樂謙",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "運輸署籲勿誤信虛假信息訛稱毋須證明便可申請免試簽發香港駕照",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1879592-20261128.htm",
-          "publishedAt": "2026-11-28T06:42:51.000Z",
-          "excerpt": "運輸署呼籲市民，切勿誤信社交媒體以毋須證明文件作招徠，訛稱可協助申請免試簽發香港正式駕駛執照的虛假信息，慎防受騙。署方指事件將轉交執法部門跟進。 運輸署發言人嚴正指出，署方與所謂中介沒有任何關係。署方一直嚴謹核實每宗免試簽發申請，嚴格把關，申請人不論親身或授權代理人遞交申請，均須完全符合相關法例要求，並提供真實準確的證明文件。署方如有懷疑，會聯絡有關領事館或運輸部門查證；運輸署與內地車輛管理所亦有恆常機制查核有懷疑的內地駕駛證。署方指，如有違規個案，會轉交執法部門處理。 編輯：陳樂謙",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "屯門有工廈棚網起火 消防到場灌救",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1879591-20261128.htm",
-          "publishedAt": "2026-11-28T06:41:47.000Z",
-          "excerpt": "屯門建發里2號一幢工業大廈有棚網起火，暫時無人受傷。 火警發生在下午約2時。消防列作一級火，派出一條喉及一隊煙帽隊到場灌救。 編輯：陳樂謙",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "South China Morning Post",
@@ -12733,6 +12748,22 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Why did the latest URA project tender come in at least 22% below market valuation?",
+          "url": "https://www.scmp.com/business/article/3376109/why-did-latest-ura-project-tender-come-least-22-below-market-valuation",
+          "publishedAt": "2026-11-29T02:00:17.000Z",
+          "excerpt": "The Urban Renewal Authority (URA) awarded its To Kwa Wan Road/Wing Kwong Street Development Scheme earlier this month at 22 per cent below market valuation, reflecting a diverging market in which prime locations still command high prices but other areas often struggle to do so, according to analysts",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "A pivotal election for Hong Kong’s future",
+          "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375907/pivotal-election-hong-kongs-future",
+          "publishedAt": "2026-11-29T01:30:08.000Z",
+          "excerpt": "On November 22, Hong Kong’s Election Committee subsector elections were held for the second time since the electoral reforms of 2021. The voting produced a committee that will play a pivotal role in shaping the city’s political and economic future. Coming after the launch of Hong Kong’s first five-y",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
         {
           "title": "How do Hong Kong surgeons avoid operating theatre blunders?",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376129/how-do-hong-kong-surgeons-avoid-operating-theatre-blunders",
@@ -12876,25 +12907,9 @@
           "excerpt": "Hong Kong’s Octopus smart payment system has been hit by a cyberattack, affecting nearly 30,000 customers and merchants, following recent breaches involving the Leisure and Cultural Services Department’s app and consumer finance firm Aeon. Octopus said on Friday that it had detected a cyberattack on",
           "source": "South China Morning Post",
           "category": "Hong Kong"
-        },
-        {
-          "title": "Hong Kong Science Park veteran named CEO of Hung Shui Kiu industrial park operator",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3376044/hong-kong-science-park-veteran-named-ceo-hung-shui-kiu-industrial-park-operator",
-          "publishedAt": "2026-11-27T09:24:32.000Z",
-          "excerpt": "A former senior executive of the Hong Kong Science and Technology Parks Corporation (HKSTP) has been appointed CEO of the Hung Shui Kiu Industry Park Company to accelerate the development of the Northern Metropolis megaproject. The park company, the first government-owned entity established to drive",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "Abby Choi ‘not all good’ but nothing can justify ex-in-laws’ ‘brutality’, court hears",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376030/abby-choi-not-all-good-nothing-can-justify-ex-laws-brutality-court-hears",
-          "publishedAt": "2026-11-27T08:16:43.000Z",
-          "excerpt": "Slain Hong Kong socialite Abby Choi Tin-fung’s insensitive and inappropriate conduct did not justify her alleged murder and dismemberment at the hands of three of her former in-laws, prosecutors have said as they closed their case in the high-profile trial. Delivering her closing remarks in the High",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -12902,6 +12917,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "地區治理︰銀髮數碼路路通",
+          "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112700675.htm",
+          "publishedAt": "2026-11-29T02:00:00.000Z",
+          "excerpt": "數字政策辦公室（數字辦）在「友智識」數碼共融計劃下推行多項措施，協助長者和其他有需要人士掌握數碼技能。除資助不同機構舉辦活動和課程，也將推出「機器人走入社區」試驗計劃，免費借出名為「友智寶」的人形機器人參與社區機構舉辦的活動，讓市民親身體驗具身智能技術。 &nbsp; &nbsp;&nbsp; 《政府新聞網》訪問數字辦代表，了解「友智識」數碼共融計劃的最新進展。參與計劃下進階數碼科技課程的長者，也分享他們的得着和感想。 &nbsp; 有關報道今日（十一月二十九日）以文字和短片方式上載至 www.news.gov.hk/chi/feature 。",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
         {
           "title": "食環署嚴肅跟進人員涉嫌騙取暫離工作崗位批准的個案",
           "url": "https://www.info.gov.hk/gia/general/202611/28/P2026112800633.htm",
@@ -13053,17 +13076,9 @@
           "excerpt": "​民航處處長黃嘉華率領民航處代表團到泰國曼谷出席國際民用航空組織（國際民航組織）第十六屆亞太地區區域航空安全小組會議，並在昨日（十一月二十六日）舉行的會議上獲選連任副主席，任期三年。 亞太地區區域航空安全小組在國際民航組織支持下成立，在支援航空安全管理的區域安全績效框架方面發揮關鍵作用。今屆會議於十一月二十六及二十七日舉行，約一百名來自27個成員國、行政區、國際組織及業界夥伴的代表出席。 在第十六屆會議中，黃嘉華當選連任亞太地區區域航空安全小組副主席，展開第二個三年任期，充分肯定香港一直與國際民航組織及航空業界各持份者持續合作，致力推動及引領區域航空安全的工作。 黃嘉華表示：「航空安全是共同責",
           "source": "香港政府新聞公報",
           "category": "Hong Kong"
-        },
-        {
-          "title": "香港海關偵破非註冊貴金屬及寶石交易商進行指明交易的案件",
-          "url": "https://www.info.gov.hk/gia/general/202611/27/P2026112700589.htm",
-          "publishedAt": "2026-11-27T09:40:00.000Z",
-          "excerpt": "​香港海關昨日（十一月二十六日）偵破一宗案件，涉及一間本地公司在沒有貴金屬及寶石交易商監管制度所需的註冊情況下，進行十二萬以上港元的黃金增值加工交易，案件仍在調查中。 根據《打擊洗錢及恐怖分子資金籌集條例》（第615章），除獲豁免人士外，任何人如有意在香港從事貴金屬及寶石業務並進行十二萬或以上港元的交易（不論是支付或收取款項），均須向海關註冊。除註冊人外，任何交易商若聲稱為註冊人、聲稱獲授權進行；或進行任何總額為十二萬或以上港元的現金交易或非現金交易，均屬違法，一經定罪，最高可被判處罰款港幣十萬元及監禁六個月。 海關提醒貴金屬及寶石交易商必須在成功獲得相關註冊後，才可進行總額為十二萬或以上港元",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T01:17:22.970Z"
+      "lastSuccessfulAt": "2026-11-29T02:09:29.121Z"
     }
   ],
   "stories": [
@@ -13408,6 +13423,22 @@
       "category": "Technology"
     },
     {
+      "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
+      "url": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
+      "publishedAt": "2026-11-29T02:00:38.000Z",
+      "excerpt": "From the breathable Aeron to the Embody we’ve used for more than five years, save 30 percent on these WIRED-tested home office upgrades.",
+      "source": "WIRED",
+      "category": "Technology"
+    },
+    {
+      "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
+      "url": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+      "publishedAt": "2026-11-29T01:59:08.000Z",
+      "excerpt": "Keychron makes some of the best keyboards you can buy, and many of our favorite models are on sale for Black Friday right now.",
+      "source": "WIRED",
+      "category": "Technology"
+    },
+    {
       "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
       "url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
       "publishedAt": "2026-11-28T23:47:11.000Z",
@@ -13548,22 +13579,6 @@
       "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
       "publishedAt": "2026-11-28T11:30:00.000Z",
       "excerpt": "Designed for a two-year mission, the Neil Gehrels Swift Observatory saw thousands of gamma-ray bursts and stars being torn apart by black holes over 22 years before burning up in Earth’s atmosphere.",
-      "source": "WIRED",
-      "category": "Technology"
-    },
-    {
-      "title": "Best Black Friday Robot Vacuum Deals from Roborock (2026): Up to 60% Off",
-      "url": "https://www.wired.com/story/black-friday-robot-vacuum-deals-11-28-2026/",
-      "publishedAt": "2026-11-28T10:50:44.000Z",
-      "excerpt": "A few of the best robot vacuums I’ve tested from the brand are at their lowest prices ever.",
-      "source": "WIRED",
-      "category": "Technology"
-    },
-    {
-      "title": "29 Best Black Friday Deals Under $100 (2026)",
-      "url": "https://www.wired.com/story/best-black-friday-deals-under-100-11-28-2026/",
-      "publishedAt": "2026-11-28T10:25:39.000Z",
-      "excerpt": "Here are the best Black Friday discounts we’ve found so far on WIRED-tested gear.",
       "source": "WIRED",
       "category": "Technology"
     },
@@ -14438,6 +14453,15 @@
       "discoveryChannel": "curator:Techmeme"
     },
     {
+      "title": "5 charging mistakes that could ruin your phone's battery life",
+      "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
+      "publishedAt": "2026-11-29T01:30:00.000Z",
+      "excerpt": "Avoid these habits to get the most out of your phone's battery.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "The pros and cons of using mechanical vs. membrane keyboards",
       "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
       "publishedAt": "2026-11-29T01:00:00.000Z",
@@ -14609,11 +14633,11 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "5 noteworthy iOS 27 features you can't get on older iPhones",
-      "url": "https://www.engadget.com/2326029/ios-27-features-not-on-older-iphones/",
-      "publishedAt": "2026-11-28T19:45:00.000Z",
-      "excerpt": "From Siri AI to camera tools, some features are restricted to newer models.",
-      "source": "Engadget",
+      "title": "The BOSGAME E5 Plus is a mini PC with dual 2.5G LAN and triple-display support - and at $199.99, it’s remarkably cheap too",
+      "url": "https://www.techradar.com/pro/this-cyber-monday-the-bosgame-e5-plus-is-a-mini-pc-with-dual-2-5g-lan-and-triple-display-support-and-at-usd199-99-its-remarkably-cheap-too",
+      "publishedAt": "2026-11-29T02:00:00.000Z",
+      "excerpt": "This is a tempting budget-friendly desktop option for everyday office work, web browsing, and streaming ahead of Cyber Monday.",
+      "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
     },
@@ -14636,15 +14660,6 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Quordle hints and answers for Sunday, November 29 (game #1770)",
-      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-29-november-2026",
-      "publishedAt": "2026-11-29T00:00:00.000Z",
-      "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
       "title": "NYT Connections hints and answers for Sunday, November 29 (game #1267)",
       "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-29-november-2026",
       "publishedAt": "2026-11-29T00:00:00.000Z",
@@ -14658,6 +14673,15 @@
       "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-29-november-2026",
       "publishedAt": "2026-11-29T00:00:00.000Z",
       "excerpt": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Quordle hints and answers for Sunday, November 29 (game #1770)",
+      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-29-november-2026",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14784,15 +14808,6 @@
       "url": "https://www.techradar.com/pro/ive-reviewed-a-whole-host-of-docking-stations-here-are-the-8-worth-buying-in-the-holiday-deals-now-black-friday-is-done",
       "publishedAt": "2026-11-28T19:00:00.000Z",
       "excerpt": "I've covered a wide range of docking stations - and with Cyber Monday on the way, I've selected my top 8 to connect to your laptop or PC.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "PSA: Samsung's Black Friday event is still ongoing and the retailer has actually dropped prices even further on the Galaxy S26, OLED TVs, headphones, and more",
-      "url": "https://www.techradar.com/phones/psa-samsungs-black-friday-event-is-still-ongoing-and-the-retailer-has-actually-dropped-prices-even-further-on-the-galaxy-s26-oled-tvs-headphones-and-more",
-      "publishedAt": "2026-11-28T18:08:22.000Z",
-      "excerpt": "Samsung's Black Friday sale is still going strong, and in some cases, this weekend's deals are even better than those on Friday!",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -15545,19 +15560,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "From drab to dazzling: How Spotify's ads department found its sense of fun",
-      "url": "https://www.creativebloq.com/news/from-drab-to-dazzling-how-spotifys-ads-department-found-its-sense-of-fun",
+      "title": "From Greek myths to Disney and Silksong, artist Lisanne Koeteeuw reveals her inspirations",
+      "url": "https://www.creativebloq.com/features/from-greek-myths-to-disney-and-silksong-artist-lisanne-koeteeuw-reveals-her-inspirations",
       "publishedAt": "2026-11-28T09:00:00.000Z",
-      "excerpt": "Human After All turned a 'drab B2B world' into a 'cultural kaleidoscope'.",
+      "excerpt": "The in-demand concept artist talks about her character design work and the creative spirit.",
       "source": "Creative Bloq",
       "category": "Design",
       "sourceRole": "publisher"
     },
     {
-      "title": "From Greek myths to Disney and Silksong, artist Lisanne Koeteeuw reveals her inspirations",
-      "url": "https://www.creativebloq.com/features/from-greek-myths-to-disney-and-silksong-artist-lisanne-koeteeuw-reveals-her-inspirations",
+      "title": "From drab to dazzling: How Spotify's ads department found its sense of fun",
+      "url": "https://www.creativebloq.com/news/from-drab-to-dazzling-how-spotifys-ads-department-found-its-sense-of-fun",
       "publishedAt": "2026-11-28T09:00:00.000Z",
-      "excerpt": "The in-demand concept artist talks about her character design work and the creative spirit.",
+      "excerpt": "Human After All turned a 'drab B2B world' into a 'cultural kaleidoscope'.",
       "source": "Creative Bloq",
       "category": "Design",
       "sourceRole": "publisher"
@@ -16942,19 +16957,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "The Houthis Are the Future of Warfare",
-      "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
+      "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
+      "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
       "publishedAt": "2026-11-28T12:00:00.000Z",
-      "excerpt": "The fate of the Saudis holds lessons for the U.S.",
+      "excerpt": "Conservative advocacy groups are turning to an 1866 statute to say that scholarships and other efforts to help minority groups are no longer legal.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
     },
     {
-      "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
-      "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
+      "title": "The Houthis Are the Future of Warfare",
+      "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
       "publishedAt": "2026-11-28T12:00:00.000Z",
-      "excerpt": "Conservative advocacy groups are turning to an 1866 statute to say that scholarships and other efforts to help minority groups are no longer legal.",
+      "excerpt": "The fate of the Saudis holds lessons for the U.S.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -17140,6 +17155,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
+      "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
+      "publishedAt": "2026-11-27T11:00:00.000Z",
+      "excerpt": "How did a humble website become an authority on the meaning of life?",
+      "source": "The New Yorker",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Celebrating the Holidays in N.Y.C.",
       "url": "https://www.newyorker.com/culture/goings-on/celebrating-the-holidays-in-nyc",
       "publishedAt": "2026-11-27T11:00:00.000Z",
@@ -17153,15 +17177,6 @@
       "url": "https://www.newyorker.com/culture/2026-in-review/the-best-jokes-of-2026",
       "publishedAt": "2026-11-27T11:00:00.000Z",
       "excerpt": "Before A.I. takes over everything, we can laugh at stumbling robots, stumbling C.E.Os, and grownup celebrities getting into feuds with novelty shops.",
-      "source": "The New Yorker",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
-      "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
-      "publishedAt": "2026-11-27T11:00:00.000Z",
-      "excerpt": "How did a humble website become an authority on the meaning of life?",
       "source": "The New Yorker",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -24305,10 +24320,74 @@
       "discoveryChannel": "curator:Dense Discovery"
     },
     {
-      "title": "騙了數百萬人眼淚！老人半夜闖收容所攬愛犬共眠？真相惹網民怒轟",
-      "url": "https://hk01.com/sns/article/60411861",
-      "publishedAt": "2026-11-29T01:10:20.000Z",
-      "excerpt": "在AI（人工智能）盛行的年代，有圖有片也未必有真相！近日1則關於《老人半夜剪斷門鎖闖入動物收容所，只為與被沒收的愛犬共眠》的故事，在各國社交媒體及短片平台，包括Facebook、IG、Threads、TikTok、YouTube及X上瘋傳。 故事講述名叫「David」（或其他名字）的伯伯，因患病或年老問題而無力撫養狗狗，被迫把相伴多年的愛犬送到動物收容所。但David無法忍受孤獨，終於在深夜潛入收容所，找到愛犬後剪開動物籠的鐵鎖，他不偷分毫，只為了躺在冰冷的地上緊緊抱住愛犬。David這個舉動感動了警員與社區，大家出錢出力幫助他與愛犬團聚。 網傳故事講述伯伯送走愛犬後，因無法忍受孤獨，終於在深",
+      "title": "租置計劃｜黃偉綸：調研明年中完成 不論結果 現屆政府不會重推",
+      "url": "https://hk01.com/sns/article/60416099",
+      "publishedAt": "2026-11-29T02:02:34.000Z",
+      "excerpt": "房委會租者置其屋計劃的調研正在進行當中。財政司副司長兼署理房屋局長黃偉綸昨日（28日）表示，調研估計要明年中才完成，但無論結果如何，本屆政府都不會重推租置，即留待下屆政府作決定。 財政司副司長兼署理房屋局長黃偉綸。（資料圖片） 房委會租者置其屋計劃的調研正在進行當中。圖為現時租置計劃下的華貴邨。（資料圖片） 黃偉綸接受now新聞台節目《大鳴大放》訪問時稱，租置計劃雖自2005年起已停止納入新屋邨，但計劃現時涵蓋的39個屋邨的租戶，仍可選擇購買其現居單位，政府仍在研究是否需要加推。他強調這方面要小心考慮，又透露房署上月已展開大型問卷調查，涉及公屋租戶、分間單位租戶及私樓業主等約1.4萬戶，蒐集各",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "大城小檔｜油麻地碩果僅存手工秤檔 88歲何老太獨守延續父親手藝",
+      "url": "https://hk01.com/sns/article/60415840",
+      "publishedAt": "2026-11-29T02:00:57.000Z",
+      "excerpt": "",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "腰痠背痛/膝蓋痛竟是臀肌出問題 醫教3簡單動作 坐著也能訓練",
+      "url": "https://hk01.com/sns/article/60388588",
+      "publishedAt": "2026-11-29T02:00:54.000Z",
+      "excerpt": "35歲OL（辦公室女職員）長期腰痠背痛、膝蓋疼痛，連身體都歪了，問題竟然在臀肌！醫師表示，經常久坐恐導致臀肌力量不足，長期恐造成骨盆前傾、腰痛、膝關節退化等問題，透過治療搭配復健訓練臀肌，避免導致全身性的健康危機。 一名35歲的女性上班族長期飽受腰痠背痛、膝蓋疼痛之苦，向台灣聯新國際醫院復健科主任朱怡妍就醫，醫師在門診中發現個案在走路時身體會左右搖擺，進一步檢查時發現她體幹歪斜，且平躺在診療床時亦無法使力抬臀，即使嘗試收縮臀部肌肉，仍呈現鬆軟狀態，診斷為「臀肌失憶症」。 相關文章： 關節炎｜葱蒜活血鯖魚合桃抗炎4類食物護筋骨 洋葱芥蘭潤滑關節? 👇👇👇 減少關節發炎的食物（01製圖） 減",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "馮志豪｜愛國教育如何真正打動Z世代？",
+      "url": "https://hk01.com/sns/article/60415581",
+      "publishedAt": "2026-11-29T02:00:46.000Z",
+      "excerpt": "馮志豪教授專欄 立法會早前質詢披露，教育局將於本學年把《憲法》和《基本法》學生校園大使培訓計劃推展至全港所有公帑資助中小學，並增設陝西延安革命紀念館為第二個內地愛國主義教育基地，亦會配合明年香港回歸祖國30周年，加強青少年國民教育工作。從校園大使計劃的擴展，到內地學習基地的增加，可以看到有關工作正逐步鋪開。對教育工作者來說，下一步更值得關注的，不是活動數目增加了多少，而是這些安排如何真正進入學生的理解與經驗之中。活動可以統籌，課程可以規劃，但身份認同和情感連結始終不是單靠制度設計便可自然形成。教育能否產生作用，仍取決於學生怎樣接觸、怎樣感受，以及怎樣把這些經驗轉化為自己的認識。 青少年抗拒的往",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "A24《一切如你所見》衝擊奧斯卡!直擊「滴血騙局」主角入獄前34天",
+      "url": "https://hk01.com/sns/article/60415743",
+      "publishedAt": "2026-11-29T02:00:41.000Z",
+      "excerpt": "【電影/紀錄片/一切如你所見】「你真的認為自己完全沒有做錯？」「我知道我沒有犯任何罪。」這段對話出自今年最受熱議的紀錄片《一切如你所見》（You Can See Everything）。問話的是以冷面幽默見稱的加拿大鬼才導演尼芬菲爾達（Nathan Fielder），回答的是矽谷「滴血騙局」主角、Theranos創辦人伊莉莎白霍姆斯（Elizabeth Holmes）。鏡頭貼近她的臉，那雙出名不眨眼的大眼睛直望前方，語氣真摯，甚至帶點無辜。觀眾愈看，愈不知道應該相信甚麼。 今時今日，我們總以為「眼見為實」，只要鏡頭夠多、曝光夠足，真相理應無所遁形。《一切如你所見》卻把這個假設徹底粉碎。這部由菲",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "內地高校畢業生薪酬榜出爐 清華13245元居首 9所｢雙非｣擠進前50",
+      "url": "https://hk01.com/sns/article/60416013",
+      "publishedAt": "2026-11-29T02:00:15.000Z",
+      "excerpt": "近期，中國薪酬網發布《2026年全國高校畢業生薪酬排行榜TOP100》，統計全國主要高校2025屆畢業生入職滿一年的平均月薪。榜單顯示，清華大學以平均月薪13245元（人民幣，下同）居榜首，上海交通大學（13200元）及北京大學（12947元）緊隨其後。榜單亦出現「雙非」（非985、非211院校）逆襲現象，有9所「雙非」高校成功躋身前50名。 清華大學以平均月薪13245元（人民幣，下同）居榜首。（清華大學） 中國薪酬網發布《2026年全國高校畢業生薪酬排行榜TOP100》，統計全國主要高校2025屆畢業生入職滿一年的平均月薪。（互聯網圖片） 據榜單統計，躋身前十名的其餘七所高校依次為浙江大學",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "用滑板識朋友 香港「板仔」踩到去澳洲：想豐富見識應多出國看看",
+      "url": "https://hk01.com/sns/article/60415761",
+      "publishedAt": "2026-11-29T02:00:14.000Z",
+      "excerpt": "滑板這項運動今年在香港越來越受歡迎，香港有兩名滑板愛好者早前獲澳洲非牟利藝術機構Big hART邀請，前往澳洲參與獲「澳中基金會」（NFACR）資助的「Skate of Mind」的文化交流活動。他們兩人都不約而同地表示，澳洲行讓他們大開眼界及獲益良多。 運動攝影師馮洛衡（Lawrence）以及滑板導師蘇健俊（Brian）今年8月獲邀前往澳洲約兩星期，分別在達爾文（Darwin）及悉尼（Sydney）與當地好手一同在澳洲的街道和滑板場上進行切磋交流，在達爾文期間亦有教授當地小孩滑板技術。 2026年11月27日，滑板攝影師馮洛衡（Lawrence）表示，滑板已經是澳洲人生活的一部份，表示當地人",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "大城小檔｜油麻地碩果僅存手工秤檔 88歲何老太獨守延續父親手藝",
+      "url": "https://hk01.com/sns/article/60410203",
+      "publishedAt": "2026-11-29T02:00:11.000Z",
+      "excerpt": "香港地萬家燈火，大舖小店滿佈；但繁華鬧市一角，總見小人物的身影。屹立油麻地多年的手工秤檔「利和秤號」，原本扎根上海街，但兩年前因業主收舖，搬至一街之隔的文明里。 時代變遷，電子磅早成主流，手工秤這門老手藝逐漸凋零，但88歲的何老太仍獨守檔口，守護着一個近96年的招牌，為的只是想延續父親的心血，「希望我老竇所學嘅嘢流傳耐啲。」 手工秤這門老手藝凋零，88歲何老太仍獨守檔口，守護着一個近96年的招牌，延續父親心血，「希望我老竇所學嘅嘢流傳耐啲。」(左朗星攝） 街頭秤檔成絕響 「利和」碩果僅存 「利和」這個名字，承載着何老太父親的期盼，「老竇諗住有和氣又有利，即係賺到錢又有和氣。」這門手藝的源頭，要",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "屯門棚架火｜孫玉菡：高度關注火警 正從速調查 明起特別巡查",
+      "url": "https://hk01.com/sns/article/60416090",
+      "publishedAt": "2026-11-29T01:53:24.000Z",
+      "excerpt": "屯門建旺街4號利通工業大廈外牆棚架昨午（28日）起火，逾200人疏散，幸無釀傷亡。消防處在大廈天台及外牆棚架發現多個煙頭，初步相信起火原因與煙頭有關。勞工及福利局局長孫玉菡今日（29日）出席活動後回應事件，表示政府高度關注火警，勞工處正從速調查，一旦掌握證據，包括若發現承建商未有採取合理措施，當局定必嚴肅跟進，並毫不猶豫執法。他續指，勞工處明日（30日）起將展開特別巡查行動，針對全港有大型棚架維修工程的地盤，確保落實全面禁煙規定。 勞工及福利局局長孫玉菡今日（29日）出席活動後回應屯門火警，表示政府高度關注，勞工處正從速調查，當局定必嚴肅跟進，並毫不猶豫執法。（資料圖片） 全面禁煙實施4個月 ",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24321,90 +24400,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "袁記雲餃上市、市值挑戰40億 創始人體育生背景一招防「鬼打鬼」",
-      "url": "https://hk01.com/sns/article/60416084",
-      "publishedAt": "2026-11-29T01:00:31.000Z",
-      "excerpt": "袁記雲餃母企袁記食品（3364）正在招股，有望成為本港「餃子第一股」。這個以門店數量計為中國最大的中式快餐企業，打著「手工現包現煮」旗號近年快速冒起，並早已進軍香港，為市民熟悉。翻開公司招股文件，袁記食品的搵銀模式，也逐一公開。 袁記雲餃母企袁記食品（3364）正在招股，集資最多4.6億元。﹙袁記官網圖片﹚ 緊握加盟商供應鏈 收入長做長有 袁記食品去年收入按年升9.1%至約28億元人民幣，而利潤則按年升40%至2億元。今年首五個月，收入按年升39.8%至13.06億元人民幣，期內利潤升175.6%至約1.57億元人民幣。 公司發展能如此快，不難預計，主要是借運營袁記雲餃品牌的加盟模式與標準化的",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "洪金寶專訪｜拍戲5日奪芳心 婚後要求太太息影︰我不是要娶明星",
-      "url": "https://hk01.com/sns/article/60415884",
-      "publishedAt": "2026-11-29T01:00:31.000Z",
-      "excerpt": "洪金寶在電影中拳拳到肉，是霸氣十足的「大哥大」。當卸下明星光環，回到家中，他就是一位口硬心軟、極具情趣的「大細路」。洪金寶與太太高麗虹於1995年結為夫妻，至今相依相伴約30載，人前人後一直恩愛非常。回想當日如何決心追求，怎樣用5日時間奪取芳心，大哥大依然談得眉開眼笑。而對於太太婚後息影，大哥大坦承是自己要求，希望太太婚後可以一直在自己身邊，形影不離。「我要娶一個老婆，不是娶個明星，如果你想繼續做明星，我們就不結婚。」結果高麗虹沒半分眷戀鎂光燈下生活，從一而終做一個人妻典範。 洪金寶回想當日如何決心追求，怎樣用5日時間奪取芳心，大哥大依然談得眉開眼笑。（蕭堃桁、王海圖 攝） 洪金寶當日要求太太",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "中美俄峰會：已劃定多極新世界的底線與規矩",
-      "url": "https://hk01.com/sns/article/60415198",
-      "publishedAt": "2026-11-29T01:00:23.000Z",
-      "excerpt": "如果跳出短期地緣摩擦的噪音與外交辭令，從國際體系演進的底層邏輯來審視，2026年11月在深圳舉行的中美俄三國首腦峰會及其發表的《中俄美元首和平宣言》（簡稱《和平宣言》），其戰略意義遠不止於一次針對全球「無序多極化」的緊急校準—— 更重要的是，無論從形式還是實質來看，這都標誌着三個最具決定性力量的超級大國，正式開始聯手籌劃多極世界的頂層設計與實施藍圖。 冷戰結束後的「美國單極時刻」正在落幕，但世界並未自動步入秩序井然的多極時代，反而陷入了既有的國際秩序不可逆地走向瓦解、而新規則尚未建立的危險混沌期：地區熱戰延宕，冷戰核軍控條約悉數失效，傳統多邊機構在撕裂中空轉，全球經濟也在貿易壁壘與人工智能（A",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "深圳新興職業「陪行山」時薪達百元 揭開都市人「社恐」孤獨密碼",
-      "url": "https://hk01.com/sns/article/60414441",
-      "publishedAt": "2026-11-29T01:00:15.000Z",
-      "excerpt": "在深圳，山與海不是遙不可及的遠方，而是這座城市近在咫尺的一部分。從梧桐山的雲海到梅沙尖的日出，從連接山海的鯤鵬徑到大鵬半島的郊野山脊，每到週末，鬱鬱葱葱的山道上總擠滿了急於甩掉一週疲憊的年輕人。 曾一度火上熱搜的「泰山陪爬」，不知不覺間也在深圳的山野裏悄然紮根。 在很多人看來，深圳的山海拔不高，公園遍地，在網上隨便刷刷就能找到免費的「戶外搭子」，為什麼偏偏有人願意花錢請人陪自己爬山？ 在內地社交媒體上，可以看到有人提供「陪爬」服務。（截取自小紅書） 殊不知，一次收費從100元到500元（人民幣，下同）不等的陪爬，主打的就是一個「情緒價值」與「安全陪伴」。 在這座習慣了高效與邊界感的大都市裏，這",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "珍惜生命｜大埔安老院69歲男子自縊 昏迷送院搶救不治",
-      "url": "https://hk01.com/sns/article/60416087",
-      "publishedAt": "2026-11-29T00:57:24.000Z",
-      "excerpt": "今日（29日）清晨5時02分，警方接獲大埔廣福道152-172號一間安老院舍的職員報案，指懷疑一名男院友企圖自殺。 人員接報到場，發現69歲男子在上址一房間以衣服上吊，遂將他解下。事主昏迷被送往雅麗氏何妙齡那打素醫院搶救，其後被證實死亡。警方於現場沒有檢獲遺書。據了解，事主生前受情緒病困擾。 男子昏迷被送往大埔那打素醫院搶救。（資料圖片） 求助網站和熱線： 即睇3分鐘情緒自救法 呼吸間即可放鬆身心 「情緒通」精神健康支援熱線及WhatsApp ：18111 香港撒瑪利亞防止自殺會熱線：23892222 醫院管理局精神健康專線：24667350 東華三院芷若園熱線︰18281 撒瑪利亞會熱線︰2",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "美國洛杉磯外海發生5級地震 機場玻璃碎裂 航班緊急中止降落",
-      "url": "https://hk01.com/sns/article/60416085",
-      "publishedAt": "2026-11-29T00:49:28.000Z",
-      "excerpt": "美國加州南部外海發生5級地震，洛杉磯地區震感明顯，機場部分玻璃窗被震碎，一架即將着陸的客機緊急中止降落。 法媒報道，美國地質調查局（USGS）說，地震發生於周六（11月28日），震央位於洛杉磯附近的曼哈頓海灘市（Manhattan Beach）外海，隨後發生多次餘震。 圖為2026年11月28日，加州南部發生5級地震後，洛杉磯國際機場客運大樓內有玻璃碎裂。（X/@ScopeReport_ 截圖） 地震導致汽車警報器響起，洛杉磯國際機場部分玻璃窗破裂，一座煉油廠也因啟動自動安全防護程序而冒出滾滾濃煙。目前尚無人員受傷或重大損失的報告。 WATCH: Shattered windows seen ",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "台灣選舉｜國台辦：政治格局怎變化都阻擋不了必然統一的歷史大勢",
-      "url": "https://hk01.com/sns/article/60416086",
-      "publishedAt": "2026-11-29T00:45:08.000Z",
-      "excerpt": "2026年台灣「九合一」選舉結果出爐，國台辦發言人張晗29日表示，無論台灣政治格局怎麼變化，都改變不了兩岸關係向前發展的方向和趨勢，更阻擋不了祖國必須統一、也必然統一的歷史大勢。 張晗表示，要和平、要發展、要交流、要合作是台灣主流民意，兩岸同胞對加強兩岸交流合作、維護台海和平穩定有共同期盼。無論台灣政治格局怎麼變化，都改變不了兩岸關係向前發展的方向和趨勢，更阻擋不了祖國必須統一、也必然統一的歷史大勢。 張晗表示，我們將繼續堅持一個中國原則和「九二共識」，團結廣大台灣同胞，深化兩岸交流合作、融合發展，堅決打擊「台獨」分裂勢力，反對外部勢力干涉，堅定推動兩岸關係和平發展、推進祖國統一大業。 蔣萬安",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "天氣｜今日天晴乾燥 日間最高氣溫24度 本周中後期日間相當溫暖",
-      "url": "https://hk01.com/sns/article/60416063",
-      "publishedAt": "2026-11-28T21:52:25.000Z",
-      "excerpt": "天文台表示，今日（11月29日）天晴乾燥，日間最高氣溫約24度，最高紫外線指數大約是6，強度屬於高，晚上部份時間多雲。吹和緩東北風，東風逐漸增強。天文台展望未來一兩日大致天晴，本周中後期日間相當溫暖。 圖為截至11月29日凌晨5時40分，天文台顯示各區氣溫。（天文台網頁圖片） 今早新界部份地區輻射冷卻較為明顯 氣溫降至12度或以下 天文台指出，一股達強風程度的東北季候風會在今日（11月29日）繼續為華南帶來晴朗及乾燥的天氣，內陸地區日夜溫差頗大，預料季候風會在本周初逐漸緩和，同時高空反氣旋會為華南帶來大致良好的天氣。 本港方面，由於天朗氣清及風勢較弱，今早新界部分地區輻射冷卻較為明顯，氣溫降至",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "理大3處有鼠蹤包括飯堂內 老鼠橫行陪食 目擊者呻：反胃｜有片",
-      "url": "https://hk01.com/sns/article/60416078",
-      "publishedAt": "2026-11-28T20:31:29.000Z",
-      "excerpt": "本港多處地方有鼠患問題，連大學校園都淪陷。Threads昨日（28日）流傳多段影片，顯示有老鼠在餐廳內當眾走來走去，有女聲指出「老鼠喺度」。帖主指出事發現場是紅磡育才道11號香港理工大學主校園內的校園餐廳「花園理」（U GARDEN），「坐咗喺隔離食飯，一直以為係雀仔」，「食完一望，X你老X，迪士尼」，形容「𠵱家有少少反胃」。 帖文引來許多網民討論，「可能呢餐飯係佢煮，出嚟睇下你覺得點啫」、「嘔心」，更有網民上載影片和圖像，顯示U GARDEN多個碗隨意放在地下，以及有一隻老鼠在香港理工大學文康大樓外奔跑，亦有網民聲稱在校園韓國餐廳外拍攝到另一隻老鼠，同時上載照片。 帖主指出香港理工大學校園",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "屯門超市老鼠出沒 爬上切肉砧板 目擊者慨嘆：鼠不勝數｜有片",
-      "url": "https://hk01.com/sns/article/60416073",
-      "publishedAt": "2026-11-28T18:34:48.000Z",
-      "excerpt": "購買食材除了新鮮之外，消費者還會留意環境衞生。Threads昨晚（28日）流傳一段影片，可見超市鮮肉部有一隻老鼠出沒，牠沿着工作枱爬上一塊用作處理肉類的大型圓形木砧板，其後更在砧板上走動及停留，附近亦有兩包已包裝好的肉類，食物環境衞生狀況令人擔憂。從影片所見，現場貼有「新鮮腩排」等字眼和每磅計算的價錢牌。 帖主慨嘆「無辦法相信，屯門真係鼠不勝數」，沒有交代拍攝日期及地點。 屯門一間超市鮮肉部有一隻老鼠出沒，牠沿着工作枱爬上一塊用作處理肉類的大型圓形木砧板，其後更在砧板上走動及停留。（Threads@tongyuen_meow影片截圖） 根據香港法例第132X章《食物業規例》第5(3)(a)條及",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "台灣選舉｜台北市長選舉 國民黨蔣萬安擊敗民進黨沈伯洋",
-      "url": "https://hk01.com/sns/article/60415864",
-      "publishedAt": "2026-11-28T15:15:36.000Z",
-      "excerpt": "台灣「九合一」選舉周六（28日）登場，投票已經結束，全台各投票所於下午4時起陸續開票，《香港01》為大家跟進選舉結果。 台灣九合一地方選舉結果。（香港01） 23：30 雲林縣長戰況膠著，國民黨雲林縣長候選張嘉郡一度先自行宣布當選，但據台灣中央選舉委員會結果顯示，民進黨雲林縣長候選人劉建國以178357票，險勝張嘉郡173票。張嘉郡已經申請驗票。 22：00 國民黨所提「廢除非核家園」公投同意票跨過1/4門檻，獲得通過。依據中選會截至晚間10時許開票結果，同意票741萬3384張、不同意票454萬7019張。 國民黨主席鄭麗文表示，台灣必須立刻在最短的時間之內，全面重新啟動核能，讓全世界對台灣",
+      "title": "張曦雯帶愛犬食飯疑用餐廳瓷碟餵食 網民轟欠公德：錯嘅係主人！",
+      "url": "https://hk01.com/sns/article/60416012",
+      "publishedAt": "2026-11-28T15:00:38.000Z",
+      "excerpt": "無綫花旦張曦雯（Kelly）向來是愛狗之人，不時在社交平台分享與愛犬的生活日常。近日她在Instagram上載一條週末外出短片並寫道：「Have a good weekend everyone ❤️ had a girls’ day out」，片中她帶同愛犬柴犬「Nala」與朋友到銅鑼灣一間餐廳聚會歎美食。不過影片曝光後卻意外觸發公關災難，有眼利網民在Threads截圖發文，質疑張曦雯竟然直接將印有餐廳商標的瓷碟放到椅子上讓愛犬舔食，隨即掀起熱議！ TVB花旦張曦雯近日帶同愛犬與友人到餐廳聚會，卻因疑似使用餐廳瓷碟餵狗而捲入衛生風波。（IG截圖） 瓷碟任狗舔食惹衛生爭議 從張曦雯分享的影片可見",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24449,10 +24448,26 @@
       "category": "Hong Kong"
     },
     {
+      "title": "有片｜董明珠直播爆粗鬧員工 不滿咖啡提前備好、助理取手袋慢",
+      "url": "https://hk01.com/sns/article/60415978",
+      "publishedAt": "2026-11-28T10:30:23.000Z",
+      "excerpt": "向來作風強硬的格力電器董事長董明珠，近日陪同長城汽車董事長魏建軍參觀珠海總部並進行線上直播時，因不滿員工提前備好咖啡而跳過現場演示，以及嫌助理取手袋動作太慢，直接在鏡頭前訓斥員工，片段隨即引發網民熱議。 格力電器董事長董明珠。（網上照片） 董明珠陪同長城汽車董事長魏建軍並開啟線上直播。（互聯網圖片） 董明珠訓斥女職員提前做好咖啡。（互聯網圖片） 嫌咖啡提前沖好無法體驗 當面斥責女職員 11月26日，長城汽車董事長魏建軍到訪珠海格力電器總部參觀交流，董明珠全程陪同並開啟線上直播，吸引逾十萬網民觀看。 據網傳影片，兩人參觀體驗格力智能咖啡機械人時，董明珠熱情向魏建軍介紹：「這是咖啡機，喝一杯咖啡吧",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
       "title": "屯門棚架火︱工人述逃生經過指未聞警鐘響 消防：因無人啟動鐘掣",
       "url": "https://hk01.com/sns/article/60415963",
       "publishedAt": "2026-11-28T09:53:28.000Z",
       "excerpt": "屯門建旺街4號利通工業大廈外牆棚架今午（28日）起火，消防升起雲梯、動用一條喉及一隊煙帽隊灌救，約35分鐘後將火救熄。涉事大廈多層均屬於一間洗衣廠，起火後有逾200名工人自行疏散，各人坐滿石排頭遊樂場足球場看台。有工人透露當時「外面竹棚著火，啲煙滾入去」，其間未有聽到火警鐘鳴響，他與工友在廠長帶領下有序疏散。他又指，廠方上月剛進行過火警演習。 消防處回覆《香港01》查詢時表示，本月3日曾巡查涉事大廈，確定其消防裝置及設備在有效操作狀態；今日現場資料顯示，事發時沒有人啟動手動火警鐘掣，所以火警鐘並沒有響起。 工人指事發突然，濃煙湧入車間後，由廠長等人安排及帶隊有序撤離。（羅日昇攝） 有工人向《香",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "楊蘭蘭涉醉駕案開審 羈押記錄揭神秘丈夫｢Xu Ma｣事發當日突現身",
+      "url": "https://hk01.com/sns/article/60415935",
+      "publishedAt": "2026-11-28T07:59:34.000Z",
+      "excerpt": "澳洲悉尼華裔女子楊蘭蘭（LanLan Yang）涉嫌醉駕勞斯萊斯撞致他人重傷一案，11月27日在悉尼唐寧中心地方法院正式開審。英媒《每日郵報》（Daily Mail）指，一直保持神秘的楊蘭蘭終於親身出庭。此外，一份警方羈押記錄，揭露她有一位名為Xu Ma的「丈夫」，在車禍發生後僅兩小時即獲准與她面對面接觸。 一直保持神秘的楊蘭蘭終於親身出庭。（網絡圖片） 楊蘭蘭（LanLan Yang）涉嫌醉駕勞斯萊斯撞致他人重傷一案11月27日在悉尼唐寧中心地方法院正式開審。（網絡圖片） 神秘丈夫Xu Ma曝光 事發當日凌晨5時半獲准探視 據英媒 《每日郵報》（Daily Mail） ，24歲（案發時23歲",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24462,6 +24477,54 @@
       "publishedAt": "2026-11-28T06:54:22.000Z",
       "excerpt": "古洞坑頭村一名61歲男子，今日（28日）凌晨時分持懷疑長槍在村內徘徊，驚動村民報案。警方經調查後以涉嫌「管有仿製槍械」將他拘捕，並於其家中檢獲兩支懷疑仿制槍械。《香港01》獲讀者提供片段，顯示被捕人持長槍射擊硬物，發出「乒鈴嘭唥」聲，被村民喝止也不以為然：「報警囉！玩具嚟㗎咋！」 男子舉槍射擊。（讀者提供片段截圖） 其中一條片可見，涉案男子用長槍向硬物射擊，發出「乒鈴嘭唥」聲響，驚動附近狗隻吠叫。另外兩條片顯示，涉案男子被拍片者撞破後即反駁：「報警囉！玩具嚟㗎咋！快啲報警啦！」拍片者喝止：「你話玩具，畀警察睇吖嘛！」 持槍男隨即轉身逃跑，又大叫「救命呀！有人跟住我呀，癡線佬跟住我呀！」最後用鋼",
       "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "家國天下｜傳統棋藝邁向競技化 本港發展配套仍有改善空間",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529143/%E5%AE%B6%E5%9C%8B%E5%A4%A9%E4%B8%8B-%E5%82%B3%E7%B5%B1%E6%A3%8B%E8%97%9D%E9%82%81%E5%90%91%E7%AB%B6%E6%8A%80%E5%8C%96-%E6%9C%AC%E6%B8%AF%E7%99%BC%E5%B1%95%E9%85%8D%E5%A5%97%E4%BB%8D",
+      "publishedAt": "2026-11-29T01:51:34.000Z",
+      "excerpt": "【有線新聞】下棋一直被視為消閒活動，但棋藝運動近年逐漸走向競技化，成為不同大型運動的比賽項目，但是業內人士指要",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "沙特職業足球聯賽 艾納斯1比0勝艾哈森",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529138/%E6%B2%99%E7%89%B9%E8%81%B7%E6%A5%AD%E8%B6%B3%E7%90%83%E8%81%AF%E8%B3%BD-%E8%89%BE%E7%B4%8D%E6%96%AF1%E6%AF%940%E5%8B%9D%E8%89%BE%E5%93%88%E6%A3%AE",
+      "publishedAt": "2026-11-29T01:41:32.000Z",
+      "excerpt": "【有線新聞】沙特職業足球聯賽，艾納斯作客一球小勝艾哈森。 深藍的艾納斯早段多謝門柱幫忙，力保不失，擋住艾哈森的",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "台灣選舉｜國台辦：島內政局變化阻擋不了祖國統一大勢",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529127/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89-%E5%9C%8B%E5%8F%B0%E8%BE%A6-%E5%B3%B6%E5%85%A7%E6%94%BF%E5%B1%80%E8%AE%8A%E5%8C%96%E9%98%BB%E6%93%8B%E4%B8%8D%E4%BA%86%E7%A5%96%E5%9C%8B%E7%B5%B1",
+      "publishedAt": "2026-11-29T01:41:06.000Z",
+      "excerpt": "【有線新聞】在北京，國台辦稱注意到台灣選舉的有關情況，強調要和平、要發展、要交流、要合作是島內主流民意，兩岸同",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "財智商傳｜鄭恩賜：強積金「全自由行」增打工仔管理彈性 年內完成「懶人基金」檢討",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/529135/%E8%B2%A1%E6%99%BA%E5%95%86%E5%82%B3-%E9%84%AD%E6%81%A9%E8%B3%9C-%E5%BC%B7%E7%A9%8D%E9%87%91-%E5%85%A8%E8%87%AA%E7%94%B1%E8%A1%8C-%E5%A2%9E%E6%89%93%E5%B7%A5%E4%BB%94",
+      "publishedAt": "2026-11-29T01:35:37.000Z",
+      "excerpt": "【有線新聞】積金局行政總監鄭恩賜認為強積金「全自由行」有助增加打工仔自行管理強積金的彈性，又指今年內將完成「懶",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "內塔尼亞胡提組聯合政府 艾森科特先任以色列總理",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529129/%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E6%8F%90%E7%B5%84%E8%81%AF%E5%90%88%E6%94%BF%E5%BA%9C-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%85%88%E4%BB%BB%E4%BB%A5%E8%89%B2%E5%88%97%E7%B8%BD",
+      "publishedAt": "2026-11-29T01:09:32.000Z",
+      "excerpt": "【有線新聞】以色列看守總理內塔尼亞胡向獲授權組閣的政治對手艾森科特提出組建聯合政府，並由艾森科特先出任總理。",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "美國洛杉磯5級地震 錄逾40次餘震 機場客運大樓損毀",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529132/%E7%BE%8E%E5%9C%8B%E6%B4%9B%E6%9D%89%E7%A3%AF5%E7%B4%9A%E5%9C%B0%E9%9C%87-%E9%8C%84%E9%80%BE40%E6%AC%A1%E9%A4%98%E9%9C%87-%E6%A9%9F%E5%A0%B4%E5%AE%A2%E9%81%8B%E5%A4%A7%E6%A8%93",
+      "publishedAt": "2026-11-29T01:05:04.000Z",
+      "excerpt": "【有線新聞】美國加州洛杉磯發生5級地震，是當地自2014年以來最強的一次。 閉路電視拍到住宅單位內猛烈搖晃，洛",
+      "source": "有線新聞",
       "category": "Hong Kong"
     },
     {
@@ -24577,51 +24640,11 @@
       "category": "Hong Kong"
     },
     {
-      "title": "台灣選舉結果陸續出爐 陳玉珍宣布當選金門縣長",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/529063/%E5%8F%B0%E7%81%A3%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89-%E7%B5%90%E6%9E%9C%E9%99%B8%E7%BA%8C%E5%87%BA%E7%88%90-%E9%99%B3%E7%8E%89%E7%8F%8D%E5%AE%A3%E5%B8%83%E7%95%B6%E9%81%B8",
-      "publishedAt": "2026-11-28T10:49:52.000Z",
-      "excerpt": "【有線新聞】台灣選舉結果陸續出爐，其中陳玉珍率先宣布當選金門縣長。 在蔣萬安競選總部外，大批支持者聚集等候點票",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "資料外洩｜專家料黑客攻擊可持續數月至數年 籲加以警惕 市民促立法提高罰額",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529052/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E5%B0%88%E5%AE%B6%E6%96%99%E9%BB%91%E5%AE%A2%E6%94%BB%E6%93%8A%E5%8F%AF%E6%8C%81%E7%BA%8C%E6%95%B8%E6%9C%88%E8%87%B3%E6%95%B8%E5%B9%B4-%E7%B1%B2",
-      "publishedAt": "2026-11-28T10:38:10.000Z",
-      "excerpt": "【有線新聞】近月至少20宗資料外洩事故，涉及大學、醫院、零售、航空等不同領域，有市民感到無奈。網絡安全專家提醒",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "資料外洩｜孫東：近日網絡攻擊非常嚴重 政府、業界需共同做好風險管理",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529056/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E5%AD%AB%E6%9D%B1-%E8%BF%91%E6%97%A5%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E9%9D%9E%E5%B8%B8%E5%9A%B4%E9%87%8D-%E6%94%BF%E5%BA%9C",
-      "publishedAt": "2026-11-28T10:13:32.000Z",
-      "excerpt": "【有線新聞】創新科技及工業局局長孫東在一個論壇中提到，近日網絡攻擊非常嚴重，政府和業界要共同努力做好風險管理。",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "私隱公署接保柏香港資料外洩通報 涉逾7200人身份證、保單號碼、索償資料等",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529043/%E7%A7%81%E9%9A%B1%E5%85%AC%E7%BD%B2%E6%8E%A5%E4%BF%9D%E6%9F%8F%E9%A6%99%E6%B8%AF%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%80%9A%E5%A0%B1-%E6%B6%89%E9%80%BE7200%E4%BA%BA%E8%BA%AB%E4%BB%BD",
-      "publishedAt": "2026-11-28T09:57:27.000Z",
-      "excerpt": "【有線新聞】私隱專員公署上周五（20日）接獲保險公司保柏香港（Bupa）的資料外洩事故通報。 初步資料顯示，事",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "中國太空站舉行航天員在軌交接儀式",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/529039/%E4%B8%AD%E5%9C%8B%E5%A4%AA%E7%A9%BA%E7%AB%99%E8%88%89%E8%A1%8C%E8%88%AA%E5%A4%A9%E5%93%A1%E5%9C%A8%E8%BB%8C%E4%BA%A4%E6%8E%A5%E5%84%80%E5%BC%8F",
-      "publishedAt": "2026-11-28T09:17:55.000Z",
-      "excerpt": "【有線新聞】中國太空站航天員在軌交接順利完成。 神舟二十三號航天員與神舟二十四號航天員在中國太空站舉行在軌交接",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "建造業議會App伺服器遭未經授權存取 涉約50萬註冊工人個人資料",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529029/%E5%BB%BA%E9%80%A0%E6%A5%AD%E8%AD%B0%E6%9C%83app%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-%E6%B6%89%E7%B4%8450%E8%90%AC%E8%A8%BB%E5%86%8A%E5%B7%A5%E4%BA%BA%E5%80%8B",
-      "publishedAt": "2026-11-28T08:37:57.000Z",
-      "excerpt": "【有線新聞】建造業議會應用程式伺服器遭未經授權存取，涉及約50萬註冊工人個人資料。 牽涉的個人資料包括姓名、出",
-      "source": "有線新聞",
+      "title": "招聘啟事｜Now新聞台誠聘以下職位",
+      "url": "https://news.now.com/home/local/player?newsId=446579",
+      "publishedAt": "2026-11-29T01:40:00.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
@@ -24772,14 +24795,6 @@
       "title": "建造業議會資料外洩 專家促立法處罰疏忽資料安全機構",
       "url": "https://news.now.com/home/local/player?newsId=671293",
       "publishedAt": "2026-11-28T10:09:37.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "中九龍繞道西行不設出口往東九龍 土拓署指能提速及分流",
-      "url": "https://news.now.com/home/local/player?newsId=671292",
-      "publishedAt": "2026-11-28T10:06:38.000Z",
       "excerpt": "",
       "source": "Now 新聞",
       "category": "Hong Kong"
@@ -24945,6 +24960,22 @@
       "category": "Hong Kong"
     },
     {
+      "title": "孫玉菡稱關注屯門工廈棚網火警 倘違法將毫不疑猶採取執法行動",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879636-20261129.htm",
+      "publishedAt": "2026-11-29T01:30:59.000Z",
+      "excerpt": "勞工及福利局局長孫玉菡表示，政府高度關注昨日屯門工廈外牆棚網的火警，強調只要掌握證據，包括倘承建商無採取合理的禁煙措施，當局會毫不疑猶採取執法行動。 孫玉菡出席一個活動後說，今年7月17日通過全港地盤禁煙的法例，至今已經4個月，期間勞工處巡查了約七千個地盤，對個人或未有採取合理禁煙措施的承建商採取執法行動，政府將從嚴執法，從速調查今次屯門工廈棚網的火警。 他說地盤禁煙，不論為人為己都需要做，一個煙頭都可以造成火災。勞工處明日起會展開針對有大型棚架的高火災風險工作場所作特別巡查行動，確保地盤全禁煙落實得更好。 編輯：黃佩珊",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "屯門工廈棚架火警料由煙頭造成 鄧炳強重申法例不容許地盤吸煙",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879634-20261129.htm",
+      "publishedAt": "2026-11-29T01:11:39.000Z",
+      "excerpt": "屯門利通工業大廈昨日有外牆棚架的棚網起火，保安局局長鄧炳強表示，經初步調查，相信火警由煙頭造成。他說，現場的棚網合格，會再進一步檢查，消防快速應變小隊抵達現場後亦確認，工廈的火警警報及消防系統操作正常。他提醒工程人員風高物燥，地盤吸煙非常危險，法例亦不容許在地盤吸煙。 因應宏福苑火災成立的獨立委員會提出的120項建議，其中29項由保安局主導。鄧炳強出席一個電台節目時表示，當中一項是打擊圍標，其他28項與消防有關，當中11項已完成，包括改善投訴措施等。其餘的17項，有7項與立法建議有關，均已提交立法會，期望盡快通過法例，餘下10項與科技有關，例如增設新手機平台及引入滅火新科技等，估計明年會完成。",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "東涌綫頭班車起恢復正常服務 延綫第三次道岔安裝工序順利完成",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1879628-20261129.htm",
       "publishedAt": "2026-11-28T22:11:53.000Z",
@@ -25089,19 +25120,19 @@
       "category": "Hong Kong"
     },
     {
-      "title": "運輸署籲勿誤信虛假信息訛稱毋須證明便可申請免試簽發香港駕照",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879592-20261128.htm",
-      "publishedAt": "2026-11-28T06:42:51.000Z",
-      "excerpt": "運輸署呼籲市民，切勿誤信社交媒體以毋須證明文件作招徠，訛稱可協助申請免試簽發香港正式駕駛執照的虛假信息，慎防受騙。署方指事件將轉交執法部門跟進。 運輸署發言人嚴正指出，署方與所謂中介沒有任何關係。署方一直嚴謹核實每宗免試簽發申請，嚴格把關，申請人不論親身或授權代理人遞交申請，均須完全符合相關法例要求，並提供真實準確的證明文件。署方如有懷疑，會聯絡有關領事館或運輸部門查證；運輸署與內地車輛管理所亦有恆常機制查核有懷疑的內地駕駛證。署方指，如有違規個案，會轉交執法部門處理。 編輯：陳樂謙",
-      "source": "香港電台中文本地新聞",
+      "title": "Why did the latest URA project tender come in at least 22% below market valuation?",
+      "url": "https://www.scmp.com/business/article/3376109/why-did-latest-ura-project-tender-come-least-22-below-market-valuation",
+      "publishedAt": "2026-11-29T02:00:17.000Z",
+      "excerpt": "The Urban Renewal Authority (URA) awarded its To Kwa Wan Road/Wing Kwong Street Development Scheme earlier this month at 22 per cent below market valuation, reflecting a diverging market in which prime locations still command high prices but other areas often struggle to do so, according to analysts",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
-      "title": "屯門有工廈棚網起火 消防到場灌救",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879591-20261128.htm",
-      "publishedAt": "2026-11-28T06:41:47.000Z",
-      "excerpt": "屯門建發里2號一幢工業大廈有棚網起火，暫時無人受傷。 火警發生在下午約2時。消防列作一級火，派出一條喉及一隊煙帽隊到場灌救。 編輯：陳樂謙",
-      "source": "香港電台中文本地新聞",
+      "title": "A pivotal election for Hong Kong’s future",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375907/pivotal-election-hong-kongs-future",
+      "publishedAt": "2026-11-29T01:30:08.000Z",
+      "excerpt": "On November 22, Hong Kong’s Election Committee subsector elections were held for the second time since the electoral reforms of 2021. The voting produced a committee that will play a pivotal role in shaping the city’s political and economic future. Coming after the launch of Hong Kong’s first five-y",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
@@ -25249,19 +25280,11 @@
       "category": "Hong Kong"
     },
     {
-      "title": "Hong Kong Science Park veteran named CEO of Hung Shui Kiu industrial park operator",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376044/hong-kong-science-park-veteran-named-ceo-hung-shui-kiu-industrial-park-operator",
-      "publishedAt": "2026-11-27T09:24:32.000Z",
-      "excerpt": "A former senior executive of the Hong Kong Science and Technology Parks Corporation (HKSTP) has been appointed CEO of the Hung Shui Kiu Industry Park Company to accelerate the development of the Northern Metropolis megaproject. The park company, the first government-owned entity established to drive",
-      "source": "South China Morning Post",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "Abby Choi ‘not all good’ but nothing can justify ex-in-laws’ ‘brutality’, court hears",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376030/abby-choi-not-all-good-nothing-can-justify-ex-laws-brutality-court-hears",
-      "publishedAt": "2026-11-27T08:16:43.000Z",
-      "excerpt": "Slain Hong Kong socialite Abby Choi Tin-fung’s insensitive and inappropriate conduct did not justify her alleged murder and dismemberment at the hands of three of her former in-laws, prosecutors have said as they closed their case in the high-profile trial. Delivering her closing remarks in the High",
-      "source": "South China Morning Post",
+      "title": "地區治理︰銀髮數碼路路通",
+      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112700675.htm",
+      "publishedAt": "2026-11-29T02:00:00.000Z",
+      "excerpt": "數字政策辦公室（數字辦）在「友智識」數碼共融計劃下推行多項措施，協助長者和其他有需要人士掌握數碼技能。除資助不同機構舉辦活動和課程，也將推出「機器人走入社區」試驗計劃，免費借出名為「友智寶」的人形機器人參與社區機構舉辦的活動，讓市民親身體驗具身智能技術。 &nbsp; &nbsp;&nbsp; 《政府新聞網》訪問數字辦代表，了解「友智識」數碼共融計劃的最新進展。參與計劃下進階數碼科技課程的長者，也分享他們的得着和感想。 &nbsp; 有關報道今日（十一月二十九日）以文字和短片方式上載至 www.news.gov.hk/chi/feature 。",
+      "source": "香港政府新聞公報",
       "category": "Hong Kong"
     },
     {
@@ -25413,14 +25436,6 @@
       "url": "https://www.info.gov.hk/gia/general/202611/27/P2026112700462.htm",
       "publishedAt": "2026-11-27T10:00:00.000Z",
       "excerpt": "​民航處處長黃嘉華率領民航處代表團到泰國曼谷出席國際民用航空組織（國際民航組織）第十六屆亞太地區區域航空安全小組會議，並在昨日（十一月二十六日）舉行的會議上獲選連任副主席，任期三年。 亞太地區區域航空安全小組在國際民航組織支持下成立，在支援航空安全管理的區域安全績效框架方面發揮關鍵作用。今屆會議於十一月二十六及二十七日舉行，約一百名來自27個成員國、行政區、國際組織及業界夥伴的代表出席。 在第十六屆會議中，黃嘉華當選連任亞太地區區域航空安全小組副主席，展開第二個三年任期，充分肯定香港一直與國際民航組織及航空業界各持份者持續合作，致力推動及引領區域航空安全的工作。 黃嘉華表示：「航空安全是共同責",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "香港海關偵破非註冊貴金屬及寶石交易商進行指明交易的案件",
-      "url": "https://www.info.gov.hk/gia/general/202611/27/P2026112700589.htm",
-      "publishedAt": "2026-11-27T09:40:00.000Z",
-      "excerpt": "​香港海關昨日（十一月二十六日）偵破一宗案件，涉及一間本地公司在沒有貴金屬及寶石交易商監管制度所需的註冊情況下，進行十二萬以上港元的黃金增值加工交易，案件仍在調查中。 根據《打擊洗錢及恐怖分子資金籌集條例》（第615章），除獲豁免人士外，任何人如有意在香港從事貴金屬及寶石業務並進行十二萬或以上港元的交易（不論是支付或收取款項），均須向海關註冊。除註冊人外，任何交易商若聲稱為註冊人、聲稱獲授權進行；或進行任何總額為十二萬或以上港元的現金交易或非現金交易，均屬違法，一經定罪，最高可被判處罰款港幣十萬元及監禁六個月。 海關提醒貴金屬及寶石交易商必須在成功獲得相關註冊後，才可進行總額為十二萬或以上港元",
       "source": "香港政府新聞公報",
       "category": "Hong Kong"
     }

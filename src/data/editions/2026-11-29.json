@@ -2,23 +2,19 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T08:17:26.809Z",
-  "collectedAt": "2026-11-29T08:17:26.809Z",
+  "generatedAt": "2026-11-29T09:17:20.849Z",
+  "collectedAt": "2026-11-29T09:17:20.849Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 74,
+  "sourcesUpdated": 75,
   "sourceErrors": [
+    {
+      "source": "Hacker News",
+      "error": "HTTP 502"
+    },
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
-    },
-    {
-      "source": "Asian Review of Books",
-      "error": "Source returned no recognizable stories"
-    },
-    {
-      "source": "Dense Discovery",
-      "error": "Source returned no recognizable stories"
     }
   ],
   "sources": [
@@ -209,6 +205,7 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50676390"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
     },
     {
@@ -378,7 +375,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "WIRED",
@@ -547,7 +544,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Ars Technica",
@@ -716,7 +713,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "MIT Technology Review",
@@ -885,7 +882,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "TechCrunch",
@@ -1054,7 +1051,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Next Web",
@@ -1153,7 +1150,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Slashdot",
@@ -1297,7 +1294,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Techmeme",
@@ -1471,7 +1468,7 @@
           "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Engadget",
@@ -1660,7 +1657,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "TechRadar",
@@ -1668,6 +1665,33 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "The Asus Vivobook S 16 Snapdragon laptop has a staggeringly long all-day battery life and is now just £300 — and it's perfect for professionals and students looking for a daily driver",
+          "url": "https://www.techradar.com/pro/asuss-vivobook-s-16-gives-you-a-snapdragon-x-plus-chip-a-16-10-screen-and-a-battery-rated-for-up-to-27-hours-all-for-gbp299-98-a-gbp100-saving-this-black-friday",
+          "publishedAt": "2026-11-29T09:15:00.000Z",
+          "excerpt": "Asus Vivobook S 16 drops to £300 for Black Friday weekend, and the Windows 11 laptop is suited to professionals and students looking for long battery life.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "How to watch Everton vs Liverpool: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+          "url": "https://www.techradar.com/entertainment/football/everton-vs-liverpool-premier-league-2026-27",
+          "publishedAt": "2026-11-29T09:00:00.000Z",
+          "excerpt": "How you can watch Everton vs Liverpool in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "The Reatan A8 is the cheapest gaming mini PC you can buy for Black Friday — for £500, it packs a Ryzen 7 8745HS, 1TB SSD, and an OCuLink port for boosting graphics with an eGPU",
+          "url": "https://www.techradar.com/pro/reatans-a8-mini-pc-packs-a-ryzen-7-8745hs-1tb-of-storage-and-an-oculink-port-for-external-graphics-all-for-gbp499-99-a-gbp100-saving-this-black-friday",
+          "publishedAt": "2026-11-29T08:20:00.000Z",
+          "excerpt": "This is the cheapest mini PC for gaming and editing for Black Friday, with the the Reatan A8 Ryzen 7 mini PC sporting 16GB RAM, 1TB SSD, and OCuLink for eGPU.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Early Cyber Monday sales are live: I've found the 55+ best deals on TVs, laptops, Apple products, appliances, and more from Amazon, Best Buy, and Walmart",
           "url": "https://www.techradar.com/seasonal-sales/early-cyber-monday-sales-are-live-ive-found-the-55-best-deals-on-tvs-laptops-apple-products-appliances-and-more-from-amazon-best-buy-and-walmart",
@@ -1820,36 +1844,9 @@
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "'The underlying approach was to shift people’s jobs toward the tasks that AI can’t yet accomplish': Anthropic says leaders pushing AI can make workers feel watched",
-          "url": "https://www.techradar.com/pro/the-underlying-approach-was-to-shift-peoples-jobs-toward-the-tasks-that-ai-cant-yet-accomplish-anthropic-says-leaders-pushing-ai-can-make-workers-feel-watched",
-          "publishedAt": "2026-11-28T19:05:00.000Z",
-          "excerpt": "Research by Anthropic into businesses using its AI tools have revealed concerns over increased office surveillance, as well as some striking illustrations of how AI has improved workflows",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Walmart's Black Friday event ends tomorrow — see the 20 best last chance deals on TVs, appliances, laptops, headphones, ahead of Cyber Monday",
-          "url": "https://www.techradar.com/seasonal-sales/walmarts-black-friday-event-ends-tomorrow-see-the-20-best-last-chance-deals-on-tvs-appliances-laptops-headphones-ahead-of-cyber-monday",
-          "publishedAt": "2026-11-28T19:04:28.000Z",
-          "excerpt": "While the retailer will almost certainly be hosting a follow-up Cyber Monday sale, these are the 20 Black Friday deals we'd recommend at Walmart this weekend.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "FastestVPN vs PrivadoVPN vs Windscribe: which cheap VPN should you buy this Black Friday?",
-          "url": "https://www.techradar.com/vpn/vpn-services/fastestvpn-vs-privadovpn-vs-windscribe-which-cheap-vpn-should-you-buy",
-          "publishedAt": "2026-11-28T19:00:00.000Z",
-          "excerpt": "Here’s how three bargain VPNs stack up on features and pricing this Black Friday",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "9to5Mac",
@@ -2038,7 +2035,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Humanist Review",
@@ -2227,7 +2224,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "It’s Nice That",
@@ -2416,7 +2413,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Fast Company",
@@ -2560,7 +2557,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Creative Bloq",
@@ -2568,6 +2565,33 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "The best Switch Cyber Monday bundle deal just got 4 times better",
+          "url": "https://www.creativebloq.com/deals/the-best-switch-cyber-monday-bundle-deal-just-got-4-times-better",
+          "publishedAt": "2026-11-29T09:15:00.000Z",
+          "excerpt": "The Switch 2 Sports Resort bundle now comes with Zelda Ocarina of Time, Lego Batman, Hogwarts and Hot Wheels for free!",
+          "source": "Creative Bloq",
+          "category": "Design",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "New Shrek 5 character designs look like \"bootleg game animation,\" fans complain",
+          "url": "https://www.creativebloq.com/news/new-shrek-5-character-designs-look-like-bootleg-mobile-game-animation-fans-complain",
+          "publishedAt": "2026-11-29T09:00:00.000Z",
+          "excerpt": "The Three Little Pigs are unrecognisable.",
+          "source": "Creative Bloq",
+          "category": "Design",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "LIVE: Nintendo Switch 2 hits new low as Black Friday ends!",
+          "url": "https://www.creativebloq.com/live/news/nintendo-switch-deals-cyber-monday-black-friday-sunday",
+          "publishedAt": "2026-11-29T08:51:56.000Z",
+          "excerpt": "As Cyber Monday looms, here's all the console, games accessory and bundle deals you're looking for.",
+          "source": "Creative Bloq",
+          "category": "Design",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Christopher Nolan says projectors are the best way to watch movies – these Cyber Monday deals have me convinced",
           "url": "https://www.creativebloq.com/deals/christopher-nolan-says-projectors-are-the-best-way-to-watch-movies-these-cyber-monday-deals-have-me-convinced",
@@ -2720,36 +2744,9 @@
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Time's ticking to get $30 off Nintendo Switch 2 for Black Friday",
-          "url": "https://www.creativebloq.com/deals/times-ticking-to-get-usd30-off-nintendo-switch-2-for-black-friday",
-          "publishedAt": "2026-11-27T23:49:04.000Z",
-          "excerpt": "And there's $20 off Donkey Kong Bananza and an Ocarina of Time bundle deal too.",
-          "source": "Creative Bloq",
-          "category": "Design",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "If you want a new TV, these Black Friday deals save up to 47%",
-          "url": "https://www.creativebloq.com/deals/if-you-want-a-new-tv-these-black-friday-deals-save-up-to-47-percent",
-          "publishedAt": "2026-11-27T17:39:48.000Z",
-          "excerpt": "From a bargain 4K set to a stunning OLED, these are the Black Friday TV deals we'd buy ourselves.",
-          "source": "Creative Bloq",
-          "category": "Design",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "The only budget ergonomic office chair to get a 10/10 from our chair expert just got a 26% discount",
-          "url": "https://www.creativebloq.com/deals/the-only-budget-ergonomic-office-chair-to-get-a-10-10-from-our-chair-expert-just-got-a-26-percent-discount",
-          "publishedAt": "2026-11-27T16:04:11.000Z",
-          "excerpt": "It's a record-low price for our favourite budget office chair.",
-          "source": "Creative Bloq",
-          "category": "Design",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Sidebar",
@@ -2958,7 +2955,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Creative Boom",
@@ -3127,7 +3124,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3296,7 +3293,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Creative Independent",
@@ -3385,7 +3382,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3554,7 +3551,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "A List Apart",
@@ -3723,7 +3720,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Them",
@@ -3912,7 +3909,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4101,7 +4098,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Atlantic",
@@ -4119,19 +4116,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
-          "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
+          "title": "The Houthis Are the Future of Warfare",
+          "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
           "publishedAt": "2026-11-28T12:00:00.000Z",
-          "excerpt": "Conservative advocacy groups are turning to an 1866 statute to say that scholarships and other efforts to help minority groups are no longer legal.",
+          "excerpt": "The fate of the Saudis holds lessons for the U.S.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
         },
         {
-          "title": "The Houthis Are the Future of Warfare",
-          "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
+          "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
+          "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
           "publishedAt": "2026-11-28T12:00:00.000Z",
-          "excerpt": "The fate of the Saudis holds lessons for the U.S.",
+          "excerpt": "Conservative advocacy groups are turning to an 1866 statute to say that scholarships and other efforts to help minority groups are no longer legal.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -4290,7 +4287,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The New Yorker",
@@ -4479,7 +4476,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Hyperallergic",
@@ -4714,7 +4711,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Vox",
@@ -4903,7 +4900,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5092,7 +5089,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Conversation",
@@ -5261,7 +5258,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Pew Research Center",
@@ -5430,7 +5427,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "404 Media",
@@ -5559,7 +5556,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Undark",
@@ -5658,7 +5655,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5847,7 +5844,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Noema",
@@ -6036,7 +6033,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "n+1",
@@ -6225,7 +6222,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Rest of World",
@@ -6330,7 +6327,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Quietus",
@@ -6350,7 +6347,7 @@
           "title": "Paperback Writers: Why Do Rock Stars Make Terrible Novelists?",
           "url": "https://thequietus.com/culture/books/paperback-writers-why-do-rock-stars-make-terrible-novelists-essay/",
           "publishedAt": "2026-11-28T06:00:00.000Z",
-          "excerpt": "The Go-Betweens' Robert Forster has a novel out – it joins a wretched parade of books by pop musicians hellbent on parlaying their fame in the publishing world Earlier this year, Robert Forster, ex-Go-Between and respected elder-statesman of indie rock, did something only a handful of his peers have",
+          "excerpt": "The Go-Betweens' Robert Forster has a novel out – it joins a wretched parade of books by pop musicians hellbent on parlaying their fame in the publishing world, says W.B. Gooderham Earlier this year, Robert Forster, ex-Go-Between and respected elder-statesman of indie rock, did something only a hand",
           "source": "The Quietus",
           "category": "Arts"
         },
@@ -6499,7 +6496,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "BFI",
@@ -6668,7 +6665,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6837,7 +6834,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -7006,7 +7003,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Colossal",
@@ -7195,7 +7192,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Pudding",
@@ -7364,7 +7361,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7533,7 +7530,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7662,8 +7659,7 @@
           "category": "Books"
         }
       ],
-      "retained": true,
-      "lastSuccessfulAt": "2026-11-29T07:17:20.734Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Five Books",
@@ -7832,7 +7828,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Book Marks",
@@ -8001,7 +7997,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "London Review of Books",
@@ -8190,7 +8186,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Millions",
@@ -8359,7 +8355,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Literary Hub",
@@ -8528,7 +8524,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Rumpus",
@@ -8717,7 +8713,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8886,7 +8882,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Electric Literature",
@@ -9055,7 +9051,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Paris Review",
@@ -9144,7 +9140,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Offing",
@@ -9333,7 +9329,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Words Without Borders",
@@ -9522,7 +9518,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Mekong Review",
@@ -9711,7 +9707,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "The Marginalian",
@@ -9880,7 +9876,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Daily Nous",
@@ -10049,7 +10045,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Aeon",
@@ -10218,7 +10214,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Psyche",
@@ -10407,7 +10403,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Tricycle",
@@ -10576,7 +10572,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10745,7 +10741,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Kottke",
@@ -10954,7 +10950,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Longreads",
@@ -11163,7 +11159,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Waxy",
@@ -11392,7 +11388,7 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "MetaFilter",
@@ -11518,7 +11514,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11707,7 +11703,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Dense Discovery",
@@ -11916,8 +11912,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "retained": true,
-      "lastSuccessfulAt": "2026-11-29T07:17:20.734Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "香港01",
@@ -11926,50 +11921,66 @@
       "count": 20,
       "stories": [
         {
-          "title": "天津美食｜16間食肆+5間Cafe 必食水爆肚/海腸撈飯 附景點推介",
-          "url": "https://hk01.com/sns/article/60414991",
-          "publishedAt": "2026-11-29T08:04:45.000Z",
-          "excerpt": "去天津吃了4天，一場讓人發胖的citywalk。 吃了16家天津本地人推薦小吃，喝了5家老街咖啡店，4天3夜，每天步數25000＋。 16家地道小吃，天津本地人推薦 「九河下梢天津衛，三道浮橋兩道關」，天津一直是很特別的北方城市。既有百年租界留下來的成片洋樓，藏着一段段近代往事，又有撲面而來鮮活熱鬧的市井氣息。 天津一直是很特別的北方城市。既有百年租界留下來的成片洋樓，藏着一段段近代往事，又有撲面而來鮮活熱鬧的市井氣息。（深圳吃貨小分隊提供） 很多人對天津的印象停留在煎餅果子、相聲，真正走進去才發現，好吃的遠不止這些。（深圳吃貨小分隊提供） 很多人對它的印象停留在煎餅果子、相聲，真正走進去才發",
+          "title": "大欖黃泥墩水塘男子疑行山暈倒 同行友人報案 直升機送院救治",
+          "url": "https://hk01.com/sns/article/60416201",
+          "publishedAt": "2026-11-29T09:14:26.000Z",
+          "excerpt": "大欖有行山人士懷疑不適暈倒。今日（29日）下午3時半左右，據報兩名份屬朋友的男子，於大欖一同行山期間，途至黃泥墩水塘時，其中一人據報突然暈倒，友人見狀報警。 消防、救護、警方及民安隊等救援人員，接報後上山進行救援；飛行服務隊亦奉召到場。最終，男事主由直升機吊送至屯門醫院救治。警方正調查事件。 飛行服務隊直升機將事件吊送到屯門醫院救治。(圖片來源：Flightradar24.com)",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "腳跟乾裂塗凡士林包保鮮紙？揭5分鐘鎖水關鍵 亂包恐致真菌感染",
-          "url": "https://hk01.com/sns/article/60414782",
-          "publishedAt": "2026-11-29T08:02:29.000Z",
-          "excerpt": "香港的冬天寒冷乾燥，不少人的腳跟開始乾燥脫皮，甚至出現龜裂刮襪的情況。網上流傳一招低成本保養秘訣，聲稱只要在腳跟厚塗凡士林，再用保鮮紙包裹5分鐘，鎖水效果便能勝過昂貴護膚霜。這類偏方做法簡單，材料在藥房或超市隨處可買，但皮膚科專家提醒，網傳做法存在兩大盲點：不僅忽略了「皮膚先補水」的關鍵前提，更可能帶來悶熱感染風險。 網上流傳一招低成本保養秘訣，聲稱只要在腳跟厚塗凡士林，再用保鮮紙包裹5分鐘，鎖水效果便能勝過昂貴護膚霜。（AI生成圖片） 凡士林為何能鎖水？ 凡士林的主要成分是礦物脂（Petroleum Jelly），屬於醫學界公認的高效封閉性保濕劑（Occlusive），根據美國皮膚科學會（A",
+          "title": "黑客攻擊又重演 美國SAT大學入學考試考生資料遭洩漏",
+          "url": "https://hk01.com/sns/article/60416189",
+          "publishedAt": "2026-11-29T09:00:31.000Z",
+          "excerpt": "管理美國SAT大學入學試的機構11月27日表示，其系統遭黑客入侵致部分用戶基本資料外洩。 據新加坡《海峽時報》（The Straits Times）周日（29日）報道， 機構發言人稱，受影響的是美國大學委員會（College Board）用於建立新帳戶及提交助學金申請的系統。初步調查顯示外洩屬該組織數百萬個帳戶中的「一小部分」，包括姓名及電郵等基本資料；助學金申請系統CSS Profile的受影響程度仍在評估，相關數據或包含家庭收入及稅務等敏感資訊。 美國高考學術能力評估測試 (SAT) 是入讀美國大學的重要指標之一。（Getty Images) SAT是美國大學入學標準化考試，大學委員會亦管",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "幣安將推港股交易 逾千隻港股及ETF可用USDC買賣 瞄準海外散戶",
-          "url": "https://hk01.com/sns/article/60416184",
-          "publishedAt": "2026-11-29T08:01:27.000Z",
-          "excerpt": "幣安（Binance ）公布「All Finance on Binance」策略，第一步是擴展股票產品，公司計劃由2026年12月1日起，讓用戶以USDC在幣安帳戶內直接買賣超過1,000隻港股及ETF；選定港股亦將以bStocks代幣化證券形式提供，24/7交易、最低5美元，並與標的股票1:1自由兌換。不過，值得留意，有關港股交易不向香港公眾提供，產品可用性也因司法管轄區而異。 幣安（Binance）交易所、交易與市場主管Shunyet Jan接受《香港01》訪問表示，幣安目標並非取代傳統券商，而是透過合作夥伴及代幣化技術，簡化海外投資者買賣港股的流程，讓全球用戶接觸香港上市優秀公司。他初步",
+          "title": "咖啡功效｜哈佛證每天3杯腸道益菌激增8倍！防癌護心最佳飲用時間",
+          "url": "https://hk01.com/sns/article/60310890",
+          "publishedAt": "2026-11-29T09:00:26.000Z",
+          "excerpt": "許多人把咖啡當作提神醒腦、預防困倦的「利器」。除此之外，多項研究證實適度喝咖啡還可帶來不少健康益處，比如有助延壽、對肝臟和心臟有益，還能幫你遠離癌症、心血管等疾病，延緩皮膚衰老。 本文審核專家：浙江大學醫學院附屬第一醫院營養科副主任醫師王磊 與從不喝咖啡的人相比到底長期喝咖啡的人身體上會有什麼變化？但要注意！這些人不宜飲用咖啡。 相關文章： 【咖啡營養】提神醒腦助減肥防癌防失智 盤點10大飲咖啡好處 👇👇👇 喝咖啡的10種好處（01製圖） 喝咖啡的10種好處（01製圖） 喝咖啡的10種好處（01製圖） 喝咖啡的10種好處（01製圖） 喝咖啡的10種好處（01製圖） 喝咖啡的10種好處（0",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "《GTA6》PS5首四日破3,900萬玩家！累計6.83億小時破最高在線紀錄",
-          "url": "https://hk01.com/sns/article/60414944",
-          "publishedAt": "2026-11-29T08:01:24.000Z",
-          "excerpt": "《GTA6》PS5首四日破3,900萬玩家！由Rockstar Games開發的《GTA6》正式推出後隨即席捲全球機迷。索尼互動娛樂（SIE）在PlayStation.Blog發文宣佈，本作成為PlayStation發展30年、橫跨五個主機世代以來，首發規模最龐大的遊戲作品，無論玩家人數還是遊玩時數均寫下平台新里程。 《GTA6》PS5首四日破3,900萬玩家！（Rockstar Games） 首四日數據驚人 同時在線人數破歷代紀錄 根據SIE內部統計，由2026年11月19日正式發售起至11月22日為止，短短四日內已有高達3,900萬名獨立玩家（Unique Players）在PlaySta",
+          "title": "林定國與下屬唱郭富城《強》 寄語珍惜專業自主信任｜政壇諸事町",
+          "url": "https://hk01.com/sns/article/60416197",
+          "publishedAt": "2026-11-29T09:00:02.000Z",
+          "excerpt": "律政司司長林定國日前出席香港專業團體康體會周年晚宴及歌唱比賽，期間與下屬唱歌手郭富城的歌曲《強》。他引述歌詞「需跨多少個山，漫漫長路與海，方可真正覓到心裏精彩」、「強人是你，能飛天遁地」，寄語每個專業的人生路上，都離不開長年累月的學習和磨練。他說專業界別享有高度自主的同時，亦肩負維護專業誠信、堅守服務質素的責任，社會對專業人士的信任，得來不易，更需要各界共同珍惜和維護。 律政司司長林定國日前出席香港專業團體康體會周年晚宴及歌唱比賽。（林定國FB） 康體會匯聚香港法律、醫學、牙醫、會計、建築及測量等專業團體。雖然香港政府律師協會並非康體會會員，但得到康體會的同意，律政司成功爭取參加周年晚宴及歌唱",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "古巴醫療崩潰嬰兒死亡率翻倍 譚德塞促美國解除制裁",
-          "url": "https://hk01.com/sns/article/60416170",
-          "publishedAt": "2026-11-29T08:00:56.000Z",
-          "excerpt": "世界衛生組織（WHO）總幹事譚德塞（Tedros Adhanom Ghebreyesus）11月28日呼籲美國解除對古巴的制裁，稱兒童不應為政治爭端付出代價。 據新加坡《海峽時報》（The Straits Times）周日（28日）報道， 華府1月起對古巴推行新制裁及石油封鎖，加劇古巴共產黨執政島國數十年來最嚴重危機，引發大範圍停電及必需品短缺。譚德塞在X發文稱，「醫院走廊滿是握著大希望的小手」，「兒童不應為政治爭端付出代價」，敦促美國解除制裁。 2026年8月3日，古巴哈瓦那的電網深夜崩潰，導致約一千萬人口的島嶼陷入黑暗。（Reuters） I just returned from #Cub",
+          "title": "筲箕灣道滙豐銀行提款機按鍵掩蓋疑現可疑裝置 警方拆除帶走調查",
+          "url": "https://hk01.com/sns/article/60416193",
+          "publishedAt": "2026-11-29T08:45:08.000Z",
+          "excerpt": "港島筲箕灣滙豐銀行，據報有自動櫃員機發現可疑物件。今日（29日）下午1時許，有解款公司職員前往筲箕灣道306至310號滙豐銀行處理自動櫃員機的現款時，在其中一部提款機的按鍵蓋掩位置發現可疑裝置，於是報警求助。 據了解，可疑物被放在按鍵蓋掩。(林振華攝) 警方接報到場，封鎖整個自助理財易中心，並交由刑事調查隊接手。就現場所見，理財易中心內有兩部提款機、一部存款機、一部入票機及一部打簿機；而涉事則為入門口方向左邊第二部提款機。 調查人員向解款公司職員查問了解事件，隨後用螺絲批，在涉事的提款機蓋掩上，拆去一件可疑物件，帶走調查。經警方及職員處理及檢查確定安全後，涉事提款機可繼續使用。警方正調查事件，",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "握3.5億円提早退休2周就膩 揭有錢人仍工作真相：沒身份最焦慮",
-          "url": "https://hk01.com/sns/article/60415283",
-          "publishedAt": "2026-11-29T08:00:50.000Z",
-          "excerpt": "每逢統一發票開獎，或是六合彩、樂透頭獎金額攀升時，辦公室裡總有人開玩笑說，要是中獎了隔天就立刻向公司遞辭呈。 但如果有天獲得大筆的意外之財，你真的會就此辭職、離開職場嗎？ 相關文章： 富二代每月40萬円零用錢35歲未曾工作 談過6男4女 卻自稱不幸福 節目組在街頭偶遇了一位35歲的大哥，住着8000萬日圓（約350萬人民幣）的豪宅，每個月從富婆老媽那兒拿幾十萬零花錢，這輩子一天班都沒上過！聽起來是不是爽翻了？（《家、ついて行ってイイですか？》節目截圖） 那天下北澤站附近，攝影小哥看到一個穿着黑背心、靠着路邊柱子對着手機忘情唱歌的大哥。說實話，第一眼真以為是哪兒來的流浪大叔——頭髮有點亂，身材發",
+          "title": "深圳｢天鵝到家｣保姆手指滲血湊一個月大BB 檢測揭有梅毒甲肝抗體",
+          "url": "https://hk01.com/sns/article/60416187",
+          "publishedAt": "2026-11-29T08:37:39.000Z",
+          "excerpt": "深圳一名僱主近日崩潰發文，稱透過「天鵝到家」平台聘請的育兒嫂，入戶二十多天後被發現手指皸裂滲血，仍在為僅一個多月大、臉上有傷口的寶寶做面部保濕。家人帶其補檢後，驚揭該育兒嫂梅毒與甲肝抗體均呈陽性。目前寶寶檢測暫為陰性，但仍需多次複查。 「天鵝到家」是內地互聯網家政行業的頭部平台。該平台成立於2014年。（網絡圖片） 手指滲血仍為嬰兒做面部護理 平台體檢僅查乙肝 據商業新媒體36氪《BUG》欄目，該僱主透過「天鵝到家」平台聘請育兒嫂照顧初生嬰兒。入戶二十多天後，僱主發現阿姨手指皸裂、滲血，且那幾天阿姨仍在給臉部有傷口的寶寶做面部保濕。 家人不放心，帶育兒嫂到醫院檢查，結果顯示梅毒螺旋體特異性抗體",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "伊朗14歲童妻分娩僅10天 因欲回家探親慘遭20歲夫毆打致死",
+          "url": "https://hk01.com/sns/article/60416194",
+          "publishedAt": "2026-11-29T08:37:25.000Z",
+          "excerpt": "14 歲伊朗少女莫什塔雷基（Sogand Moshtareki）產後僅10天，因詢問可否回娘家探望而被20歲的丈夫毆打致死。該丈夫據稱已被拘捕及認罪，稱其動機為家庭糾紛。 莫什塔雷基來自伊朗克爾曼省（Kerman）。伊朗人權組織引述莫什塔雷基的父親稱，13歲便被逼婚時，莫什塔雷基仍在讀書，丈夫哈達米（Ali Khadami）在婚後不准她與家人聯繫，外出時更會將妻子鎖在家中。 莫什塔雷基產下孩子前不久還遭遇交通事故，大難不死，分娩時仍在康復中，最終成功誕下第一個孩子。沒想到僅10天後，悲劇發生。 Sogand Moshtareki was 14 and had given birth only ",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "英超｜曼聯賽前宣傳防止自殺 吞賓福特4蛋後球迷諷：你就是原因",
+          "url": "https://hk01.com/sns/article/60416128",
+          "publishedAt": "2026-11-29T08:32:59.000Z",
+          "excerpt": "曼聯主場以0：4大敗賓福特，繼上輪作客利物浦後連續兩場聯賽淨吞4蛋，續居聯賽榜第19位深陷降班區，並且連續10場聯賽不勝，觸發全場球迷怒火。大批主場擁躉提前離場，留守到最後的球迷則對著球員高喊「你們不配穿這件球衣」，甚至連賽前球會響應英超聯賽發起的防止自殺活動，亦引來球迷自嘲一番。 今仗開賽前，曼聯響應英超官方推行的「Together Against Suicide」防止自殺活動。該計劃由英超聯賽與英國撒瑪利會合作，旨在鼓勵球迷多與身邊人傾訴及互相關懷，並為受情緒困擾人士提供即時支援渠道。曼聯官方將在接下來10個比賽日中，在主場奧脫福推出「The Check-In」活動，與互助組織「Talk ",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -11978,22 +11989,6 @@
           "url": "https://hk01.com/sns/article/60414058",
           "publishedAt": "2026-11-29T08:00:29.000Z",
           "excerpt": "來稿作者：張淑鳳 最近閱讀到關於1958年出版的兒童小說《丹尼與寫作業機器》，故事面世雖已超過半個世紀，但放在今天人工智能（AI）迅速發展的年代，依然發人深省。故事主角丹尼是一名熱愛棒球的少年。為騰出更多時間到球場玩耍，發明了一部自動完成作業的機器，原本要花上數小時完成的功課，在機器代勞下輕鬆完成。丹尼原以為科技能替自己節省時間，誰知學校及家長得知後，雖未禁止他使用，卻認為既然他的效率提高了，便應該完成更多功課。結果，本來希望藉機器換取更多打棒球時間的丹尼，反而比以前更忙碌。學期結束時，他獲得一枚閃亮的獎勵貼紙，卻錯失了在球場玩耍的時光。半個多世紀後，當AI已走進校園與職場，我們似乎仍活在丹尼",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "Karina@aespa大派聖誕福利 低胸短裙曬傲人曲線跌蕩畫面震撼全網",
-          "url": "https://hk01.com/sns/article/60416154",
-          "publishedAt": "2026-11-29T08:00:19.000Z",
-          "excerpt": "韓國人氣女團aespa隊長Karina（劉知珉）憑藉168cm的高挑身形、如AI般精緻的完美五官、以及傲人曲線，在全球收穫超高人氣，更是不少男士心中的「女神」。近日，aespa在韓國舉行兩場出道6周年粉絲見面會「2026 aespa FAN MEETING 'ae想念MY'」，4位成員於首場演出中與粉絲提早過聖誕，化身聖誕女神演繹《KISS N TELL》一曲，當中Karina的低胸聖誕造型極為搶鏡，簡直震撼網民眼球，相關「直拍」片段在社交平台洗版。 近日，aespa在韓國舉行兩場出道6周年粉絲見面會「2026 aespa FAN MEETING 'ae想念MY'」。（IG@aespa_off",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "麻辣火鍋配冷飲恐傷胃 醫揭胃潰瘍2大主因 2原則減少腸胃負擔",
-          "url": "https://hk01.com/sns/article/60392047",
-          "publishedAt": "2026-11-29T08:00:16.000Z",
-          "excerpt": "人們喜歡待冷氣房，吃麻辣鍋搭配冰涼手搖飲。又辣又冰組合真是十分過癮，本身腸胃敏感，或有胃炎問題者，可能只會增加腸胃不適。 臺北市立聯合醫院中興院區消化內科主治醫師郝立中 指出 ，麻辣鍋、高油脂、過量飲食及高糖飲料，可能造成胃部不適，增加胃食道逆流症狀。享受美食，不需完全禁絕，但應注意食用份量、頻率，避免反覆挑戰腸胃。 相關文章： 胃潰瘍｜喝牛奶養胃？壓力大胃痛？醫生揭胃潰瘍5迷思 唔痛≠痊癒 胃潰瘍5常見疑惑（01製圖） 【胃潰瘍5常見疑惑】1. 吃辣會造成胃潰瘍？（01製圖） 【胃潰瘍5常見疑惑】1. 吃辣會造成胃潰瘍？（01製圖） 【胃潰瘍5常見疑惑】2. 壓力大一定會得胃潰瘍？（01製圖",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -12018,22 +12013,6 @@
           "url": "https://hk01.com/sns/article/60416161",
           "publishedAt": "2026-11-29T07:26:22.000Z",
           "excerpt": "社交平台昨日（28日）流傳一段車Cam影片，顯示昨晚9時許在沙田馬場巴士總站的行車路，有一輛小巴逆線停下；而在其車尾後方，亦有一輛路線72的九巴逆向停車，同時打死火燈，相信兩車司機同樣「行錯路」，導致逆線行駛，於是停車。 九巴回覆《香港01》查詢表示，周六（28日）晚上約9時許，九巴一輛前往長沙灣的72 路線巴士行駛至大埔公路後，因水務工程改道行駛。當巴士沿改道路線駛至馬場巴士總站附近，錯誤駛入逆線路口。九巴已立即調查事件，並即時暫停有關車長的駕駛職務。 Cam車沿大埔公路-沙田段往香港體育學院方向行駛，途經沙田馬場對開時，左線轉入沙田馬場巴士總站的行車路離奇有一輛小巴逆線停泊。（Facebo",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "保誠客戶服務平台資料外泄 涉身份證及保單號碼等被未經授權查閱",
-          "url": "https://hk01.com/sns/article/60416168",
-          "publishedAt": "2026-11-29T06:40:00.000Z",
-          "excerpt": "再有機構發生個人資料外泄事故。保險公司保誠公布，在上周四（26日）發現客戶服務平台出現資訊安全事件，導致客戶身份證、保單號碼、聯絡資料被未經授權查閱。保誠指，正陸續通知受影響客戶，並會按需要提供適切協助。保證又指，目前未有證據顯示相關資料已被不當使用；事件並不涉及完整信用卡資料。 保誠就事件可能引起的任何憂慮或不便深表歉意，稱正以最審慎的態度處理事件，以保障客戶及其資料。 保誠保險。 保誠呼籲客戶及公眾提高警覺，慎防可疑來電、電郵及訊息，並切勿向身份不明或未經授權人士透露個人資料。保誠又提醒客戶為帳戶設定安全性高且獨立的密碼，並定期更改密碼。",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "「丐幫」襲大埔墟相隔200米兩乞丐 無視警員驅趕轉場再「搵食」",
-          "url": "https://hk01.com/sns/article/60416136",
-          "publishedAt": "2026-11-29T06:39:30.000Z",
-          "excerpt": "大埔墟近月成為「丐幫」進駐熱點，由港鐵站至大埔綜合大樓新街市5分鐘路程，平日繁忙時間或假期人流暢旺時，不難發現乞丐「搵食」。《香港01》記者今日（29日）觀察，新街市至大埔墟四里相隔200米步程，已有2名懷疑乞丐。其中一名懷疑乞丐，原本在附近南運路「搵食」，有市民向現場警員口頭舉報後，該人轉場再「開檔」。 有區議員觀察暑假八月起區內乞丐問題趨嚴重，「以前可能一個禮拜見到有一個，宜家可以話總會遇上」，操普通話口音為主，促請警方多巡邏及拘捕，增加行乞集團營運成本。有立法會議員坦言區內非法行乞檢控不多，罰款亦阻嚇不足，「判就判罰幾百蚊，可能乞半晝維到皮」，促請警方高調執法拘捕打擊，且與入境處合作，限",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -12084,9 +12063,25 @@
           "excerpt": "現年43歲、已故富豪霍英東男孫、霍震霆與前港姐冠軍朱玲玲的次子霍啟山，是中國香港足球總會主席，他今日（11月28日）在禮賓府出席2026年度勳銜頒授典禮，獲行政長官李家超頒授銅紫荊星章。霍啟山晚上在IG分享多張授勳及全家福靚相，最吸睛莫過於已離異的父母霍震霆與朱玲玲罕有同框見證，而盛傳下月過門的29歲混血未婚妻娜然（Naran）亦高調現身大合照，霍啟山更罕有公開二人攬腰合照，形同正式官宣戀情，消息瞬間登上微博熱搜！ 霍啟山獲行政長官李家超頒授銅紫荊星章。（ig@eric_fok_） 霍啟山身穿黑色西裝配紅色領呔，在禮賓府獲李家超親手佩戴勳章，並在區徽前合照留念。（ig@eric_fok_） 霍",
           "source": "香港01",
           "category": "Hong Kong"
+        },
+        {
+          "title": "食環署人員涉嫌集體「蛇王」 署方：有小販管理主任涉欺詐已報警",
+          "url": "https://hk01.com/sns/article/60416025",
+          "publishedAt": "2026-11-28T12:37:30.000Z",
+          "excerpt": "電視節目《東張西望》近日播出一段關於食環署人員涉嫌集體「蛇王」的預告片。食環署發言人今（28日）發稿表示，有小販管理主任職系人員涉嫌假借參與工會會務之名，以欺詐手段騙取部門批准其暫離工作崗位申請，形容行為絕對不可接受。由於事件可能涉及刑事罪行，署方已報警，並在不影響警方調查的前提下，展開了紀律調查，會嚴正處分所有證實違規人員。 食環署發言人今（28日）表示，有小販管理主任職系人員涉嫌假借參與工會會務之名，以欺詐手段騙取部門批准其暫離工作崗位申請。（資料圖片） 食環署指，有小販管理主任職系人員涉嫌假借參與工會會務之名，以欺詐手段騙取部門批准其暫離工作崗位申請，行為絕對不可接受。由於事件可能涉及刑",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "有片｜董明珠直播爆粗鬧員工 不滿咖啡提前備好、助理取手袋慢",
+          "url": "https://hk01.com/sns/article/60415978",
+          "publishedAt": "2026-11-28T10:30:23.000Z",
+          "excerpt": "向來作風強硬的格力電器董事長董明珠，近日陪同長城汽車董事長魏建軍參觀珠海總部並進行線上直播時，因不滿員工提前備好咖啡而跳過現場演示，以及嫌助理取手袋動作太慢，直接在鏡頭前訓斥員工，片段隨即引發網民熱議。 格力電器董事長董明珠。（網上照片） 董明珠陪同長城汽車董事長魏建軍並開啟線上直播。（互聯網圖片） 董明珠訓斥女職員提前做好咖啡。（互聯網圖片） 嫌咖啡提前沖好無法體驗 當面斥責女職員 11月26日，長城汽車董事長魏建軍到訪珠海格力電器總部參觀交流，董明珠全程陪同並開啟線上直播，吸引逾十萬網民觀看。 據網傳影片，兩人參觀體驗格力智能咖啡機械人時，董明珠熱情向魏建軍介紹：「這是咖啡機，喝一杯咖啡吧",
+          "source": "香港01",
+          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "有線新聞",
@@ -12094,6 +12089,22 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "授勳典禮｜129人獲頒行政長官公共服務獎狀",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529213/%E6%8E%88%E5%8B%B3%E5%85%B8%E7%A6%AE-129%E4%BA%BA%E7%8D%B2%E9%A0%92%E8%A1%8C%E6%94%BF%E9%95%B7%E5%AE%98%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8B%99%E7%8D%8E%E7%8B%80",
+          "publishedAt": "2026-11-29T08:44:23.000Z",
+          "excerpt": "【有線新聞】政府舉行第二日授勳典禮，頒發行政長官公共服務獎狀。 授勳典禮在禮賓府舉行，由行政長官李家超頒發。共",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "乒乓混合團體世界盃 港隊局數8比6擊敗瑞典 國家隊8比1大勝巴西",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529217/%E4%B9%92%E4%B9%93%E6%B7%B7%E5%90%88%E5%9C%98%E9%AB%94%E4%B8%96%E7%95%8C%E7%9B%83-%E6%B8%AF%E9%9A%8A%E5%B1%80%E6%95%B88%E6%AF%946%E6%93%8A%E6%95%97%E7%91%9E%E5%85%B8-%E5%9C%8B%E5%AE%B6",
+          "publishedAt": "2026-11-29T08:44:18.000Z",
+          "excerpt": "【有線新聞】乒乓混合團體世界盃展開，港隊分組賽首場局數8比6擊敗瑞典，國家隊8比1大勝巴西。 賽事在成都舉行，",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "屯門棚網起火｜本台直擊工廈天台遺煙頭、雜物 政府化驗人員等重返三樓平台蒐證",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529211/%E5%B1%AF%E9%96%80%E6%A3%9A%E7%B6%B2%E8%B5%B7%E7%81%AB-%E6%9C%AC%E5%8F%B0%E7%9B%B4%E6%93%8A%E5%B7%A5%E5%BB%88%E5%A4%A9%E5%8F%B0%E9%81%BA%E7%85%99%E9%A0%AD-%E9%9B%9C%E7%89%A9",
@@ -12237,25 +12248,9 @@
           "excerpt": "【有線新聞】昨日屯門一幢工廈外牆棚網起火，保安局局長鄧炳強說相信是煙頭點燃平台雜物導致，而阻燃棚網檢驗合格，會",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "家國天下｜傳統棋藝邁向競技化 本港發展配套仍有改善空間",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529143/%E5%AE%B6%E5%9C%8B%E5%A4%A9%E4%B8%8B-%E5%82%B3%E7%B5%B1%E6%A3%8B%E8%97%9D%E9%82%81%E5%90%91%E7%AB%B6%E6%8A%80%E5%8C%96-%E6%9C%AC%E6%B8%AF%E7%99%BC%E5%B1%95%E9%85%8D%E5%A5%97%E4%BB%8D",
-          "publishedAt": "2026-11-29T01:51:34.000Z",
-          "excerpt": "【有線新聞】下棋一直被視為消閒活動，但棋藝運動近年逐漸走向競技化，成為不同大型運動的比賽項目，但是業內人士指要",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "沙特職業足球聯賽 艾納斯1比0勝艾哈森",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529138/%E6%B2%99%E7%89%B9%E8%81%B7%E6%A5%AD%E8%B6%B3%E7%90%83%E8%81%AF%E8%B3%BD-%E8%89%BE%E7%B4%8D%E6%96%AF1%E6%AF%940%E5%8B%9D%E8%89%BE%E5%93%88%E6%A3%AE",
-          "publishedAt": "2026-11-29T01:41:32.000Z",
-          "excerpt": "【有線新聞】沙特職業足球聯賽，艾納斯作客一球小勝艾哈森。 深藍的艾納斯早段多謝門柱幫忙，力保不失，擋住艾哈森的",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Now 新聞",
@@ -12424,7 +12419,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12593,7 +12588,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12762,7 +12757,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "South China Morning Post",
@@ -12811,10 +12806,10 @@
           "category": "Hong Kong"
         },
         {
-          "title": "Hong Kong to use AI to bolster cyber defences amid wave of hacking incidents",
+          "title": "Insurer Prudential hit by data breach as Hong Kong vows to bolster cyber defences",
           "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376163/hong-kong-use-ai-bolster-cyber-defences-amid-wave-hacking-incidents",
           "publishedAt": "2026-11-29T04:00:19.000Z",
-          "excerpt": "Hong Kong authorities will review the cybersecurity of major infrastructure facilities using artificial intelligence following a series of hacking incidents in the city over the past few months. Secretary for Security Chris Tang Ping-keung said the critical infrastructure security office and the for",
+          "excerpt": "A fresh data security incident involving insurer Prudential has added to mounting concerns over a wave of cyberattacks in Hong Kong, with authorities saying they will step up efforts to protect critical infrastructure and review better safeguards for major facilities using AI. Prudential said on Sun",
           "source": "South China Morning Post",
           "category": "Hong Kong"
         },
@@ -12931,7 +12926,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13100,7 +13095,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-11-29T08:17:26.809Z"
+      "lastSuccessfulAt": "2026-11-29T09:17:20.849Z"
     }
   ],
   "stories": [
@@ -14655,6 +14650,33 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "The Asus Vivobook S 16 Snapdragon laptop has a staggeringly long all-day battery life and is now just £300 — and it's perfect for professionals and students looking for a daily driver",
+      "url": "https://www.techradar.com/pro/asuss-vivobook-s-16-gives-you-a-snapdragon-x-plus-chip-a-16-10-screen-and-a-battery-rated-for-up-to-27-hours-all-for-gbp299-98-a-gbp100-saving-this-black-friday",
+      "publishedAt": "2026-11-29T09:15:00.000Z",
+      "excerpt": "Asus Vivobook S 16 drops to £300 for Black Friday weekend, and the Windows 11 laptop is suited to professionals and students looking for long battery life.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "How to watch Everton vs Liverpool: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+      "url": "https://www.techradar.com/entertainment/football/everton-vs-liverpool-premier-league-2026-27",
+      "publishedAt": "2026-11-29T09:00:00.000Z",
+      "excerpt": "How you can watch Everton vs Liverpool in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "The Reatan A8 is the cheapest gaming mini PC you can buy for Black Friday — for £500, it packs a Ryzen 7 8745HS, 1TB SSD, and an OCuLink port for boosting graphics with an eGPU",
+      "url": "https://www.techradar.com/pro/reatans-a8-mini-pc-packs-a-ryzen-7-8745hs-1tb-of-storage-and-an-oculink-port-for-external-graphics-all-for-gbp499-99-a-gbp100-saving-this-black-friday",
+      "publishedAt": "2026-11-29T08:20:00.000Z",
+      "excerpt": "This is the cheapest mini PC for gaming and editing for Black Friday, with the the Reatan A8 Ryzen 7 mini PC sporting 16GB RAM, 1TB SSD, and OCuLink for eGPU.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Early Cyber Monday sales are live: I've found the 55+ best deals on TVs, laptops, Apple products, appliances, and more from Amazon, Best Buy, and Walmart",
       "url": "https://www.techradar.com/seasonal-sales/early-cyber-monday-sales-are-live-ive-found-the-55-best-deals-on-tvs-laptops-apple-products-appliances-and-more-from-amazon-best-buy-and-walmart",
       "publishedAt": "2026-11-29T03:00:00.000Z",
@@ -14803,33 +14825,6 @@
       "url": "https://www.techradar.com/computing/macbooks/you-can-still-save-usd300-on-a-macbook-air-m5-this-black-friday-and-finally-update-your-aging-laptop",
       "publishedAt": "2026-11-28T19:29:47.000Z",
       "excerpt": "The MacBook Air 13-inch (M5) is the newest version of Apple's powerful and popular laptop and it's on sale.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "'The underlying approach was to shift people’s jobs toward the tasks that AI can’t yet accomplish': Anthropic says leaders pushing AI can make workers feel watched",
-      "url": "https://www.techradar.com/pro/the-underlying-approach-was-to-shift-peoples-jobs-toward-the-tasks-that-ai-cant-yet-accomplish-anthropic-says-leaders-pushing-ai-can-make-workers-feel-watched",
-      "publishedAt": "2026-11-28T19:05:00.000Z",
-      "excerpt": "Research by Anthropic into businesses using its AI tools have revealed concerns over increased office surveillance, as well as some striking illustrations of how AI has improved workflows",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Walmart's Black Friday event ends tomorrow — see the 20 best last chance deals on TVs, appliances, laptops, headphones, ahead of Cyber Monday",
-      "url": "https://www.techradar.com/seasonal-sales/walmarts-black-friday-event-ends-tomorrow-see-the-20-best-last-chance-deals-on-tvs-appliances-laptops-headphones-ahead-of-cyber-monday",
-      "publishedAt": "2026-11-28T19:04:28.000Z",
-      "excerpt": "While the retailer will almost certainly be hosting a follow-up Cyber Monday sale, these are the 20 Black Friday deals we'd recommend at Walmart this weekend.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "FastestVPN vs PrivadoVPN vs Windscribe: which cheap VPN should you buy this Black Friday?",
-      "url": "https://www.techradar.com/vpn/vpn-services/fastestvpn-vs-privadovpn-vs-windscribe-which-cheap-vpn-should-you-buy",
-      "publishedAt": "2026-11-28T19:00:00.000Z",
-      "excerpt": "Here’s how three bargain VPNs stack up on features and pricing this Black Friday",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -15510,6 +15505,33 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "The best Switch Cyber Monday bundle deal just got 4 times better",
+      "url": "https://www.creativebloq.com/deals/the-best-switch-cyber-monday-bundle-deal-just-got-4-times-better",
+      "publishedAt": "2026-11-29T09:15:00.000Z",
+      "excerpt": "The Switch 2 Sports Resort bundle now comes with Zelda Ocarina of Time, Lego Batman, Hogwarts and Hot Wheels for free!",
+      "source": "Creative Bloq",
+      "category": "Design",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "New Shrek 5 character designs look like \"bootleg game animation,\" fans complain",
+      "url": "https://www.creativebloq.com/news/new-shrek-5-character-designs-look-like-bootleg-mobile-game-animation-fans-complain",
+      "publishedAt": "2026-11-29T09:00:00.000Z",
+      "excerpt": "The Three Little Pigs are unrecognisable.",
+      "source": "Creative Bloq",
+      "category": "Design",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "LIVE: Nintendo Switch 2 hits new low as Black Friday ends!",
+      "url": "https://www.creativebloq.com/live/news/nintendo-switch-deals-cyber-monday-black-friday-sunday",
+      "publishedAt": "2026-11-29T08:51:56.000Z",
+      "excerpt": "As Cyber Monday looms, here's all the console, games accessory and bundle deals you're looking for.",
+      "source": "Creative Bloq",
+      "category": "Design",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Christopher Nolan says projectors are the best way to watch movies – these Cyber Monday deals have me convinced",
       "url": "https://www.creativebloq.com/deals/christopher-nolan-says-projectors-are-the-best-way-to-watch-movies-these-cyber-monday-deals-have-me-convinced",
       "publishedAt": "2026-11-29T08:00:00.000Z",
@@ -15658,33 +15680,6 @@
       "url": "https://www.creativebloq.com/deals/black-friday-might-be-your-last-chance-for-a-while-to-get-a-portable-ssd-at-a-price-you-can-almost-afford",
       "publishedAt": "2026-11-28T00:28:43.000Z",
       "excerpt": "The 2TB Samsung T7 has 29% off.",
-      "source": "Creative Bloq",
-      "category": "Design",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Time's ticking to get $30 off Nintendo Switch 2 for Black Friday",
-      "url": "https://www.creativebloq.com/deals/times-ticking-to-get-usd30-off-nintendo-switch-2-for-black-friday",
-      "publishedAt": "2026-11-27T23:49:04.000Z",
-      "excerpt": "And there's $20 off Donkey Kong Bananza and an Ocarina of Time bundle deal too.",
-      "source": "Creative Bloq",
-      "category": "Design",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "If you want a new TV, these Black Friday deals save up to 47%",
-      "url": "https://www.creativebloq.com/deals/if-you-want-a-new-tv-these-black-friday-deals-save-up-to-47-percent",
-      "publishedAt": "2026-11-27T17:39:48.000Z",
-      "excerpt": "From a bargain 4K set to a stunning OLED, these are the Black Friday TV deals we'd buy ourselves.",
-      "source": "Creative Bloq",
-      "category": "Design",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "The only budget ergonomic office chair to get a 10/10 from our chair expert just got a 26% discount",
-      "url": "https://www.creativebloq.com/deals/the-only-budget-ergonomic-office-chair-to-get-a-10-10-from-our-chair-expert-just-got-a-26-percent-discount",
-      "publishedAt": "2026-11-27T16:04:11.000Z",
-      "excerpt": "It's a record-low price for our favourite budget office chair.",
       "source": "Creative Bloq",
       "category": "Design",
       "sourceRole": "publisher"
@@ -16979,19 +16974,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
-      "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
+      "title": "The Houthis Are the Future of Warfare",
+      "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
       "publishedAt": "2026-11-28T12:00:00.000Z",
-      "excerpt": "Conservative advocacy groups are turning to an 1866 statute to say that scholarships and other efforts to help minority groups are no longer legal.",
+      "excerpt": "The fate of the Saudis holds lessons for the U.S.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
     },
     {
-      "title": "The Houthis Are the Future of Warfare",
-      "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
+      "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
+      "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
       "publishedAt": "2026-11-28T12:00:00.000Z",
-      "excerpt": "The fate of the Saudis holds lessons for the U.S.",
+      "excerpt": "Conservative advocacy groups are turning to an 1866 statute to say that scholarships and other efforts to help minority groups are no longer legal.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -19083,7 +19078,7 @@
       "title": "Paperback Writers: Why Do Rock Stars Make Terrible Novelists?",
       "url": "https://thequietus.com/culture/books/paperback-writers-why-do-rock-stars-make-terrible-novelists-essay/",
       "publishedAt": "2026-11-28T06:00:00.000Z",
-      "excerpt": "The Go-Betweens' Robert Forster has a novel out – it joins a wretched parade of books by pop musicians hellbent on parlaying their fame in the publishing world Earlier this year, Robert Forster, ex-Go-Between and respected elder-statesman of indie rock, did something only a handful of his peers have",
+      "excerpt": "The Go-Betweens' Robert Forster has a novel out – it joins a wretched parade of books by pop musicians hellbent on parlaying their fame in the publishing world, says W.B. Gooderham Earlier this year, Robert Forster, ex-Go-Between and respected elder-statesman of indie rock, did something only a hand",
       "source": "The Quietus",
       "category": "Arts"
     },
@@ -24369,50 +24364,66 @@
       "discoveryChannel": "curator:Dense Discovery"
     },
     {
-      "title": "天津美食｜16間食肆+5間Cafe 必食水爆肚/海腸撈飯 附景點推介",
-      "url": "https://hk01.com/sns/article/60414991",
-      "publishedAt": "2026-11-29T08:04:45.000Z",
-      "excerpt": "去天津吃了4天，一場讓人發胖的citywalk。 吃了16家天津本地人推薦小吃，喝了5家老街咖啡店，4天3夜，每天步數25000＋。 16家地道小吃，天津本地人推薦 「九河下梢天津衛，三道浮橋兩道關」，天津一直是很特別的北方城市。既有百年租界留下來的成片洋樓，藏着一段段近代往事，又有撲面而來鮮活熱鬧的市井氣息。 天津一直是很特別的北方城市。既有百年租界留下來的成片洋樓，藏着一段段近代往事，又有撲面而來鮮活熱鬧的市井氣息。（深圳吃貨小分隊提供） 很多人對天津的印象停留在煎餅果子、相聲，真正走進去才發現，好吃的遠不止這些。（深圳吃貨小分隊提供） 很多人對它的印象停留在煎餅果子、相聲，真正走進去才發",
+      "title": "大欖黃泥墩水塘男子疑行山暈倒 同行友人報案 直升機送院救治",
+      "url": "https://hk01.com/sns/article/60416201",
+      "publishedAt": "2026-11-29T09:14:26.000Z",
+      "excerpt": "大欖有行山人士懷疑不適暈倒。今日（29日）下午3時半左右，據報兩名份屬朋友的男子，於大欖一同行山期間，途至黃泥墩水塘時，其中一人據報突然暈倒，友人見狀報警。 消防、救護、警方及民安隊等救援人員，接報後上山進行救援；飛行服務隊亦奉召到場。最終，男事主由直升機吊送至屯門醫院救治。警方正調查事件。 飛行服務隊直升機將事件吊送到屯門醫院救治。(圖片來源：Flightradar24.com)",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "腳跟乾裂塗凡士林包保鮮紙？揭5分鐘鎖水關鍵 亂包恐致真菌感染",
-      "url": "https://hk01.com/sns/article/60414782",
-      "publishedAt": "2026-11-29T08:02:29.000Z",
-      "excerpt": "香港的冬天寒冷乾燥，不少人的腳跟開始乾燥脫皮，甚至出現龜裂刮襪的情況。網上流傳一招低成本保養秘訣，聲稱只要在腳跟厚塗凡士林，再用保鮮紙包裹5分鐘，鎖水效果便能勝過昂貴護膚霜。這類偏方做法簡單，材料在藥房或超市隨處可買，但皮膚科專家提醒，網傳做法存在兩大盲點：不僅忽略了「皮膚先補水」的關鍵前提，更可能帶來悶熱感染風險。 網上流傳一招低成本保養秘訣，聲稱只要在腳跟厚塗凡士林，再用保鮮紙包裹5分鐘，鎖水效果便能勝過昂貴護膚霜。（AI生成圖片） 凡士林為何能鎖水？ 凡士林的主要成分是礦物脂（Petroleum Jelly），屬於醫學界公認的高效封閉性保濕劑（Occlusive），根據美國皮膚科學會（A",
+      "title": "黑客攻擊又重演 美國SAT大學入學考試考生資料遭洩漏",
+      "url": "https://hk01.com/sns/article/60416189",
+      "publishedAt": "2026-11-29T09:00:31.000Z",
+      "excerpt": "管理美國SAT大學入學試的機構11月27日表示，其系統遭黑客入侵致部分用戶基本資料外洩。 據新加坡《海峽時報》（The Straits Times）周日（29日）報道， 機構發言人稱，受影響的是美國大學委員會（College Board）用於建立新帳戶及提交助學金申請的系統。初步調查顯示外洩屬該組織數百萬個帳戶中的「一小部分」，包括姓名及電郵等基本資料；助學金申請系統CSS Profile的受影響程度仍在評估，相關數據或包含家庭收入及稅務等敏感資訊。 美國高考學術能力評估測試 (SAT) 是入讀美國大學的重要指標之一。（Getty Images) SAT是美國大學入學標準化考試，大學委員會亦管",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "幣安將推港股交易 逾千隻港股及ETF可用USDC買賣 瞄準海外散戶",
-      "url": "https://hk01.com/sns/article/60416184",
-      "publishedAt": "2026-11-29T08:01:27.000Z",
-      "excerpt": "幣安（Binance ）公布「All Finance on Binance」策略，第一步是擴展股票產品，公司計劃由2026年12月1日起，讓用戶以USDC在幣安帳戶內直接買賣超過1,000隻港股及ETF；選定港股亦將以bStocks代幣化證券形式提供，24/7交易、最低5美元，並與標的股票1:1自由兌換。不過，值得留意，有關港股交易不向香港公眾提供，產品可用性也因司法管轄區而異。 幣安（Binance）交易所、交易與市場主管Shunyet Jan接受《香港01》訪問表示，幣安目標並非取代傳統券商，而是透過合作夥伴及代幣化技術，簡化海外投資者買賣港股的流程，讓全球用戶接觸香港上市優秀公司。他初步",
+      "title": "咖啡功效｜哈佛證每天3杯腸道益菌激增8倍！防癌護心最佳飲用時間",
+      "url": "https://hk01.com/sns/article/60310890",
+      "publishedAt": "2026-11-29T09:00:26.000Z",
+      "excerpt": "許多人把咖啡當作提神醒腦、預防困倦的「利器」。除此之外，多項研究證實適度喝咖啡還可帶來不少健康益處，比如有助延壽、對肝臟和心臟有益，還能幫你遠離癌症、心血管等疾病，延緩皮膚衰老。 本文審核專家：浙江大學醫學院附屬第一醫院營養科副主任醫師王磊 與從不喝咖啡的人相比到底長期喝咖啡的人身體上會有什麼變化？但要注意！這些人不宜飲用咖啡。 相關文章： 【咖啡營養】提神醒腦助減肥防癌防失智 盤點10大飲咖啡好處 👇👇👇 喝咖啡的10種好處（01製圖） 喝咖啡的10種好處（01製圖） 喝咖啡的10種好處（01製圖） 喝咖啡的10種好處（01製圖） 喝咖啡的10種好處（01製圖） 喝咖啡的10種好處（0",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "《GTA6》PS5首四日破3,900萬玩家！累計6.83億小時破最高在線紀錄",
-      "url": "https://hk01.com/sns/article/60414944",
-      "publishedAt": "2026-11-29T08:01:24.000Z",
-      "excerpt": "《GTA6》PS5首四日破3,900萬玩家！由Rockstar Games開發的《GTA6》正式推出後隨即席捲全球機迷。索尼互動娛樂（SIE）在PlayStation.Blog發文宣佈，本作成為PlayStation發展30年、橫跨五個主機世代以來，首發規模最龐大的遊戲作品，無論玩家人數還是遊玩時數均寫下平台新里程。 《GTA6》PS5首四日破3,900萬玩家！（Rockstar Games） 首四日數據驚人 同時在線人數破歷代紀錄 根據SIE內部統計，由2026年11月19日正式發售起至11月22日為止，短短四日內已有高達3,900萬名獨立玩家（Unique Players）在PlaySta",
+      "title": "林定國與下屬唱郭富城《強》 寄語珍惜專業自主信任｜政壇諸事町",
+      "url": "https://hk01.com/sns/article/60416197",
+      "publishedAt": "2026-11-29T09:00:02.000Z",
+      "excerpt": "律政司司長林定國日前出席香港專業團體康體會周年晚宴及歌唱比賽，期間與下屬唱歌手郭富城的歌曲《強》。他引述歌詞「需跨多少個山，漫漫長路與海，方可真正覓到心裏精彩」、「強人是你，能飛天遁地」，寄語每個專業的人生路上，都離不開長年累月的學習和磨練。他說專業界別享有高度自主的同時，亦肩負維護專業誠信、堅守服務質素的責任，社會對專業人士的信任，得來不易，更需要各界共同珍惜和維護。 律政司司長林定國日前出席香港專業團體康體會周年晚宴及歌唱比賽。（林定國FB） 康體會匯聚香港法律、醫學、牙醫、會計、建築及測量等專業團體。雖然香港政府律師協會並非康體會會員，但得到康體會的同意，律政司成功爭取參加周年晚宴及歌唱",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "古巴醫療崩潰嬰兒死亡率翻倍 譚德塞促美國解除制裁",
-      "url": "https://hk01.com/sns/article/60416170",
-      "publishedAt": "2026-11-29T08:00:56.000Z",
-      "excerpt": "世界衛生組織（WHO）總幹事譚德塞（Tedros Adhanom Ghebreyesus）11月28日呼籲美國解除對古巴的制裁，稱兒童不應為政治爭端付出代價。 據新加坡《海峽時報》（The Straits Times）周日（28日）報道， 華府1月起對古巴推行新制裁及石油封鎖，加劇古巴共產黨執政島國數十年來最嚴重危機，引發大範圍停電及必需品短缺。譚德塞在X發文稱，「醫院走廊滿是握著大希望的小手」，「兒童不應為政治爭端付出代價」，敦促美國解除制裁。 2026年8月3日，古巴哈瓦那的電網深夜崩潰，導致約一千萬人口的島嶼陷入黑暗。（Reuters） I just returned from #Cub",
+      "title": "筲箕灣道滙豐銀行提款機按鍵掩蓋疑現可疑裝置 警方拆除帶走調查",
+      "url": "https://hk01.com/sns/article/60416193",
+      "publishedAt": "2026-11-29T08:45:08.000Z",
+      "excerpt": "港島筲箕灣滙豐銀行，據報有自動櫃員機發現可疑物件。今日（29日）下午1時許，有解款公司職員前往筲箕灣道306至310號滙豐銀行處理自動櫃員機的現款時，在其中一部提款機的按鍵蓋掩位置發現可疑裝置，於是報警求助。 據了解，可疑物被放在按鍵蓋掩。(林振華攝) 警方接報到場，封鎖整個自助理財易中心，並交由刑事調查隊接手。就現場所見，理財易中心內有兩部提款機、一部存款機、一部入票機及一部打簿機；而涉事則為入門口方向左邊第二部提款機。 調查人員向解款公司職員查問了解事件，隨後用螺絲批，在涉事的提款機蓋掩上，拆去一件可疑物件，帶走調查。經警方及職員處理及檢查確定安全後，涉事提款機可繼續使用。警方正調查事件，",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "握3.5億円提早退休2周就膩 揭有錢人仍工作真相：沒身份最焦慮",
-      "url": "https://hk01.com/sns/article/60415283",
-      "publishedAt": "2026-11-29T08:00:50.000Z",
-      "excerpt": "每逢統一發票開獎，或是六合彩、樂透頭獎金額攀升時，辦公室裡總有人開玩笑說，要是中獎了隔天就立刻向公司遞辭呈。 但如果有天獲得大筆的意外之財，你真的會就此辭職、離開職場嗎？ 相關文章： 富二代每月40萬円零用錢35歲未曾工作 談過6男4女 卻自稱不幸福 節目組在街頭偶遇了一位35歲的大哥，住着8000萬日圓（約350萬人民幣）的豪宅，每個月從富婆老媽那兒拿幾十萬零花錢，這輩子一天班都沒上過！聽起來是不是爽翻了？（《家、ついて行ってイイですか？》節目截圖） 那天下北澤站附近，攝影小哥看到一個穿着黑背心、靠着路邊柱子對着手機忘情唱歌的大哥。說實話，第一眼真以為是哪兒來的流浪大叔——頭髮有點亂，身材發",
+      "title": "深圳｢天鵝到家｣保姆手指滲血湊一個月大BB 檢測揭有梅毒甲肝抗體",
+      "url": "https://hk01.com/sns/article/60416187",
+      "publishedAt": "2026-11-29T08:37:39.000Z",
+      "excerpt": "深圳一名僱主近日崩潰發文，稱透過「天鵝到家」平台聘請的育兒嫂，入戶二十多天後被發現手指皸裂滲血，仍在為僅一個多月大、臉上有傷口的寶寶做面部保濕。家人帶其補檢後，驚揭該育兒嫂梅毒與甲肝抗體均呈陽性。目前寶寶檢測暫為陰性，但仍需多次複查。 「天鵝到家」是內地互聯網家政行業的頭部平台。該平台成立於2014年。（網絡圖片） 手指滲血仍為嬰兒做面部護理 平台體檢僅查乙肝 據商業新媒體36氪《BUG》欄目，該僱主透過「天鵝到家」平台聘請育兒嫂照顧初生嬰兒。入戶二十多天後，僱主發現阿姨手指皸裂、滲血，且那幾天阿姨仍在給臉部有傷口的寶寶做面部保濕。 家人不放心，帶育兒嫂到醫院檢查，結果顯示梅毒螺旋體特異性抗體",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "伊朗14歲童妻分娩僅10天 因欲回家探親慘遭20歲夫毆打致死",
+      "url": "https://hk01.com/sns/article/60416194",
+      "publishedAt": "2026-11-29T08:37:25.000Z",
+      "excerpt": "14 歲伊朗少女莫什塔雷基（Sogand Moshtareki）產後僅10天，因詢問可否回娘家探望而被20歲的丈夫毆打致死。該丈夫據稱已被拘捕及認罪，稱其動機為家庭糾紛。 莫什塔雷基來自伊朗克爾曼省（Kerman）。伊朗人權組織引述莫什塔雷基的父親稱，13歲便被逼婚時，莫什塔雷基仍在讀書，丈夫哈達米（Ali Khadami）在婚後不准她與家人聯繫，外出時更會將妻子鎖在家中。 莫什塔雷基產下孩子前不久還遭遇交通事故，大難不死，分娩時仍在康復中，最終成功誕下第一個孩子。沒想到僅10天後，悲劇發生。 Sogand Moshtareki was 14 and had given birth only ",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "英超｜曼聯賽前宣傳防止自殺 吞賓福特4蛋後球迷諷：你就是原因",
+      "url": "https://hk01.com/sns/article/60416128",
+      "publishedAt": "2026-11-29T08:32:59.000Z",
+      "excerpt": "曼聯主場以0：4大敗賓福特，繼上輪作客利物浦後連續兩場聯賽淨吞4蛋，續居聯賽榜第19位深陷降班區，並且連續10場聯賽不勝，觸發全場球迷怒火。大批主場擁躉提前離場，留守到最後的球迷則對著球員高喊「你們不配穿這件球衣」，甚至連賽前球會響應英超聯賽發起的防止自殺活動，亦引來球迷自嘲一番。 今仗開賽前，曼聯響應英超官方推行的「Together Against Suicide」防止自殺活動。該計劃由英超聯賽與英國撒瑪利會合作，旨在鼓勵球迷多與身邊人傾訴及互相關懷，並為受情緒困擾人士提供即時支援渠道。曼聯官方將在接下來10個比賽日中，在主場奧脫福推出「The Check-In」活動，與互助組織「Talk ",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24421,22 +24432,6 @@
       "url": "https://hk01.com/sns/article/60414058",
       "publishedAt": "2026-11-29T08:00:29.000Z",
       "excerpt": "來稿作者：張淑鳳 最近閱讀到關於1958年出版的兒童小說《丹尼與寫作業機器》，故事面世雖已超過半個世紀，但放在今天人工智能（AI）迅速發展的年代，依然發人深省。故事主角丹尼是一名熱愛棒球的少年。為騰出更多時間到球場玩耍，發明了一部自動完成作業的機器，原本要花上數小時完成的功課，在機器代勞下輕鬆完成。丹尼原以為科技能替自己節省時間，誰知學校及家長得知後，雖未禁止他使用，卻認為既然他的效率提高了，便應該完成更多功課。結果，本來希望藉機器換取更多打棒球時間的丹尼，反而比以前更忙碌。學期結束時，他獲得一枚閃亮的獎勵貼紙，卻錯失了在球場玩耍的時光。半個多世紀後，當AI已走進校園與職場，我們似乎仍活在丹尼",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "Karina@aespa大派聖誕福利 低胸短裙曬傲人曲線跌蕩畫面震撼全網",
-      "url": "https://hk01.com/sns/article/60416154",
-      "publishedAt": "2026-11-29T08:00:19.000Z",
-      "excerpt": "韓國人氣女團aespa隊長Karina（劉知珉）憑藉168cm的高挑身形、如AI般精緻的完美五官、以及傲人曲線，在全球收穫超高人氣，更是不少男士心中的「女神」。近日，aespa在韓國舉行兩場出道6周年粉絲見面會「2026 aespa FAN MEETING 'ae想念MY'」，4位成員於首場演出中與粉絲提早過聖誕，化身聖誕女神演繹《KISS N TELL》一曲，當中Karina的低胸聖誕造型極為搶鏡，簡直震撼網民眼球，相關「直拍」片段在社交平台洗版。 近日，aespa在韓國舉行兩場出道6周年粉絲見面會「2026 aespa FAN MEETING 'ae想念MY'」。（IG@aespa_off",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "麻辣火鍋配冷飲恐傷胃 醫揭胃潰瘍2大主因 2原則減少腸胃負擔",
-      "url": "https://hk01.com/sns/article/60392047",
-      "publishedAt": "2026-11-29T08:00:16.000Z",
-      "excerpt": "人們喜歡待冷氣房，吃麻辣鍋搭配冰涼手搖飲。又辣又冰組合真是十分過癮，本身腸胃敏感，或有胃炎問題者，可能只會增加腸胃不適。 臺北市立聯合醫院中興院區消化內科主治醫師郝立中 指出 ，麻辣鍋、高油脂、過量飲食及高糖飲料，可能造成胃部不適，增加胃食道逆流症狀。享受美食，不需完全禁絕，但應注意食用份量、頻率，避免反覆挑戰腸胃。 相關文章： 胃潰瘍｜喝牛奶養胃？壓力大胃痛？醫生揭胃潰瘍5迷思 唔痛≠痊癒 胃潰瘍5常見疑惑（01製圖） 【胃潰瘍5常見疑惑】1. 吃辣會造成胃潰瘍？（01製圖） 【胃潰瘍5常見疑惑】1. 吃辣會造成胃潰瘍？（01製圖） 【胃潰瘍5常見疑惑】2. 壓力大一定會得胃潰瘍？（01製圖",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24461,22 +24456,6 @@
       "url": "https://hk01.com/sns/article/60416161",
       "publishedAt": "2026-11-29T07:26:22.000Z",
       "excerpt": "社交平台昨日（28日）流傳一段車Cam影片，顯示昨晚9時許在沙田馬場巴士總站的行車路，有一輛小巴逆線停下；而在其車尾後方，亦有一輛路線72的九巴逆向停車，同時打死火燈，相信兩車司機同樣「行錯路」，導致逆線行駛，於是停車。 九巴回覆《香港01》查詢表示，周六（28日）晚上約9時許，九巴一輛前往長沙灣的72 路線巴士行駛至大埔公路後，因水務工程改道行駛。當巴士沿改道路線駛至馬場巴士總站附近，錯誤駛入逆線路口。九巴已立即調查事件，並即時暫停有關車長的駕駛職務。 Cam車沿大埔公路-沙田段往香港體育學院方向行駛，途經沙田馬場對開時，左線轉入沙田馬場巴士總站的行車路離奇有一輛小巴逆線停泊。（Facebo",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "保誠客戶服務平台資料外泄 涉身份證及保單號碼等被未經授權查閱",
-      "url": "https://hk01.com/sns/article/60416168",
-      "publishedAt": "2026-11-29T06:40:00.000Z",
-      "excerpt": "再有機構發生個人資料外泄事故。保險公司保誠公布，在上周四（26日）發現客戶服務平台出現資訊安全事件，導致客戶身份證、保單號碼、聯絡資料被未經授權查閱。保誠指，正陸續通知受影響客戶，並會按需要提供適切協助。保證又指，目前未有證據顯示相關資料已被不當使用；事件並不涉及完整信用卡資料。 保誠就事件可能引起的任何憂慮或不便深表歉意，稱正以最審慎的態度處理事件，以保障客戶及其資料。 保誠保險。 保誠呼籲客戶及公眾提高警覺，慎防可疑來電、電郵及訊息，並切勿向身份不明或未經授權人士透露個人資料。保誠又提醒客戶為帳戶設定安全性高且獨立的密碼，並定期更改密碼。",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "「丐幫」襲大埔墟相隔200米兩乞丐 無視警員驅趕轉場再「搵食」",
-      "url": "https://hk01.com/sns/article/60416136",
-      "publishedAt": "2026-11-29T06:39:30.000Z",
-      "excerpt": "大埔墟近月成為「丐幫」進駐熱點，由港鐵站至大埔綜合大樓新街市5分鐘路程，平日繁忙時間或假期人流暢旺時，不難發現乞丐「搵食」。《香港01》記者今日（29日）觀察，新街市至大埔墟四里相隔200米步程，已有2名懷疑乞丐。其中一名懷疑乞丐，原本在附近南運路「搵食」，有市民向現場警員口頭舉報後，該人轉場再「開檔」。 有區議員觀察暑假八月起區內乞丐問題趨嚴重，「以前可能一個禮拜見到有一個，宜家可以話總會遇上」，操普通話口音為主，促請警方多巡邏及拘捕，增加行乞集團營運成本。有立法會議員坦言區內非法行乞檢控不多，罰款亦阻嚇不足，「判就判罰幾百蚊，可能乞半晝維到皮」，促請警方高調執法拘捕打擊，且與入境處合作，限",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24526,6 +24505,38 @@
       "publishedAt": "2026-11-28T12:54:52.000Z",
       "excerpt": "現年43歲、已故富豪霍英東男孫、霍震霆與前港姐冠軍朱玲玲的次子霍啟山，是中國香港足球總會主席，他今日（11月28日）在禮賓府出席2026年度勳銜頒授典禮，獲行政長官李家超頒授銅紫荊星章。霍啟山晚上在IG分享多張授勳及全家福靚相，最吸睛莫過於已離異的父母霍震霆與朱玲玲罕有同框見證，而盛傳下月過門的29歲混血未婚妻娜然（Naran）亦高調現身大合照，霍啟山更罕有公開二人攬腰合照，形同正式官宣戀情，消息瞬間登上微博熱搜！ 霍啟山獲行政長官李家超頒授銅紫荊星章。（ig@eric_fok_） 霍啟山身穿黑色西裝配紅色領呔，在禮賓府獲李家超親手佩戴勳章，並在區徽前合照留念。（ig@eric_fok_） 霍",
       "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "食環署人員涉嫌集體「蛇王」 署方：有小販管理主任涉欺詐已報警",
+      "url": "https://hk01.com/sns/article/60416025",
+      "publishedAt": "2026-11-28T12:37:30.000Z",
+      "excerpt": "電視節目《東張西望》近日播出一段關於食環署人員涉嫌集體「蛇王」的預告片。食環署發言人今（28日）發稿表示，有小販管理主任職系人員涉嫌假借參與工會會務之名，以欺詐手段騙取部門批准其暫離工作崗位申請，形容行為絕對不可接受。由於事件可能涉及刑事罪行，署方已報警，並在不影響警方調查的前提下，展開了紀律調查，會嚴正處分所有證實違規人員。 食環署發言人今（28日）表示，有小販管理主任職系人員涉嫌假借參與工會會務之名，以欺詐手段騙取部門批准其暫離工作崗位申請。（資料圖片） 食環署指，有小販管理主任職系人員涉嫌假借參與工會會務之名，以欺詐手段騙取部門批准其暫離工作崗位申請，行為絕對不可接受。由於事件可能涉及刑",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "有片｜董明珠直播爆粗鬧員工 不滿咖啡提前備好、助理取手袋慢",
+      "url": "https://hk01.com/sns/article/60415978",
+      "publishedAt": "2026-11-28T10:30:23.000Z",
+      "excerpt": "向來作風強硬的格力電器董事長董明珠，近日陪同長城汽車董事長魏建軍參觀珠海總部並進行線上直播時，因不滿員工提前備好咖啡而跳過現場演示，以及嫌助理取手袋動作太慢，直接在鏡頭前訓斥員工，片段隨即引發網民熱議。 格力電器董事長董明珠。（網上照片） 董明珠陪同長城汽車董事長魏建軍並開啟線上直播。（互聯網圖片） 董明珠訓斥女職員提前做好咖啡。（互聯網圖片） 嫌咖啡提前沖好無法體驗 當面斥責女職員 11月26日，長城汽車董事長魏建軍到訪珠海格力電器總部參觀交流，董明珠全程陪同並開啟線上直播，吸引逾十萬網民觀看。 據網傳影片，兩人參觀體驗格力智能咖啡機械人時，董明珠熱情向魏建軍介紹：「這是咖啡機，喝一杯咖啡吧",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "授勳典禮｜129人獲頒行政長官公共服務獎狀",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529213/%E6%8E%88%E5%8B%B3%E5%85%B8%E7%A6%AE-129%E4%BA%BA%E7%8D%B2%E9%A0%92%E8%A1%8C%E6%94%BF%E9%95%B7%E5%AE%98%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8B%99%E7%8D%8E%E7%8B%80",
+      "publishedAt": "2026-11-29T08:44:23.000Z",
+      "excerpt": "【有線新聞】政府舉行第二日授勳典禮，頒發行政長官公共服務獎狀。 授勳典禮在禮賓府舉行，由行政長官李家超頒發。共",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "乒乓混合團體世界盃 港隊局數8比6擊敗瑞典 國家隊8比1大勝巴西",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529217/%E4%B9%92%E4%B9%93%E6%B7%B7%E5%90%88%E5%9C%98%E9%AB%94%E4%B8%96%E7%95%8C%E7%9B%83-%E6%B8%AF%E9%9A%8A%E5%B1%80%E6%95%B88%E6%AF%946%E6%93%8A%E6%95%97%E7%91%9E%E5%85%B8-%E5%9C%8B%E5%AE%B6",
+      "publishedAt": "2026-11-29T08:44:18.000Z",
+      "excerpt": "【有線新聞】乒乓混合團體世界盃展開，港隊分組賽首場局數8比6擊敗瑞典，國家隊8比1大勝巴西。 賽事在成都舉行，",
+      "source": "有線新聞",
       "category": "Hong Kong"
     },
     {
@@ -24669,22 +24680,6 @@
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529125/%E5%B1%AF%E9%96%80%E6%A3%9A%E7%B6%B2%E8%B5%B7%E7%81%AB-%E9%84%A7%E7%82%B3%E5%BC%B7-%E9%98%BB%E7%87%83%E6%A3%9A%E7%B6%B2%E6%AA%A2%E9%A9%97%E5%90%88%E6%A0%BC%E5%B0%87%E5%86%8D%E6%8E%A1",
       "publishedAt": "2026-11-29T02:19:54.000Z",
       "excerpt": "【有線新聞】昨日屯門一幢工廈外牆棚網起火，保安局局長鄧炳強說相信是煙頭點燃平台雜物導致，而阻燃棚網檢驗合格，會",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "家國天下｜傳統棋藝邁向競技化 本港發展配套仍有改善空間",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529143/%E5%AE%B6%E5%9C%8B%E5%A4%A9%E4%B8%8B-%E5%82%B3%E7%B5%B1%E6%A3%8B%E8%97%9D%E9%82%81%E5%90%91%E7%AB%B6%E6%8A%80%E5%8C%96-%E6%9C%AC%E6%B8%AF%E7%99%BC%E5%B1%95%E9%85%8D%E5%A5%97%E4%BB%8D",
-      "publishedAt": "2026-11-29T01:51:34.000Z",
-      "excerpt": "【有線新聞】下棋一直被視為消閒活動，但棋藝運動近年逐漸走向競技化，成為不同大型運動的比賽項目，但是業內人士指要",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "沙特職業足球聯賽 艾納斯1比0勝艾哈森",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529138/%E6%B2%99%E7%89%B9%E8%81%B7%E6%A5%AD%E8%B6%B3%E7%90%83%E8%81%AF%E8%B3%BD-%E8%89%BE%E7%B4%8D%E6%96%AF1%E6%AF%940%E5%8B%9D%E8%89%BE%E5%93%88%E6%A3%AE",
-      "publishedAt": "2026-11-29T01:41:32.000Z",
-      "excerpt": "【有線新聞】沙特職業足球聯賽，艾納斯作客一球小勝艾哈森。 深藍的艾納斯早段多謝門柱幫忙，力保不失，擋住艾哈森的",
       "source": "有線新聞",
       "category": "Hong Kong"
     },
@@ -25209,10 +25204,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "Hong Kong to use AI to bolster cyber defences amid wave of hacking incidents",
+      "title": "Insurer Prudential hit by data breach as Hong Kong vows to bolster cyber defences",
       "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376163/hong-kong-use-ai-bolster-cyber-defences-amid-wave-hacking-incidents",
       "publishedAt": "2026-11-29T04:00:19.000Z",
-      "excerpt": "Hong Kong authorities will review the cybersecurity of major infrastructure facilities using artificial intelligence following a series of hacking incidents in the city over the past few months. Secretary for Security Chris Tang Ping-keung said the critical infrastructure security office and the for",
+      "excerpt": "A fresh data security incident involving insurer Prudential has added to mounting concerns over a wave of cyberattacks in Hong Kong, with authorities saying they will step up efforts to protect critical infrastructure and review better safeguards for major facilities using AI. Prudential said on Sun",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },

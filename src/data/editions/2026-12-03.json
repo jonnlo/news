@@ -2,12 +2,16 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T00:17:24.910Z",
-  "collectedAt": "2026-12-03T00:17:24.910Z",
+  "generatedAt": "2026-12-03T01:17:23.837Z",
+  "collectedAt": "2026-12-03T01:17:23.837Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 76,
+  "sourcesUpdated": 75,
   "sourceErrors": [
+    {
+      "source": "Hacker News",
+      "error": "HTTP 502"
+    },
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
@@ -201,6 +205,7 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50730738"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
     },
     {
@@ -370,7 +375,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "WIRED",
@@ -539,7 +544,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Ars Technica",
@@ -547,6 +552,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Here's what we know about China's recent test of a space weapon",
+          "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+          "publishedAt": "2026-12-03T00:54:35.000Z",
+          "excerpt": "The test unfolded several hundred miles above Earth in late October.",
+          "source": "Ars Technica",
+          "category": "Technology"
+        },
         {
           "title": "Our 24 favorite Michael Caine performances",
           "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
@@ -698,17 +711,9 @@
           "excerpt": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
           "source": "Ars Technica",
           "category": "Technology"
-        },
-        {
-          "title": "Is accountability coming for Trump administration's war on science?",
-          "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
-          "publishedAt": "2026-12-01T15:14:44.000Z",
-          "excerpt": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
-          "source": "Ars Technica",
-          "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "MIT Technology Review",
@@ -877,7 +882,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "TechCrunch",
@@ -902,7 +907,7 @@
           "category": "Technology"
         },
         {
-          "title": "Waymo is opening its robotaxi services to teens in six more cities",
+          "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
           "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
           "publishedAt": "2026-12-02T21:41:32.000Z",
           "excerpt": "Teens can now hail Waymo robotaxis in eight cities total.",
@@ -1046,7 +1051,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Next Web",
@@ -1145,7 +1150,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Slashdot",
@@ -1289,7 +1294,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Techmeme",
@@ -1298,10 +1303,32 @@
       "count": 15,
       "stories": [
         {
+          "title": "Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony \"absolutely\" contradicted what House committee leaders heard from Jensen Huang a day earlier (Kevin Breuninger/CNBC)",
+          "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+          "publishedAt": "2026-12-03T00:30:01.000Z",
+          "excerpt": "Kevin Breuninger / CNBC : Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony &ldquo;absolutely&rdquo; contradicted what House committee leaders heard from Jensen Huang a day earlier &nbsp; &mdash;&nbsp; Nvidia general counsel Tim Teter testified Wednesday that Megaspeed executive Alic",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261202/p45#a261202p45",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
+        {
+          "title": "OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor (Carlos Méndez/Reuters)",
+          "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+          "publishedAt": "2026-12-03T00:25:00.000Z",
+          "excerpt": "Carlos M&eacute;ndez / Reuters : OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor &nbsp; &mdash;&nbsp; OpenAI and SpaceX (SPCX.O) on Wednesday reached an agreement that will make OpenAI's m",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261202/p44#a261202p44",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
+        {
           "title": "AI labs should be required to publicly deploy models for 90+ days before using them for RSI; a model too dangerous for the public is too dangerous for RSI (Dwarkesh Patel/Dwarkesh Podcast)",
           "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
           "publishedAt": "2026-12-03T00:15:02.000Z",
-          "excerpt": "Dwarkesh Patel / Dwarkesh Podcast : AI labs should be required to publicly deploy models for 90+ days before using them for RSI; a model too dangerous for the public is too dangerous for RSI &nbsp; &mdash;&nbsp; Audio playback is not supported on your browser.&nbsp; Please upgrade.&nbsp; &mdash;&nbs",
+          "excerpt": "Dwarkesh Patel / Dwarkesh Podcast : AI labs should be required to publicly deploy models for 90+ days before using them for RSI; a model too dangerous for the public is too dangerous for RSI &nbsp; &mdash;&nbsp; You can watch or listen to me narrate this essay on YouTube, Spotify, and Apple Podcasts",
           "source": "Techmeme",
           "category": "Technology",
           "sourceUrl": "https://www.techmeme.com/261202/p43#a261202p43",
@@ -1439,31 +1466,9 @@
           "sourceUrl": "https://www.techmeme.com/261202/p31#a261202p31",
           "sourceRole": "curator",
           "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half (Google)",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-          "publishedAt": "2026-12-02T17:25:01.000Z",
-          "excerpt": "Google : Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half &nbsp; &mdash;&nbsp; Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with pro",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261202/p30#a261202p30",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "The US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17 (Luke Fountain/CNBC)",
-          "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-          "publishedAt": "2026-12-02T17:05:29.000Z",
-          "excerpt": "Luke Fountain / CNBC : The US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17 &nbsp; &mdash;&nbsp; Commerce Secretary Howard Lutnick plans to testify publicly before the Senate banking committee on Dec. 17, the Co",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261202/p29#a261202p29",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Engadget",
@@ -1652,7 +1657,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "TechRadar",
@@ -1660,6 +1665,33 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "'Make them see what isn't there': A Ukrainian veteran just unveiled Mockingbird, an RF decoy system that projects fake radar fields, phantom armor columns, and false UAV positions up to 100 km away",
+          "url": "https://www.techradar.com/pro/make-them-see-what-isnt-there-a-ukrainian-veteran-just-unveiled-mockingbird-an-rf-decoy-system-that-projects-fake-radar-fields-phantom-armor-columns-and-false-uav-positions-up-to-100-km-away",
+          "publishedAt": "2026-12-03T01:15:00.000Z",
+          "excerpt": "Clarum’s Mockingbird generates false radar and military signals across 30 MHz to 40 GHz, with deception advertised at 100 km.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "GTA 6 dev says its complex world design is ‘like this big machine is always running even when players aren’t there’ — ‘Our gang compounds have a complex drug network we’ve fully mapped out’",
+          "url": "https://www.techradar.com/gaming/gta-6-dev-says-its-complex-world-design-is-like-this-big-machine-is-always-running-even-when-players-arent-there-our-gang-compounds-have-a-complex-drug-network-weve-fully-mapped-out",
+          "publishedAt": "2026-12-03T01:00:00.000Z",
+          "excerpt": "Rockstar Games has revealed just how intricate Grand Theft Auto 6's open-world systems are, including a \"complex drug network\" that it \"fully mapped out.\"",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Nvidia is throwing its weight behind a new start-up promising a chiller-free data center cooling system",
+          "url": "https://www.techradar.com/pro/nvidia-is-throwing-its-weight-behind-a-new-start-up-promising-a-chiller-free-data-center-cooling-system",
+          "publishedAt": "2026-12-03T00:20:00.000Z",
+          "excerpt": "Madrone says it can cool Texas data centers without mechanical chillers, and Nvidia has taken an undisclosed stake in finding out whether it can",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Quordle hints and answers for Thursday, December 3 (game #1774)",
           "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-3-december-2026",
@@ -1812,36 +1844,9 @@
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "How to watch Felicity online from anywhere",
-          "url": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-felicity-online-from-anywhere",
-          "publishedAt": "2026-12-02T17:30:05.000Z",
-          "excerpt": "Here's how to watch Felicity online from anywhere in the world, just in time for the Holidays",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "How to watch Barcelona vs Atletico Madrid: FREE live streams, TV channels & kick-off time for La Liga 2026/27 fixture",
-          "url": "https://www.techradar.com/entertainment/football/watch-barcelona-vs-atletico-madrid-la-liga-2026-27-free",
-          "publishedAt": "2026-12-02T17:30:00.000Z",
-          "excerpt": "All the ways to watch Barcelona vs Atletico Madrid for free from anywhere, with Lamine Lamal and Julian Alvarez set to light up the La Liga game at Camp Nou.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Why you might need to clean up your ChatGPT Library",
-          "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt-users-are-discovering-an-unwelcome-side-effect-of-its-new-file-storage-system-and-you-might-need-to-do-some-housekeeping",
-          "publishedAt": "2026-12-02T17:27:54.000Z",
-          "excerpt": "ChatGPT's automatic file storage system is leaving some users facing unexpected storage restrictions.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "9to5Mac",
@@ -2030,7 +2035,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Humanist Review",
@@ -2219,7 +2224,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "It’s Nice That",
@@ -2408,7 +2413,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Fast Company",
@@ -2552,7 +2557,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Creative Bloq",
@@ -2741,7 +2746,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Sidebar",
@@ -2950,7 +2955,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Creative Boom",
@@ -3119,7 +3124,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3288,7 +3293,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Creative Independent",
@@ -3377,7 +3382,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3546,7 +3551,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "A List Apart",
@@ -3715,7 +3720,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Them",
@@ -3904,7 +3909,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -3912,6 +3917,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "True Twit: Trump Wants to Fight About County-Airport Names",
+          "url": "http://nymag.com/intelligencer/article/trump-tells-orange-county-it-cant-rename-john-wayne-airport.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+          "publishedAt": "2026-12-02T23:38:43.000Z",
+          "excerpt": "With his characteristic ignorance of constitutional federalism, Trump is trying to make a culture war battle out of a local government decision.",
+          "source": "New York Magazine (Intelligencer)",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
         {
           "title": "The Spirit Awards Really Liked Your Mother Your Mother Your Mother",
           "url": "http://www.vulture.com/article/film-independent-spirit-awards-2027-full-nominations-list.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
@@ -4082,18 +4096,9 @@
           "source": "New York Magazine (Intelligencer)",
           "category": "Culture",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Gwyneth Paltrow Is ‘Regenerating’ As an Empty Nester",
-          "url": "http://www.thecut.com/article/gwyneth-paltrow-is-regenerating-as-an-empty-nester.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-          "publishedAt": "2026-12-02T17:42:08.000Z",
-          "excerpt": "She gets a wellness treatment every Sunday, of course.",
-          "source": "New York Magazine (Intelligencer)",
-          "category": "Culture",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Atlantic",
@@ -4237,19 +4242,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "The Drill-Rap Murders",
-          "url": "https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/?utm_source=feed",
+          "title": "The Best Way to Stop Corruption",
+          "url": "https://www.theatlantic.com/ideas/2026/11/corruption-solution-civil-recovery/689581/?utm_source=feed",
           "publishedAt": "2026-11-30T12:00:00.000Z",
-          "excerpt": "A violent genre of hip-hop, fueled by social media, is driving an epidemic of killing.",
+          "excerpt": "Get the money back.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
         },
         {
-          "title": "The Best Way to Stop Corruption",
-          "url": "https://www.theatlantic.com/ideas/2026/11/corruption-solution-civil-recovery/689581/?utm_source=feed",
+          "title": "The Drill-Rap Murders",
+          "url": "https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/?utm_source=feed",
           "publishedAt": "2026-11-30T12:00:00.000Z",
-          "excerpt": "Get the money back.",
+          "excerpt": "A violent genre of hip-hop, fueled by social media, is driving an epidemic of killing.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -4273,16 +4278,16 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "The Tragedy of Prediction Markets",
-          "url": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/?utm_source=feed",
+          "title": "Donald Trump, Foreign-Policy Intellectual",
+          "url": "https://www.theatlantic.com/ideas/2026/11/maga-foreign-policy-isolationism/689432/?utm_source=feed",
           "publishedAt": "2026-11-29T12:00:00.000Z",
-          "excerpt": "Economists expected the wisdom of crowds to be accurate—and to make the world a better place. They were only half right.",
+          "excerpt": "His likeliest heirs would turn “America First” nationalism into something more enduring.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The New Yorker",
@@ -4327,19 +4332,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Gifts for Surviving Societal Collapse",
-          "url": "https://www.newyorker.com/culture/gift-guides/gifts-for-surviving-societal-collapse",
+          "title": "The Year When Parents Stood Up to Big Tech",
+          "url": "https://www.newyorker.com/culture/2026-in-review/the-year-when-parents-stood-up-to-big-tech",
           "publishedAt": "2026-12-02T11:00:00.000Z",
-          "excerpt": "In an age of unexplained outages and a looming A.I. apocalypse, hard-core preppers aren’t the only ones who might appreciate a good water-filtering straw.",
+          "excerpt": "Activism against social-media platforms, A.I. companies, and screen time in schools is proving that we can take back control from would-be digital overlords.",
           "source": "The New Yorker",
           "category": "Culture",
           "sourceRole": "publisher"
         },
         {
-          "title": "The Year When Parents Stood Up to Big Tech",
-          "url": "https://www.newyorker.com/culture/2026-in-review/the-year-when-parents-stood-up-to-big-tech",
+          "title": "Gifts for Surviving Societal Collapse",
+          "url": "https://www.newyorker.com/culture/gift-guides/gifts-for-surviving-societal-collapse",
           "publishedAt": "2026-12-02T11:00:00.000Z",
-          "excerpt": "Activism against social-media platforms, A.I. companies, and screen time in schools is proving that we can take back control from would-be digital overlords.",
+          "excerpt": "In an age of unexplained outages and a looming A.I. apocalypse, hard-core preppers aren’t the only ones who might appreciate a good water-filtering straw.",
           "source": "The New Yorker",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -4417,15 +4422,6 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
-          "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
-          "publishedAt": "2026-11-27T11:00:00.000Z",
-          "excerpt": "How did a humble website become an authority on the meaning of life?",
-          "source": "The New Yorker",
-          "category": "Culture",
-          "sourceRole": "publisher"
-        },
-        {
           "title": "Celebrating the Holidays in N.Y.C.",
           "url": "https://www.newyorker.com/culture/goings-on/celebrating-the-holidays-in-nyc",
           "publishedAt": "2026-11-27T11:00:00.000Z",
@@ -4439,6 +4435,15 @@
           "url": "https://www.newyorker.com/culture/2026-in-review/the-best-jokes-of-2026",
           "publishedAt": "2026-11-27T11:00:00.000Z",
           "excerpt": "Before A.I. takes over everything, we can laugh at stumbling robots, stumbling C.E.Os, and grownup celebrities getting into feuds with novelty shops.",
+          "source": "The New Yorker",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
+          "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
+          "publishedAt": "2026-11-27T11:00:00.000Z",
+          "excerpt": "How did a humble website become an authority on the meaning of life?",
           "source": "The New Yorker",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -4471,7 +4476,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Hyperallergic",
@@ -4706,7 +4711,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Vox",
@@ -4895,7 +4900,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5084,7 +5089,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Conversation",
@@ -5253,7 +5258,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Pew Research Center",
@@ -5422,7 +5427,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "404 Media",
@@ -5551,7 +5556,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Undark",
@@ -5650,7 +5655,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5839,7 +5844,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Noema",
@@ -6028,7 +6033,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "n+1",
@@ -6217,7 +6222,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Rest of World",
@@ -6322,7 +6327,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Quietus",
@@ -6491,7 +6496,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "BFI",
@@ -6660,7 +6665,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6829,7 +6834,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -6998,7 +7003,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Colossal",
@@ -7187,7 +7192,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Pudding",
@@ -7356,7 +7361,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7525,7 +7530,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7654,7 +7659,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Five Books",
@@ -7823,7 +7828,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Book Marks",
@@ -7992,7 +7997,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "London Review of Books",
@@ -8181,7 +8186,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Millions",
@@ -8350,7 +8355,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Literary Hub",
@@ -8519,7 +8524,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Rumpus",
@@ -8708,7 +8713,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8877,7 +8882,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Electric Literature",
@@ -9046,7 +9051,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Paris Review",
@@ -9135,7 +9140,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Offing",
@@ -9324,7 +9329,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Words Without Borders",
@@ -9513,7 +9518,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Mekong Review",
@@ -9702,7 +9707,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "The Marginalian",
@@ -9871,7 +9876,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Daily Nous",
@@ -10040,7 +10045,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Aeon",
@@ -10209,7 +10214,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Psyche",
@@ -10398,7 +10403,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Tricycle",
@@ -10567,7 +10572,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10712,7 +10717,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Kottke",
@@ -10921,7 +10926,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Longreads",
@@ -11130,7 +11135,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Waxy",
@@ -11359,13 +11364,13 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "MetaFilter",
       "category": "Discover",
       "kind": "rss",
-      "count": 13,
+      "count": 12,
       "stories": [
         {
           "title": "chi mcbride (1961-2026)",
@@ -11474,18 +11479,9 @@
           "source": "MetaFilter",
           "category": "Discover",
           "sourceRole": "community"
-        },
-        {
-          "title": "You can't take it with you",
-          "url": "https://www.metafilter.com/215366/You-cant-take-it-with-you",
-          "publishedAt": "2026-12-02T00:42:34.000Z",
-          "excerpt": "Warren Buffett, Billionaire Investor of Berkshire Hathaway , Dies at 96",
-          "source": "MetaFilter",
-          "category": "Discover",
-          "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11674,7 +11670,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Dense Discovery",
@@ -11883,7 +11879,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "香港01",
@@ -11891,6 +11887,46 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "來稿｜當AI學會偽造人臉與聲音 如何守住人的權利與尊嚴？",
+          "url": "https://hk01.com/sns/article/60417271",
+          "publishedAt": "2026-12-03T01:00:25.000Z",
+          "excerpt": "來稿作者：何一飛 2024年，一場看似普通的視像會議，令香港一間跨國企業損失約兩億港元。會議中的財務總監與其他同事，竟是騙徒利用人工智能深度偽造技術製造的假象。當我們連親眼看見的面孔、親耳聽見的聲音都不能完全相信，人工智能究竟正在改變甚麼？而受到衝擊的，遠不止個人身份與社會信任。當一名女性從未拍攝過任何不雅影像，卻可能因為公開的照片被利用而出現在虛假的色情影片中；當一名畫家花費數年建立的創作風格，其作品卻可能在未經充分授權的情況下成為人工智能的訓練數據，另一個問題也隨之浮現：技術擁有複製人類身份與創作的能力，是否就意味着它有權這樣做？ 作為英國布里斯托大學的數據科學本科生，我曾獨立搭建具備對話",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "曾大讚上海月子中心比韓國好 韓星李多海返韓產檢引中國網民批評",
+          "url": "https://hk01.com/sns/article/60417245",
+          "publishedAt": "2026-12-03T01:00:12.000Z",
+          "excerpt": "韓國演員李多海與歌手Se7en（本名崔東旭）於2023年結婚，婚後三年宣布懷孕。近年來她將事業重心移往中國內地，長期往返中韓兩地，在上海設有公司和住所，懷孕前每年至少有三分之一的時間待在中國。近日她在社交平台分享在韓國婦產科產檢的影片，卻意外引發中國網友批評，韓國媒體也關注此一爭議。 綜合韓媒報道，李多海近期在中國社交帳號上傳了與Se7en一同前往韓國婦產科進行超聲波檢查的影片。影片中，她以中文向中國粉絲說明檢查結果，表示「孩子大小真的很剛好」、「今天的檢查結果非常好，太開心了」。 Se7en陪同在側，兩人一同確認了孩子的狀態。 李多海在小紅書發佈的產檢影片： 韓國女星李多海在丈夫陪同下完成產",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "鑽石山龍蟠街保母車與校巴碰撞 4學童不適",
+          "url": "https://hk01.com/sns/article/60417593",
+          "publishedAt": "2026-12-03T00:57:54.000Z",
+          "excerpt": "今日（3日）早上8時23分，警方接報鑽石山龍蟠街有交通意外，據報一輛保母車在星河明居停車場出入口與另一輛校巴碰撞，4名學童不適。救援人員到場替學童逐一檢查，他們均無大礙，隨後繼續返學。 鑽石山龍蟠街一輛保母車在星河明居停車場出入口與另一輛校巴碰撞。（翁鈺輝攝） 現場可見，一輛保母車停在路邊，救護員在車上替學童檢查傷勢。據稱，保母車由屋苑駛出鳯德道時，與另一校巴碰撞。保母車的指揮燈損毀，車上有學童；校巴沒有人受傷，經調查已離開。 救護員替學童檢查。（翁鈺輝攝） 救護員替學童檢查。（翁鈺輝攝） 保母車車尾燈有損毀，警方在場調查。（翁鈺輝攝） 警方在場調查。（翁鈺輝攝）",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "黃仁勳現身英偉達年度GTC大會受到英雄般歡迎 罕有地未發表演講",
+          "url": "https://hk01.com/sns/article/60417594",
+          "publishedAt": "2026-12-03T00:54:05.000Z",
+          "excerpt": "英偉達行政總裁黃仁勳星期三（12月2日）現身英偉達年度GTC（GPU Technology Conference，簡稱GTC）大會，受到與會者英雄般的歡迎，與該公司法務總監在同一時間於國會山接受數小時盤問的境遇，形成強烈反差。 在這場年度大會上，黃仁勳出人意料地登台，與其他演講者展開即興交流。他重點推介了公司即將推出的多款新產品，其中包括Kyber Galaxy計算系統，並肯定了英偉達在推動本土製造方面的工作。 談及此前風波，黃仁勳以玩笑口吻帶過自己被公司罷免11天的經歷。當時，外界傳出有關他婚外情的爆料，並擔憂他可能成為中國間諜行動的目標。隨後，在美國總統特朗普（Donald Trump）遊",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "任時完《我的有罪之人》同齡撞孔劉《鬼怪》 37歲童顏VS魅力大叔",
+          "url": "https://hk01.com/sns/article/60417322",
+          "publishedAt": "2026-12-03T00:30:12.000Z",
+          "excerpt": "由任時完與薛仁雅主演的tvN韓劇《我的有罪之人》（又譯《偽裝戀愛》）近日播出大結局，任時完憑冷峻財閥三世「尹伊俊」一角人氣急升。有網民翻查資料發現，任時完拍攝該劇時正好37歲，與當年孔劉拍攝《孤單又燦爛的神—鬼怪》（簡稱：《鬼怪》）時的年紀完全相同。同齡出演代表作的兩人卻展現出截然不同的螢幕氣質，引來網民笑指兩人堪稱「不老童顏」與「不童老顏（魅力熟男）」的對決。 由任時完與薛仁雅主演的tvN韓劇《我的有罪之人》近日播出大結局。（IG@tvn_drama） 任時完與當年孔劉拍攝《鬼怪》時的年紀完全相同。（《鬼怪》宣傳海報） 37歲同演代表作 網民驚歎看不出 翻查兩人資料，1988年12月出生的任",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
         {
           "title": "外媒︰Meta接近達成協議 擬從谷歌與黑石合資企業租賃AI晶片",
           "url": "https://hk01.com/sns/article/60417587",
@@ -11924,46 +11960,6 @@
           "category": "Hong Kong"
         },
         {
-          "title": "明偉傑｜醫卓所推「通波仔」指引 病人終於不用再做「盲頭烏蠅」",
-          "url": "https://hk01.com/sns/article/60417347",
-          "publishedAt": "2026-12-03T00:00:32.000Z",
-          "excerpt": "來稿作者：明偉傑 醫學實證與臨床卓越研究所（IMACE，醫卓所）於2025年5月成立，並於2026年11月30日發布首兩項臨床指引《心血管疾病風險評估工具》與《慢性冠心病與「通波仔」的應用》。作為一名長期研究患者聲音與患者參與的公共衛生學者，我對此給予最高度的肯定。這不僅是香港實證醫學發展的關鍵一步，更是對本地患者權益的實質回應，並期待其發揮最大效用。 香港患者的需求被聽見 醫卓所由香港政府牽頭、專業主導，成員涵蓋公私營醫療界別，定位獨立，核心原則包括實證為本、公正、以患者為中心、協作與創新。這兩項指引針對香港人口老化與心血管疾病高負擔的現實，提供本地化參考，風險評估建議採用SCORE2亞太版",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "12年前巧遇巴菲特與保羅麥卡尼食雪糕 青年今再談昔日爆紅合照",
-          "url": "https://hk01.com/sns/article/60417486",
-          "publishedAt": "2026-12-03T00:00:17.000Z",
-          "excerpt": "隨着「股神」巴菲特（Warren Buffett）於12月1日逝世，享年96歲，一張12年前少年在奧馬哈（Omaha）街頭拍下自己與巴菲特、保羅麥卡尼（Paul McCartney）的經典照片再度引起關注。該名少年懷特（Tom White）如今已長大，他向美媒分享當年的經歷，形容巴菲特友善隨和，是一位親切的億萬富翁。 2017 年 5 月 6 日，美國內布拉斯加州奧馬哈，巴菲特（Warren Buffett）在股東年會開始前享用雪糕。（Reuters） 懷特（Tom White）長大的地方奧馬哈，正是巴菲特的家鄉與居住地，2014年7月13日，當時16歲的懷特正在友人家中玩電子遊戲《俠盜獵車手",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "港漂10年變真港人！練成6大生活本能 網民：肯講廣東話值得尊重",
-          "url": "https://hk01.com/sns/article/60417046",
-          "publishedAt": "2026-12-03T00:00:11.000Z",
-          "excerpt": "離鄉別井到另一個城市生活，日子久了，生活習慣與身體反應往往會不知不覺被同化。近日就有位居港滿10年、已取得香港永久性居民身分的內地網民在社交平台發文，笑言自己多年來「長出了一些新本事」，帖文引來極多網民共鳴，更笑指避冷氣已變成港人自然本能。 小紅書截圖 近日有網民在社交平台 小紅書 發文，分享自己來港生活足足10年的日常轉變。事主透露自己已取得香港永久性居民身分，早已完全融入本地節奏，回望這些年最深刻的並非心態改變，而是許多以前不會的技能，如今「連腦袋都不用動，身體就自自然然反射出來」，並列出居港10年練成的6大生活新本事。 《金秘書為何那樣》劇照 1. 行路快過風兼自帶節奏 事主形容，自己走",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "銅鑼灣怡和街電訊業當道？香港寬頻12.5萬租地舖 隔離仲有衛訊",
-          "url": "https://hk01.com/sns/article/60411609",
-          "publishedAt": "2026-12-03T00:00:10.000Z",
-          "excerpt": "【銅鑼灣/舖位/零售業/香港寬頻/租金】昔日銅鑼灣核心區不乏貴租地舖，但近年在零售寒冬下，不少已淪為短租散貨場。不過，隨着市道逐漸回復，銅鑼灣短租舖似乎迎來轉機，鄰近崇光百貨（SOGO）的怡和街，一個短租長達6年的地舖，近日終獲本地電訊巨頭「香港寬頻」以每月12.5萬元長租，租期為三年，但租金由歷史高位暴瀉逾7成。 值得留意，近期電訊品牌進駐怡和街並非孤例。今年8月份，手提電話連鎖店「衛訊」以月租20萬元租用同廈地下D舖連閣樓，呎租約177元。該舖前租客為兩餸飯店「龍百味．大廚」。 告別6年短租史 香港寬頻進駐銅鑼灣地舖 涉及舖位為怡和街1A至1L號香港大廈地下F舖連閣樓，地舖建築面積約217",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "AAA2026懶人包｜韓台女神各展主持實力 演出陣容/直播/免費應援",
-          "url": "https://hk01.com/sns/article/60417472",
-          "publishedAt": "2026-12-02T23:59:06.000Z",
-          "excerpt": "亞洲跨界盛事「亞洲明星盛典（Asia Artist Awards，簡稱 AAA）」 將於本周末（5及6日）一連兩日、選址台灣高雄國家體育場舉行。「01女生」整理整個大型盛典的資訊懶人包，包括主持、嘉賓陣容、時間、直播位置和重點等，無論在家守候直播或前往現場觀賞，不妨先收藏這篇文章。 AAA2026｜日期/時間/地點 第11屆亞洲明星盛典（AAA） 將於2026年12月5及6日連續進行，繼去年移師台灣高雄後大獲好評，今年重返同一場地，在高雄國家體育場（世運主場館）的舞台上，帶來多個精彩演出。較以往的一天AAA頒獎禮、一天ACON音樂節，今年將改為兩天的頒獎禮，在下午1時起開放觀眾進場，紅地氈和花",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
           "title": "蔡天鳳｜多圖重溫法官引導 須考慮有無殺人計劃 被告供詞合理性",
           "url": "https://hk01.com/sns/article/60417516",
           "publishedAt": "2026-12-02T23:00:53.000Z",
@@ -11972,18 +11968,18 @@
           "category": "Hong Kong"
         },
         {
-          "title": "天氣｜天文台：今大致天晴炎熱 市區最高28度 新界再高兩三度",
-          "url": "https://hk01.com/sns/article/60417562",
-          "publishedAt": "2026-12-02T22:00:24.000Z",
-          "excerpt": "受副熱帶高壓脊影響，廣東天色大致良好。同時，沿岸地區風勢微弱。天文台預測，本港今日（12月3日）早晚部份時間多雲。早上最低氣溫約23度。日間大致天晴及炎熱，市區最高氣溫約28度，新界再高兩三度。吹微風。 天文台展望，明日（4日）風勢較大。星期六（5日）有一兩陣雨。隨後一兩日天氣潮濕，日間炎熱。 圖為截至12月3日清晨5時40分，天文台顯示各區氣溫。（天文台網頁圖片） 下周初潮濕有薄霧及日間炎熱 天文台指出，受副熱帶高壓脊影響，今日廣東天色良好，風勢微弱，日間炎熱。一股清勁偏東氣流會在明日抵達廣東沿岸，周末該區雲量增多及有一兩陣雨。隨著偏東氣流在下周初被偏南氣流取代，沿岸地區潮濕有薄霧，日間炎熱",
+          "title": "啟德德朗邨單位廚房起火 父子赤腳逃生 疏散逾100人",
+          "url": "https://hk01.com/sns/article/60417584",
+          "publishedAt": "2026-12-02T22:55:48.000Z",
+          "excerpt": "德朗邨德珮樓一個單位，今日（3日）清晨6時35分發生火警，消防接報單位廚房冒煙，出動一條喉和一隊煙帽隊撲救，約12分鐘後將火救熄，其間疏散逾100人，事件中無人受傷。 現場消息稱，起火單位一家六口及時逃出，其中父子二人赤腳走火警。男戶主在場稱，當時家人在煮早餐，其間疑搶火引致火警，幸只廚房受損，未有波及其他單位。 起火單位一家六口及時逃出，其中父子二人赤腳逃生。（陳永武攝） 火警疏散逾100人。（陳永武攝） 消防接報到場出動一條喉和一隊煙帽隊撲救。（陳永武攝） 消防疏散逾100人。（陳永武攝） 消防疏散逾100人。（陳永武攝） 消防疏散逾100人。（陳永武攝） 消防接報到場，出動一條喉和一隊煙",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "跑馬地馬場「快路」後腿卡欄 多人合力解困 需退出賽事｜有片",
-          "url": "https://hk01.com/sns/article/60417576",
-          "publishedAt": "2026-12-02T21:04:15.000Z",
-          "excerpt": "跑馬地馬場發生驚險一幕！Facebook群組「香港本地賽馬足球討論區」昨晚（2日）流傳一段影片，跑馬地夜馬第9場賽事當晚舉行前，5號馬「快路」在沙圈內懷疑突然發脾氣，左後腿卡在圍欄上，一度無法脫困，最終圍欄損毀，「快路」脫困卻一直提起左後腿疑似受傷，只靠3隻腳支撐身體。據悉，「快路」事後按照獸醫建議退出賽事。 「快路」在沙圈內懷疑突然發脾氣，左後腿卡在圍欄上，一度無法脫困，多人合力嘗試為牠解困。（Facebook群組「香港本地賽馬足球討論區」影片截圖） 「快路」在沙圈內懷疑突然發脾氣，左後腿卡在圍欄上，一度無法脫困，多人合力嘗試為牠解困。（Facebook群組「香港本地賽馬足球討論區」影片截圖",
+          "title": "天氣｜天文台：今大致天晴炎熱 市區最高28度 新界再高兩三度",
+          "url": "https://hk01.com/sns/article/60417562",
+          "publishedAt": "2026-12-02T22:00:24.000Z",
+          "excerpt": "受副熱帶高壓脊影響，廣東天色大致良好。同時，沿岸地區風勢微弱。天文台預測，本港今日（12月3日）早晚部份時間多雲。早上最低氣溫約23度。日間大致天晴及炎熱，市區最高氣溫約28度，新界再高兩三度。吹微風。 天文台展望，明日（4日）風勢較大。星期六（5日）有一兩陣雨。隨後一兩日天氣潮濕，日間炎熱。 圖為截至12月3日清晨5時40分，天文台顯示各區氣溫。（天文台網頁圖片） 下周初潮濕有薄霧及日間炎熱 天文台指出，受副熱帶高壓脊影響，今日廣東天色良好，風勢微弱，日間炎熱。一股清勁偏東氣流會在明日抵達廣東沿岸，周末該區雲量增多及有一兩陣雨。隨著偏東氣流在下周初被偏南氣流取代，沿岸地區潮濕有薄霧，日間炎熱",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -12000,6 +11996,22 @@
           "url": "https://hk01.com/sns/article/60417482",
           "publishedAt": "2026-12-02T15:30:28.000Z",
           "excerpt": "周殷廷（YT）籌備多年的首部執導懸疑犯罪電影《雨夜之徒》，一直備受影迷關注，並落實由黃子華、任達華、佘詩曼及林峯主演，陣容令人引頸以待。《雨夜之徒》以80年代轟動全港的「雨夜屠夫」林過雲連環兇殺案為創作靈感，令林過雲的驚人事跡再度被翻出。 周殷廷（YT）籌備多年的首部執導懸疑犯罪電影《雨夜之徒》，一直備受影迷關注，並落實由黃子華、任達華、佘詩曼及林峯主演，陣容令人引頸以待。（《雨夜之徒》電影海報） 電影《雨夜之徒》今日（2日）在前北九龍裁判法院舉行拜神儀式。（胡凱欣 攝） 子華自爆拍到周身傷，更「投訴」導演周殷廷要求極高。（胡凱欣 攝） 「雨夜屠夫」林過雲殺人後將性器官製成「標本」 翻查昔日報",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "深水埗裕生布行業主賣舖料結業 網民發功見效 店東盼散貨減浪費",
+          "url": "https://hk01.com/sns/article/60417530",
+          "publishedAt": "2026-12-02T15:14:31.000Z",
+          "excerpt": "深水埗黃竹街一間歷史悠久的布行——裕生布行，近日突然變成「網上熱話」，原因是該店舖的業主擬賣舖，導致布行疑需於明年初結業。但舖內仍有大批布料存貨，年邁的店東夫婦束手無策。有熱心熟客見狀將他們的狀況放上社交媒體，希望集思廣益可為兩名老人家解決問題。三日內，該帖文已有逾4000個按讚、逾千個轉發，亦有過百個留言回覆獻計。 《香港01》記者今日（12月2日）前往裕生布行，訪問店東伍氏夫婦。他們指消息傳開後，有年輕人專程前來買布。店內重現人流，讓視店舖「緊要過屋企」的伍太心感欣慰，亦會「多賣多送」，只求能讓布料找到去處、減少浪費。 伍太直言，「間舖仲緊要過屋企」。（梁偉權攝） 伍先生與伍太兩夫婦在區內",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "大東山爛頭營再有石屋拍賣！10號石屋開價58萬 佔地5千呎｜多圖",
+          "url": "https://hk01.com/sns/article/60417535",
+          "publishedAt": "2026-12-02T14:14:59.000Z",
+          "excerpt": "【大東山／爛頭營／石屋／忠誠拍賣／另類物業】大嶼山大東山爛頭營再有石屋推出拍賣！繼11月中大東山爛頭營3號屋以288萬元沽出予信和置業（0083）旗下家族公司後，最新中大東山爛頭營10號屋也透過拍賣行推出，開價58萬元。 石屋僅250呎、外連5000呎用地 上述最新推出的大東山爛頭營10號屋，地盤總面積約5,250平方呎；當中石屋的建築面積約250平方呎，外連約5,000平方呎用地，將於12月16日透過忠誠拍賣行推出，開價58萬元。以地盤總面積計算，呎價僅約110元。 銀行估價525萬 主要參考上月成交的3號屋 據悉，大東山爛頭營10號屋的銀行估價約525萬元，即是次開價較銀行估價低出467萬",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -12034,25 +12046,9 @@
           "excerpt": "TVB節目《東張西望》一向緊貼社會熱話，近日節目組連環播出食環署小販管理隊「蛇王」的報道，沒想到事件越演越烈，今晚（2日）播出的一集更是令人「譁然」，攝製隊組將焦點落在食環署小販管理隊一名高級主任身上，直擊該名高級職員「蛇王蛇到去神秘房搵小姐」，行為極為誇張！ 「2號阿Sir」是今集的主角。（電視截圖） 嘆完茶去旺角東站坐火車去上水「Happy」。（電視截圖） 下車後，他先到櫃員機提款「補充彈藥」。（電視截圖） 假開會疑真尋歡 「腳痛」高層步履如飛衝上唐樓 在過去幾集的《東張西望》中，攝製隊已多次拍到有前線小販管理隊人員在當值時間去飲茶、睇戲、買菜、健身，甚至提早收工；今晚播出的最新一集卻拋出",
           "source": "香港01",
           "category": "Hong Kong"
-        },
-        {
-          "title": "食環署蛇王風波｜袁旭健：考慮將涉事職員停職 將實施兩短期措施",
-          "url": "https://hk01.com/sns/article/60417505",
-          "publishedAt": "2026-12-02T11:14:33.000Z",
-          "excerpt": "食環署人員被揭發集體「蛇王」。食環署署長袁旭健今日（2日）在一個電台節目首度回應事件，指已實行兩個短期措施以杜絕同類事件，包括新增若提早結束會議必須盡快返回工作崗位的規定，以及要求外出開會的職員申報實際開會時間。署方亦正研究其他長期措施。至於涉事職員，署方目前亦正考慮停職處理。 食環署人員被電視節目《東張西望》揭發集體「蛇王」。下午12時20分，他們在一間酒樓飲茶。（節目截圖） 9月28日下午2時45分，涉事人員被跟拍到尖沙咀看電影。（節目截圖） 9月28日下午6時15分，涉事人員進入太子一間酒店出席飯局。（節目截圖） 袁旭健曾出任警務處副處長（行動）。（資料圖片） 袁旭健指已報警 署方同時進",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "內地堂兄在堂妹8至11歲時多番性交 叔父大義滅親助擒 判囚1年",
-          "url": "https://hk01.com/sns/article/60417450",
-          "publishedAt": "2026-12-02T09:21:51.000Z",
-          "excerpt": "內地堂兄趁年幼的香港堂妹到內地探親時與她性交，堂妹在8至11歲期間多次與堂兄發生性行為。她升中後告知社工揭發，其父得悉後亦大義滅親，按警指示邀堂兄來港觀光時把他拘捕。堂兄早前承認4項與未滿13歲的女童非法性交罪，案件（DCCC836/2026）今（2日）在區域法院判刑。 法官嚴舜儀判刑時指，堂兄妹關係在內地也同樣禁婚，斥被告的家庭教育不足，倫理界線模糊不清，守法意識薄弱，令事主生活受到全面影響，事主父亦因而與兄長關係破裂，法官讚揚事主父親配合警方，有盡力保護女兒，向女兒傳遞正面訊息，考慮到被告犯案時亦只得13歲，判囚一年。 被告HWY（案發時13歲，現年18歲，無業）承認4項與未滿13歲的女童",
-          "source": "香港01",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "有線新聞",
@@ -12060,6 +12056,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "警拘男子涉販運毒品",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/530758/%E8%AD%A6%E6%8B%98%E7%94%B7%E5%AD%90%E6%B6%89%E8%B2%A9%E9%81%8B%E6%AF%92%E5%93%81",
+          "publishedAt": "2026-12-03T00:48:01.000Z",
+          "excerpt": "警方在旺角截獲懷疑毒品快餐車，拘捕一名45歲內地男子，涉嫌「販運危險藥物」及「未獲授權取用車輛」。 警員昨日在",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "油價有支持",
           "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/530749/%E6%B2%B9%E5%83%B9%E6%9C%89%E6%94%AF%E6%8C%81",
@@ -12211,17 +12215,9 @@
           "excerpt": "【有線新聞】八達通公司指上月底遭受網絡攻擊，被第三方不法存取的資料，包括連接「轉數快」取得約60萬項收款人資料",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "每日樓市 02/12/2026",
-          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/530607/%E6%AF%8F%E6%97%A5%E6%A8%93%E5%B8%82-02-12-2026",
-          "publishedAt": "2026-12-02T12:00:24.000Z",
-          "excerpt": "主持: 鄭嘉樂 。高逸首批50伙 折實均價17638元 。11月整體樓宇買賣登記回升逾6000宗水平 。投資者",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Now 新聞",
@@ -12229,6 +12225,22 @@
       "kind": "nownews",
       "count": 20,
       "stories": [
+        {
+          "title": "旅發局按年虧損2.16億 12年來首度見紅",
+          "url": "https://news.now.com/home/local/player?newsId=671843",
+          "publishedAt": "2026-12-03T01:07:32.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "食環署10多人涉集體「蛇王」 袁旭健︰事前沒收到舉報或投訴",
+          "url": "https://news.now.com/home/local/player?newsId=671842",
+          "publishedAt": "2026-12-03T01:04:32.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "採訪日誌｜國際刑警組織全體大會閉幕／蔡天鳳碎屍案陪審團開始退庭商議",
           "url": "https://news.now.com/home/local/player?newsId=671831",
@@ -12318,16 +12330,16 @@
           "category": "Hong Kong"
         },
         {
-          "title": "梁國雄認2019年國慶組織和煽惑參與非法集結 刑期上訴遭駁回",
-          "url": "https://news.now.com/home/local/player?newsId=671802",
+          "title": "2019年理大衝突 六被告妨礙司法公正罪上訴得直減刑兩個月",
+          "url": "https://news.now.com/home/local/player?newsId=671803",
           "publishedAt": "2026-12-02T12:09:30.000Z",
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
         },
         {
-          "title": "2019年理大衝突 六被告妨礙司法公正罪上訴得直減刑兩個月",
-          "url": "https://news.now.com/home/local/player?newsId=671803",
+          "title": "梁國雄認2019年國慶組織和煽惑參與非法集結 刑期上訴遭駁回",
+          "url": "https://news.now.com/home/local/player?newsId=671802",
           "publishedAt": "2026-12-02T12:09:30.000Z",
           "excerpt": "",
           "source": "Now 新聞",
@@ -12372,25 +12384,9 @@
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "蔡天鳳碎屍案｜法官指陪審團需考慮各被告說謊與預購工具原因",
-          "url": "https://news.now.com/home/local/player?newsId=671790",
-          "publishedAt": "2026-12-02T10:12:26.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "食環署人員涉集體「蛇王」 袁旭健：蓄意欺瞞及濫用制度絕不接受",
-          "url": "https://news.now.com/home/local/player?newsId=671789",
-          "publishedAt": "2026-12-02T10:07:26.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12559,7 +12555,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12728,7 +12724,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "South China Morning Post",
@@ -12736,6 +12732,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Most students witness cyberbullying, study finds, as AI fuels abuse",
+          "url": "https://www.scmp.com/news/hong-kong/education/article/3376622/most-students-witnessed-cyberbullying-study-finds-ai-having-huge-effect",
+          "publishedAt": "2026-12-03T00:30:08.000Z",
+          "excerpt": "Nearly 60 per cent of Hong Kong secondary students have witnessed cyberbullying, while three-quarters of perpetrators reported being former victims themselves, a survey has found, prompting principals and welfare groups to call for greater mental health support in schools. The study by NGO SideBySid",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
         {
           "title": "New Hong Kong medical school wins conditional approval for graduate-entry degree",
           "url": "https://www.scmp.com/news/hong-kong/education/article/3376619/new-hong-kong-medical-school-wins-conditional-approval-graduate-entry-degree",
@@ -12887,17 +12891,9 @@
           "excerpt": "Hong Kong will pay for its water supply from the Chinese mainland in renminbi for the first time in 2028 under a new agreement, aligning with the city’s inaugural five-year plan to boost offshore yuan adoption. The arrangement was announced on Tuesday by the Development Bureau, which also revealed t",
           "source": "South China Morning Post",
           "category": "Hong Kong"
-        },
-        {
-          "title": "Cancer and Parkinson’s: Chinese Medicine Hospital adds 5 specialist programmes",
-          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376467/cancer-and-parkinsons-chinese-medicine-hospital-adds-5-specialist-programmes",
-          "publishedAt": "2026-12-01T13:03:18.000Z",
-          "excerpt": "More patients stand to benefit as Chinese Medicine Hospital of Hong Kong expands its programme to cover five additional specialised conditions, including Parkinson’s disease, paediatric developmental delay and integrated Chinese-Western cancer care. The programmes, launched on Tuesday at the facilit",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13066,7 +13062,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-03T00:17:24.910Z"
+      "lastSuccessfulAt": "2026-12-03T01:17:23.837Z"
     }
   ],
   "stories": [
@@ -13571,6 +13567,14 @@
       "category": "Technology"
     },
     {
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "publishedAt": "2026-12-03T00:54:35.000Z",
+      "excerpt": "The test unfolded several hundred miles above Earth in late October.",
+      "source": "Ars Technica",
+      "category": "Technology"
+    },
+    {
       "title": "Our 24 favorite Michael Caine performances",
       "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
       "publishedAt": "2026-12-02T21:59:12.000Z",
@@ -13719,14 +13723,6 @@
       "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
       "publishedAt": "2026-12-01T17:32:56.000Z",
       "excerpt": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
-      "source": "Ars Technica",
-      "category": "Technology"
-    },
-    {
-      "title": "Is accountability coming for Trump administration's war on science?",
-      "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
-      "publishedAt": "2026-12-01T15:14:44.000Z",
-      "excerpt": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
       "source": "Ars Technica",
       "category": "Technology"
     },
@@ -13907,7 +13903,7 @@
       "category": "Technology"
     },
     {
-      "title": "Waymo is opening its robotaxi services to teens in six more cities",
+      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
       "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
       "publishedAt": "2026-12-02T21:41:32.000Z",
       "excerpt": "Teens can now hail Waymo robotaxis in eight cities total.",
@@ -14276,10 +14272,32 @@
       "sourceRole": "community"
     },
     {
+      "title": "Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony \"absolutely\" contradicted what House committee leaders heard from Jensen Huang a day earlier (Kevin Breuninger/CNBC)",
+      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+      "publishedAt": "2026-12-03T00:30:01.000Z",
+      "excerpt": "Kevin Breuninger / CNBC : Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony &ldquo;absolutely&rdquo; contradicted what House committee leaders heard from Jensen Huang a day earlier &nbsp; &mdash;&nbsp; Nvidia general counsel Tim Teter testified Wednesday that Megaspeed executive Alic",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261202/p45#a261202p45",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
+      "title": "OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor (Carlos Méndez/Reuters)",
+      "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+      "publishedAt": "2026-12-03T00:25:00.000Z",
+      "excerpt": "Carlos M&eacute;ndez / Reuters : OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor &nbsp; &mdash;&nbsp; OpenAI and SpaceX (SPCX.O) on Wednesday reached an agreement that will make OpenAI's m",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261202/p44#a261202p44",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
       "title": "AI labs should be required to publicly deploy models for 90+ days before using them for RSI; a model too dangerous for the public is too dangerous for RSI (Dwarkesh Patel/Dwarkesh Podcast)",
       "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "publishedAt": "2026-12-03T00:15:02.000Z",
-      "excerpt": "Dwarkesh Patel / Dwarkesh Podcast : AI labs should be required to publicly deploy models for 90+ days before using them for RSI; a model too dangerous for the public is too dangerous for RSI &nbsp; &mdash;&nbsp; Audio playback is not supported on your browser.&nbsp; Please upgrade.&nbsp; &mdash;&nbs",
+      "excerpt": "Dwarkesh Patel / Dwarkesh Podcast : AI labs should be required to publicly deploy models for 90+ days before using them for RSI; a model too dangerous for the public is too dangerous for RSI &nbsp; &mdash;&nbsp; You can watch or listen to me narrate this essay on YouTube, Spotify, and Apple Podcasts",
       "source": "Techmeme",
       "category": "Technology",
       "sourceUrl": "https://www.techmeme.com/261202/p43#a261202p43",
@@ -14415,28 +14433,6 @@
       "source": "Techmeme",
       "category": "Technology",
       "sourceUrl": "https://www.techmeme.com/261202/p31#a261202p31",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half (Google)",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "publishedAt": "2026-12-02T17:25:01.000Z",
-      "excerpt": "Google : Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half &nbsp; &mdash;&nbsp; Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with pro",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261202/p30#a261202p30",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "The US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17 (Luke Fountain/CNBC)",
-      "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-      "publishedAt": "2026-12-02T17:05:29.000Z",
-      "excerpt": "Luke Fountain / CNBC : The US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17 &nbsp; &mdash;&nbsp; Commerce Secretary Howard Lutnick plans to testify publicly before the Senate banking committee on Dec. 17, the Co",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261202/p29#a261202p29",
       "sourceRole": "curator",
       "discoveryChannel": "curator:Techmeme"
     },
@@ -14621,6 +14617,33 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "'Make them see what isn't there': A Ukrainian veteran just unveiled Mockingbird, an RF decoy system that projects fake radar fields, phantom armor columns, and false UAV positions up to 100 km away",
+      "url": "https://www.techradar.com/pro/make-them-see-what-isnt-there-a-ukrainian-veteran-just-unveiled-mockingbird-an-rf-decoy-system-that-projects-fake-radar-fields-phantom-armor-columns-and-false-uav-positions-up-to-100-km-away",
+      "publishedAt": "2026-12-03T01:15:00.000Z",
+      "excerpt": "Clarum’s Mockingbird generates false radar and military signals across 30 MHz to 40 GHz, with deception advertised at 100 km.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "GTA 6 dev says its complex world design is ‘like this big machine is always running even when players aren’t there’ — ‘Our gang compounds have a complex drug network we’ve fully mapped out’",
+      "url": "https://www.techradar.com/gaming/gta-6-dev-says-its-complex-world-design-is-like-this-big-machine-is-always-running-even-when-players-arent-there-our-gang-compounds-have-a-complex-drug-network-weve-fully-mapped-out",
+      "publishedAt": "2026-12-03T01:00:00.000Z",
+      "excerpt": "Rockstar Games has revealed just how intricate Grand Theft Auto 6's open-world systems are, including a \"complex drug network\" that it \"fully mapped out.\"",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Nvidia is throwing its weight behind a new start-up promising a chiller-free data center cooling system",
+      "url": "https://www.techradar.com/pro/nvidia-is-throwing-its-weight-behind-a-new-start-up-promising-a-chiller-free-data-center-cooling-system",
+      "publishedAt": "2026-12-03T00:20:00.000Z",
+      "excerpt": "Madrone says it can cool Texas data centers without mechanical chillers, and Nvidia has taken an undisclosed stake in finding out whether it can",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Quordle hints and answers for Thursday, December 3 (game #1774)",
       "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-3-december-2026",
       "publishedAt": "2026-12-03T00:00:00.000Z",
@@ -14769,33 +14792,6 @@
       "url": "https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/evs-outsell-gasoline-cars-in-new-eu-milestone-but-byd-discounts-and-government-incentives-could-be-skewing-the-figures",
       "publishedAt": "2026-12-02T17:31:47.000Z",
       "excerpt": "Europe's EV revolution is finally here, but there's a big question over what's driving it.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How to watch Felicity online from anywhere",
-      "url": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-felicity-online-from-anywhere",
-      "publishedAt": "2026-12-02T17:30:05.000Z",
-      "excerpt": "Here's how to watch Felicity online from anywhere in the world, just in time for the Holidays",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How to watch Barcelona vs Atletico Madrid: FREE live streams, TV channels & kick-off time for La Liga 2026/27 fixture",
-      "url": "https://www.techradar.com/entertainment/football/watch-barcelona-vs-atletico-madrid-la-liga-2026-27-free",
-      "publishedAt": "2026-12-02T17:30:00.000Z",
-      "excerpt": "All the ways to watch Barcelona vs Atletico Madrid for free from anywhere, with Lamine Lamal and Julian Alvarez set to light up the La Liga game at Camp Nou.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Why you might need to clean up your ChatGPT Library",
-      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt-users-are-discovering-an-unwelcome-side-effect-of-its-new-file-storage-system-and-you-might-need-to-do-some-housekeeping",
-      "publishedAt": "2026-12-02T17:27:54.000Z",
-      "excerpt": "ChatGPT's automatic file storage system is leaving some users facing unexpected storage restrictions.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -16756,6 +16752,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "True Twit: Trump Wants to Fight About County-Airport Names",
+      "url": "http://nymag.com/intelligencer/article/trump-tells-orange-county-it-cant-rename-john-wayne-airport.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+      "publishedAt": "2026-12-02T23:38:43.000Z",
+      "excerpt": "With his characteristic ignorance of constitutional federalism, Trump is trying to make a culture war battle out of a local government decision.",
+      "source": "New York Magazine (Intelligencer)",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "The Spirit Awards Really Liked Your Mother Your Mother Your Mother",
       "url": "http://www.vulture.com/article/film-independent-spirit-awards-2027-full-nominations-list.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
       "publishedAt": "2026-12-02T23:03:19.000Z",
@@ -16927,15 +16932,6 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Gwyneth Paltrow Is ‘Regenerating’ As an Empty Nester",
-      "url": "http://www.thecut.com/article/gwyneth-paltrow-is-regenerating-as-an-empty-nester.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-      "publishedAt": "2026-12-02T17:42:08.000Z",
-      "excerpt": "She gets a wellness treatment every Sunday, of course.",
-      "source": "New York Magazine (Intelligencer)",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
       "title": "The Global Reverberations of Jensen Huang’s Mistakes",
       "url": "https://www.theatlantic.com/technology/2026/12/china-us-ai-divorce/689623/?utm_source=feed",
       "publishedAt": "2026-12-02T19:08:50.000Z",
@@ -17071,19 +17067,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "The Drill-Rap Murders",
-      "url": "https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/?utm_source=feed",
+      "title": "The Best Way to Stop Corruption",
+      "url": "https://www.theatlantic.com/ideas/2026/11/corruption-solution-civil-recovery/689581/?utm_source=feed",
       "publishedAt": "2026-11-30T12:00:00.000Z",
-      "excerpt": "A violent genre of hip-hop, fueled by social media, is driving an epidemic of killing.",
+      "excerpt": "Get the money back.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
     },
     {
-      "title": "The Best Way to Stop Corruption",
-      "url": "https://www.theatlantic.com/ideas/2026/11/corruption-solution-civil-recovery/689581/?utm_source=feed",
+      "title": "The Drill-Rap Murders",
+      "url": "https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/?utm_source=feed",
       "publishedAt": "2026-11-30T12:00:00.000Z",
-      "excerpt": "Get the money back.",
+      "excerpt": "A violent genre of hip-hop, fueled by social media, is driving an epidemic of killing.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -17107,10 +17103,10 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "The Tragedy of Prediction Markets",
-      "url": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/?utm_source=feed",
+      "title": "Donald Trump, Foreign-Policy Intellectual",
+      "url": "https://www.theatlantic.com/ideas/2026/11/maga-foreign-policy-isolationism/689432/?utm_source=feed",
       "publishedAt": "2026-11-29T12:00:00.000Z",
-      "excerpt": "Economists expected the wisdom of crowds to be accurate—and to make the world a better place. They were only half right.",
+      "excerpt": "His likeliest heirs would turn “America First” nationalism into something more enduring.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -17152,19 +17148,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Gifts for Surviving Societal Collapse",
-      "url": "https://www.newyorker.com/culture/gift-guides/gifts-for-surviving-societal-collapse",
+      "title": "The Year When Parents Stood Up to Big Tech",
+      "url": "https://www.newyorker.com/culture/2026-in-review/the-year-when-parents-stood-up-to-big-tech",
       "publishedAt": "2026-12-02T11:00:00.000Z",
-      "excerpt": "In an age of unexplained outages and a looming A.I. apocalypse, hard-core preppers aren’t the only ones who might appreciate a good water-filtering straw.",
+      "excerpt": "Activism against social-media platforms, A.I. companies, and screen time in schools is proving that we can take back control from would-be digital overlords.",
       "source": "The New Yorker",
       "category": "Culture",
       "sourceRole": "publisher"
     },
     {
-      "title": "The Year When Parents Stood Up to Big Tech",
-      "url": "https://www.newyorker.com/culture/2026-in-review/the-year-when-parents-stood-up-to-big-tech",
+      "title": "Gifts for Surviving Societal Collapse",
+      "url": "https://www.newyorker.com/culture/gift-guides/gifts-for-surviving-societal-collapse",
       "publishedAt": "2026-12-02T11:00:00.000Z",
-      "excerpt": "Activism against social-media platforms, A.I. companies, and screen time in schools is proving that we can take back control from would-be digital overlords.",
+      "excerpt": "In an age of unexplained outages and a looming A.I. apocalypse, hard-core preppers aren’t the only ones who might appreciate a good water-filtering straw.",
       "source": "The New Yorker",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -17242,15 +17238,6 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
-      "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
-      "publishedAt": "2026-11-27T11:00:00.000Z",
-      "excerpt": "How did a humble website become an authority on the meaning of life?",
-      "source": "The New Yorker",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
       "title": "Celebrating the Holidays in N.Y.C.",
       "url": "https://www.newyorker.com/culture/goings-on/celebrating-the-holidays-in-nyc",
       "publishedAt": "2026-11-27T11:00:00.000Z",
@@ -17264,6 +17251,15 @@
       "url": "https://www.newyorker.com/culture/2026-in-review/the-best-jokes-of-2026",
       "publishedAt": "2026-11-27T11:00:00.000Z",
       "excerpt": "Before A.I. takes over everything, we can laugh at stumbling robots, stumbling C.E.Os, and grownup celebrities getting into feuds with novelty shops.",
+      "source": "The New Yorker",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy",
+      "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
+      "publishedAt": "2026-11-27T11:00:00.000Z",
+      "excerpt": "How did a humble website become an authority on the meaning of life?",
       "source": "The New Yorker",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -23922,15 +23918,6 @@
       "sourceRole": "community"
     },
     {
-      "title": "You can't take it with you",
-      "url": "https://www.metafilter.com/215366/You-cant-take-it-with-you",
-      "publishedAt": "2026-12-02T00:42:34.000Z",
-      "excerpt": "Warren Buffett, Billionaire Investor of Berkshire Hathaway , Dies at 96",
-      "source": "MetaFilter",
-      "category": "Discover",
-      "sourceRole": "community"
-    },
-    {
       "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
       "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
       "publishedAt": "2026-12-02T14:55:39.000Z",
@@ -24311,6 +24298,46 @@
       "discoveryChannel": "curator:Dense Discovery"
     },
     {
+      "title": "來稿｜當AI學會偽造人臉與聲音 如何守住人的權利與尊嚴？",
+      "url": "https://hk01.com/sns/article/60417271",
+      "publishedAt": "2026-12-03T01:00:25.000Z",
+      "excerpt": "來稿作者：何一飛 2024年，一場看似普通的視像會議，令香港一間跨國企業損失約兩億港元。會議中的財務總監與其他同事，竟是騙徒利用人工智能深度偽造技術製造的假象。當我們連親眼看見的面孔、親耳聽見的聲音都不能完全相信，人工智能究竟正在改變甚麼？而受到衝擊的，遠不止個人身份與社會信任。當一名女性從未拍攝過任何不雅影像，卻可能因為公開的照片被利用而出現在虛假的色情影片中；當一名畫家花費數年建立的創作風格，其作品卻可能在未經充分授權的情況下成為人工智能的訓練數據，另一個問題也隨之浮現：技術擁有複製人類身份與創作的能力，是否就意味着它有權這樣做？ 作為英國布里斯托大學的數據科學本科生，我曾獨立搭建具備對話",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "曾大讚上海月子中心比韓國好 韓星李多海返韓產檢引中國網民批評",
+      "url": "https://hk01.com/sns/article/60417245",
+      "publishedAt": "2026-12-03T01:00:12.000Z",
+      "excerpt": "韓國演員李多海與歌手Se7en（本名崔東旭）於2023年結婚，婚後三年宣布懷孕。近年來她將事業重心移往中國內地，長期往返中韓兩地，在上海設有公司和住所，懷孕前每年至少有三分之一的時間待在中國。近日她在社交平台分享在韓國婦產科產檢的影片，卻意外引發中國網友批評，韓國媒體也關注此一爭議。 綜合韓媒報道，李多海近期在中國社交帳號上傳了與Se7en一同前往韓國婦產科進行超聲波檢查的影片。影片中，她以中文向中國粉絲說明檢查結果，表示「孩子大小真的很剛好」、「今天的檢查結果非常好，太開心了」。 Se7en陪同在側，兩人一同確認了孩子的狀態。 李多海在小紅書發佈的產檢影片： 韓國女星李多海在丈夫陪同下完成產",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "鑽石山龍蟠街保母車與校巴碰撞 4學童不適",
+      "url": "https://hk01.com/sns/article/60417593",
+      "publishedAt": "2026-12-03T00:57:54.000Z",
+      "excerpt": "今日（3日）早上8時23分，警方接報鑽石山龍蟠街有交通意外，據報一輛保母車在星河明居停車場出入口與另一輛校巴碰撞，4名學童不適。救援人員到場替學童逐一檢查，他們均無大礙，隨後繼續返學。 鑽石山龍蟠街一輛保母車在星河明居停車場出入口與另一輛校巴碰撞。（翁鈺輝攝） 現場可見，一輛保母車停在路邊，救護員在車上替學童檢查傷勢。據稱，保母車由屋苑駛出鳯德道時，與另一校巴碰撞。保母車的指揮燈損毀，車上有學童；校巴沒有人受傷，經調查已離開。 救護員替學童檢查。（翁鈺輝攝） 救護員替學童檢查。（翁鈺輝攝） 保母車車尾燈有損毀，警方在場調查。（翁鈺輝攝） 警方在場調查。（翁鈺輝攝）",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "黃仁勳現身英偉達年度GTC大會受到英雄般歡迎 罕有地未發表演講",
+      "url": "https://hk01.com/sns/article/60417594",
+      "publishedAt": "2026-12-03T00:54:05.000Z",
+      "excerpt": "英偉達行政總裁黃仁勳星期三（12月2日）現身英偉達年度GTC（GPU Technology Conference，簡稱GTC）大會，受到與會者英雄般的歡迎，與該公司法務總監在同一時間於國會山接受數小時盤問的境遇，形成強烈反差。 在這場年度大會上，黃仁勳出人意料地登台，與其他演講者展開即興交流。他重點推介了公司即將推出的多款新產品，其中包括Kyber Galaxy計算系統，並肯定了英偉達在推動本土製造方面的工作。 談及此前風波，黃仁勳以玩笑口吻帶過自己被公司罷免11天的經歷。當時，外界傳出有關他婚外情的爆料，並擔憂他可能成為中國間諜行動的目標。隨後，在美國總統特朗普（Donald Trump）遊",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "任時完《我的有罪之人》同齡撞孔劉《鬼怪》 37歲童顏VS魅力大叔",
+      "url": "https://hk01.com/sns/article/60417322",
+      "publishedAt": "2026-12-03T00:30:12.000Z",
+      "excerpt": "由任時完與薛仁雅主演的tvN韓劇《我的有罪之人》（又譯《偽裝戀愛》）近日播出大結局，任時完憑冷峻財閥三世「尹伊俊」一角人氣急升。有網民翻查資料發現，任時完拍攝該劇時正好37歲，與當年孔劉拍攝《孤單又燦爛的神—鬼怪》（簡稱：《鬼怪》）時的年紀完全相同。同齡出演代表作的兩人卻展現出截然不同的螢幕氣質，引來網民笑指兩人堪稱「不老童顏」與「不童老顏（魅力熟男）」的對決。 由任時完與薛仁雅主演的tvN韓劇《我的有罪之人》近日播出大結局。（IG@tvn_drama） 任時完與當年孔劉拍攝《鬼怪》時的年紀完全相同。（《鬼怪》宣傳海報） 37歲同演代表作 網民驚歎看不出 翻查兩人資料，1988年12月出生的任",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
       "title": "外媒︰Meta接近達成協議 擬從谷歌與黑石合資企業租賃AI晶片",
       "url": "https://hk01.com/sns/article/60417587",
       "publishedAt": "2026-12-03T00:13:18.000Z",
@@ -24343,46 +24370,6 @@
       "category": "Hong Kong"
     },
     {
-      "title": "明偉傑｜醫卓所推「通波仔」指引 病人終於不用再做「盲頭烏蠅」",
-      "url": "https://hk01.com/sns/article/60417347",
-      "publishedAt": "2026-12-03T00:00:32.000Z",
-      "excerpt": "來稿作者：明偉傑 醫學實證與臨床卓越研究所（IMACE，醫卓所）於2025年5月成立，並於2026年11月30日發布首兩項臨床指引《心血管疾病風險評估工具》與《慢性冠心病與「通波仔」的應用》。作為一名長期研究患者聲音與患者參與的公共衛生學者，我對此給予最高度的肯定。這不僅是香港實證醫學發展的關鍵一步，更是對本地患者權益的實質回應，並期待其發揮最大效用。 香港患者的需求被聽見 醫卓所由香港政府牽頭、專業主導，成員涵蓋公私營醫療界別，定位獨立，核心原則包括實證為本、公正、以患者為中心、協作與創新。這兩項指引針對香港人口老化與心血管疾病高負擔的現實，提供本地化參考，風險評估建議採用SCORE2亞太版",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "12年前巧遇巴菲特與保羅麥卡尼食雪糕 青年今再談昔日爆紅合照",
-      "url": "https://hk01.com/sns/article/60417486",
-      "publishedAt": "2026-12-03T00:00:17.000Z",
-      "excerpt": "隨着「股神」巴菲特（Warren Buffett）於12月1日逝世，享年96歲，一張12年前少年在奧馬哈（Omaha）街頭拍下自己與巴菲特、保羅麥卡尼（Paul McCartney）的經典照片再度引起關注。該名少年懷特（Tom White）如今已長大，他向美媒分享當年的經歷，形容巴菲特友善隨和，是一位親切的億萬富翁。 2017 年 5 月 6 日，美國內布拉斯加州奧馬哈，巴菲特（Warren Buffett）在股東年會開始前享用雪糕。（Reuters） 懷特（Tom White）長大的地方奧馬哈，正是巴菲特的家鄉與居住地，2014年7月13日，當時16歲的懷特正在友人家中玩電子遊戲《俠盜獵車手",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "港漂10年變真港人！練成6大生活本能 網民：肯講廣東話值得尊重",
-      "url": "https://hk01.com/sns/article/60417046",
-      "publishedAt": "2026-12-03T00:00:11.000Z",
-      "excerpt": "離鄉別井到另一個城市生活，日子久了，生活習慣與身體反應往往會不知不覺被同化。近日就有位居港滿10年、已取得香港永久性居民身分的內地網民在社交平台發文，笑言自己多年來「長出了一些新本事」，帖文引來極多網民共鳴，更笑指避冷氣已變成港人自然本能。 小紅書截圖 近日有網民在社交平台 小紅書 發文，分享自己來港生活足足10年的日常轉變。事主透露自己已取得香港永久性居民身分，早已完全融入本地節奏，回望這些年最深刻的並非心態改變，而是許多以前不會的技能，如今「連腦袋都不用動，身體就自自然然反射出來」，並列出居港10年練成的6大生活新本事。 《金秘書為何那樣》劇照 1. 行路快過風兼自帶節奏 事主形容，自己走",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "銅鑼灣怡和街電訊業當道？香港寬頻12.5萬租地舖 隔離仲有衛訊",
-      "url": "https://hk01.com/sns/article/60411609",
-      "publishedAt": "2026-12-03T00:00:10.000Z",
-      "excerpt": "【銅鑼灣/舖位/零售業/香港寬頻/租金】昔日銅鑼灣核心區不乏貴租地舖，但近年在零售寒冬下，不少已淪為短租散貨場。不過，隨着市道逐漸回復，銅鑼灣短租舖似乎迎來轉機，鄰近崇光百貨（SOGO）的怡和街，一個短租長達6年的地舖，近日終獲本地電訊巨頭「香港寬頻」以每月12.5萬元長租，租期為三年，但租金由歷史高位暴瀉逾7成。 值得留意，近期電訊品牌進駐怡和街並非孤例。今年8月份，手提電話連鎖店「衛訊」以月租20萬元租用同廈地下D舖連閣樓，呎租約177元。該舖前租客為兩餸飯店「龍百味．大廚」。 告別6年短租史 香港寬頻進駐銅鑼灣地舖 涉及舖位為怡和街1A至1L號香港大廈地下F舖連閣樓，地舖建築面積約217",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "AAA2026懶人包｜韓台女神各展主持實力 演出陣容/直播/免費應援",
-      "url": "https://hk01.com/sns/article/60417472",
-      "publishedAt": "2026-12-02T23:59:06.000Z",
-      "excerpt": "亞洲跨界盛事「亞洲明星盛典（Asia Artist Awards，簡稱 AAA）」 將於本周末（5及6日）一連兩日、選址台灣高雄國家體育場舉行。「01女生」整理整個大型盛典的資訊懶人包，包括主持、嘉賓陣容、時間、直播位置和重點等，無論在家守候直播或前往現場觀賞，不妨先收藏這篇文章。 AAA2026｜日期/時間/地點 第11屆亞洲明星盛典（AAA） 將於2026年12月5及6日連續進行，繼去年移師台灣高雄後大獲好評，今年重返同一場地，在高雄國家體育場（世運主場館）的舞台上，帶來多個精彩演出。較以往的一天AAA頒獎禮、一天ACON音樂節，今年將改為兩天的頒獎禮，在下午1時起開放觀眾進場，紅地氈和花",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
       "title": "蔡天鳳｜多圖重溫法官引導 須考慮有無殺人計劃 被告供詞合理性",
       "url": "https://hk01.com/sns/article/60417516",
       "publishedAt": "2026-12-02T23:00:53.000Z",
@@ -24391,18 +24378,18 @@
       "category": "Hong Kong"
     },
     {
-      "title": "天氣｜天文台：今大致天晴炎熱 市區最高28度 新界再高兩三度",
-      "url": "https://hk01.com/sns/article/60417562",
-      "publishedAt": "2026-12-02T22:00:24.000Z",
-      "excerpt": "受副熱帶高壓脊影響，廣東天色大致良好。同時，沿岸地區風勢微弱。天文台預測，本港今日（12月3日）早晚部份時間多雲。早上最低氣溫約23度。日間大致天晴及炎熱，市區最高氣溫約28度，新界再高兩三度。吹微風。 天文台展望，明日（4日）風勢較大。星期六（5日）有一兩陣雨。隨後一兩日天氣潮濕，日間炎熱。 圖為截至12月3日清晨5時40分，天文台顯示各區氣溫。（天文台網頁圖片） 下周初潮濕有薄霧及日間炎熱 天文台指出，受副熱帶高壓脊影響，今日廣東天色良好，風勢微弱，日間炎熱。一股清勁偏東氣流會在明日抵達廣東沿岸，周末該區雲量增多及有一兩陣雨。隨著偏東氣流在下周初被偏南氣流取代，沿岸地區潮濕有薄霧，日間炎熱",
+      "title": "啟德德朗邨單位廚房起火 父子赤腳逃生 疏散逾100人",
+      "url": "https://hk01.com/sns/article/60417584",
+      "publishedAt": "2026-12-02T22:55:48.000Z",
+      "excerpt": "德朗邨德珮樓一個單位，今日（3日）清晨6時35分發生火警，消防接報單位廚房冒煙，出動一條喉和一隊煙帽隊撲救，約12分鐘後將火救熄，其間疏散逾100人，事件中無人受傷。 現場消息稱，起火單位一家六口及時逃出，其中父子二人赤腳走火警。男戶主在場稱，當時家人在煮早餐，其間疑搶火引致火警，幸只廚房受損，未有波及其他單位。 起火單位一家六口及時逃出，其中父子二人赤腳逃生。（陳永武攝） 火警疏散逾100人。（陳永武攝） 消防接報到場出動一條喉和一隊煙帽隊撲救。（陳永武攝） 消防疏散逾100人。（陳永武攝） 消防疏散逾100人。（陳永武攝） 消防疏散逾100人。（陳永武攝） 消防接報到場，出動一條喉和一隊煙",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "跑馬地馬場「快路」後腿卡欄 多人合力解困 需退出賽事｜有片",
-      "url": "https://hk01.com/sns/article/60417576",
-      "publishedAt": "2026-12-02T21:04:15.000Z",
-      "excerpt": "跑馬地馬場發生驚險一幕！Facebook群組「香港本地賽馬足球討論區」昨晚（2日）流傳一段影片，跑馬地夜馬第9場賽事當晚舉行前，5號馬「快路」在沙圈內懷疑突然發脾氣，左後腿卡在圍欄上，一度無法脫困，最終圍欄損毀，「快路」脫困卻一直提起左後腿疑似受傷，只靠3隻腳支撐身體。據悉，「快路」事後按照獸醫建議退出賽事。 「快路」在沙圈內懷疑突然發脾氣，左後腿卡在圍欄上，一度無法脫困，多人合力嘗試為牠解困。（Facebook群組「香港本地賽馬足球討論區」影片截圖） 「快路」在沙圈內懷疑突然發脾氣，左後腿卡在圍欄上，一度無法脫困，多人合力嘗試為牠解困。（Facebook群組「香港本地賽馬足球討論區」影片截圖",
+      "title": "天氣｜天文台：今大致天晴炎熱 市區最高28度 新界再高兩三度",
+      "url": "https://hk01.com/sns/article/60417562",
+      "publishedAt": "2026-12-02T22:00:24.000Z",
+      "excerpt": "受副熱帶高壓脊影響，廣東天色大致良好。同時，沿岸地區風勢微弱。天文台預測，本港今日（12月3日）早晚部份時間多雲。早上最低氣溫約23度。日間大致天晴及炎熱，市區最高氣溫約28度，新界再高兩三度。吹微風。 天文台展望，明日（4日）風勢較大。星期六（5日）有一兩陣雨。隨後一兩日天氣潮濕，日間炎熱。 圖為截至12月3日清晨5時40分，天文台顯示各區氣溫。（天文台網頁圖片） 下周初潮濕有薄霧及日間炎熱 天文台指出，受副熱帶高壓脊影響，今日廣東天色良好，風勢微弱，日間炎熱。一股清勁偏東氣流會在明日抵達廣東沿岸，周末該區雲量增多及有一兩陣雨。隨著偏東氣流在下周初被偏南氣流取代，沿岸地區潮濕有薄霧，日間炎熱",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24419,6 +24406,22 @@
       "url": "https://hk01.com/sns/article/60417482",
       "publishedAt": "2026-12-02T15:30:28.000Z",
       "excerpt": "周殷廷（YT）籌備多年的首部執導懸疑犯罪電影《雨夜之徒》，一直備受影迷關注，並落實由黃子華、任達華、佘詩曼及林峯主演，陣容令人引頸以待。《雨夜之徒》以80年代轟動全港的「雨夜屠夫」林過雲連環兇殺案為創作靈感，令林過雲的驚人事跡再度被翻出。 周殷廷（YT）籌備多年的首部執導懸疑犯罪電影《雨夜之徒》，一直備受影迷關注，並落實由黃子華、任達華、佘詩曼及林峯主演，陣容令人引頸以待。（《雨夜之徒》電影海報） 電影《雨夜之徒》今日（2日）在前北九龍裁判法院舉行拜神儀式。（胡凱欣 攝） 子華自爆拍到周身傷，更「投訴」導演周殷廷要求極高。（胡凱欣 攝） 「雨夜屠夫」林過雲殺人後將性器官製成「標本」 翻查昔日報",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "深水埗裕生布行業主賣舖料結業 網民發功見效 店東盼散貨減浪費",
+      "url": "https://hk01.com/sns/article/60417530",
+      "publishedAt": "2026-12-02T15:14:31.000Z",
+      "excerpt": "深水埗黃竹街一間歷史悠久的布行——裕生布行，近日突然變成「網上熱話」，原因是該店舖的業主擬賣舖，導致布行疑需於明年初結業。但舖內仍有大批布料存貨，年邁的店東夫婦束手無策。有熱心熟客見狀將他們的狀況放上社交媒體，希望集思廣益可為兩名老人家解決問題。三日內，該帖文已有逾4000個按讚、逾千個轉發，亦有過百個留言回覆獻計。 《香港01》記者今日（12月2日）前往裕生布行，訪問店東伍氏夫婦。他們指消息傳開後，有年輕人專程前來買布。店內重現人流，讓視店舖「緊要過屋企」的伍太心感欣慰，亦會「多賣多送」，只求能讓布料找到去處、減少浪費。 伍太直言，「間舖仲緊要過屋企」。（梁偉權攝） 伍先生與伍太兩夫婦在區內",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "大東山爛頭營再有石屋拍賣！10號石屋開價58萬 佔地5千呎｜多圖",
+      "url": "https://hk01.com/sns/article/60417535",
+      "publishedAt": "2026-12-02T14:14:59.000Z",
+      "excerpt": "【大東山／爛頭營／石屋／忠誠拍賣／另類物業】大嶼山大東山爛頭營再有石屋推出拍賣！繼11月中大東山爛頭營3號屋以288萬元沽出予信和置業（0083）旗下家族公司後，最新中大東山爛頭營10號屋也透過拍賣行推出，開價58萬元。 石屋僅250呎、外連5000呎用地 上述最新推出的大東山爛頭營10號屋，地盤總面積約5,250平方呎；當中石屋的建築面積約250平方呎，外連約5,000平方呎用地，將於12月16日透過忠誠拍賣行推出，開價58萬元。以地盤總面積計算，呎價僅約110元。 銀行估價525萬 主要參考上月成交的3號屋 據悉，大東山爛頭營10號屋的銀行估價約525萬元，即是次開價較銀行估價低出467萬",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24455,19 +24458,11 @@
       "category": "Hong Kong"
     },
     {
-      "title": "食環署蛇王風波｜袁旭健：考慮將涉事職員停職 將實施兩短期措施",
-      "url": "https://hk01.com/sns/article/60417505",
-      "publishedAt": "2026-12-02T11:14:33.000Z",
-      "excerpt": "食環署人員被揭發集體「蛇王」。食環署署長袁旭健今日（2日）在一個電台節目首度回應事件，指已實行兩個短期措施以杜絕同類事件，包括新增若提早結束會議必須盡快返回工作崗位的規定，以及要求外出開會的職員申報實際開會時間。署方亦正研究其他長期措施。至於涉事職員，署方目前亦正考慮停職處理。 食環署人員被電視節目《東張西望》揭發集體「蛇王」。下午12時20分，他們在一間酒樓飲茶。（節目截圖） 9月28日下午2時45分，涉事人員被跟拍到尖沙咀看電影。（節目截圖） 9月28日下午6時15分，涉事人員進入太子一間酒店出席飯局。（節目截圖） 袁旭健曾出任警務處副處長（行動）。（資料圖片） 袁旭健指已報警 署方同時進",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "內地堂兄在堂妹8至11歲時多番性交 叔父大義滅親助擒 判囚1年",
-      "url": "https://hk01.com/sns/article/60417450",
-      "publishedAt": "2026-12-02T09:21:51.000Z",
-      "excerpt": "內地堂兄趁年幼的香港堂妹到內地探親時與她性交，堂妹在8至11歲期間多次與堂兄發生性行為。她升中後告知社工揭發，其父得悉後亦大義滅親，按警指示邀堂兄來港觀光時把他拘捕。堂兄早前承認4項與未滿13歲的女童非法性交罪，案件（DCCC836/2026）今（2日）在區域法院判刑。 法官嚴舜儀判刑時指，堂兄妹關係在內地也同樣禁婚，斥被告的家庭教育不足，倫理界線模糊不清，守法意識薄弱，令事主生活受到全面影響，事主父亦因而與兄長關係破裂，法官讚揚事主父親配合警方，有盡力保護女兒，向女兒傳遞正面訊息，考慮到被告犯案時亦只得13歲，判囚一年。 被告HWY（案發時13歲，現年18歲，無業）承認4項與未滿13歲的女童",
-      "source": "香港01",
+      "title": "警拘男子涉販運毒品",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/530758/%E8%AD%A6%E6%8B%98%E7%94%B7%E5%AD%90%E6%B6%89%E8%B2%A9%E9%81%8B%E6%AF%92%E5%93%81",
+      "publishedAt": "2026-12-03T00:48:01.000Z",
+      "excerpt": "警方在旺角截獲懷疑毒品快餐車，拘捕一名45歲內地男子，涉嫌「販運危險藥物」及「未獲授權取用車輛」。 警員昨日在",
+      "source": "有線新聞",
       "category": "Hong Kong"
     },
     {
@@ -24623,11 +24618,19 @@
       "category": "Hong Kong"
     },
     {
-      "title": "每日樓市 02/12/2026",
-      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/530607/%E6%AF%8F%E6%97%A5%E6%A8%93%E5%B8%82-02-12-2026",
-      "publishedAt": "2026-12-02T12:00:24.000Z",
-      "excerpt": "主持: 鄭嘉樂 。高逸首批50伙 折實均價17638元 。11月整體樓宇買賣登記回升逾6000宗水平 。投資者",
-      "source": "有線新聞",
+      "title": "旅發局按年虧損2.16億 12年來首度見紅",
+      "url": "https://news.now.com/home/local/player?newsId=671843",
+      "publishedAt": "2026-12-03T01:07:32.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "食環署10多人涉集體「蛇王」 袁旭健︰事前沒收到舉報或投訴",
+      "url": "https://news.now.com/home/local/player?newsId=671842",
+      "publishedAt": "2026-12-03T01:04:32.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
@@ -24719,16 +24722,16 @@
       "category": "Hong Kong"
     },
     {
-      "title": "梁國雄認2019年國慶組織和煽惑參與非法集結 刑期上訴遭駁回",
-      "url": "https://news.now.com/home/local/player?newsId=671802",
+      "title": "2019年理大衝突 六被告妨礙司法公正罪上訴得直減刑兩個月",
+      "url": "https://news.now.com/home/local/player?newsId=671803",
       "publishedAt": "2026-12-02T12:09:30.000Z",
       "excerpt": "",
       "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
-      "title": "2019年理大衝突 六被告妨礙司法公正罪上訴得直減刑兩個月",
-      "url": "https://news.now.com/home/local/player?newsId=671803",
+      "title": "梁國雄認2019年國慶組織和煽惑參與非法集結 刑期上訴遭駁回",
+      "url": "https://news.now.com/home/local/player?newsId=671802",
       "publishedAt": "2026-12-02T12:09:30.000Z",
       "excerpt": "",
       "source": "Now 新聞",
@@ -24770,22 +24773,6 @@
       "title": "永明金融資料外洩 私隱專員鍾麗玲指企業要下定決心做好網絡保護措施",
       "url": "https://news.now.com/home/local/player?newsId=671791",
       "publishedAt": "2026-12-02T10:27:26.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "蔡天鳳碎屍案｜法官指陪審團需考慮各被告說謊與預購工具原因",
-      "url": "https://news.now.com/home/local/player?newsId=671790",
-      "publishedAt": "2026-12-02T10:12:26.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "食環署人員涉集體「蛇王」 袁旭健：蓄意欺瞞及濫用制度絕不接受",
-      "url": "https://news.now.com/home/local/player?newsId=671789",
-      "publishedAt": "2026-12-02T10:07:26.000Z",
       "excerpt": "",
       "source": "Now 新聞",
       "category": "Hong Kong"
@@ -25111,6 +25098,14 @@
       "category": "Hong Kong"
     },
     {
+      "title": "Most students witness cyberbullying, study finds, as AI fuels abuse",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3376622/most-students-witnessed-cyberbullying-study-finds-ai-having-huge-effect",
+      "publishedAt": "2026-12-03T00:30:08.000Z",
+      "excerpt": "Nearly 60 per cent of Hong Kong secondary students have witnessed cyberbullying, while three-quarters of perpetrators reported being former victims themselves, a survey has found, prompting principals and welfare groups to call for greater mental health support in schools. The study by NGO SideBySid",
+      "source": "South China Morning Post",
+      "category": "Hong Kong"
+    },
+    {
       "title": "New Hong Kong medical school wins conditional approval for graduate-entry degree",
       "url": "https://www.scmp.com/news/hong-kong/education/article/3376619/new-hong-kong-medical-school-wins-conditional-approval-graduate-entry-degree",
       "publishedAt": "2026-12-02T14:19:36.000Z",
@@ -25259,14 +25254,6 @@
       "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376477/hong-kong-pay-dongjiang-water-yuan-2028-part-currency-hub-drive",
       "publishedAt": "2026-12-01T14:29:36.000Z",
       "excerpt": "Hong Kong will pay for its water supply from the Chinese mainland in renminbi for the first time in 2028 under a new agreement, aligning with the city’s inaugural five-year plan to boost offshore yuan adoption. The arrangement was announced on Tuesday by the Development Bureau, which also revealed t",
-      "source": "South China Morning Post",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "Cancer and Parkinson’s: Chinese Medicine Hospital adds 5 specialist programmes",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376467/cancer-and-parkinsons-chinese-medicine-hospital-adds-5-specialist-programmes",
-      "publishedAt": "2026-12-01T13:03:18.000Z",
-      "excerpt": "More patients stand to benefit as Chinese Medicine Hospital of Hong Kong expands its programme to cover five additional specialised conditions, including Parkinson’s disease, paediatric developmental delay and integrated Chinese-Western cancer care. The programmes, launched on Tuesday at the facilit",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },

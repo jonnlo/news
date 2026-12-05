@@ -2,15 +2,19 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T12:17:22.272Z",
-  "collectedAt": "2026-12-05T12:17:22.272Z",
+  "generatedAt": "2026-12-05T13:17:25.853Z",
+  "collectedAt": "2026-12-05T13:17:25.853Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 76,
+  "sourcesUpdated": 75,
   "sourceErrors": [
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
     }
   ],
   "sources": [
@@ -20,6 +24,15 @@
       "kind": "hackernews",
       "count": 20,
       "stories": [
+        {
+          "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
+          "url": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
+          "publishedAt": "2026-12-05T11:57:53.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50772629"
+        },
         {
           "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
           "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
@@ -37,6 +50,15 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50772169"
+        },
+        {
+          "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+          "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+          "publishedAt": "2026-12-05T10:19:11.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50772060"
         },
         {
           "title": "California to require businesses to provide customers with human support",
@@ -147,15 +169,6 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50767519"
         },
         {
-          "title": "I just heard from a reliable source that ECC P-256 was broken",
-          "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-          "publishedAt": "2026-12-04T21:25:29.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50767100"
-        },
-        {
           "title": "Claude still falls for old jailbreak exploits",
           "url": "https://spectrum.ieee.org/anthropic-ipo-security",
           "publishedAt": "2026-12-04T18:03:19.000Z",
@@ -190,18 +203,9 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50764235"
-        },
-        {
-          "title": "The spectrum between coding and vibe coding",
-          "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-          "publishedAt": "2026-12-04T16:33:53.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50763084"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Verge",
@@ -209,6 +213,22 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Solitaire is having a moment",
+          "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+          "publishedAt": "2026-12-05T13:00:00.000Z",
+          "excerpt": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks th",
+          "source": "The Verge",
+          "category": "Technology"
+        },
+        {
+          "title": "A great new app for saving almost anything",
+          "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+          "publishedAt": "2026-12-05T13:00:00.000Z",
+          "excerpt": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodg",
+          "source": "The Verge",
+          "category": "Technology"
+        },
         {
           "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
           "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
@@ -352,25 +372,9 @@
           "excerpt": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba",
           "source": "The Verge",
           "category": "Technology"
-        },
-        {
-          "title": "Rumors of the encryption AI apocalypse keep coming",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-          "publishedAt": "2026-12-03T22:59:14.000Z",
-          "excerpt": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo",
-          "source": "The Verge",
-          "category": "Technology"
-        },
-        {
-          "title": "9 big moments from Jensen Huang’s hearing",
-          "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-          "publishedAt": "2026-12-03T21:47:18.000Z",
-          "excerpt": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvid",
-          "source": "The Verge",
-          "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "WIRED",
@@ -378,6 +382,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+          "publishedAt": "2026-12-05T13:00:00.000Z",
+          "excerpt": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+          "source": "WIRED",
+          "category": "Technology"
+        },
         {
           "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
           "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
@@ -529,17 +541,9 @@
           "excerpt": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
           "source": "WIRED",
           "category": "Technology"
-        },
-        {
-          "title": "Farts Are Taking Over the Internet",
-          "url": "https://www.wired.com/story/farts-are-taking-over-the-internet/",
-          "publishedAt": "2026-12-03T14:00:00.000Z",
-          "excerpt": "Data from adult website Clips4Sale shows fart fetish content has been soaring in popularity—and censorship is partly to blame.",
-          "source": "WIRED",
-          "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Ars Technica",
@@ -708,7 +712,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "MIT Technology Review",
@@ -877,7 +881,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "TechCrunch",
@@ -1046,7 +1050,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Next Web",
@@ -1145,7 +1149,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Slashdot",
@@ -1289,7 +1293,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Techmeme",
@@ -1463,7 +1467,7 @@
           "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Engadget",
@@ -1471,6 +1475,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Engadget review recap: Motorola Signature 27, Snap Specs and more",
+          "url": "https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/",
+          "publishedAt": "2026-12-05T12:30:00.000Z",
+          "excerpt": "A roundup of recent reviews from Engadget.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "YouTube is cutting off AI music from subscription revenue",
           "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
@@ -1641,18 +1654,9 @@
           "source": "Engadget",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Character.AI reaches a deal to sell what's left of its brand and business",
-          "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
-          "publishedAt": "2026-12-03T12:31:32.000Z",
-          "excerpt": "After going into bankruptcy, Character.AI has sold itself off to a mystery company called Smirks and Pangs Acquisition LLC.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "TechRadar",
@@ -1660,6 +1664,24 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "How to watch Leeds vs Ipswich: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+          "url": "https://www.techradar.com/entertainment/football/watch-leeds-vs-ipswich-premier-league-2026-27",
+          "publishedAt": "2026-12-05T12:45:00.000Z",
+          "excerpt": "How you can watch Leeds vs Ipswich in the Premier League online from anywhere in the world with TV channels, kick-off time included.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "The world's largest floating offshore wind farm just got official approval",
+          "url": "https://www.techradar.com/science/climate-change/the-worlds-largest-floating-offshore-wind-farm-just-got-official-approval-and-its-265-turbines-could-power-up-to-6-million-homes",
+          "publishedAt": "2026-12-05T12:30:00.000Z",
+          "excerpt": "The Scottish government has given the thumbs up to the Ossian development, which could be ready by the mid-2030s.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "JBL Cove M1 review: refined looks, but this speaker still loves a bassline",
           "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/jbls-cove-m1-is-a-demure-looking-multi-room-smart-speaker-but-dont-let-it-fool-you-it-still-brings-that-jbl-bass",
@@ -1796,6 +1818,15 @@
           "sourceRole": "publisher"
         },
         {
+          "title": "NYT Connections hints and answers for Saturday, December 5 (game #1273)",
+          "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-5-december-2026",
+          "publishedAt": "2026-12-05T00:00:00.000Z",
+          "excerpt": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
           "title": "NYT Strands hints and answers for Saturday, December 5 (game #1007)",
           "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-5-december-2026",
           "publishedAt": "2026-12-05T00:00:00.000Z",
@@ -1812,36 +1843,9 @@
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "NYT Connections hints and answers for Saturday, December 5 (game #1273)",
-          "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-5-december-2026",
-          "publishedAt": "2026-12-05T00:00:00.000Z",
-          "excerpt": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "How to watch Sacred Jewel online – stream on Prime Video",
-          "url": "https://www.techradar.com/entertainment/how-to-watch/watch-sacred-jewel-online-stream-on-prime-video",
-          "publishedAt": "2026-12-04T23:00:00.000Z",
-          "excerpt": "Here's how to watch Sacred Jewel online from anywhere as a young warrior embarks on a dangerous quest to recover a mystical jewel and save his nation in this historical Korean drama.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Ukraine launches even more Starlink drones despite a 100mph limit — as Elon Musk and the State Department continue to play a game of hot potato over responsibility",
-          "url": "https://www.techradar.com/pro/ukraine-launches-even-more-starlink-drones-despite-a-100mph-limit-as-elon-musk-and-the-state-department-continue-to-play-a-game-of-hot-potato-over-responsibility",
-          "publishedAt": "2026-12-04T22:05:00.000Z",
-          "excerpt": "Musk says Washington sets Starshield's speed limit, Rubio says it's Musk's call, and SpaceX says nothing changed. Ukraine's drones are still losing their link at 100mph",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "9to5Mac",
@@ -1849,6 +1853,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
+          "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
+          "publishedAt": "2026-12-05T12:47:10.000Z",
+          "excerpt": "This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods Pro 3 and a surprisingly notable $100 price drop on the brand new Silver (RED) AirPods Max 2 at $100 off . You still have a fleeting chance to land 1TB at $300 off, and the return of A",
+          "source": "9to5Mac",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
           "url": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
@@ -2019,18 +2032,9 @@
           "source": "9to5Mac",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "AirPods 5 with ANC just dropped to under $100 for the first time",
-          "url": "https://9to5mac.com/2026/12/04/airpods-5-with-anc-just-dropped-to-under-100-for-the-first-time/",
-          "publishedAt": "2026-12-04T12:16:54.000Z",
-          "excerpt": "You can now score the current-generation set of AirPods 5 with ANC at under $100 . I seriously love AirPods Pro 3 , and they are clearly the best AirPods (earbuds) you can buy, but the new AirPods 5 feature ANC this time around to deliver some serious value, and are now literally half the price with",
-          "source": "9to5Mac",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Humanist Review",
@@ -2219,7 +2223,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "It’s Nice That",
@@ -2408,7 +2412,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Fast Company",
@@ -2552,7 +2556,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Creative Bloq",
@@ -2560,6 +2564,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "This chemical engineer turned advertising art director found his passion in 3D art",
+          "url": "https://www.creativebloq.com/features/this-chemical-engineer-turned-advertising-art-director-found-his-passion-in-3d-art",
+          "publishedAt": "2026-12-05T13:00:00.000Z",
+          "excerpt": "\"Clients don’t care much about creativity anymore,\" Andrej Troha says.",
+          "source": "Creative Bloq",
+          "category": "Design",
+          "sourceRole": "publisher"
+        },
         {
           "title": "How AI sparked an unlikely resurgence of handwriting fonts",
           "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
@@ -2730,18 +2743,9 @@
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Creative jobs are changing faster than students can prepare for them, a new report finds",
-          "url": "https://www.creativebloq.com/news/creative-jobs-are-changing-faster-than-students-can-prepare-for-them-a-new-report-finds",
-          "publishedAt": "2026-12-03T07:00:00.000Z",
-          "excerpt": "D&AD’s report says young creatives need new ways to prepare for work as AI changes jobs faster than ever.",
-          "source": "Creative Bloq",
-          "category": "Design",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Sidebar",
@@ -2950,7 +2954,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Creative Boom",
@@ -3119,7 +3123,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3288,7 +3292,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Creative Independent",
@@ -3377,7 +3381,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3546,7 +3550,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "A List Apart",
@@ -3715,7 +3719,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Them",
@@ -3904,7 +3908,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4093,7 +4097,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Atlantic",
@@ -4101,6 +4105,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "The First Waltz",
+          "url": "https://www.theatlantic.com/magazine/2027/01/paul-thomas-anderson-cameron-winter-carnegie-hall/689408/?utm_source=feed",
+          "publishedAt": "2026-12-05T13:00:00.000Z",
+          "excerpt": "Paul Thomas Anderson’s new concert film announces the arrival of a rock star.",
+          "source": "The Atlantic",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
         {
           "title": "A Win for the Kennedy Center, but Not for Trump",
           "url": "https://www.theatlantic.com/culture/2026/12/kennedy-center-renovation/689685/?utm_source=feed",
@@ -4271,18 +4284,9 @@
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Humanity Has Reached Its Upper Bound in Math",
-          "url": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/?utm_source=feed",
-          "publishedAt": "2026-12-03T11:00:00.000Z",
-          "excerpt": "The subject is for machines now.",
-          "source": "The Atlantic",
-          "category": "Culture",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The New Yorker",
@@ -4471,7 +4475,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Hyperallergic",
@@ -4706,7 +4710,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Vox",
@@ -4714,6 +4718,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Anthropic wants to teach Claude morality. Religious scholars have doubts.",
+          "url": "https://www.vox.com/podcasts/513304/ai-god-consciousness-soul-morality-religion",
+          "publishedAt": "2026-12-05T12:30:00.000Z",
+          "excerpt": "The worlds of tech and religion move at very different paces: the former breakneck, the latter methodical. But they converged earlier this year when Anthropic, creator of the Claude family of AI chatbots, invited religious scholars to a series of meetings at the company. Their purpose was to shape C",
+          "source": "Vox",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
         {
           "title": "RFK Jr.’s new ultra-processed food definition could change our food without making it any healthier",
           "url": "https://www.vox.com/future-perfect/513193/rfk-jr-ultra-processed-foods-definition",
@@ -4884,18 +4897,9 @@
           "source": "Vox",
           "category": "Culture",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Buy now, pay later is more dangerous than ever",
-          "url": "https://www.vox.com/life/469760/klarna-affirm-afterpay-black-friday",
-          "publishedAt": "2026-11-25T12:45:00.000Z",
-          "excerpt": "An unsettling thing happens almost any time you buy something these days. You get to the checkout page and there’s an offer: Would you like to split this purchase up into four easy interest-free payments? Parting with a smaller amount of money to get something you want sooner is a compelling offer. ",
-          "source": "Vox",
-          "category": "Culture",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5084,7 +5088,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Conversation",
@@ -5253,7 +5257,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Pew Research Center",
@@ -5422,7 +5426,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "404 Media",
@@ -5551,7 +5555,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Undark",
@@ -5650,7 +5654,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5839,7 +5843,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Noema",
@@ -6028,7 +6032,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "n+1",
@@ -6217,6 +6221,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
     },
     {
@@ -6322,7 +6327,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Quietus",
@@ -6491,7 +6496,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "BFI",
@@ -6660,7 +6665,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6829,7 +6834,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -6998,7 +7003,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Colossal",
@@ -7187,7 +7192,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Pudding",
@@ -7356,7 +7361,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7525,7 +7530,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7654,7 +7659,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Five Books",
@@ -7823,7 +7828,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Book Marks",
@@ -7992,7 +7997,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "London Review of Books",
@@ -8181,7 +8186,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Millions",
@@ -8350,7 +8355,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Literary Hub",
@@ -8519,7 +8524,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Rumpus",
@@ -8708,7 +8713,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8877,7 +8882,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Electric Literature",
@@ -9046,7 +9051,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Paris Review",
@@ -9135,7 +9140,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Offing",
@@ -9324,7 +9329,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Words Without Borders",
@@ -9513,7 +9518,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Mekong Review",
@@ -9702,7 +9707,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "The Marginalian",
@@ -9871,7 +9876,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Daily Nous",
@@ -10040,7 +10045,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Aeon",
@@ -10209,7 +10214,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Psyche",
@@ -10299,19 +10304,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "There and back",
-          "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+          "title": "What exile was like for the first people called ‘refugees’",
+          "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
           "publishedAt": "2026-11-26T11:00:00.000Z",
-          "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
+          "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
         },
         {
-          "title": "What exile was like for the first people called ‘refugees’",
-          "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+          "title": "There and back",
+          "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
           "publishedAt": "2026-11-26T11:00:00.000Z",
-          "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
+          "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
@@ -10398,7 +10403,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Tricycle",
@@ -10567,7 +10572,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10712,7 +10717,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Kottke",
@@ -10921,7 +10926,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Longreads",
@@ -11130,7 +11135,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Waxy",
@@ -11359,14 +11364,32 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "MetaFilter",
       "category": "Discover",
       "kind": "rss",
-      "count": 11,
+      "count": 13,
       "stories": [
+        {
+          "title": "A sensualist, enraptured by the human body &amp; scornful of abstraction",
+          "url": "https://www.metafilter.com/215410/A-sensualist-enraptured-by-the-human-body-and-scornful-of-abstraction",
+          "publishedAt": "2026-12-05T13:12:28.000Z",
+          "excerpt": "Berger's reputation rests not on a single, incomparable novel, and not even on his sizable and varied œuvre, but on a kind of attitude , adopted since his earliest reviews were published, in the nineteen-fifties. For Berger, the artist did not simply perceive the world; the world trained the artist'",
+          "source": "MetaFilter",
+          "category": "Discover",
+          "sourceRole": "community"
+        },
+        {
+          "title": "Content creators threatened by new technology",
+          "url": "https://www.metafilter.com/215409/Content-creators-threatened-by-new-technology",
+          "publishedAt": "2026-12-05T12:24:10.000Z",
+          "excerpt": "SCRIBES is an animated Adult Swim Short about young Bernard, who finds simple joy as a monastery scribe. Stylish, fast-moving, full of excellent wordplay and almost certainly not a metaphor. Directed by Jac Clinch .",
+          "source": "MetaFilter",
+          "category": "Discover",
+          "sourceRole": "community"
+        },
         {
           "title": "\"We were told it was impossible\": world's largest wildlife bridge opens",
           "url": "https://www.metafilter.com/215408/We-were-told-it-was-impossible-worlds-largest-wildlife-bridge-opens",
@@ -11467,7 +11490,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11656,7 +11679,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Dense Discovery",
@@ -11865,7 +11888,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "香港01",
@@ -11874,18 +11897,82 @@
       "count": 20,
       "stories": [
         {
-          "title": "75歲劉永神隱逾年激罕露面 曾背家暴污名認花心累事與黎燕珊離婚",
-          "url": "https://hk01.com/sns/article/60418574",
-          "publishedAt": "2026-12-05T12:15:42.000Z",
-          "excerpt": "昔日武打巨星劉永自去年缺席大女劉詠詩（Wynce）的婚宴後，行蹤一直相當低調，轉眼已神隱逾一年。近日終於有網民於內地社交平台流出他的收徒短片，只見現年75歲的他依然潮味十足，狀態大勇。片中劉永戴上黑框圓眼鏡，身穿全黑長身大衣配搭格紋圍巾及淺色破洞牛仔褲，手夾雪茄、翹腳坐在梳化上，氣場十足。 劉永罕有露面。（小紅書影片截圖） 於內地收徒。（小紅書影片截圖） 寶刀未老。（小紅書影片截圖） 曾被指家暴黎燕珊決裂 經歷過三段婚姻、育有三子一女的劉永，早於1992年與黎燕珊拉埋天窗，並誕下長女劉詠詩及次子劉德權。可惜這段婚姻在2000年傳出家暴風波，雙方關係隨即跌至冰點，最終於2004年正式辦妥離婚手續",
+          "title": "楊安妮WinWin曾切肺葉保命 再入院全身麻醉素顏拍片談此刻心情",
+          "url": "https://hk01.com/sns/article/60418577",
+          "publishedAt": "2026-12-05T13:15:35.000Z",
+          "excerpt": "現年30歲的ViuTV藝人楊安妮（WinWin）長年受罕見病「先天性肺動靜脈瘤」困擾，過去曾兩度歷經大手術徘徊鬼門關，今日（5日）她突然在Instagram貼出躺於病床上的自拍短片，透露自己再度入院接受全身麻醉！片中身穿間條病人服的WinWin戴上口罩、完全素顏示人，連眉毛亦未有畫上，見她疲憊不堪的眼神，畫面一度令網民大為擔心。不過她隨即急派定心丸，強調今次只是做全身麻醉身體檢查，得悉檢查結果無事一刻更激動大呼：「十萬級開心！」 楊安妮於2021年參加《全民造星IV》並獲得總決賽第五名，現為ViuTV合約女藝人。（ig@__on.i） 楊安妮今年30歲。（ig@__on.i） Win Win（",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "黃仁勳出軌｜承認主動向黃樂示好 其中2次偷情發生在上海北京",
-          "url": "https://hk01.com/sns/article/60418590",
-          "publishedAt": "2026-12-05T12:07:22.000Z",
-          "excerpt": "英偉達（Nvidia，又譯輝達）行政總裁黃仁勳（Jensen Huang）12月1日出席美國眾議院的閉門聽證會後，委員會4日公布長達253頁的問答文字稿，黃仁勳在接受議員提問期間，承認是自己先向婚外情對象黃樂（Alice Huang）示好，透露兩人有3、4次性關係，其中2次在中國發生。 黃仁勳與婚外情女主角黃樂於2024年在台北國際電腦展上，親有搭肩攬腰的的照片。（Reuters） 黃仁勳在這場聽證會中就他與中國女子黃樂婚外情，以及英偉達是否違反晶片出口管制接受質詢。有議員曾問黃仁勳是誰把黃樂介紹給他認識，黃仁勳回應指是公司銷售團隊，是在英偉達於新加坡的一個慶祝活動上，當時邀請銷售團隊與東南亞",
+          "title": "六合彩結果｜今期12.05頭獎800萬即時攪珠｜中獎號碼+派彩獎金",
+          "url": "https://hk01.com/sns/article/60418595",
+          "publishedAt": "2026-12-05T13:14:27.000Z",
+          "excerpt": "今期六合彩攪珠結果出爐！六合彩Mark Six在星期六（12月05日）進行的攪珠，若以10元一注獨中，估計頭獎可獲高達$8,000,000元彩金。唔講咁多，快快拿出你的六合彩，對一對中了多少個號碼！ 六合彩獎金｜中三四五個字有幾多錢？獎金算法/領取安排/分配 12.05今期六合彩攪珠結果／派彩 六合彩由晚上9:30開始，小編正睇直播，即時更新六合彩攪珠結果！ 中獎號碼： 特別號碼 ： 攪珠期數：26/128 預計頭獎：$8,000,000 資料來源： 香港賽馬會 中獎去個旅行？即搶 Trip.com 酒店5%優惠！ 頭獎：每注獎金$--，--注中 二獎：每注獎金$--，--注中 三獎：每注獎金",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "​STRAY KIDS 12.5啟德演唱會 警拘兩黃牛黨 主辦方作廢28張門票",
+          "url": "https://hk01.com/sns/article/60418603",
+          "publishedAt": "2026-12-05T13:10:07.000Z",
+          "excerpt": "韓國人氣男團Stray Kids世界巡迴演唱會《RUN IT HONG KONG》於今日（12月5日）傍晚5時正，在啟德主場館開唱。警方一連兩日拘捕兩名「黃牛黨」，檢獲多張門票。警方指，經通報後主辦方已將全部涉案門票即時作廢。 韓國人氣男團Stray Kids世界巡迴演唱會《RUN IT HONG KONG》（IG@livenationhk） 警方表示，今日（5日）牛頭角分區人員展開以情報主導的打擊「黃牛票」行動，成功拘捕一名男子，他涉嫌「以高於門票面值的價格出售演唱會門票」。警員隨後於該名男子身上，再搜獲多達27張當晚演唱會門票作炒賣用途。經警方通報後，主辦方已將全部涉案門票即時作廢。 而昨",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "東京JR推人案 小池百合子歸咎抗日電影 環球時報批右翼煽動輿論",
+          "url": "https://hk01.com/sns/article/60418599",
+          "publishedAt": "2026-12-05T13:02:36.000Z",
+          "excerpt": "日本東京JR馬喰町站月台11月30日發生中國籍留學生張雨軒涉嫌把19歲女大學生簗瀨遙推落路軌，導致對方遭列車撞倒死亡的駭人案件後，東京都知事小池百合子12月4日回應時，指「那個國家從早到晚都在播放抗日電影」，意指與此有關，中國官媒《環球時報》發文批評日本右翼不斷拿案件大做文章、煽動輿論，指小池百合子屬當中的代表人物，文章指要正告日本右翼，中國只有歷史教育，沒有反日教育。 日本東京都中央區JR馬喰町站11月30日下午發生一宗涉嫌在月台推人落路軌致死案，圖為20歲中國籍疑犯張雨軒。（NHK截圖） 室友表示，疑犯張雨軒原定會在12月4日返回中國，與母親相聚。（NNN News 影片截圖） 共同網報道",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "赤裸男躺屋苑拒助猝死 家屬索償￥34萬敗訴 法院：非誰死誰有理",
+          "url": "https://hk01.com/sns/article/60418230",
+          "publishedAt": "2026-12-05T13:02:26.000Z",
+          "excerpt": "好心救人反而惹官非！湖南衡陽日前公布1宗侵權責任訴訟判決。當地1名男子凌晨赤裸上身躺臥屋苑公共區域，兩度拒絕清潔工主動關心，清潔工在7分鐘內連續3次撥打120急救及110報警電話才離去，惟男子最終因自身疾病猝死。死者家屬事後入稟控告物業管理公司未盡救助義務，索償逾34萬人民幣（約39.9萬港元）。當地法院一審裁定，物管人員已盡合理義務，駁回家屬全部訴求，並強調不能「誰出事誰有理」。 當地1名男子凌晨赤裸上身躺臥屋苑公共區域，兩度拒絕清潔工主動關心，清潔工在7分鐘內連續3次撥打120急救及110報警電話才離去，惟男子最終因自身疾病猝死。（AI生成圖片） 凌晨赤裸躺屋苑 兩度冷言拒清潔工好意 據內",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "阿Sa蔡卓妍大騷螞蟻腰粉碎懷孕傳聞 誤傳「三喜臨門」不攻自破",
+          "url": "https://hk01.com/sns/article/60418588",
+          "publishedAt": "2026-12-05T13:00:46.000Z",
+          "excerpt": "蔡卓妍（阿Sa）上個月迎來44歲生日，經理人霍汶希（Mani）在社交平台分享多張慶生合照，除了有Sa爸及阿Sa老公林俊賢（Elvis）同場慶祝之外，Mani更形容阿Sa「三喜臨門」，隨即引發外界猜測她有孕。阿Sa其後澄清只是美麗誤會，笑言「搞到人人恭喜我」。日前阿Sa獲邀出席Gucci品牌活動，更以露腰裝上陣，大曬零贅肉纖腰，以實際行動徹底粉碎懷孕傳聞！ 蔡卓妍（阿Sa）上個月迎來44歲生日。（IG@choisaaaa） 阿Sa同老公林俊賢。（IG@choisaaaa） 阿Sa生日與經理人Mani、Sa爸及老公在家中慶祝。（IG@manifokfok） Mani形容阿Sa「三喜臨門」。（IG@",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "今日新聞8分鐘｜蔡天鳳案鐵錘湯煲等首曝光｜福建隧道起火釀26死",
+          "url": "https://hk01.com/sns/article/60418579",
+          "publishedAt": "2026-12-05T13:00:09.000Z",
+          "excerpt": "屯門港鐵巴士疑尿袋起火 女乘客邊問邊踩撲火：有冇滅火筒 有網民昨晚（3日）在Facebook群組「元朗、天水圍、屯門友」表示，港鐵巴士路線「K53有人尿袋爆炸」，事發同日晚上10時45分左右，網民同時上載兩段影片，顯示俗稱「尿袋」的外置充電器在巴士下層起火，有一名女子相信是乘客，走近猛踩希望踩熄火勢，同時大叫「有冇滅火筒？」另一段影片可見，火勢已被撲熄，尿袋仍有餘煙，附近有人表示「鋰電池」、「啲煙好毒」。 新蒲崗客貨車撞兩過馬路女生 網：車又唔睇人 人又唔睇車 新蒲崗發生交通意外。前日（12月1日）下午1時25分，一輛客貨車沿爵祿街行駛，途至近裕富大廈對開，右轉入康強街時，撞倒兩名12歲女學生",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "疾風勁草｜郭京飛暗助周冬雨 借宋茜掩護反被追蹤 3集反轉不斷",
+          "url": "https://hk01.com/sns/article/60418549",
+          "publishedAt": "2026-12-05T12:45:19.000Z",
+          "excerpt": "由郭京飛、宋茜及曹駿領銜主演的12集國安反間諜劇《疾風勁草》昨日（4日）於央視八套（CCTV-8）及優酷開播，首播即奪同時段全國收視冠軍。全劇節奏明快緊湊，單前3集已塞滿高密度反轉，由開局超市買豉油的刻意偶遇、假情報試探變節，到商場掩護接頭與木盒定位器反追蹤，連環反轉令觀眾目不暇給。 由郭京飛、宋茜及曹駿主演的12集國安反間諜劇《疾風勁草》昨日（4日）於央視八套（CCTV-8）及優酷開播。（微博@疾風勁草官微） 買豉油偶遇藏伏筆 女間諜反被掌控 劇集開場便在日常細節中暗藏玄機。女間諜林琪（許齡月飾）與國安局副局長梅鶴笙（張晞臨飾）在超市買豉油時初次碰面，看似一場平平無奇的偶遇，實則是梅副局長精",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "油麻地永星大廈58歲巴裔漢梯間暈倒 昏迷送院搶救後不治",
+          "url": "https://hk01.com/sns/article/60418600",
+          "publishedAt": "2026-12-05T12:35:52.000Z",
+          "excerpt": "油麻地有人暈倒不治。今日（5日）上午11時19分，警方接獲永星里1G至1H號永星大廈的住戶報案，指發現一名非華裔男子在大廈一梯間暈倒。救援人員接報到場，將昏迷的男事主送往廣華醫院搶救，惟其後宣告不治。 死者為巴基斯坦裔（58歲），持有本港身份證。他居於上址大廈，其死因仍有待驗屍後確定。據悉，死者生前受疾病困擾。 油麻地永星大廈，一名58歲巴基斯坦裔男子於梯間暈倒，送院搶救後不治。（Google Maps截圖）",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "周星馳重情義私約「生蕃哥」見面 鼓勵對方拍片影埋合照打響頭炮",
+          "url": "https://hk01.com/sns/article/60418539",
+          "publishedAt": "2026-12-05T12:30:49.000Z",
+          "excerpt": "喜劇巨星周星馳（星爺）一直予人現實，人情淡薄的印象，不時被合作過的台前幕後盡數其不是。不過近日，有「香港網上遊戲之父」之稱的資深媒體人施仁毅，就發文道出星爺早前主動邀約不少合作過的人見面，當中包括在1995年電影《百變星君》，資深電影綠葉「盲輝」陳志輝。雖然二人合作不多，交情亦非深，但得悉對方正閒著，便鼓勵他開抖音拍短片講昔日拍戲逸事，更主動合照讓他做生招牌，可謂非常關照。 周星馳主動跟「生蕃」陳志輝見面，並合照為對方的抖音頻道打響頭炮。（施仁毅授權使用） 周星馳跟陳志輝在《百變星君》同場，一齊飾演老師面對一群頑劣學生。（《百變星君》影片截圖） 星爺私下暖心力挺「生蕃哥」開抖音 最近進駐抖音平",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -11894,78 +11981,6 @@
           "url": "https://hk01.com/sns/article/60418593",
           "publishedAt": "2026-12-05T12:06:37.000Z",
           "excerpt": "銅鑼灣發生嚴重交通意外。今日（5日）傍晚6時12分，一輛小巴沿邊寧頓街右轉，途至怡和街交界時，疑撞倒正在過路的一名姓羅老翁（74歲），他頭部受傷，昏迷由救護車送往瑪麗醫院搶救。警方經初步調查，以涉嫌「危險駕駛引致他人身體受嚴重傷害」拘捕肇事姓陳男司機（68歲），他現正被扣留調查。 現場消息指，涉事綠色專線小巴56A線駛至上址行人過路處，有人疑無遵守交通燈過馬路捱撞。 涉事綠色專線小巴事後被拖走。（梁偉權攝） 警員到場調查。（梁偉權攝） 警員到場調查。（梁偉權攝）",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "今日娛樂熱話｜阮浩棕車頂穿火圈失誤｜蔡天鳳生前與方媛情同姊妹",
-          "url": "https://hk01.com/sns/article/60418585",
-          "publishedAt": "2026-12-05T12:00:32.000Z",
-          "excerpt": "",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "特朗普反擊機場改名 簽令將加州國家森林與山峰改名約翰韋恩",
-          "url": "https://hk01.com/sns/article/60418564",
-          "publishedAt": "2026-12-05T12:00:19.000Z",
-          "excerpt": "美國總統特朗普（Donald Trump）周五（12月4日）簽署行政命令，將加州聖伯納地諾國家森林（San Bernardino National Forest）改名為約翰韋恩國家森林（John Wayne National Forest），並指示內政部將鄰近的聖地牙哥峰（Santiago Peak）更名為約翰韋恩峰（John Wayne Peak）。此舉正值加州橙縣（Orange County）日前決定取消機場的約翰韋恩之名，令這位已故影星的歷史評價爭議再度升溫。 據 路透社 報道，特朗普在加州錫米谷（Simi Valley）出席列根國防論壇（Reagan National Defense ",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "錢嘉樂湯盈盈迪士尼跑步狂放閃 11歲細女跑步體能驚人完勝父母",
-          "url": "https://hk01.com/sns/article/60418481",
-          "publishedAt": "2026-12-05T12:00:13.000Z",
-          "excerpt": "圈中模範夫妻錢嘉樂與湯盈盈結婚多年依然恩愛非常，婚後育有兩名千金。近日兩公婆趁著假期，帶同13歲大女錢凱晴（Alyssa）與11歲細女錢凱琪（Kassidy）現身香港迪士尼樂園，一家四口齊齊參加「奇妙跑步嘉年華」的3公里賽事，共度溫馨家庭樂。 湯盈盈一家四口參加迪士尼3公里跑親子跑。（IG@tong_ying_ying） 湯盈盈一家四口參加迪士尼3公里跑親子跑。（IG@tong_ying_ying） 夫婦沿途掛住放閃 賽事當日，一家四口統一穿上粉藍色大會T恤上陣，充滿活力。戴上《魔雪奇緣》主題蝴蝶結帽飾的湯盈盈少女味十足，沿途心情大靚，不斷與老公自拍、對鏡頭歡呼，又在迪士尼城堡及巨型聖誕樹前甜",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "28Hse小紅書貼假租盤廣告 10港漂生失$15萬 警放蛇拘2主腦緝3人",
-          "url": "https://hk01.com/sns/article/60418584",
-          "publishedAt": "2026-12-05T11:35:51.000Z",
-          "excerpt": "近日，有犯罪集團利用本地知名租屋網站及社交平台，張貼虛假的租盤廣告，專門針對「港漂」留學生行騙。騙徒會向受害人推介指定單位，並以低於市價的優惠租金作招徠，吸引他們租用，隨即要求以現金或轉帳形式繳交按金。然而當受害人付款後，才發覺相關單位根本沒有放租，又或者同一個單位被同時租予多名學生，而騙徒亦就此失聯。據悉，涉事網站及平台分別為「28Hse」及「小紅書」。《香港01》正向28Hse.com查詢事件。 警方表示，該集團自今年11月中起開始活躍，單在油尖警區已錄得至少8宗同類案件，涉及至少10名受害人，總損失金額達15萬元。警方經調查後，拘捕兩名集團女主腦，正追緝另外3名在逃人士。據了解，單一損失",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "馬會辦義工獎頒獎禮暨論壇 捐助七個專屬獎項 新設家庭義工類獎",
-          "url": "https://hk01.com/sns/article/60418572",
-          "publishedAt": "2026-12-05T11:34:12.000Z",
-          "excerpt": "馬會今（5日）舉行香港義工獎頒獎禮暨論壇2026，今年馬會透過「賽馬會眾心行善」計劃捐助七個專屬獎項，當中新設的家庭義工類別獎項，鼓勵家庭成員攜手參與義務工作。馬會指，賽馬會眾心行善計劃為期5年，計劃推出至今，已吸引逾25 萬名學生、50+及退休人士參與義工服務，連同平台逾3.3萬名用戶，參加者累計貢獻超過180萬小時義工服務時數，計劃正為學校及社福界制訂義工培訓教材及管理指引。 香港特別行政區行政長官夫人、「香港義工獎」榮譽贊助人暨義工總領袖李林麗嬋（右二）、香港特別行政區政府民政及青年事務局副局長梁宏正（左二）、香港賽馬會董事龔楊恩慈（右一），以及義務工作發展局主席彭韻僖律師（左一）為「香",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "自行分配27/28｜觀塘區、黃大仙區英中面試日期+注意事項",
-          "url": "https://hk01.com/sns/article/60418587",
-          "publishedAt": "2026-12-05T11:31:13.000Z",
-          "excerpt": "【觀塘區／黃大仙區】2027/28學年的升中自行分配學位程序已經展開，各間中學均已上載申請表格至校網，並公布收生要求。有意申請的家長及學生可以在2027年1月14日至18日期間，向不多於兩間中學遞交申請。為方便各位家長及學生尋找心儀學校的資料，「01教育」已經在下文為大家整合所有位於九龍東，即包括觀塘區及黃大仙區的英中的自行分配學額數目、收生準則及面試日期等資料。 觀塘區英中有那些學校？ 觀塘官立中學是觀塘區的英文中學之一。（資料圖片） 觀塘區共有7間英文中學，包括 觀塘官立中學 、 中華基督教會蒙民偉書院 、 觀塘瑪利諾書院 、 順利天主教中學 、 聖言中學 、 聖傑靈女子中學 、 藍田聖保",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "成都小區禁外賣員上樓 機械人送餐每單收0.99元 律師指涉違法",
-          "url": "https://hk01.com/sns/article/60418480",
-          "publishedAt": "2026-12-05T11:30:25.000Z",
-          "excerpt": "近日，成都一小區住戶彭先生投訴，物業禁止外賣員進入大樓，住戶若想外賣送到家門口，必須使用配送機械人並額外支付0.99元（人民幣，下同）。彭先生質疑該收費不合理，點外賣已支付配送費，日常也有支付物業費，且機械人數量不足導致高峰期需多等十多分鐘。有律師指出，相關做法或已構成變相強制消費。 成都小區禁外賣員上樓 。（四川日報） 據《四川日報》報道，投訴人彭先生居住在成都市錦江區保障性租賃住房項目「錦鄰公寓幸福梅林店」，每月繳交每平方米5元的物業管理費。彭先生反映，自今年9月公寓升級人臉識別門禁系統後，物業便禁止外賣員進入大樓，只允許配送機械人上樓。 然而，當機械人將外賣送到家門口時，住戶必須掃碼支付",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "有片｜香港仔華富邨爆水管 鹹水柱噴射逾3米高 未有影響行車線",
-          "url": "https://hk01.com/sns/article/60418583",
-          "publishedAt": "2026-12-05T11:04:59.000Z",
-          "excerpt": "香港仔華富邨發生爆水管事件。今日（5日/星期六）下午3時28分，據報華富邨華樂樓對開行人路，一條地底鹹水管突然爆裂，大量鹹水夾雜泡沫從一個渠蓋位置湧出，水花四濺、並形成逾3米高的水柱。 水柱射上半空逾3米高。（threads/cheung_wai_hin） 有巴士乘客坐車途經時，拍攝了僅4秒鐘的短片並上傳社交媒體：「轉發讓更多人睇」。從現場拍攝的片段可見其威力驚人，而水柱亦已射高過巴士乘客所處的平視高度。鹹水猛烈噴射而出，並向四周擴散，導致鄰近行人路及部分行車路面亦出現積水。 事故發生後，現場交通並未受嚴重影響，暫時無須封路，車輛仍可如常駛經。水務署工程人員接報後，已派員到場閂水掣及進行緊急維",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "薄扶林置富道巴士「甩轆」？城巴：33X線爆胎 車長減速安全停下",
-          "url": "https://hk01.com/sns/article/60418582",
-          "publishedAt": "2026-12-05T10:36:27.000Z",
-          "excerpt": "今日（5日）下午時份，有網民在社交媒體上傳圖片，顯示一輛城巴33X線巴士，在港島西區薄扶林置富道停在路邊、車尾後方有一個車胎的外層外殼，並留言指「架巴士行行吓甩轆」。圖片中亦可見有不少乘客落車，在行人路上等候，當中有人需乘坐輪椅。 圖片上載後惹來不少網民批評，直言帖主「爆呔（車胎）同甩轆都唔識分」，有人指出脫下跌在路面的為「翻倒呔（胎）甩殼」。 涉事巴士停在一旁，甩出的胎殼跌在車尾路面。（圖片來源：FB／馬路的事討論區） 城巴發言人就事件回覆《香港01》。發言人指，周六（12月5日）下午近2時，城巴一輛往數碼港方向的33X號線巴士，駛到置富道期間，車長發現懷疑「爆胎」，隨即減速，並將巴士停靠在",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -11990,6 +12005,14 @@
           "url": "https://hk01.com/sns/article/60418488",
           "publishedAt": "2026-12-05T05:06:11.000Z",
           "excerpt": "一輛七人車昨日（4日）傍晚在油麻地、何文田及九龍城逃避警方追捕，期間「攝車罅」衝紅燈、迎面撞警車等，情況相當驚險。最終七人車在九龍城世運花園迴旋處失控撞欄，司機棄車逃跑，惟被警員成功追上拘捕。 由網上片段及讀者提供影片可見，男司機在世運公園內被警員追捕，跑落港鐵宋皇臺站，就在B1出口對開的行人通道內，被交通警從後飛撲壓在地上制服，動彈不得；交通警員馬上拔出手扣拘捕。 男司機跑至港鐵宋皇臺站B1出口，交通警從後飛撲將他壓在地上制服。（讀者提供） 黑色七人車失事撞欄，被捕人棄車逃走。（Threads/ncch_pix影片截圖） 被捕人棄車徙步狂奔。（Threads/ncch_pix影片截圖） 黑色",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "黃仁勳「指甲變色」成意外焦點 醫生指不像灰指甲：黑甲症或外傷",
+          "url": "https://hk01.com/sns/article/60418473",
+          "publishedAt": "2026-12-05T04:27:00.000Z",
+          "excerpt": "英偉達（又譯輝達，NVIDIA）CEO黃仁勳（Jensen Huang）3日赴美國參議院銀行委員會接受質詢，除了發言內容受到關注，他的指甲也意外成為網路討論焦點。 可以看到他的多根手指指甲呈現灰白、灰黑色，與一般指甲外觀略有不同，引發網友猜測是否感染灰指甲。對此，皮膚科醫生指出，這類指甲變色不一定是灰指甲，也可能與指甲色素沉著有關。 黃仁勳出席聽證會 多根指甲變色照片引發討論 本次聽證會上，現場記者拍下黃仁勳的手部照片，可以看到他的多根手指指甲呈現灰白色及灰黑色，顏色與一般指甲有所不同，意外引發網友討論。 黃仁勳多根手指指甲呈現灰白色及灰黑色，顏色與一般指甲有所不同，意外引發網友討論。（路透社",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -12034,7 +12057,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "有線新聞",
@@ -12042,6 +12065,22 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "水務署遭黑客入侵電子申請系統 受影響全屬公司及團體用戶 不涉個人用戶",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531756/%E6%B0%B4%E5%8B%99%E7%BD%B2%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5%E9%9B%BB%E5%AD%90%E7%94%B3%E8%AB%8B%E7%B3%BB%E7%B5%B1-%E5%8F%97%E5%BD%B1%E9%9F%BF%E5%85%A8%E5%B1%AC%E5%85%AC%E5%8F%B8",
+          "publishedAt": "2026-12-05T13:07:03.000Z",
+          "excerpt": "【有線新聞】水務署遭黑客入侵電子申請系統，受影響全屬公司及團體用戶，不涉個人用戶。",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "警搗破專呃港漂生租屋騙案 涉款15萬 拘兩女、三人在逃",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531740/%E8%AD%A6%E6%90%97%E7%A0%B4%E5%B0%88%E5%91%83%E6%B8%AF%E6%BC%82%E7%94%9F%E7%A7%9F%E5%B1%8B%E9%A8%99%E6%A1%88-%E6%B6%89%E6%AC%BE15%E8%90%AC-%E6%8B%98%E5%85%A9%E5%A5%B3-%E4%B8%89",
+          "publishedAt": "2026-12-05T12:20:23.000Z",
+          "excerpt": "【有線新聞】警方搗破專門針對「港漂」內地留學生租屋騙案，涉及15萬元，拘捕兩名女子。 行動中檢獲展示假身份證的",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "天問二號首次在小行星表面採集樣本 料明年4月帶回地球",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531747/%E5%A4%A9%E5%95%8F%E4%BA%8C%E8%99%9F%E9%A6%96%E6%AC%A1%E5%9C%A8%E5%B0%8F%E8%A1%8C%E6%98%9F%E8%A1%A8%E9%9D%A2%E6%8E%A1%E9%9B%86%E6%A8%A3%E6%9C%AC-%E6%96%99%E6%98%8E%E5%B9%B44%E6%9C%88%E5%B8%B6",
@@ -12185,25 +12224,9 @@
           "excerpt": "【有線新聞】體育爭議解決先導計劃推出至今，已成功處理4宗案件。律政司副司長張國鈞期望日後除了解決體育總會管治問",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "資料外洩｜葛珮帆促清晰企業收集個人資料限制 吳傑莊倡企業通報事故時限為72小時",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531673/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E8%91%9B%E7%8F%AE%E5%B8%86%E4%BF%83%E6%B8%85%E6%99%B0%E4%BC%81%E6%A5%AD%E6%94%B6%E9%9B%86%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E9%99%90%E5%88%B6",
-          "publishedAt": "2026-12-05T05:26:16.000Z",
-          "excerpt": "【有線新聞】政府計劃透過修例加強規管個人資料收集，並引入強制通報以及行政罰款。立法會資訊科技及廣播事務委員會委",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "黃仁勳聽證會作供答「不知道」、「不記得」 逾200次 被批漠視國安",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531667/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83%E4%BD%9C%E4%BE%9B%E7%AD%94-%E4%B8%8D%E7%9F%A5%E9%81%93-%E4%B8%8D%E8%A8%98%E5%BE%97-%E9%80%BE200",
-          "publishedAt": "2026-12-05T04:58:06.000Z",
-          "excerpt": "【有線新聞】美國眾議院公開英偉達行政總裁黃仁勳日前出席閉門聽證會的作供紀錄，黃仁勳回答「不知道」及「不記得」合",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Now 新聞",
@@ -12372,7 +12395,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12541,7 +12564,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12550,10 +12573,26 @@
       "count": 20,
       "stories": [
         {
+          "title": "水務署電子申請系統被黑客入侵 當局正調查是否涉及個人資料外洩",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880441-20261205.htm",
+          "publishedAt": "2026-12-05T13:02:17.000Z",
+          "excerpt": "",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "銅鑼灣74歲男子被小巴撞傷昏迷 司機涉危駕被捕",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880438-20261205.htm",
+          "publishedAt": "2026-12-05T12:35:54.000Z",
+          "excerpt": "一輛小巴在銅鑼灣行駛期間，懷疑撞倒一名正在過馬路的74歲男子，他頭部受傷昏迷，被送往瑪麗醫院治理。68歲小巴男司機涉嫌危險駕駛引致他人身體受嚴重傷害被捕，正被扣留調查。 事發在傍晚6時許，小巴當時沿邊寧頓街北行右轉至怡和街，當駛至交界位置時撞倒傷者。小巴司機通過酒精測試。 編輯：陳樂謙",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
           "title": "李家超：本港正全力推動教育、科技與人才一體化融合發展",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1880436-20261205.htm",
           "publishedAt": "2026-12-05T11:54:21.000Z",
-          "excerpt": "行政長官李家超表示，特區政府早前公布香港首個五年規劃，優質教育是規劃的核心，亦是香港競爭力的基石。他說，本港正全力推動教育、科技與人才一體化融合發展，致力將香港建設成為國際高端人才集聚高地，並正迅速將政策轉化為實際行動。 李家超在一丹獎頒獎典禮作視象致辭，表示北部都會區是本港新經濟引擎，將涵蓋三個大學城。三個大學城的總校園面積約300公頃，會納入超過1000公頃用作科技、產業及社區發展的用地當中。 他提到，本港正增強科研實力，包括將資助研究院研究課程學額增加約30%，並把「香港博士研究生獎學金計劃」的名額由每年400個擴大至550個。另外，本港透過「留學香港」品牌，正積極推廣本港的學術課程、科",
+          "excerpt": "行政長官李家超表示，特區政府早前公布香港首個五年規劃，優質教育是規劃的核心，亦是香港競爭力的基石。他說，本港正全力推動教育、科技與人才一體化融合發展，致力將香港建設成為國際高端人才集聚高地，並正迅速將政策轉化為實際行動。 李家超在一丹獎頒獎典禮作視像致辭，表示北部都會區是本港新經濟引擎，將涵蓋三個大學城。三個大學城的總校園面積約300公頃，會納入超過1000公頃用作科技、產業及社區發展的用地當中。 他提到，本港正增強科研實力，包括將資助研究院研究課程學額增加約30%，並把「香港博士研究生獎學金計劃」的名額由每年400個擴大至550個。另外，本港透過「留學香港」品牌，正積極推廣本港的學術課程、科",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
         },
@@ -12692,25 +12731,9 @@
           "excerpt": "一帶一路專員何力治表示，今年5月行政長官率領商貿代表團到哈薩克及烏茲別克，達成了96項合作協議及諒解備忘錄，是歷屆之冠，當中很多已經落實，包括有哈薩克主權機構在港發行不同人民幣債券。 何力治在本台節目《星期六問責》表示，去年是首年哈薩克的主權機構或者中亞的主權機構在香港發行人民幣債券，去年發行了總共大約30多億人民幣；今年行政長官訪問中亞之後，帶動了一個新的浪潮，今年已經發行超過100億人民幣債券，是去年的三倍，可能未來還會繼續有更多。 他又說，與此同時，亦有香港企業在中亞投資，本港與哈薩克下月開通直航航班之後，相信會帶動更多人民往來與商業活動。 編輯：黃佩珊",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "議員支持政府助企業一次性網絡保安掃描 長遠需企業進行維護",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880391-20261205.htm",
-          "publishedAt": "2026-12-05T00:56:21.000Z",
-          "excerpt": "近期接連有公私營機構或公司遭黑客入侵及個人資料外洩事故。 立法會資訊科技及廣播事務委員會主席邱達根在一個電台節目表示，隨著人工智能發展，有關情況只會越來越多，政府最新提供的免費一次性AI保安掃描是好開始，最重要是行業教育，提高數據意識，包括不需要索取客戶身份證的所有資料。 委員會委員葛珮帆表示，當局協助企業一次性保安掃描後，企業一定要進行長期保安工作，形容照X光後不吃藥也沒有用，網絡保安工作一定要成為經營成本的一部分。 另外，保安事務委員會主席邵家輝在同一節目說，較大型零售商普遍有做科技安全工作，或者外判其他機構負責，但較小型企業意識很低。 委員會委員吳傑莊就表示，政府提出的18項措施之一是修",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "香港會計師公會部分資訊系統被惡意入侵 約11萬人資料外洩",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880375-20261205.htm",
-          "publishedAt": "2026-12-04T18:14:32.000Z",
-          "excerpt": "香港會計師公會表示，昨日獲悉一宗網絡安全事故，初步確認部分資訊系統曾經被惡意入侵，約11萬名現會員、前會員及學生會員的資料，被未經授權存取及盜取，包括姓名、身份證明文件號碼、聯絡地址、電話號碼及電郵地址等。 公會表示高度重視事件，即時啟動內部事故應變機制，採取多項緊急措施，包括加強防火牆及網絡監察防護、重設相關系統及帳戶密碼等。 公會已通報個人資料私隱專員公署和會計及財務匯報局，並已向警方報案，正在核實具體情況，受影響範圍有待進一步調查及確認，公會將會透過電郵通知受影響人士，提供詳情及協助。 編輯：盧曉珊",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "South China Morning Post",
@@ -12722,7 +12745,7 @@
           "title": "Man, 27, held after Hong Kong customs seizes suspected drugs worth HK$5 million",
           "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376981/man-27-held-after-hong-kong-customs-seizes-suspected-drugs-worth-hk5-million",
           "publishedAt": "2026-12-05T11:27:45.000Z",
-          "excerpt": "Hong Kong customs has uncovered an alleged drug manufacturing centre and arrested a 27-year-old man in connection with HK$5 million (US$640,000) in suspected drugs seized during an operation in Yuen Long. The department said on Saturday that officers from its customs drug investigation bureau interc",
+          "excerpt": "Hong Kong customs has uncovered an alleged drug manufacturing centre and arrested a 27-year-old man in connection with HK$5 million (US$640,000) in suspected drugs seized during an operation in Yuen Long. The Customs and Excise Department said on Saturday that officers from its drug investigation bu",
           "source": "South China Morning Post",
           "category": "Hong Kong"
         },
@@ -12735,10 +12758,10 @@
           "category": "Hong Kong"
         },
         {
-          "title": "‘Justice finally served’: Abby Choi’s close friend hails sentences for murderers",
+          "title": "‘Justice finally served’: Abby Choi’s close friend hails murderers’ life sentences",
           "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376977/justice-finally-served-abby-chois-close-friend-hails-sentences-murderers",
           "publishedAt": "2026-12-05T11:00:16.000Z",
-          "excerpt": "A close friend of Hong Kong socialite Abby Choi Tin-fung has said she is relieved to see justice finally served for the model’s murder, adding that she hopes the convicted trio “enjoy” their time in prison for their crime. Joey Wong, who had been a close confidante of Choi for 10 years, also told th",
+          "excerpt": "A close friend of Hong Kong socialite Abby Choi Tin-fung has said she is relieved to see justice finally served for the model’s murder, adding that she hopes the convicted trio “enjoy” their time in prison for their crime. Joey Wong, who was a close confidante of Choi for 10 years, also told the Sou",
           "source": "South China Morning Post",
           "category": "Hong Kong"
         },
@@ -12799,10 +12822,10 @@
           "category": "Hong Kong"
         },
         {
-          "title": "Hong Kong accountants’ institute hacked, data of 110,000 current, ex-members leaked",
+          "title": "Dark web seller lists data on 110,000 at Hong Kong accounting body for US$300",
           "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376954/hong-kong-accountant-institute-hacked-data-110000-current-ex-members-leaked",
           "publishedAt": "2026-12-05T04:06:17.000Z",
-          "excerpt": "The personal data of 110,000 current and former members of the Hong Kong Institute of Certified Public Accountants has been leaked in a cybersecurity breach, the latest in a spate of recent attacks that one lawmaker warned could lead to more scams. Legislators also called for legal amendments that w",
+          "excerpt": "Personal data of 110,000 people linked to Hong Kong’s accounting industry body has been stolen and put up for sale on the dark web for as little as US$300 alongside data hacked earlier from a university, prompting experts to urge tighter website access controls and faster breach reporting. The Hong ",
           "source": "South China Morning Post",
           "category": "Hong Kong"
         },
@@ -12879,7 +12902,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -12887,6 +12910,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "​水務署公布資訊保安事故",
+          "url": "https://www.info.gov.hk/gia/general/202612/05/P2026120500613.htm",
+          "publishedAt": "2026-12-05T12:55:48.000Z",
+          "excerpt": "水務署今日（十二月五日）公布，於十二月三日傍晚獲悉一宗網絡安全事故，涉及黑客非法入侵一個電子申請系統（e-Application System）。受影響的用戶全部屬公司或團體用戶，不涉及個人用戶。 &nbsp; 水務署發言人表示，發現事件後，署方已立即中斷該網絡系統運作及相關電腦伺服器對外連接，並已向警方報案，以及通知個人資料私隱專員公署及數字政策辦公室。 &nbsp; 五個受事故影響的電子申請&mdash;&mdash; 用水效益標籤 、 飲用水器具標籤（飲水機及濾水器） 、 喉管及裝置的一般認可 、大廈優質供水認可（ 食水 及 沖廁水 ）及 在水務設施區域進行活動 現已暫停運作。 &nbs",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
         {
           "title": "多管齊下 鞏固香港國際教育樞紐地位（附圖）",
           "url": "https://www.info.gov.hk/gia/general/202612/05/P2026120400371.htm",
@@ -13038,20 +13069,21 @@
           "excerpt": "為研究及推進AI城市大腦系統建設，確保有關建設有序推進，行政長官於2026年《施政報告》宣布成立AI城市大腦系統工作組（工作組），由政務司司長陳國基擔任組長。陳國基今日（十二月四日）召開工作組首次會議。 陳國基於會議上表示，構建AI城市大腦系統的目的，是以人工智能全面提升城市管理和應急應變效能。透過跨部門數據互聯互通和大數據分析，能讓不同部門掌握更多和更準確的實時資訊，更早辨識及預警風險以提前應對部署，加強跨部門應對極端天氣和重大事件等情況。 系統的首階段建設將以保安局緊急事故監察及支援中心為應用場景，目標是在二〇二七年風季來臨前推出以「極端天氣」為行動主題的主要操作介面，並在二○二八年第一季",
           "source": "香港政府新聞公報",
           "category": "Hong Kong"
-        },
-        {
-          "title": "反非法勞工行動拘二十三人（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400492.htm",
-          "publishedAt": "2026-12-04T08:56:00.000Z",
-          "excerpt": "入境事務處（入境處）於十一月二十七日至昨日（十二月三日）在全港多區展開反非法勞工行動，包括「滙力行動」、「促進行動」、「曙光行動」、「機靈行動」以及「光影行動」。行動中，調查人員搜查了多個目標地點，包括餐廳、裝修單位及建築地盤等，共拘捕十九名懷疑非法勞工及四名涉嫌聘用非法勞工的僱主。被捕的懷疑非法勞工為十五男四女，年齡介乎二十一至五十七歲，當中三名男子持有不允許僱傭工作的擔保書（俗稱「行街紙」），另有一名女子涉嫌行使及管有懷疑偽造身份證。因涉嫌聘用非法勞工被捕的僱主為兩男兩女，年齡介乎三十至六十四歲。有關涉嫌聘用上述非法勞工的僱主的調查仍然在進行中，不排除有更多人被捕。 &nbsp; &nbs",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T12:17:22.272Z"
+      "lastSuccessfulAt": "2026-12-05T13:17:25.853Z"
     }
   ],
   "stories": [
+    {
+      "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
+      "url": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
+      "publishedAt": "2026-12-05T11:57:53.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50772629"
+    },
     {
       "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
       "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
@@ -13069,6 +13101,15 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=50772169"
+    },
+    {
+      "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+      "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+      "publishedAt": "2026-12-05T10:19:11.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50772060"
     },
     {
       "title": "California to require businesses to provide customers with human support",
@@ -13179,15 +13220,6 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50767519"
     },
     {
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "publishedAt": "2026-12-04T21:25:29.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50767100"
-    },
-    {
       "title": "Claude still falls for old jailbreak exploits",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "publishedAt": "2026-12-04T18:03:19.000Z",
@@ -13224,13 +13256,20 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50764235"
     },
     {
-      "title": "The spectrum between coding and vibe coding",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "publishedAt": "2026-12-04T16:33:53.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50763084"
+      "title": "Solitaire is having a moment",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "excerpt": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks th",
+      "source": "The Verge",
+      "category": "Technology"
+    },
+    {
+      "title": "A great new app for saving almost anything",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "excerpt": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodg",
+      "source": "The Verge",
+      "category": "Technology"
     },
     {
       "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
@@ -13377,19 +13416,11 @@
       "category": "Technology"
     },
     {
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "publishedAt": "2026-12-03T22:59:14.000Z",
-      "excerpt": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo",
-      "source": "The Verge",
-      "category": "Technology"
-    },
-    {
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "publishedAt": "2026-12-03T21:47:18.000Z",
-      "excerpt": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvid",
-      "source": "The Verge",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "excerpt": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "source": "WIRED",
       "category": "Technology"
     },
     {
@@ -13541,14 +13572,6 @@
       "url": "https://www.wired.com/review/motorola-signature-27/",
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "excerpt": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
-      "source": "WIRED",
-      "category": "Technology"
-    },
-    {
-      "title": "Farts Are Taking Over the Internet",
-      "url": "https://www.wired.com/story/farts-are-taking-over-the-internet/",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "excerpt": "Data from adult website Clips4Sale shows fart fetish content has been soaring in popularity—and censorship is partly to blame.",
       "source": "WIRED",
       "category": "Technology"
     },
@@ -14423,6 +14446,15 @@
       "discoveryChannel": "curator:Techmeme"
     },
     {
+      "title": "Engadget review recap: Motorola Signature 27, Snap Specs and more",
+      "url": "https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "excerpt": "A roundup of recent reviews from Engadget.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "YouTube is cutting off AI music from subscription revenue",
       "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
       "publishedAt": "2026-12-04T23:38:51.000Z",
@@ -14594,11 +14626,20 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Character.AI reaches a deal to sell what's left of its brand and business",
-      "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
-      "publishedAt": "2026-12-03T12:31:32.000Z",
-      "excerpt": "After going into bankruptcy, Character.AI has sold itself off to a mystery company called Smirks and Pangs Acquisition LLC.",
-      "source": "Engadget",
+      "title": "How to watch Leeds vs Ipswich: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+      "url": "https://www.techradar.com/entertainment/football/watch-leeds-vs-ipswich-premier-league-2026-27",
+      "publishedAt": "2026-12-05T12:45:00.000Z",
+      "excerpt": "How you can watch Leeds vs Ipswich in the Premier League online from anywhere in the world with TV channels, kick-off time included.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "The world's largest floating offshore wind farm just got official approval",
+      "url": "https://www.techradar.com/science/climate-change/the-worlds-largest-floating-offshore-wind-farm-just-got-official-approval-and-its-265-turbines-could-power-up-to-6-million-homes",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "excerpt": "The Scottish government has given the thumbs up to the Ossian development, which could be ready by the mid-2030s.",
+      "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
     },
@@ -14738,6 +14779,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "NYT Connections hints and answers for Saturday, December 5 (game #1273)",
+      "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-5-december-2026",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "NYT Strands hints and answers for Saturday, December 5 (game #1007)",
       "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-5-december-2026",
       "publishedAt": "2026-12-05T00:00:00.000Z",
@@ -14756,29 +14806,11 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "NYT Connections hints and answers for Saturday, December 5 (game #1273)",
-      "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-5-december-2026",
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How to watch Sacred Jewel online – stream on Prime Video",
-      "url": "https://www.techradar.com/entertainment/how-to-watch/watch-sacred-jewel-online-stream-on-prime-video",
-      "publishedAt": "2026-12-04T23:00:00.000Z",
-      "excerpt": "Here's how to watch Sacred Jewel online from anywhere as a young warrior embarks on a dangerous quest to recover a mystical jewel and save his nation in this historical Korean drama.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Ukraine launches even more Starlink drones despite a 100mph limit — as Elon Musk and the State Department continue to play a game of hot potato over responsibility",
-      "url": "https://www.techradar.com/pro/ukraine-launches-even-more-starlink-drones-despite-a-100mph-limit-as-elon-musk-and-the-state-department-continue-to-play-a-game-of-hot-potato-over-responsibility",
-      "publishedAt": "2026-12-04T22:05:00.000Z",
-      "excerpt": "Musk says Washington sets Starshield's speed limit, Rubio says it's Musk's call, and SpaceX says nothing changed. Ukraine's drones are still losing their link at 100mph",
-      "source": "TechRadar",
+      "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
+      "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
+      "publishedAt": "2026-12-05T12:47:10.000Z",
+      "excerpt": "This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods Pro 3 and a surprisingly notable $100 price drop on the brand new Silver (RED) AirPods Max 2 at $100 off . You still have a fleeting chance to land 1TB at $300 off, and the return of A",
+      "source": "9to5Mac",
       "category": "Technology",
       "sourceRole": "publisher"
     },
@@ -14949,15 +14981,6 @@
       "url": "https://9to5mac.com/2026/12/04/bbc-iplayer-for-apple-tv-finally-supports-4k/",
       "publishedAt": "2026-12-04T13:29:06.000Z",
       "excerpt": "The BBC iPlayer app for Apple TV is getting a long-awaited update today that finally brings support for 4K playback. It also includes a handful of other changes to the user interface and navigation. more…",
-      "source": "9to5Mac",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "AirPods 5 with ANC just dropped to under $100 for the first time",
-      "url": "https://9to5mac.com/2026/12/04/airpods-5-with-anc-just-dropped-to-under-100-for-the-first-time/",
-      "publishedAt": "2026-12-04T12:16:54.000Z",
-      "excerpt": "You can now score the current-generation set of AirPods 5 with ANC at under $100 . I seriously love AirPods Pro 3 , and they are clearly the best AirPods (earbuds) you can buy, but the new AirPods 5 feature ANC this time around to deliver some serious value, and are now literally half the price with",
       "source": "9to5Mac",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -15458,6 +15481,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "This chemical engineer turned advertising art director found his passion in 3D art",
+      "url": "https://www.creativebloq.com/features/this-chemical-engineer-turned-advertising-art-director-found-his-passion-in-3d-art",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "excerpt": "\"Clients don’t care much about creativity anymore,\" Andrej Troha says.",
+      "source": "Creative Bloq",
+      "category": "Design",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "How AI sparked an unlikely resurgence of handwriting fonts",
       "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
       "publishedAt": "2026-12-05T12:00:00.000Z",
@@ -15624,15 +15656,6 @@
       "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
       "publishedAt": "2026-12-03T08:00:00.000Z",
       "excerpt": "Sans AI looks like Courier but becomes nonsense when it’s scraped.",
-      "source": "Creative Bloq",
-      "category": "Design",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Creative jobs are changing faster than students can prepare for them, a new report finds",
-      "url": "https://www.creativebloq.com/news/creative-jobs-are-changing-faster-than-students-can-prepare-for-them-a-new-report-finds",
-      "publishedAt": "2026-12-03T07:00:00.000Z",
-      "excerpt": "D&AD’s report says young creatives need new ways to prepare for work as AI changes jobs faster than ever.",
       "source": "Creative Bloq",
       "category": "Design",
       "sourceRole": "publisher"
@@ -16918,6 +16941,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "The First Waltz",
+      "url": "https://www.theatlantic.com/magazine/2027/01/paul-thomas-anderson-cameron-winter-carnegie-hall/689408/?utm_source=feed",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "excerpt": "Paul Thomas Anderson’s new concert film announces the arrival of a rock star.",
+      "source": "The Atlantic",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "A Win for the Kennedy Center, but Not for Trump",
       "url": "https://www.theatlantic.com/culture/2026/12/kennedy-center-renovation/689685/?utm_source=feed",
       "publishedAt": "2026-12-04T21:38:00.000Z",
@@ -17084,15 +17116,6 @@
       "url": "https://www.theatlantic.com/books/2026/12/best-books-2026-emma-cline-marlon-james/689457/?utm_source=feed",
       "publishedAt": "2026-12-03T12:00:00.000Z",
       "excerpt": "The books from 2026 that made us think the most",
-      "source": "The Atlantic",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Humanity Has Reached Its Upper Bound in Math",
-      "url": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/?utm_source=feed",
-      "publishedAt": "2026-12-03T11:00:00.000Z",
-      "excerpt": "The subject is for machines now.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -17494,6 +17517,15 @@
       "category": "Culture"
     },
     {
+      "title": "Anthropic wants to teach Claude morality. Religious scholars have doubts.",
+      "url": "https://www.vox.com/podcasts/513304/ai-god-consciousness-soul-morality-religion",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "excerpt": "The worlds of tech and religion move at very different paces: the former breakneck, the latter methodical. But they converged earlier this year when Anthropic, creator of the Claude family of AI chatbots, invited religious scholars to a series of meetings at the company. Their purpose was to shape C",
+      "source": "Vox",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "RFK Jr.’s new ultra-processed food definition could change our food without making it any healthier",
       "url": "https://www.vox.com/future-perfect/513193/rfk-jr-ultra-processed-foods-definition",
       "publishedAt": "2026-12-04T17:15:00.000Z",
@@ -17660,15 +17692,6 @@
       "url": "https://www.vox.com/advice/511289/gift-giving-budget-planning-buy-less",
       "publishedAt": "2026-11-25T15:15:00.000Z",
       "excerpt": "You don’t need me to tell you it’s expensive out there — groceries and gas cost a fortune, inflation is still hot hot hot, and getting a raise? Maybe next year, babe. If this is relatable for you, you might be dreading the holidays. Maybe not the celebrations, exactly, but the gift giving of it […]",
-      "source": "Vox",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Buy now, pay later is more dangerous than ever",
-      "url": "https://www.vox.com/life/469760/klarna-affirm-afterpay-black-friday",
-      "publishedAt": "2026-11-25T12:45:00.000Z",
-      "excerpt": "An unsettling thing happens almost any time you buy something these days. You get to the checkout page and there’s an offer: Would you like to split this purchase up into four easy interest-free payments? Parting with a smaller amount of money to get something you want sooner is a compelling offer. ",
       "source": "Vox",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -22781,19 +22804,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "There and back",
-      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+      "title": "What exile was like for the first people called ‘refugees’",
+      "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
       "publishedAt": "2026-11-26T11:00:00.000Z",
-      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
+      "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
     },
     {
-      "title": "What exile was like for the first people called ‘refugees’",
-      "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+      "title": "There and back",
+      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
       "publishedAt": "2026-11-26T11:00:00.000Z",
-      "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
+      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -23796,6 +23819,24 @@
       "discoveryChannel": "curator:Waxy"
     },
     {
+      "title": "A sensualist, enraptured by the human body &amp; scornful of abstraction",
+      "url": "https://www.metafilter.com/215410/A-sensualist-enraptured-by-the-human-body-and-scornful-of-abstraction",
+      "publishedAt": "2026-12-05T13:12:28.000Z",
+      "excerpt": "Berger's reputation rests not on a single, incomparable novel, and not even on his sizable and varied œuvre, but on a kind of attitude , adopted since his earliest reviews were published, in the nineteen-fifties. For Berger, the artist did not simply perceive the world; the world trained the artist'",
+      "source": "MetaFilter",
+      "category": "Discover",
+      "sourceRole": "community"
+    },
+    {
+      "title": "Content creators threatened by new technology",
+      "url": "https://www.metafilter.com/215409/Content-creators-threatened-by-new-technology",
+      "publishedAt": "2026-12-05T12:24:10.000Z",
+      "excerpt": "SCRIBES is an animated Adult Swim Short about young Bernard, who finds simple joy as a monastery scribe. Stylish, fast-moving, full of excellent wordplay and almost certainly not a metaphor. Directed by Jac Clinch .",
+      "source": "MetaFilter",
+      "category": "Discover",
+      "sourceRole": "community"
+    },
+    {
       "title": "\"We were told it was impossible\": world's largest wildlife bridge opens",
       "url": "https://www.metafilter.com/215408/We-were-told-it-was-impossible-worlds-largest-wildlife-bridge-opens",
       "publishedAt": "2026-12-05T11:53:22.000Z",
@@ -24275,18 +24316,82 @@
       "discoveryChannel": "curator:Dense Discovery"
     },
     {
-      "title": "75歲劉永神隱逾年激罕露面 曾背家暴污名認花心累事與黎燕珊離婚",
-      "url": "https://hk01.com/sns/article/60418574",
-      "publishedAt": "2026-12-05T12:15:42.000Z",
-      "excerpt": "昔日武打巨星劉永自去年缺席大女劉詠詩（Wynce）的婚宴後，行蹤一直相當低調，轉眼已神隱逾一年。近日終於有網民於內地社交平台流出他的收徒短片，只見現年75歲的他依然潮味十足，狀態大勇。片中劉永戴上黑框圓眼鏡，身穿全黑長身大衣配搭格紋圍巾及淺色破洞牛仔褲，手夾雪茄、翹腳坐在梳化上，氣場十足。 劉永罕有露面。（小紅書影片截圖） 於內地收徒。（小紅書影片截圖） 寶刀未老。（小紅書影片截圖） 曾被指家暴黎燕珊決裂 經歷過三段婚姻、育有三子一女的劉永，早於1992年與黎燕珊拉埋天窗，並誕下長女劉詠詩及次子劉德權。可惜這段婚姻在2000年傳出家暴風波，雙方關係隨即跌至冰點，最終於2004年正式辦妥離婚手續",
+      "title": "楊安妮WinWin曾切肺葉保命 再入院全身麻醉素顏拍片談此刻心情",
+      "url": "https://hk01.com/sns/article/60418577",
+      "publishedAt": "2026-12-05T13:15:35.000Z",
+      "excerpt": "現年30歲的ViuTV藝人楊安妮（WinWin）長年受罕見病「先天性肺動靜脈瘤」困擾，過去曾兩度歷經大手術徘徊鬼門關，今日（5日）她突然在Instagram貼出躺於病床上的自拍短片，透露自己再度入院接受全身麻醉！片中身穿間條病人服的WinWin戴上口罩、完全素顏示人，連眉毛亦未有畫上，見她疲憊不堪的眼神，畫面一度令網民大為擔心。不過她隨即急派定心丸，強調今次只是做全身麻醉身體檢查，得悉檢查結果無事一刻更激動大呼：「十萬級開心！」 楊安妮於2021年參加《全民造星IV》並獲得總決賽第五名，現為ViuTV合約女藝人。（ig@__on.i） 楊安妮今年30歲。（ig@__on.i） Win Win（",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "黃仁勳出軌｜承認主動向黃樂示好 其中2次偷情發生在上海北京",
-      "url": "https://hk01.com/sns/article/60418590",
-      "publishedAt": "2026-12-05T12:07:22.000Z",
-      "excerpt": "英偉達（Nvidia，又譯輝達）行政總裁黃仁勳（Jensen Huang）12月1日出席美國眾議院的閉門聽證會後，委員會4日公布長達253頁的問答文字稿，黃仁勳在接受議員提問期間，承認是自己先向婚外情對象黃樂（Alice Huang）示好，透露兩人有3、4次性關係，其中2次在中國發生。 黃仁勳與婚外情女主角黃樂於2024年在台北國際電腦展上，親有搭肩攬腰的的照片。（Reuters） 黃仁勳在這場聽證會中就他與中國女子黃樂婚外情，以及英偉達是否違反晶片出口管制接受質詢。有議員曾問黃仁勳是誰把黃樂介紹給他認識，黃仁勳回應指是公司銷售團隊，是在英偉達於新加坡的一個慶祝活動上，當時邀請銷售團隊與東南亞",
+      "title": "六合彩結果｜今期12.05頭獎800萬即時攪珠｜中獎號碼+派彩獎金",
+      "url": "https://hk01.com/sns/article/60418595",
+      "publishedAt": "2026-12-05T13:14:27.000Z",
+      "excerpt": "今期六合彩攪珠結果出爐！六合彩Mark Six在星期六（12月05日）進行的攪珠，若以10元一注獨中，估計頭獎可獲高達$8,000,000元彩金。唔講咁多，快快拿出你的六合彩，對一對中了多少個號碼！ 六合彩獎金｜中三四五個字有幾多錢？獎金算法/領取安排/分配 12.05今期六合彩攪珠結果／派彩 六合彩由晚上9:30開始，小編正睇直播，即時更新六合彩攪珠結果！ 中獎號碼： 特別號碼 ： 攪珠期數：26/128 預計頭獎：$8,000,000 資料來源： 香港賽馬會 中獎去個旅行？即搶 Trip.com 酒店5%優惠！ 頭獎：每注獎金$--，--注中 二獎：每注獎金$--，--注中 三獎：每注獎金",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "​STRAY KIDS 12.5啟德演唱會 警拘兩黃牛黨 主辦方作廢28張門票",
+      "url": "https://hk01.com/sns/article/60418603",
+      "publishedAt": "2026-12-05T13:10:07.000Z",
+      "excerpt": "韓國人氣男團Stray Kids世界巡迴演唱會《RUN IT HONG KONG》於今日（12月5日）傍晚5時正，在啟德主場館開唱。警方一連兩日拘捕兩名「黃牛黨」，檢獲多張門票。警方指，經通報後主辦方已將全部涉案門票即時作廢。 韓國人氣男團Stray Kids世界巡迴演唱會《RUN IT HONG KONG》（IG@livenationhk） 警方表示，今日（5日）牛頭角分區人員展開以情報主導的打擊「黃牛票」行動，成功拘捕一名男子，他涉嫌「以高於門票面值的價格出售演唱會門票」。警員隨後於該名男子身上，再搜獲多達27張當晚演唱會門票作炒賣用途。經警方通報後，主辦方已將全部涉案門票即時作廢。 而昨",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "東京JR推人案 小池百合子歸咎抗日電影 環球時報批右翼煽動輿論",
+      "url": "https://hk01.com/sns/article/60418599",
+      "publishedAt": "2026-12-05T13:02:36.000Z",
+      "excerpt": "日本東京JR馬喰町站月台11月30日發生中國籍留學生張雨軒涉嫌把19歲女大學生簗瀨遙推落路軌，導致對方遭列車撞倒死亡的駭人案件後，東京都知事小池百合子12月4日回應時，指「那個國家從早到晚都在播放抗日電影」，意指與此有關，中國官媒《環球時報》發文批評日本右翼不斷拿案件大做文章、煽動輿論，指小池百合子屬當中的代表人物，文章指要正告日本右翼，中國只有歷史教育，沒有反日教育。 日本東京都中央區JR馬喰町站11月30日下午發生一宗涉嫌在月台推人落路軌致死案，圖為20歲中國籍疑犯張雨軒。（NHK截圖） 室友表示，疑犯張雨軒原定會在12月4日返回中國，與母親相聚。（NNN News 影片截圖） 共同網報道",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "赤裸男躺屋苑拒助猝死 家屬索償￥34萬敗訴 法院：非誰死誰有理",
+      "url": "https://hk01.com/sns/article/60418230",
+      "publishedAt": "2026-12-05T13:02:26.000Z",
+      "excerpt": "好心救人反而惹官非！湖南衡陽日前公布1宗侵權責任訴訟判決。當地1名男子凌晨赤裸上身躺臥屋苑公共區域，兩度拒絕清潔工主動關心，清潔工在7分鐘內連續3次撥打120急救及110報警電話才離去，惟男子最終因自身疾病猝死。死者家屬事後入稟控告物業管理公司未盡救助義務，索償逾34萬人民幣（約39.9萬港元）。當地法院一審裁定，物管人員已盡合理義務，駁回家屬全部訴求，並強調不能「誰出事誰有理」。 當地1名男子凌晨赤裸上身躺臥屋苑公共區域，兩度拒絕清潔工主動關心，清潔工在7分鐘內連續3次撥打120急救及110報警電話才離去，惟男子最終因自身疾病猝死。（AI生成圖片） 凌晨赤裸躺屋苑 兩度冷言拒清潔工好意 據內",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "阿Sa蔡卓妍大騷螞蟻腰粉碎懷孕傳聞 誤傳「三喜臨門」不攻自破",
+      "url": "https://hk01.com/sns/article/60418588",
+      "publishedAt": "2026-12-05T13:00:46.000Z",
+      "excerpt": "蔡卓妍（阿Sa）上個月迎來44歲生日，經理人霍汶希（Mani）在社交平台分享多張慶生合照，除了有Sa爸及阿Sa老公林俊賢（Elvis）同場慶祝之外，Mani更形容阿Sa「三喜臨門」，隨即引發外界猜測她有孕。阿Sa其後澄清只是美麗誤會，笑言「搞到人人恭喜我」。日前阿Sa獲邀出席Gucci品牌活動，更以露腰裝上陣，大曬零贅肉纖腰，以實際行動徹底粉碎懷孕傳聞！ 蔡卓妍（阿Sa）上個月迎來44歲生日。（IG@choisaaaa） 阿Sa同老公林俊賢。（IG@choisaaaa） 阿Sa生日與經理人Mani、Sa爸及老公在家中慶祝。（IG@manifokfok） Mani形容阿Sa「三喜臨門」。（IG@",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "今日新聞8分鐘｜蔡天鳳案鐵錘湯煲等首曝光｜福建隧道起火釀26死",
+      "url": "https://hk01.com/sns/article/60418579",
+      "publishedAt": "2026-12-05T13:00:09.000Z",
+      "excerpt": "屯門港鐵巴士疑尿袋起火 女乘客邊問邊踩撲火：有冇滅火筒 有網民昨晚（3日）在Facebook群組「元朗、天水圍、屯門友」表示，港鐵巴士路線「K53有人尿袋爆炸」，事發同日晚上10時45分左右，網民同時上載兩段影片，顯示俗稱「尿袋」的外置充電器在巴士下層起火，有一名女子相信是乘客，走近猛踩希望踩熄火勢，同時大叫「有冇滅火筒？」另一段影片可見，火勢已被撲熄，尿袋仍有餘煙，附近有人表示「鋰電池」、「啲煙好毒」。 新蒲崗客貨車撞兩過馬路女生 網：車又唔睇人 人又唔睇車 新蒲崗發生交通意外。前日（12月1日）下午1時25分，一輛客貨車沿爵祿街行駛，途至近裕富大廈對開，右轉入康強街時，撞倒兩名12歲女學生",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "疾風勁草｜郭京飛暗助周冬雨 借宋茜掩護反被追蹤 3集反轉不斷",
+      "url": "https://hk01.com/sns/article/60418549",
+      "publishedAt": "2026-12-05T12:45:19.000Z",
+      "excerpt": "由郭京飛、宋茜及曹駿領銜主演的12集國安反間諜劇《疾風勁草》昨日（4日）於央視八套（CCTV-8）及優酷開播，首播即奪同時段全國收視冠軍。全劇節奏明快緊湊，單前3集已塞滿高密度反轉，由開局超市買豉油的刻意偶遇、假情報試探變節，到商場掩護接頭與木盒定位器反追蹤，連環反轉令觀眾目不暇給。 由郭京飛、宋茜及曹駿主演的12集國安反間諜劇《疾風勁草》昨日（4日）於央視八套（CCTV-8）及優酷開播。（微博@疾風勁草官微） 買豉油偶遇藏伏筆 女間諜反被掌控 劇集開場便在日常細節中暗藏玄機。女間諜林琪（許齡月飾）與國安局副局長梅鶴笙（張晞臨飾）在超市買豉油時初次碰面，看似一場平平無奇的偶遇，實則是梅副局長精",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "油麻地永星大廈58歲巴裔漢梯間暈倒 昏迷送院搶救後不治",
+      "url": "https://hk01.com/sns/article/60418600",
+      "publishedAt": "2026-12-05T12:35:52.000Z",
+      "excerpt": "油麻地有人暈倒不治。今日（5日）上午11時19分，警方接獲永星里1G至1H號永星大廈的住戶報案，指發現一名非華裔男子在大廈一梯間暈倒。救援人員接報到場，將昏迷的男事主送往廣華醫院搶救，惟其後宣告不治。 死者為巴基斯坦裔（58歲），持有本港身份證。他居於上址大廈，其死因仍有待驗屍後確定。據悉，死者生前受疾病困擾。 油麻地永星大廈，一名58歲巴基斯坦裔男子於梯間暈倒，送院搶救後不治。（Google Maps截圖）",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "周星馳重情義私約「生蕃哥」見面 鼓勵對方拍片影埋合照打響頭炮",
+      "url": "https://hk01.com/sns/article/60418539",
+      "publishedAt": "2026-12-05T12:30:49.000Z",
+      "excerpt": "喜劇巨星周星馳（星爺）一直予人現實，人情淡薄的印象，不時被合作過的台前幕後盡數其不是。不過近日，有「香港網上遊戲之父」之稱的資深媒體人施仁毅，就發文道出星爺早前主動邀約不少合作過的人見面，當中包括在1995年電影《百變星君》，資深電影綠葉「盲輝」陳志輝。雖然二人合作不多，交情亦非深，但得悉對方正閒著，便鼓勵他開抖音拍短片講昔日拍戲逸事，更主動合照讓他做生招牌，可謂非常關照。 周星馳主動跟「生蕃」陳志輝見面，並合照為對方的抖音頻道打響頭炮。（施仁毅授權使用） 周星馳跟陳志輝在《百變星君》同場，一齊飾演老師面對一群頑劣學生。（《百變星君》影片截圖） 星爺私下暖心力挺「生蕃哥」開抖音 最近進駐抖音平",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24295,78 +24400,6 @@
       "url": "https://hk01.com/sns/article/60418593",
       "publishedAt": "2026-12-05T12:06:37.000Z",
       "excerpt": "銅鑼灣發生嚴重交通意外。今日（5日）傍晚6時12分，一輛小巴沿邊寧頓街右轉，途至怡和街交界時，疑撞倒正在過路的一名姓羅老翁（74歲），他頭部受傷，昏迷由救護車送往瑪麗醫院搶救。警方經初步調查，以涉嫌「危險駕駛引致他人身體受嚴重傷害」拘捕肇事姓陳男司機（68歲），他現正被扣留調查。 現場消息指，涉事綠色專線小巴56A線駛至上址行人過路處，有人疑無遵守交通燈過馬路捱撞。 涉事綠色專線小巴事後被拖走。（梁偉權攝） 警員到場調查。（梁偉權攝） 警員到場調查。（梁偉權攝）",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "今日娛樂熱話｜阮浩棕車頂穿火圈失誤｜蔡天鳳生前與方媛情同姊妹",
-      "url": "https://hk01.com/sns/article/60418585",
-      "publishedAt": "2026-12-05T12:00:32.000Z",
-      "excerpt": "",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "特朗普反擊機場改名 簽令將加州國家森林與山峰改名約翰韋恩",
-      "url": "https://hk01.com/sns/article/60418564",
-      "publishedAt": "2026-12-05T12:00:19.000Z",
-      "excerpt": "美國總統特朗普（Donald Trump）周五（12月4日）簽署行政命令，將加州聖伯納地諾國家森林（San Bernardino National Forest）改名為約翰韋恩國家森林（John Wayne National Forest），並指示內政部將鄰近的聖地牙哥峰（Santiago Peak）更名為約翰韋恩峰（John Wayne Peak）。此舉正值加州橙縣（Orange County）日前決定取消機場的約翰韋恩之名，令這位已故影星的歷史評價爭議再度升溫。 據 路透社 報道，特朗普在加州錫米谷（Simi Valley）出席列根國防論壇（Reagan National Defense ",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "錢嘉樂湯盈盈迪士尼跑步狂放閃 11歲細女跑步體能驚人完勝父母",
-      "url": "https://hk01.com/sns/article/60418481",
-      "publishedAt": "2026-12-05T12:00:13.000Z",
-      "excerpt": "圈中模範夫妻錢嘉樂與湯盈盈結婚多年依然恩愛非常，婚後育有兩名千金。近日兩公婆趁著假期，帶同13歲大女錢凱晴（Alyssa）與11歲細女錢凱琪（Kassidy）現身香港迪士尼樂園，一家四口齊齊參加「奇妙跑步嘉年華」的3公里賽事，共度溫馨家庭樂。 湯盈盈一家四口參加迪士尼3公里跑親子跑。（IG@tong_ying_ying） 湯盈盈一家四口參加迪士尼3公里跑親子跑。（IG@tong_ying_ying） 夫婦沿途掛住放閃 賽事當日，一家四口統一穿上粉藍色大會T恤上陣，充滿活力。戴上《魔雪奇緣》主題蝴蝶結帽飾的湯盈盈少女味十足，沿途心情大靚，不斷與老公自拍、對鏡頭歡呼，又在迪士尼城堡及巨型聖誕樹前甜",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "28Hse小紅書貼假租盤廣告 10港漂生失$15萬 警放蛇拘2主腦緝3人",
-      "url": "https://hk01.com/sns/article/60418584",
-      "publishedAt": "2026-12-05T11:35:51.000Z",
-      "excerpt": "近日，有犯罪集團利用本地知名租屋網站及社交平台，張貼虛假的租盤廣告，專門針對「港漂」留學生行騙。騙徒會向受害人推介指定單位，並以低於市價的優惠租金作招徠，吸引他們租用，隨即要求以現金或轉帳形式繳交按金。然而當受害人付款後，才發覺相關單位根本沒有放租，又或者同一個單位被同時租予多名學生，而騙徒亦就此失聯。據悉，涉事網站及平台分別為「28Hse」及「小紅書」。《香港01》正向28Hse.com查詢事件。 警方表示，該集團自今年11月中起開始活躍，單在油尖警區已錄得至少8宗同類案件，涉及至少10名受害人，總損失金額達15萬元。警方經調查後，拘捕兩名集團女主腦，正追緝另外3名在逃人士。據了解，單一損失",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "馬會辦義工獎頒獎禮暨論壇 捐助七個專屬獎項 新設家庭義工類獎",
-      "url": "https://hk01.com/sns/article/60418572",
-      "publishedAt": "2026-12-05T11:34:12.000Z",
-      "excerpt": "馬會今（5日）舉行香港義工獎頒獎禮暨論壇2026，今年馬會透過「賽馬會眾心行善」計劃捐助七個專屬獎項，當中新設的家庭義工類別獎項，鼓勵家庭成員攜手參與義務工作。馬會指，賽馬會眾心行善計劃為期5年，計劃推出至今，已吸引逾25 萬名學生、50+及退休人士參與義工服務，連同平台逾3.3萬名用戶，參加者累計貢獻超過180萬小時義工服務時數，計劃正為學校及社福界制訂義工培訓教材及管理指引。 香港特別行政區行政長官夫人、「香港義工獎」榮譽贊助人暨義工總領袖李林麗嬋（右二）、香港特別行政區政府民政及青年事務局副局長梁宏正（左二）、香港賽馬會董事龔楊恩慈（右一），以及義務工作發展局主席彭韻僖律師（左一）為「香",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "自行分配27/28｜觀塘區、黃大仙區英中面試日期+注意事項",
-      "url": "https://hk01.com/sns/article/60418587",
-      "publishedAt": "2026-12-05T11:31:13.000Z",
-      "excerpt": "【觀塘區／黃大仙區】2027/28學年的升中自行分配學位程序已經展開，各間中學均已上載申請表格至校網，並公布收生要求。有意申請的家長及學生可以在2027年1月14日至18日期間，向不多於兩間中學遞交申請。為方便各位家長及學生尋找心儀學校的資料，「01教育」已經在下文為大家整合所有位於九龍東，即包括觀塘區及黃大仙區的英中的自行分配學額數目、收生準則及面試日期等資料。 觀塘區英中有那些學校？ 觀塘官立中學是觀塘區的英文中學之一。（資料圖片） 觀塘區共有7間英文中學，包括 觀塘官立中學 、 中華基督教會蒙民偉書院 、 觀塘瑪利諾書院 、 順利天主教中學 、 聖言中學 、 聖傑靈女子中學 、 藍田聖保",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "成都小區禁外賣員上樓 機械人送餐每單收0.99元 律師指涉違法",
-      "url": "https://hk01.com/sns/article/60418480",
-      "publishedAt": "2026-12-05T11:30:25.000Z",
-      "excerpt": "近日，成都一小區住戶彭先生投訴，物業禁止外賣員進入大樓，住戶若想外賣送到家門口，必須使用配送機械人並額外支付0.99元（人民幣，下同）。彭先生質疑該收費不合理，點外賣已支付配送費，日常也有支付物業費，且機械人數量不足導致高峰期需多等十多分鐘。有律師指出，相關做法或已構成變相強制消費。 成都小區禁外賣員上樓 。（四川日報） 據《四川日報》報道，投訴人彭先生居住在成都市錦江區保障性租賃住房項目「錦鄰公寓幸福梅林店」，每月繳交每平方米5元的物業管理費。彭先生反映，自今年9月公寓升級人臉識別門禁系統後，物業便禁止外賣員進入大樓，只允許配送機械人上樓。 然而，當機械人將外賣送到家門口時，住戶必須掃碼支付",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "有片｜香港仔華富邨爆水管 鹹水柱噴射逾3米高 未有影響行車線",
-      "url": "https://hk01.com/sns/article/60418583",
-      "publishedAt": "2026-12-05T11:04:59.000Z",
-      "excerpt": "香港仔華富邨發生爆水管事件。今日（5日/星期六）下午3時28分，據報華富邨華樂樓對開行人路，一條地底鹹水管突然爆裂，大量鹹水夾雜泡沫從一個渠蓋位置湧出，水花四濺、並形成逾3米高的水柱。 水柱射上半空逾3米高。（threads/cheung_wai_hin） 有巴士乘客坐車途經時，拍攝了僅4秒鐘的短片並上傳社交媒體：「轉發讓更多人睇」。從現場拍攝的片段可見其威力驚人，而水柱亦已射高過巴士乘客所處的平視高度。鹹水猛烈噴射而出，並向四周擴散，導致鄰近行人路及部分行車路面亦出現積水。 事故發生後，現場交通並未受嚴重影響，暫時無須封路，車輛仍可如常駛經。水務署工程人員接報後，已派員到場閂水掣及進行緊急維",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "薄扶林置富道巴士「甩轆」？城巴：33X線爆胎 車長減速安全停下",
-      "url": "https://hk01.com/sns/article/60418582",
-      "publishedAt": "2026-12-05T10:36:27.000Z",
-      "excerpt": "今日（5日）下午時份，有網民在社交媒體上傳圖片，顯示一輛城巴33X線巴士，在港島西區薄扶林置富道停在路邊、車尾後方有一個車胎的外層外殼，並留言指「架巴士行行吓甩轆」。圖片中亦可見有不少乘客落車，在行人路上等候，當中有人需乘坐輪椅。 圖片上載後惹來不少網民批評，直言帖主「爆呔（車胎）同甩轆都唔識分」，有人指出脫下跌在路面的為「翻倒呔（胎）甩殼」。 涉事巴士停在一旁，甩出的胎殼跌在車尾路面。（圖片來源：FB／馬路的事討論區） 城巴發言人就事件回覆《香港01》。發言人指，周六（12月5日）下午近2時，城巴一輛往數碼港方向的33X號線巴士，駛到置富道期間，車長發現懷疑「爆胎」，隨即減速，並將巴士停靠在",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24391,6 +24424,14 @@
       "url": "https://hk01.com/sns/article/60418488",
       "publishedAt": "2026-12-05T05:06:11.000Z",
       "excerpt": "一輛七人車昨日（4日）傍晚在油麻地、何文田及九龍城逃避警方追捕，期間「攝車罅」衝紅燈、迎面撞警車等，情況相當驚險。最終七人車在九龍城世運花園迴旋處失控撞欄，司機棄車逃跑，惟被警員成功追上拘捕。 由網上片段及讀者提供影片可見，男司機在世運公園內被警員追捕，跑落港鐵宋皇臺站，就在B1出口對開的行人通道內，被交通警從後飛撲壓在地上制服，動彈不得；交通警員馬上拔出手扣拘捕。 男司機跑至港鐵宋皇臺站B1出口，交通警從後飛撲將他壓在地上制服。（讀者提供） 黑色七人車失事撞欄，被捕人棄車逃走。（Threads/ncch_pix影片截圖） 被捕人棄車徙步狂奔。（Threads/ncch_pix影片截圖） 黑色",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "黃仁勳「指甲變色」成意外焦點 醫生指不像灰指甲：黑甲症或外傷",
+      "url": "https://hk01.com/sns/article/60418473",
+      "publishedAt": "2026-12-05T04:27:00.000Z",
+      "excerpt": "英偉達（又譯輝達，NVIDIA）CEO黃仁勳（Jensen Huang）3日赴美國參議院銀行委員會接受質詢，除了發言內容受到關注，他的指甲也意外成為網路討論焦點。 可以看到他的多根手指指甲呈現灰白、灰黑色，與一般指甲外觀略有不同，引發網友猜測是否感染灰指甲。對此，皮膚科醫生指出，這類指甲變色不一定是灰指甲，也可能與指甲色素沉著有關。 黃仁勳出席聽證會 多根指甲變色照片引發討論 本次聽證會上，現場記者拍下黃仁勳的手部照片，可以看到他的多根手指指甲呈現灰白色及灰黑色，顏色與一般指甲有所不同，意外引發網友討論。 黃仁勳多根手指指甲呈現灰白色及灰黑色，顏色與一般指甲有所不同，意外引發網友討論。（路透社",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24432,6 +24473,22 @@
       "publishedAt": "2026-12-05T01:23:13.000Z",
       "excerpt": "12月5日，福建省寧德市瀋海高速吉坑隧道發生大火，死亡人數增至26人，死者多為吸入濃煙致死。有親歷者憶述，當時在隧道內濃煙迎面撲來，隨即棄車向後方狂奔逃生。 據《央視新聞》報道，12月5日凌晨0時許，瀋海高速（瀋陽—海口高速公路）A道1874公里400米處吉坑隧道內（福建省寧德福鼎市至霞浦縣方向），一輛重型半掛牽引車（香港俗稱拖頭車）起火並發生事故，導致後方多車及26人被困。經搜救，證實22人當場死亡，其餘4名傷者已送院救治，事故原因有待調查。 據《新京報》最新報道，福建寧德隧道大火死亡人數增至26人，死者多為吸入濃煙致死。 福建寧德福鼎市應急管理局通報指，目前，火情已撲滅，道路交通管制、傷患",
       "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "水務署遭黑客入侵電子申請系統 受影響全屬公司及團體用戶 不涉個人用戶",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531756/%E6%B0%B4%E5%8B%99%E7%BD%B2%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5%E9%9B%BB%E5%AD%90%E7%94%B3%E8%AB%8B%E7%B3%BB%E7%B5%B1-%E5%8F%97%E5%BD%B1%E9%9F%BF%E5%85%A8%E5%B1%AC%E5%85%AC%E5%8F%B8",
+      "publishedAt": "2026-12-05T13:07:03.000Z",
+      "excerpt": "【有線新聞】水務署遭黑客入侵電子申請系統，受影響全屬公司及團體用戶，不涉個人用戶。",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "警搗破專呃港漂生租屋騙案 涉款15萬 拘兩女、三人在逃",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531740/%E8%AD%A6%E6%90%97%E7%A0%B4%E5%B0%88%E5%91%83%E6%B8%AF%E6%BC%82%E7%94%9F%E7%A7%9F%E5%B1%8B%E9%A8%99%E6%A1%88-%E6%B6%89%E6%AC%BE15%E8%90%AC-%E6%8B%98%E5%85%A9%E5%A5%B3-%E4%B8%89",
+      "publishedAt": "2026-12-05T12:20:23.000Z",
+      "excerpt": "【有線新聞】警方搗破專門針對「港漂」內地留學生租屋騙案，涉及15萬元，拘捕兩名女子。 行動中檢獲展示假身份證的",
+      "source": "有線新聞",
       "category": "Hong Kong"
     },
     {
@@ -24575,22 +24632,6 @@
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531671/%E9%AB%94%E8%82%B2%E7%88%AD%E8%AD%B0%E8%A7%A3%E6%B1%BA%E5%85%88%E5%B0%8E%E8%A8%88%E5%8A%83%E6%88%90%E5%8A%9F%E8%99%95%E7%90%864%E6%A1%88-%E5%BC%B5%E5%9C%8B%E9%88%9E%E5%86%80%E5%85%A9%E5%B9%B4",
       "publishedAt": "2026-12-05T05:35:39.000Z",
       "excerpt": "【有線新聞】體育爭議解決先導計劃推出至今，已成功處理4宗案件。律政司副司長張國鈞期望日後除了解決體育總會管治問",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "資料外洩｜葛珮帆促清晰企業收集個人資料限制 吳傑莊倡企業通報事故時限為72小時",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531673/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E8%91%9B%E7%8F%AE%E5%B8%86%E4%BF%83%E6%B8%85%E6%99%B0%E4%BC%81%E6%A5%AD%E6%94%B6%E9%9B%86%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E9%99%90%E5%88%B6",
-      "publishedAt": "2026-12-05T05:26:16.000Z",
-      "excerpt": "【有線新聞】政府計劃透過修例加強規管個人資料收集，並引入強制通報以及行政罰款。立法會資訊科技及廣播事務委員會委",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "黃仁勳聽證會作供答「不知道」、「不記得」 逾200次 被批漠視國安",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531667/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83%E4%BD%9C%E4%BE%9B%E7%AD%94-%E4%B8%8D%E7%9F%A5%E9%81%93-%E4%B8%8D%E8%A8%98%E5%BE%97-%E9%80%BE200",
-      "publishedAt": "2026-12-05T04:58:06.000Z",
-      "excerpt": "【有線新聞】美國眾議院公開英偉達行政總裁黃仁勳日前出席閉門聽證會的作供紀錄，黃仁勳回答「不知道」及「不記得」合",
       "source": "有線新聞",
       "category": "Hong Kong"
     },
@@ -24915,10 +24956,26 @@
       "category": "Hong Kong"
     },
     {
+      "title": "水務署電子申請系統被黑客入侵 當局正調查是否涉及個人資料外洩",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880441-20261205.htm",
+      "publishedAt": "2026-12-05T13:02:17.000Z",
+      "excerpt": "",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "銅鑼灣74歲男子被小巴撞傷昏迷 司機涉危駕被捕",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880438-20261205.htm",
+      "publishedAt": "2026-12-05T12:35:54.000Z",
+      "excerpt": "一輛小巴在銅鑼灣行駛期間，懷疑撞倒一名正在過馬路的74歲男子，他頭部受傷昏迷，被送往瑪麗醫院治理。68歲小巴男司機涉嫌危險駕駛引致他人身體受嚴重傷害被捕，正被扣留調查。 事發在傍晚6時許，小巴當時沿邊寧頓街北行右轉至怡和街，當駛至交界位置時撞倒傷者。小巴司機通過酒精測試。 編輯：陳樂謙",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "李家超：本港正全力推動教育、科技與人才一體化融合發展",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1880436-20261205.htm",
       "publishedAt": "2026-12-05T11:54:21.000Z",
-      "excerpt": "行政長官李家超表示，特區政府早前公布香港首個五年規劃，優質教育是規劃的核心，亦是香港競爭力的基石。他說，本港正全力推動教育、科技與人才一體化融合發展，致力將香港建設成為國際高端人才集聚高地，並正迅速將政策轉化為實際行動。 李家超在一丹獎頒獎典禮作視象致辭，表示北部都會區是本港新經濟引擎，將涵蓋三個大學城。三個大學城的總校園面積約300公頃，會納入超過1000公頃用作科技、產業及社區發展的用地當中。 他提到，本港正增強科研實力，包括將資助研究院研究課程學額增加約30%，並把「香港博士研究生獎學金計劃」的名額由每年400個擴大至550個。另外，本港透過「留學香港」品牌，正積極推廣本港的學術課程、科",
+      "excerpt": "行政長官李家超表示，特區政府早前公布香港首個五年規劃，優質教育是規劃的核心，亦是香港競爭力的基石。他說，本港正全力推動教育、科技與人才一體化融合發展，致力將香港建設成為國際高端人才集聚高地，並正迅速將政策轉化為實際行動。 李家超在一丹獎頒獎典禮作視像致辭，表示北部都會區是本港新經濟引擎，將涵蓋三個大學城。三個大學城的總校園面積約300公頃，會納入超過1000公頃用作科技、產業及社區發展的用地當中。 他提到，本港正增強科研實力，包括將資助研究院研究課程學額增加約30%，並把「香港博士研究生獎學金計劃」的名額由每年400個擴大至550個。另外，本港透過「留學香港」品牌，正積極推廣本港的學術課程、科",
       "source": "香港電台中文本地新聞",
       "category": "Hong Kong"
     },
@@ -25059,26 +25116,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "議員支持政府助企業一次性網絡保安掃描 長遠需企業進行維護",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880391-20261205.htm",
-      "publishedAt": "2026-12-05T00:56:21.000Z",
-      "excerpt": "近期接連有公私營機構或公司遭黑客入侵及個人資料外洩事故。 立法會資訊科技及廣播事務委員會主席邱達根在一個電台節目表示，隨著人工智能發展，有關情況只會越來越多，政府最新提供的免費一次性AI保安掃描是好開始，最重要是行業教育，提高數據意識，包括不需要索取客戶身份證的所有資料。 委員會委員葛珮帆表示，當局協助企業一次性保安掃描後，企業一定要進行長期保安工作，形容照X光後不吃藥也沒有用，網絡保安工作一定要成為經營成本的一部分。 另外，保安事務委員會主席邵家輝在同一節目說，較大型零售商普遍有做科技安全工作，或者外判其他機構負責，但較小型企業意識很低。 委員會委員吳傑莊就表示，政府提出的18項措施之一是修",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "香港會計師公會部分資訊系統被惡意入侵 約11萬人資料外洩",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880375-20261205.htm",
-      "publishedAt": "2026-12-04T18:14:32.000Z",
-      "excerpt": "香港會計師公會表示，昨日獲悉一宗網絡安全事故，初步確認部分資訊系統曾經被惡意入侵，約11萬名現會員、前會員及學生會員的資料，被未經授權存取及盜取，包括姓名、身份證明文件號碼、聯絡地址、電話號碼及電郵地址等。 公會表示高度重視事件，即時啟動內部事故應變機制，採取多項緊急措施，包括加強防火牆及網絡監察防護、重設相關系統及帳戶密碼等。 公會已通報個人資料私隱專員公署和會計及財務匯報局，並已向警方報案，正在核實具體情況，受影響範圍有待進一步調查及確認，公會將會透過電郵通知受影響人士，提供詳情及協助。 編輯：盧曉珊",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
       "title": "Man, 27, held after Hong Kong customs seizes suspected drugs worth HK$5 million",
       "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376981/man-27-held-after-hong-kong-customs-seizes-suspected-drugs-worth-hk5-million",
       "publishedAt": "2026-12-05T11:27:45.000Z",
-      "excerpt": "Hong Kong customs has uncovered an alleged drug manufacturing centre and arrested a 27-year-old man in connection with HK$5 million (US$640,000) in suspected drugs seized during an operation in Yuen Long. The department said on Saturday that officers from its customs drug investigation bureau interc",
+      "excerpt": "Hong Kong customs has uncovered an alleged drug manufacturing centre and arrested a 27-year-old man in connection with HK$5 million (US$640,000) in suspected drugs seized during an operation in Yuen Long. The Customs and Excise Department said on Saturday that officers from its drug investigation bu",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },
@@ -25091,10 +25132,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "‘Justice finally served’: Abby Choi’s close friend hails sentences for murderers",
+      "title": "‘Justice finally served’: Abby Choi’s close friend hails murderers’ life sentences",
       "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376977/justice-finally-served-abby-chois-close-friend-hails-sentences-murderers",
       "publishedAt": "2026-12-05T11:00:16.000Z",
-      "excerpt": "A close friend of Hong Kong socialite Abby Choi Tin-fung has said she is relieved to see justice finally served for the model’s murder, adding that she hopes the convicted trio “enjoy” their time in prison for their crime. Joey Wong, who had been a close confidante of Choi for 10 years, also told th",
+      "excerpt": "A close friend of Hong Kong socialite Abby Choi Tin-fung has said she is relieved to see justice finally served for the model’s murder, adding that she hopes the convicted trio “enjoy” their time in prison for their crime. Joey Wong, who was a close confidante of Choi for 10 years, also told the Sou",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },
@@ -25155,10 +25196,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "Hong Kong accountants’ institute hacked, data of 110,000 current, ex-members leaked",
+      "title": "Dark web seller lists data on 110,000 at Hong Kong accounting body for US$300",
       "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376954/hong-kong-accountant-institute-hacked-data-110000-current-ex-members-leaked",
       "publishedAt": "2026-12-05T04:06:17.000Z",
-      "excerpt": "The personal data of 110,000 current and former members of the Hong Kong Institute of Certified Public Accountants has been leaked in a cybersecurity breach, the latest in a spate of recent attacks that one lawmaker warned could lead to more scams. Legislators also called for legal amendments that w",
+      "excerpt": "Personal data of 110,000 people linked to Hong Kong’s accounting industry body has been stolen and put up for sale on the dark web for as little as US$300 alongside data hacked earlier from a university, prompting experts to urge tighter website access controls and faster breach reporting. The Hong ",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },
@@ -25232,6 +25273,14 @@
       "publishedAt": "2026-12-04T09:10:07.000Z",
       "excerpt": "The chief of Hong Kong’s biggest power company has vowed to ensure sufficient electricity to fuel the city’s AI development and the Northern Metropolis megaproject, saying the backbone of the grid is taking shape. CLP Power Hong Kong chairman Betty Yuen So Siu-mai’s pledge on Friday followed the gov",
       "source": "South China Morning Post",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "​水務署公布資訊保安事故",
+      "url": "https://www.info.gov.hk/gia/general/202612/05/P2026120500613.htm",
+      "publishedAt": "2026-12-05T12:55:48.000Z",
+      "excerpt": "水務署今日（十二月五日）公布，於十二月三日傍晚獲悉一宗網絡安全事故，涉及黑客非法入侵一個電子申請系統（e-Application System）。受影響的用戶全部屬公司或團體用戶，不涉及個人用戶。 &nbsp; 水務署發言人表示，發現事件後，署方已立即中斷該網絡系統運作及相關電腦伺服器對外連接，並已向警方報案，以及通知個人資料私隱專員公署及數字政策辦公室。 &nbsp; 五個受事故影響的電子申請&mdash;&mdash; 用水效益標籤 、 飲用水器具標籤（飲水機及濾水器） 、 喉管及裝置的一般認可 、大廈優質供水認可（ 食水 及 沖廁水 ）及 在水務設施區域進行活動 現已暫停運作。 &nbs",
+      "source": "香港政府新聞公報",
       "category": "Hong Kong"
     },
     {
@@ -25383,14 +25432,6 @@
       "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400469.htm",
       "publishedAt": "2026-12-04T09:00:00.000Z",
       "excerpt": "為研究及推進AI城市大腦系統建設，確保有關建設有序推進，行政長官於2026年《施政報告》宣布成立AI城市大腦系統工作組（工作組），由政務司司長陳國基擔任組長。陳國基今日（十二月四日）召開工作組首次會議。 陳國基於會議上表示，構建AI城市大腦系統的目的，是以人工智能全面提升城市管理和應急應變效能。透過跨部門數據互聯互通和大數據分析，能讓不同部門掌握更多和更準確的實時資訊，更早辨識及預警風險以提前應對部署，加強跨部門應對極端天氣和重大事件等情況。 系統的首階段建設將以保安局緊急事故監察及支援中心為應用場景，目標是在二〇二七年風季來臨前推出以「極端天氣」為行動主題的主要操作介面，並在二○二八年第一季",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "反非法勞工行動拘二十三人（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400492.htm",
-      "publishedAt": "2026-12-04T08:56:00.000Z",
-      "excerpt": "入境事務處（入境處）於十一月二十七日至昨日（十二月三日）在全港多區展開反非法勞工行動，包括「滙力行動」、「促進行動」、「曙光行動」、「機靈行動」以及「光影行動」。行動中，調查人員搜查了多個目標地點，包括餐廳、裝修單位及建築地盤等，共拘捕十九名懷疑非法勞工及四名涉嫌聘用非法勞工的僱主。被捕的懷疑非法勞工為十五男四女，年齡介乎二十一至五十七歲，當中三名男子持有不允許僱傭工作的擔保書（俗稱「行街紙」），另有一名女子涉嫌行使及管有懷疑偽造身份證。因涉嫌聘用非法勞工被捕的僱主為兩男兩女，年齡介乎三十至六十四歲。有關涉嫌聘用上述非法勞工的僱主的調查仍然在進行中，不排除有更多人被捕。 &nbsp; &nbs",
       "source": "香港政府新聞公報",
       "category": "Hong Kong"
     }

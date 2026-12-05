@@ -2,26 +2,22 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-06",
-  "generatedAt": "2026-12-05T17:17:28.641Z",
-  "collectedAt": "2026-12-05T17:17:28.641Z",
+  "generatedAt": "2026-12-05T18:17:25.533Z",
+  "collectedAt": "2026-12-05T18:17:25.533Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 73,
+  "sourcesUpdated": 74,
   "sourceErrors": [
+    {
+      "source": "Hacker News",
+      "error": "HTTP 502"
+    },
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
     },
     {
       "source": "n+1",
-      "error": "Source returned no recognizable stories"
-    },
-    {
-      "source": "Asian Review of Books",
-      "error": "Source returned no recognizable stories"
-    },
-    {
-      "source": "Dense Discovery",
       "error": "Source returned no recognizable stories"
     }
   ],
@@ -213,6 +209,7 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50770612"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
     },
     {
@@ -382,7 +379,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "WIRED",
@@ -551,7 +548,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Ars Technica",
@@ -560,7 +557,7 @@
       "count": 20,
       "stories": [
         {
-          "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+          "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
           "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
           "publishedAt": "2026-12-05T12:00:40.000Z",
           "excerpt": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
@@ -720,7 +717,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "MIT Technology Review",
@@ -889,7 +886,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "TechCrunch",
@@ -1058,7 +1055,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Next Web",
@@ -1066,6 +1063,15 @@
       "kind": "rss",
       "count": 10,
       "stories": [
+        {
+          "title": "MI6 chief wants crisis hotlines with China and AI testing before release",
+          "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
+          "publishedAt": "2026-12-05T17:30:45.000Z",
+          "excerpt": "The head of MI6 has asked AI developers from Silicon Valley to Shanghai to open their models to independent testers before release. She also called for crisis hotlines with China on AI. Blaise Metreweli, chief of the UK’s Secret Intelligence Service, spoke at the 24th Doha Forum in Qatar on Saturday",
+          "source": "The Next Web",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "China wants humanoid robots to have a one-click off switch for emotions",
           "url": "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch",
@@ -1146,18 +1152,9 @@
           "source": "The Next Web",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "WhatsApp users in Europe can now join group chats from another app",
-          "url": "https://thenextweb.com/news/whatsapp-third-party-group-chats-europe-dma-balsio",
-          "publishedAt": "2026-12-04T17:20:31.000Z",
-          "excerpt": "Meta has enabled WhatsApp group chats with users of third-party apps in Europe, a step required by the Digital Markets Act. Balsio, formerly BirdyChat, is the only partner live so far. Users who have opted in will see a notice in the coming weeks and can control who adds them to such groups. WhatsAp",
-          "source": "The Next Web",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Slashdot",
@@ -1165,6 +1162,15 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "Hottest November Follows Hottest October, with Two Weeks 2C Above Preindustrial Levels",
+          "url": "https://news.slashdot.org/story/26/12/05/0429221/hottest-november-follows-hottest-october-with-two-weeks-2c-above-preindustrial-levels?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+          "publishedAt": "2026-12-05T18:00:00.000Z",
+          "excerpt": "The world experienced six consecutive days of temperatures 2C warmer than preindustrial levels last week. But it was much worse than that, reports Scientific American: \"November 2026 didn't just break the record; it shattered it,\" says climate scientist Zeke Hausfather, who tracks global temperature",
+          "source": "Slashdot",
+          "category": "Technology",
+          "sourceRole": "community"
+        },
         {
           "title": "Nvidia Sent Drafts of America's Export Control Rules to Chinese Companies for Review",
           "url": "https://news.slashdot.org/story/26/12/05/0951207/nvidia-sent-drafts-of-americas-export-control-rules-to-chinese-companies-for-review?utm_source=rss1.0mainlinkanon&utm_medium=feed",
@@ -1290,18 +1296,9 @@
           "source": "Slashdot",
           "category": "Technology",
           "sourceRole": "community"
-        },
-        {
-          "title": "Amazon Breaks Its Own Record With Largest Launch Contract In History",
-          "url": "https://tech.slashdot.org/story/26/12/03/2310255/amazon-breaks-its-own-record-with-largest-launch-contract-in-history?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "publishedAt": "2026-12-04T11:00:00.000Z",
-          "excerpt": "Amazon has signed the largest rocket launch contract in history with Jeff Bezos' Blue Origin, securing 120 New Glenn flights that will deploy more than 5,000 next-generation Amazon Leo broadband satellites. The deal, which could exceed $10 billion, makes Blue Origin Amazon's leading launch provider.",
-          "source": "Slashdot",
-          "category": "Technology",
-          "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Techmeme",
@@ -1309,6 +1306,17 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "publishedAt": "2026-12-05T17:35:01.000Z",
+          "excerpt": "Anthropic : Anthropic and OpenAI confirm their researchers found &ldquo;weaknesses in some of the cryptography that protects the internet&rdquo;, but the findings don't affect NIST PQC &nbsp; &mdash;&nbsp; In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separat",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261205/p12#a261205p12",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
         {
           "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
           "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -1462,20 +1470,9 @@
           "sourceUrl": "https://www.techmeme.com/261204/p47#a261204p47",
           "sourceRole": "curator",
           "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News)",
-          "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
-          "publishedAt": "2026-12-05T01:51:17.000Z",
-          "excerpt": "Steve Kopack / NBC News : The House Foreign Affairs Committee says Jensen Huang &ldquo;claims to lack basic knowledge of Megaspeed&rdquo; and refuses to repeat previous denials of AI chip smuggling &nbsp; &mdash;&nbsp; House members on Friday released a 253-page transcript of the Nvidia CEO's closed",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261204/p46#a261204p46",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Engadget",
@@ -1483,6 +1480,51 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "What is the 80-20 charging rule for your phone battery?",
+          "url": "https://www.engadget.com/2331678/phone-battery-80-20-charging-rule-meaning/",
+          "publishedAt": "2026-12-05T18:15:00.000Z",
+          "excerpt": "Keeping your phone fully charged seems like the safe move, but your battery may disagree. Here's what the 80-20 rule means and why it matters.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "The pros and cons of using a Fitbit instead of a full smartwatch",
+          "url": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch/",
+          "publishedAt": "2026-12-05T18:00:00.000Z",
+          "excerpt": "Is a Fitbit enough, or do you really need a smartwatch? We break down what each one does best so you can pick the right wearable for your wrist.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "5 useful apps you can use on your new Mac mini",
+          "url": "https://www.engadget.com/2331674/useful-mac-mini-apps/",
+          "publishedAt": "2026-12-05T17:45:00.000Z",
+          "excerpt": "Your new Mac mini comes with great apps out of the box, but some of macOS's most handy tools are third-party downloads.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault",
+          "url": "https://www.engadget.com/2337104/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault/",
+          "publishedAt": "2026-12-05T17:31:58.000Z",
+          "excerpt": "The Vault is a trove of gaming history curated by Game Informer editors over three decades.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "How to get your Apple Music Replay 2026",
+          "url": "https://www.engadget.com/2334441/how-to-get-apple-music-replay-2026/",
+          "publishedAt": "2026-12-05T17:30:00.000Z",
+          "excerpt": "It's that time of year again. Apple Music Replay 2026 is now available with a fresh look and some new features. Here's how to join in the fun.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "How long and how far can the DJI Mini 4K drone fly?",
           "url": "https://www.engadget.com/2331669/dji-mini-4k-drone-how-long-far-can-fly/",
@@ -1617,54 +1659,9 @@
           "source": "Engadget",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "How to access the redesigned ChatGPT app",
-          "url": "https://www.engadget.com/2335533/how-to-access-redesigned-chatgpt-app/",
-          "publishedAt": "2026-12-05T13:45:00.000Z",
-          "excerpt": "The redesigned ChatGPT app is reaching more subscribers, and it comes with a new way to get to OpenAI's Dot agents. Here's how to switch it on.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Why Walmart, United and more are under FTC investigation for surveillance pricing",
-          "url": "https://www.engadget.com/2333887/ftc-investigation-walmart-united-surveillance-pricing/",
-          "publishedAt": "2026-12-05T13:30:00.000Z",
-          "excerpt": "Federal regulators want to know if companies are using your data to charge you more. Here's what surveillance pricing is and why it's raising alarms.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Looking for a smartphone with a great camera? You'll want these 11 features",
-          "url": "https://www.engadget.com/2330819/smartphone-great-camera-features-you-want/",
-          "publishedAt": "2026-12-05T13:15:00.000Z",
-          "excerpt": "If you're looking to take the best possible photos with your next phone, cut through the marketing by understanding these camera specs.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "How to find your Amazon Music Delivered 2026",
-          "url": "https://www.engadget.com/2333708/how-to-find-amazon-music-delivery-2026/",
-          "publishedAt": "2026-12-05T13:15:00.000Z",
-          "excerpt": "Only users in a limited number of countries can access the annual recap feature.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Engadget review recap: Motorola Signature 27, Snap Specs and more",
-          "url": "https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/",
-          "publishedAt": "2026-12-05T12:30:00.000Z",
-          "excerpt": "A roundup of recent reviews from Engadget.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "TechRadar",
@@ -1853,7 +1850,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "9to5Mac",
@@ -1861,6 +1858,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Security Bite Podcast: Mac’s biggest privacy change in years, explained",
+          "url": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained/",
+          "publishedAt": "2026-12-05T18:00:48.000Z",
+          "excerpt": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated",
+          "source": "9to5Mac",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Data brokers are selling your family’s details to scammers. Here’s how to stop it",
           "url": "https://9to5mac.com/2026/12/05/data-brokers-selling-family-details-scammers-incogni/",
@@ -2031,18 +2037,9 @@
           "source": "9to5Mac",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on",
-          "url": "https://9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on/",
-          "publishedAt": "2026-12-04T15:10:23.000Z",
-          "excerpt": "iOS 27.3 is coming soon , and it’s a big update for all iPhone users, but especially iPhone Duo owners. Here’s a new setting coming in iOS 27.3 that lots of iPhone Duo users will want to turn on. more…",
-          "source": "9to5Mac",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Humanist Review",
@@ -2231,7 +2228,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "It’s Nice That",
@@ -2420,7 +2417,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Fast Company",
@@ -2564,7 +2561,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Creative Bloq",
@@ -2753,7 +2750,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Sidebar",
@@ -2962,7 +2959,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Creative Boom",
@@ -3131,7 +3128,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3300,7 +3297,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Creative Independent",
@@ -3389,7 +3386,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3558,7 +3555,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "A List Apart",
@@ -3727,7 +3724,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Them",
@@ -3736,10 +3733,28 @@
       "count": 20,
       "stories": [
         {
+          "title": "Gifts Worthy of Your Femme: It’s Deeper Than Just Buying Feminine Things",
+          "url": "https://www.them.us/culture/community/femme-gift-guide",
+          "publishedAt": "2026-12-04T22:32:25.000Z",
+          "excerpt": "When it comes to shopping for femmes, some people think it’ll be a cinch. You’re just shopping for a woman, right? Wrong! Femmes are often the backbone of queer communities defending the most marginalized among us. They’re always willing to take a swing in the name of protection, especially if they ",
+          "source": "Them",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
           "title": "Florence Pugh Knows You Want Her to Play a Lesbian",
           "url": "https://www.them.us/entertainment/celebrity/florence-pugh-lesbian-role",
           "publishedAt": "2026-12-04T22:13:36.000Z",
           "excerpt": "In a new interview with The Hollywood Reporter , Florence Pugh revealed her thoughts about fans who have been wanting her to play a lesbian ever since she starred as Abigail “Abbie” Mortimer in the 2014 British psychological drama The Falling alongside Maisie Williams’ character Lydia “Lamb” Lamont.",
+          "source": "Them",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "A Transgender Woman in ICE Detention Says She Skips Meals So She Can Shower While the Men Eat",
+          "url": "https://www.them.us/politics/transgender-abuse-ice-detention",
+          "publishedAt": "2026-12-04T20:57:52.000Z",
+          "excerpt": "This story originally appeared on The Advocate . For four months, Christy Carrasco said, she was housed with men at the California City Detention Facility , even though the immigration detention center had a women’s section. “I was very afraid and knew I would be in danger, but they didn’t care and ",
           "source": "Them",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -3758,6 +3773,24 @@
           "url": "https://www.them.us/news/elliot-page-protests-nyu",
           "publishedAt": "2026-12-04T19:52:32.000Z",
           "excerpt": "Elliot Page and Chelsea Manning were among the crowd of protesters who gathered outside NYU Langone Health in Manhattan on Thursday, condemning the New York City hospital system’s decision to cease providing gender-affirming care for minors. The rally, organized by members of the Gender Liberation M",
+          "source": "Them",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "U.S. Supreme Court to Hear Parents’ Challenge to a Trans Youth Shelter Law Their Children Never Used",
+          "url": "https://www.them.us/politics/scotus-transgender-shelter-washington",
+          "publishedAt": "2026-12-04T18:57:28.000Z",
+          "excerpt": "This story originally appeared on The Advocate . When a teenager who has left home finds a bed at a licensed shelter in Washington state, the person who calls the parents can usually tell them firsthand where their child is and how they are doing. If the teenager is seeking gender-affirming care, st",
+          "source": "Them",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Senator Dick Durbin Calls Out Trump’s 300th Federal Judge Over His Record Attacking LGBTQ+ Rights",
+          "url": "https://www.them.us/politics/jesus-osete-trump-federal-judge",
+          "publishedAt": "2026-12-04T17:22:29.000Z",
+          "excerpt": "This story originally appeared on The Advocate . A Justice Department official who questioned the legal foundation of marriage equality became President Donald Trump ’s 300th confirmed federal judge Wednesday, despite objections from Sen. Dick Durbin about how the lawyer used his authority in the de",
           "source": "Them",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -3878,45 +3911,9 @@
           "source": "Them",
           "category": "Culture",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "BluntBarbie Is at the Top of Our Wish List for The Body Season Two",
-          "url": "https://www.them.us/entertainment/tv-and-movies/the-body-season-two-bluntbarbie",
-          "publishedAt": "2026-12-02T19:02:58.000Z",
-          "excerpt": "Unless you’ve been living under the largest rock known to man, you're likely already on your second re-watch of Netflix’s aughties-themed sapphic drama The Body . While the show centers around the femme for femme pairing of Anya Butler and Elise Zakaria as they navigate “same-sex attraction” during ",
-          "source": "Them",
-          "category": "Culture",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Sexy Queer Series ‘The Body’ Is Renewed for Second Season on Netflix",
-          "url": "https://www.them.us/entertainment/tv-and-movies/the-body-netflix-season-2",
-          "publishedAt": "2026-12-02T16:30:03.000Z",
-          "excerpt": "This story originally appeared on Out . Just like the sexually-fluid character Elise Zakaria in The Body , the \"daddies\" over at Netflix say \"I just like who I like!\" The streamer announced Wednesday that the hit teen sapphic series is renewed for a second season. The two women who created the popul",
-          "source": "Them",
-          "category": "Culture",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Niecy Nash-Betts Reveals She’s Never Been to a Gay Bar: “I Just Got Here!”",
-          "url": "https://www.them.us/entertainment/celebrity/niecy-nash-betts-gay-bar",
-          "publishedAt": "2026-12-02T16:03:51.000Z",
-          "excerpt": "This story originally appeared on Out . What's on the agenda for 2027? To make the world a gayer place! Since coming out as queer and marrying her partner Jessica Betts in 2020, Niecy Nash-Betts has lived out and proud in all aspects of her fabulous life. The acclaimed actress is staying booked and ",
-          "source": "Them",
-          "category": "Culture",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "La Bola Negra Is Finally on Netflix. Filter Out the Discourse and Watch It",
-          "url": "https://www.them.us/entertainment/tv-and-movies/la-bola-negra",
-          "publishedAt": "2026-12-02T06:12:06.000Z",
-          "excerpt": "La Bola Negra is on Netflix today, December 2. If you haven’t watched it yet, you should . This article could really just be those two sentences, but in the (unfortunately) likely event that you have at least caught wind of the tiresome discourse around the Spanish epic, I wanted to recap how we got",
-          "source": "Them",
-          "category": "Culture",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4105,7 +4102,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Atlantic",
@@ -4294,7 +4291,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The New Yorker",
@@ -4483,7 +4480,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Hyperallergic",
@@ -4718,7 +4715,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Vox",
@@ -4907,7 +4904,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5096,7 +5093,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Conversation",
@@ -5265,7 +5262,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Pew Research Center",
@@ -5434,7 +5431,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "404 Media",
@@ -5563,7 +5560,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Undark",
@@ -5662,7 +5659,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5851,7 +5848,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Noema",
@@ -6040,7 +6037,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "n+1",
@@ -6335,7 +6332,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Quietus",
@@ -6504,7 +6501,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "BFI",
@@ -6673,7 +6670,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6842,7 +6839,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -7011,7 +7008,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Colossal",
@@ -7200,7 +7197,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Pudding",
@@ -7369,7 +7366,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7538,7 +7535,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7667,8 +7664,7 @@
           "category": "Books"
         }
       ],
-      "retained": true,
-      "lastSuccessfulAt": "2026-12-05T16:17:21.915Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Five Books",
@@ -7837,7 +7833,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Book Marks",
@@ -8006,7 +8002,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "London Review of Books",
@@ -8195,7 +8191,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Millions",
@@ -8364,7 +8360,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Literary Hub",
@@ -8533,7 +8529,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Rumpus",
@@ -8722,7 +8718,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8891,7 +8887,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Electric Literature",
@@ -9060,7 +9056,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Paris Review",
@@ -9149,7 +9145,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Offing",
@@ -9338,7 +9334,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Words Without Borders",
@@ -9527,7 +9523,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Mekong Review",
@@ -9716,7 +9712,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "The Marginalian",
@@ -9885,7 +9881,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Daily Nous",
@@ -10054,7 +10050,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Aeon",
@@ -10223,7 +10219,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Psyche",
@@ -10313,19 +10309,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "What exile was like for the first people called ‘refugees’",
-          "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+          "title": "There and back",
+          "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
           "publishedAt": "2026-11-26T11:00:00.000Z",
-          "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
+          "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
         },
         {
-          "title": "There and back",
-          "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+          "title": "What exile was like for the first people called ‘refugees’",
+          "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
           "publishedAt": "2026-11-26T11:00:00.000Z",
-          "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
+          "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
@@ -10412,7 +10408,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Tricycle",
@@ -10581,7 +10577,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10726,7 +10722,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Kottke",
@@ -10935,7 +10931,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Longreads",
@@ -11144,7 +11140,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Waxy",
@@ -11373,13 +11369,13 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "MetaFilter",
       "category": "Discover",
       "kind": "rss",
-      "count": 11,
+      "count": 10,
       "stories": [
         {
           "title": "A sensualist, enraptured by the human body &amp; scornful of abstraction",
@@ -11470,18 +11466,9 @@
           "source": "MetaFilter",
           "category": "Discover",
           "sourceRole": "community"
-        },
-        {
-          "title": "Knights and samurai and wizards and monsters and a walking castle",
-          "url": "https://www.metafilter.com/215400/Knights-and-samurai-and-wizards-and-monsters-and-a-walking-castle",
-          "publishedAt": "2026-12-04T17:33:03.000Z",
-          "excerpt": "Knights of the Wandering Castle is an ongoing webcomic by Luny . The mobile fortress Granborough perches atop the barren castle grounds of the conquered cities of Gaelia, its knights meting justice. Squires Blanc and Samson aspire to protect the innocent, but when they witness ignoble acts committed",
-          "source": "MetaFilter",
-          "category": "Discover",
-          "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11670,7 +11657,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Dense Discovery",
@@ -11879,8 +11866,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "retained": true,
-      "lastSuccessfulAt": "2026-12-05T16:17:21.915Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "香港01",
@@ -11888,6 +11874,46 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "英國MI6局長示警AI或帶來風險 籲西方與中國設立熱線應對危機",
+          "url": "https://hk01.com/sns/article/60418634",
+          "publishedAt": "2026-12-05T18:14:28.000Z",
+          "excerpt": "英國軍情六處（MI6）局長梅特雷韋利（Blaise Metreweli）於12月5日示警，指人工智能（AI）技術可能帶來災難性風險，呼籲西方國家與中國合作防失控，包括設立熱線應對潛在危機。 路透社 5日報道，梅特雷韋利當日在多哈論壇（Doha Forum）發表演講，是她自去年十月執掌軍情六處以來第二次公開講話。 梅特雷韋利表示，AI帶來的風險是真實存在， 在最近幾週已對網絡安全產生的影響 ，而且相關技術也正被外國國家行為者用於加劇衝突，推動化學、生物或自主武器的研發。 2026年12月5日，卡達多哈，英國軍情六處（MI6）局長梅特雷韋利（Blaise Metreweli）在多哈論壇（Doha ",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "石硤尾連鎖快餐店疑塌假天花 女食客「中頭獎」 網民籲送院驗傷",
+          "url": "https://hk01.com/sns/article/60418633",
+          "publishedAt": "2026-12-05T18:02:15.000Z",
+          "excerpt": "有網民在Threads表示，昨晚（5日）7時半左右，和女友人在石硤尾窩仔街一間連鎖快餐店用膳，「差唔多食完嘢嘅時候，塊假天花突然間冧落嚟」，擊中女友人頭部，「衝力都幾大」，職員上前了解，女友人表示沒有大礙，「我哋又趕住走，就冇留低鬧，好彩佢冇事」。 從帖主加上特效的影片和相片可見，用餐區上一幅假天花板跌在地上，露出天花內喉管和電線等結構，該名女食客被擊中頭部後，仍然坐在該座位，並用手摸着左後腦，相信正自行檢查傷勢，一名女職員上前了解情況。 據了解，警方當時沒有接獲相關999報案。 許多網民留言指「你個朋友要去醫院， 仲有去埋醫院個警崗度報警， 個腦撼親要做掃描，如果唔係有瘀血，會死㗎」、「報警",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "方力申赴美特訓：曾因思鄉 邊游邊哭到看不清",
+          "url": "https://hk01.com/sns/article/60418283",
+          "publishedAt": "2026-12-05T18:00:03.000Z",
+          "excerpt": "",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "聖誕童裝2026｜一田、Daiso、3Coins 聖誕裝+頭飾 $88有交易",
+          "url": "https://hk01.com/sns/article/60417466",
+          "publishedAt": "2026-12-05T17:46:11.000Z",
+          "excerpt": "聖誕節將至，想為小朋友準備應節服飾，選購聖誕老人服裝、麋鹿造型服飾及節日頭飾，除了專門派對服裝店，3COINS、一田及DAISO等連鎖店亦有不同選擇，價錢由低至$10的頭飾至約$200的整套服裝都有。 3大連鎖店聖誕穿搭 兒童服裝、頭箍及髮夾低至$10起 1. 3COINS：高顏值連身裙套裝＋毛孩寵物聖誕頭套 日本生活雜貨店3COINS推出多款聖誕主題服飾及配件，當中包括聖誕老人造型髮箍、小熊聖誕頭箍及不同款式的聖誕帽，售價約$26，另外亦有不同造型的頭飾及髮夾，方便小朋友配搭日常服裝，增添節日氣氛。 店內亦有推出聖誕主題裙裝及褲裝套裝，設有80至90cm及100至110cm等不同尺寸，適合不",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "澳門聖誕好去處2026｜15+聖誕活動 倒掛聖誕樹/塔石市集/光影節",
+          "url": "https://hk01.com/sns/article/60418537",
+          "publishedAt": "2026-12-05T17:45:30.000Z",
+          "excerpt": "澳門聖誕2026｜又到聖誕節，澳門各區亦陸續換上節日新裝，不少大型酒店推出聖誕主題裝置，吸引旅客拍照打卡。澳門政府今年亦會在多個公共地方設置節日裝飾，並舉辦聖誕市集及光影活動。《01親子》為大家整合了多個2026年澳門聖誕打卡地點，方便大家計劃聖誕行程。 澳門聖誕好去處2026【1】澳門政府聖誕活動及公共打卡地點 澳門聖誕好去處2026【1.1】 塔石廣場｜聖誕市集免費玩旋轉木馬、小火車 澳門塔石廣場將於2026年12月18日至2027年1月2日舉辦聖誕市集，現場設有24個攤檔，售賣聖誕禮品及節日小食，包括手工藝品、雞蛋仔、可麗餅及蘋果批等。場內亦會設置大型聖誕樹、聖誕馬槽及多個打卡位，並安排",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
         {
           "title": "方力申赴美特訓備戰奧運：訓練量翻倍 適應不了當地的訓練強度",
           "url": "https://hk01.com/sns/article/60418282",
@@ -11929,14 +11955,6 @@
           "category": "Hong Kong"
         },
         {
-          "title": "跑鞋推薦2026/2027｜ASICS Nike等跑鞋最新上架｜跑手實測介紹",
-          "url": "https://hk01.com/sns/article/60398282",
-          "publishedAt": "2026-12-05T16:15:57.000Z",
-          "excerpt": "【跑鞋推薦2026/2027】跑鞋推薦合集，包括ASICS、Nike、adidas、On、New Balance等各大品牌，有資深跑手親身實測，亦有最新上市跑鞋款式資訊，無論是跑步減肥健身一族、跑步新手還是資深馬拉松跑手，買鞋前不妨先閱讀文中的詳細測試報告和鞋評。本文將持續更新各個品牌的最新上架跑鞋。 2026年12月更新：adidas ADIZERO EVO SL 2於12月1日全球上市，Nike Gyakusou系列再度推出新品，12月3日開始發售。 文章摘要： - 第一部份：資深跑手跑鞋實測，包括本地長跑好手黃芷銦及跑手T，以及在2026年芝加哥馬拉松完成「初馬」的市民跑手Jeff - ",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
           "title": "大圍老婦疑非法擺賣遭食環署票控 拒合作推跌職員驚動警方｜有片",
           "url": "https://hk01.com/sns/article/60418626",
           "publishedAt": "2026-12-05T16:06:48.000Z",
@@ -11945,26 +11963,10 @@
           "category": "Hong Kong"
         },
         {
-          "title": "彭博：美國擬放寬對華關鍵礦產限制 有條件下允軍工企進行採購",
-          "url": "https://hk01.com/sns/article/60418627",
-          "publishedAt": "2026-12-05T16:00:44.000Z",
-          "excerpt": "彭博社12月3日報道，美國五角大樓已經向各主要國防承包商表明，即使白宮更嚴格的限制措施在明年1月1日生效，國防部在緊急情況下仍會對中國關鍵礦產給予禁令豁免，以確保美軍獲取所需原材料。這突顯美國軍方在開發替代供應鏈方面仍面臨嚴峻挑戰。 彭博社 引述知情人士報道，供應商此前警告，若只能依賴美國本土和盟友貨源，將無法按時交付美軍在伊朗衝突等軍事行動中所需的導彈、彈藥和發動機等裝備。 美國雖將擺脫對中國關鍵原材料的依賴列為當務之急，但本土工業在擴產上舉步維艱，尤其是長期由中國主導的永磁材料（permanent magnets）和鎢（tungsten）等領域。今年7月，總統特朗普（Donald Trum",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
           "title": "Stray Kids啟德演唱會｜一文看周邊產品掃貨、寄存行李、美食體驗",
           "url": "https://hk01.com/sns/article/60418629",
           "publishedAt": "2026-12-05T15:59:34.000Z",
           "excerpt": "韓國組合Stray Kids今日（15日）在啟德主場館開演唱會，園方提議觀眾體驗「兩手空空睇騷」模式。由選購官方周邊產品、使用行李寄存服務、完成入場安檢，享用場內美食及配套設施，輕鬆自在看演唱會。 啟德體育園邀請武術運動員楊子瑩，體驗「兩手空空嚟睇騷」。（啟德體育園） Stray Kids 啟德演唱會體驗路線 第一站：選購官方周邊產品 周邊產品是演唱會體驗的一部分，為入場增添儀式感。啟德體育園建議提早到場，預留時間選購商品及拍照留念。 啟德體育園邀請武術運動員楊子瑩，體驗「兩手空空嚟睇騷」。（啟德體育園） 第二站：善用寄存服務輕裝上陣 買畢周邊產品後，如果觀眾有攜帶行李、手袋、長傘、水樽等物品",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "崔加寶曾擔憂讀障細仔蠢 周志賢長大高過鄭丹瑞躍升國際模特兒",
-          "url": "https://hk01.com/sns/article/60418560",
-          "publishedAt": "2026-12-05T15:59:10.000Z",
-          "excerpt": "前TVB「銀河十星」崔加寶（前名崔嘉寶）婚後息影相夫教子，日前她罕有帶同高大俊朗的三子周志賢（Dave），作客老友鄭丹瑞（阿旦）的YouTube節目《健康旦》接受專訪。片中穿上背心大騷精壯身形的Dave，一站起身即高出阿旦大半個頭，外形極具國際範！誰料這位如今在倫敦、米蘭及巴黎時裝週行騷的國際模特兒，自幼竟患讀寫障礙，一度令媽媽誤以為「生咁蠢嘅仔」，兩母子在節目中大談當年如何攜手走出陰霾，Dave更真情剖白：「我好驕傲有讀寫障礙！」 前TVB「銀河十星」崔加寶日前罕有帶同三子周志賢（Dave），作客鄭丹瑞的YouTube節目《健康旦》受訪。（YouTube@健康旦） 前TVB「銀河十星」崔加寶",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -11993,18 +11995,18 @@
           "category": "Hong Kong"
         },
         {
-          "title": "政府擬2031年推飲料膠樽紙包責任制 設1000回收點 退還回贈1毫",
-          "url": "https://hk01.com/sns/article/60418580",
-          "publishedAt": "2026-12-05T14:02:02.000Z",
-          "excerpt": "政府就「塑膠飲料容器及紙包飲品盒生產者責任計劃」，周五（4日）向立法會提交文件，建議把容量介乎100毫升至2公升的飲料容器納入規管，要求飲料供應商承擔回收責任。市民可將容器退還至供應商、計劃營運者（例如回收商）或退還點，並獲現金或電子支付形式的回贈，每個不少於0.1元。生產者亦可額外提供同等價值的其他形式，例如超級市場現金券，供市民選擇。政府目標2031年全面推行計劃。 政府建議把容量介乎100毫升至2公升的飲料容器納入規管。（資料圖片） 政府不建議規管即場製作的珍珠奶茶等飲料 政府擬規管容量介乎100毫升至2公升之間的飲料，惟在餐飲處所的銷售點即場製作的飲料，例如以膠杯盛載和膠膜密封的珍珠奶",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
           "title": "傳兩童上巴士後車長逕自開車 家長追截拒開門 九巴：已解僱車長",
           "url": "https://hk01.com/sns/article/60418562",
           "publishedAt": "2026-12-05T13:17:37.000Z",
           "excerpt": "一名家長前日（12月3日）在社交平台發文，指控一名九巴40X號路線車長「嚴重罔顧兒童安全」，指兩名兒童已登車、但明知家長仍未上車的情況下，車長卻關門駛走，導致其兩名子女單獨被留在車上。此外，家長追前截停巴士後，車長卻仍拒絕開門，直至巴士公司其他職員介入才肯放行。 九巴回覆《香港01》查詢指，經仔細調查後已解僱該名車長，並認為有關行為惡劣；強調如發現任何涉嫌違規情況，必定會嚴厲跟進調查，有需要時會採取紀律處分。 帖主指涉事為一輛40X巴士，事發位置在葵涌邨巴士總站。(threads/ ctwan__) 兩小童先登車 家長摺BB車 九巴車長直接開車走 涉事家長在 帖文 中憶述，事發於12月3日下午",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "瀋海高速隧道26死10傷｜5名涉事人員被控制 乘客曾要求下車遭拒",
+          "url": "https://hk01.com/sns/article/60418571",
+          "publishedAt": "2026-12-05T10:24:55.000Z",
+          "excerpt": "12月5日0時許，瀋海高速寧德福鼎段吉坑隧道內發生重型半掛貨車起火事故，已造成26人遇難，10人受傷。此次事故中一輛從山東威海前往福建莆田的客車乘客傷亡嚴重，該客車司機成功逃生，目前被警方控制配合調查。事故原因調查取證和責任認定工作正在迅速展開，客車及貨車駕駛員等5人已被公安機關控制。 一名成功逃生的客車乘客憶述，事發時，大家在車上感到呼吸困難，要求下車，但被司機拒絕。 綜合《 央視新聞 》、《 新京報 》報道，12月5日0時許，瀋海高速寧鼎段吉坑隧道A道1874K+400路段，一輛車號為粵BFR903的重型半掛牽引車牽引粵BXA35掛號車起火併產生大量濃煙，導致途經隧道內的魯BC3986客車",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -12017,39 +12019,23 @@
           "category": "Hong Kong"
         },
         {
+          "title": "黃浩然上《流行都市》穿白褲坐白毛巾？ 主持謝芷倫親解真相",
+          "url": "https://hk01.com/sns/article/60418202",
+          "publishedAt": "2026-12-05T06:00:18.000Z",
+          "excerpt": "黃浩然與沈震軒日前作客無綫資訊節目《流行都市》宣傳由陳恩碩編導、兩人輪流主演之沉浸式長壽音樂劇外傳《Ko's Coffee 的最後一小時》，並接受安德尊（大王）與謝芷倫訪問，豈料節目焦點卻意外落在兩人身下的橙色梳化！有眼利網民發現梳化上鋪了兩塊疑似白色布料，隨即截圖放上Threads直指「亮點：嘉賓坐著白毛巾🧐🧐」，引發網民瘋狂競猜，有人笑指怕黃浩然條白褲「染紅」、有人懷疑「張梳化十年無抹」，甚至嘲諷節目變「漏行都市」。事件熱議多日，兩位《流行都市》女主持林秀怡與謝芷倫先後現身留言，謝芷倫更親揭「白毛巾」真正身份！ 黃浩然與沈震軒日前作客無綫資訊節目《流行都市》，接受安德尊及謝芷倫訪問。 ",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
           "title": "九龍城狂亂駕駛．拘捕一刻｜交通警行人通道飛撲擒犯 撳地上孖葉",
           "url": "https://hk01.com/sns/article/60418488",
           "publishedAt": "2026-12-05T05:06:11.000Z",
           "excerpt": "一輛七人車昨日（4日）傍晚在油麻地、何文田及九龍城逃避警方追捕，期間「攝車罅」衝紅燈、迎面撞警車等，情況相當驚險。最終七人車在九龍城世運花園迴旋處失控撞欄，司機棄車逃跑，惟被警員成功追上拘捕。 由網上片段及讀者提供影片可見，男司機在世運公園內被警員追捕，跑落港鐵宋皇臺站，就在B1出口對開的行人通道內，被交通警從後飛撲壓在地上制服，動彈不得；交通警員馬上拔出手扣拘捕。 男司機跑至港鐵宋皇臺站B1出口，交通警從後飛撲將他壓在地上制服。（讀者提供） 黑色七人車失事撞欄，被捕人棄車逃走。（Threads/ncch_pix影片截圖） 被捕人棄車徙步狂奔。（Threads/ncch_pix影片截圖） 黑色",
           "source": "香港01",
           "category": "Hong Kong"
-        },
-        {
-          "title": "黃仁勳「指甲變色」成意外焦點 醫生指不像灰指甲：黑甲症或外傷",
-          "url": "https://hk01.com/sns/article/60418473",
-          "publishedAt": "2026-12-05T04:27:00.000Z",
-          "excerpt": "英偉達（又譯輝達，NVIDIA）CEO黃仁勳（Jensen Huang）3日赴美國參議院銀行委員會接受質詢，除了發言內容受到關注，他的指甲也意外成為網路討論焦點。 可以看到他的多根手指指甲呈現灰白、灰黑色，與一般指甲外觀略有不同，引發網友猜測是否感染灰指甲。對此，皮膚科醫生指出，這類指甲變色不一定是灰指甲，也可能與指甲色素沉著有關。 黃仁勳出席聽證會 多根指甲變色照片引發討論 本次聽證會上，現場記者拍下黃仁勳的手部照片，可以看到他的多根手指指甲呈現灰白色及灰黑色，顏色與一般指甲有所不同，意外引發網友討論。 黃仁勳多根手指指甲呈現灰白色及灰黑色，顏色與一般指甲有所不同，意外引發網友討論。（路透社",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "蔡天鳳案｜鄺球擁豪宅 還尚德邨公屋綠表購居屋 觸發房委改政策",
-          "url": "https://hk01.com/sns/article/60417871",
-          "publishedAt": "2026-12-05T04:00:16.000Z",
-          "excerpt": "2023年蔡天鳳碎屍案，揭發前家翁鄺球在持有何文田加多利山豪宅KADOORIA時，交還尚德邨尚義樓單位，以「綠表」資格優先購入荃灣一手居屋，引發社會對公營房屋資源分配的爭議，並促使房委會收緊綠表申請人擁有住宅物業的限制，令綠表與白表看齊，即所有成員兩年內都不能擁有香港物業。 【蔡天鳳案・專頁】 鄺家曾居於尚德邨尚義樓一段時間。 （資料圖片) 鄺家曾住尚德邨 擁豪宅後仍免地價優先購居屋 資料顯示，鄺球一家曾入住將軍澳尚德邨一單位一段時間，並空置一段時間，2019年10月鄺球以樓價7280萬元（折實約6000萬元）購入加多利山涉事豪宅，2020年7月，鄺球以綠表資格（免補地價）218.2萬元購入荃",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "蔡天鳳｜龍尾村單位業主父 斥鄺父子恐怖至極 強調不租賣擬自住",
-          "url": "https://hk01.com/sns/article/60418025",
-          "publishedAt": "2026-12-05T02:30:31.000Z",
-          "excerpt": "名媛蔡天鳳（Abby Choi）遭鄺氏三父子謀殺肢解案（HCCC 198/2025），8人陪審團退庭商議後，裁定三名被告鄺港傑、鄺球及鄺港智謀殺罪成。在法庭裁決及判刑之際，《香港01》獨家訪問大埔龍尾村涉事地下單位的業主父親，他坦言事件發生後只想面對與接受，連日來連新聞也沒有看，只盼外界給予空間讓他及家人淡忘事件、重過正常生活。 他強調「事唔係自己做，問心無愧」，指單位現時安放了亡母的神主牌及擺放其裝修工具；又代表身為業主的女兒表明「呢間屋點都唔會賣」，亦不會再出租，日後打算自住。談及兇徒在屋內肢解死者，他直斥對方埋沒良心、「呢種人真係恐怖到極點」。 涉案龍尾村單位業主父親指，「件事喺我哋心目",
-          "source": "香港01",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "有線新聞",
@@ -12218,7 +12204,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Now 新聞",
@@ -12387,7 +12373,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12556,7 +12542,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12725,7 +12711,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "South China Morning Post",
@@ -12894,7 +12880,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13063,7 +13049,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-05T17:17:28.641Z"
+      "lastSuccessfulAt": "2026-12-05T18:17:25.533Z"
     }
   ],
   "stories": [
@@ -13568,7 +13554,7 @@
       "category": "Technology"
     },
     {
-      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
       "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "publishedAt": "2026-12-05T12:00:40.000Z",
       "excerpt": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
@@ -14048,6 +14034,15 @@
       "category": "Technology"
     },
     {
+      "title": "MI6 chief wants crisis hotlines with China and AI testing before release",
+      "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
+      "publishedAt": "2026-12-05T17:30:45.000Z",
+      "excerpt": "The head of MI6 has asked AI developers from Silicon Valley to Shanghai to open their models to independent testers before release. She also called for crisis hotlines with China on AI. Blaise Metreweli, chief of the UK’s Secret Intelligence Service, spoke at the 24th Doha Forum in Qatar on Saturday",
+      "source": "The Next Web",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "China wants humanoid robots to have a one-click off switch for emotions",
       "url": "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch",
       "publishedAt": "2026-12-05T17:06:12.000Z",
@@ -14129,13 +14124,13 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "WhatsApp users in Europe can now join group chats from another app",
-      "url": "https://thenextweb.com/news/whatsapp-third-party-group-chats-europe-dma-balsio",
-      "publishedAt": "2026-12-04T17:20:31.000Z",
-      "excerpt": "Meta has enabled WhatsApp group chats with users of third-party apps in Europe, a step required by the Digital Markets Act. Balsio, formerly BirdyChat, is the only partner live so far. Users who have opted in will see a notice in the coming weeks and can control who adds them to such groups. WhatsAp",
-      "source": "The Next Web",
+      "title": "Hottest November Follows Hottest October, with Two Weeks 2C Above Preindustrial Levels",
+      "url": "https://news.slashdot.org/story/26/12/05/0429221/hottest-november-follows-hottest-october-with-two-weeks-2c-above-preindustrial-levels?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "publishedAt": "2026-12-05T18:00:00.000Z",
+      "excerpt": "The world experienced six consecutive days of temperatures 2C warmer than preindustrial levels last week. But it was much worse than that, reports Scientific American: \"November 2026 didn't just break the record; it shattered it,\" says climate scientist Zeke Hausfather, who tracks global temperature",
+      "source": "Slashdot",
       "category": "Technology",
-      "sourceRole": "publisher"
+      "sourceRole": "community"
     },
     {
       "title": "Nvidia Sent Drafts of America's Export Control Rules to Chinese Companies for Review",
@@ -14264,13 +14259,15 @@
       "sourceRole": "community"
     },
     {
-      "title": "Amazon Breaks Its Own Record With Largest Launch Contract In History",
-      "url": "https://tech.slashdot.org/story/26/12/03/2310255/amazon-breaks-its-own-record-with-largest-launch-contract-in-history?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "publishedAt": "2026-12-04T11:00:00.000Z",
-      "excerpt": "Amazon has signed the largest rocket launch contract in history with Jeff Bezos' Blue Origin, securing 120 New Glenn flights that will deploy more than 5,000 next-generation Amazon Leo broadband satellites. The deal, which could exceed $10 billion, makes Blue Origin Amazon's leading launch provider.",
-      "source": "Slashdot",
+      "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publishedAt": "2026-12-05T17:35:01.000Z",
+      "excerpt": "Anthropic : Anthropic and OpenAI confirm their researchers found &ldquo;weaknesses in some of the cryptography that protects the internet&rdquo;, but the findings don't affect NIST PQC &nbsp; &mdash;&nbsp; In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separat",
+      "source": "Techmeme",
       "category": "Technology",
-      "sourceRole": "community"
+      "sourceUrl": "https://www.techmeme.com/261205/p12#a261205p12",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
     },
     {
       "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
@@ -14427,15 +14424,49 @@
       "discoveryChannel": "curator:Techmeme"
     },
     {
-      "title": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News)",
-      "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
-      "publishedAt": "2026-12-05T01:51:17.000Z",
-      "excerpt": "Steve Kopack / NBC News : The House Foreign Affairs Committee says Jensen Huang &ldquo;claims to lack basic knowledge of Megaspeed&rdquo; and refuses to repeat previous denials of AI chip smuggling &nbsp; &mdash;&nbsp; House members on Friday released a 253-page transcript of the Nvidia CEO's closed",
-      "source": "Techmeme",
+      "title": "What is the 80-20 charging rule for your phone battery?",
+      "url": "https://www.engadget.com/2331678/phone-battery-80-20-charging-rule-meaning/",
+      "publishedAt": "2026-12-05T18:15:00.000Z",
+      "excerpt": "Keeping your phone fully charged seems like the safe move, but your battery may disagree. Here's what the 80-20 rule means and why it matters.",
+      "source": "Engadget",
       "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261204/p46#a261204p46",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "The pros and cons of using a Fitbit instead of a full smartwatch",
+      "url": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch/",
+      "publishedAt": "2026-12-05T18:00:00.000Z",
+      "excerpt": "Is a Fitbit enough, or do you really need a smartwatch? We break down what each one does best so you can pick the right wearable for your wrist.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "5 useful apps you can use on your new Mac mini",
+      "url": "https://www.engadget.com/2331674/useful-mac-mini-apps/",
+      "publishedAt": "2026-12-05T17:45:00.000Z",
+      "excerpt": "Your new Mac mini comes with great apps out of the box, but some of macOS's most handy tools are third-party downloads.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault",
+      "url": "https://www.engadget.com/2337104/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault/",
+      "publishedAt": "2026-12-05T17:31:58.000Z",
+      "excerpt": "The Vault is a trove of gaming history curated by Game Informer editors over three decades.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "How to get your Apple Music Replay 2026",
+      "url": "https://www.engadget.com/2334441/how-to-get-apple-music-replay-2026/",
+      "publishedAt": "2026-12-05T17:30:00.000Z",
+      "excerpt": "It's that time of year again. Apple Music Replay 2026 is now available with a fresh look and some new features. Here's how to join in the fun.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
     },
     {
       "title": "How long and how far can the DJI Mini 4K drone fly?",
@@ -14568,51 +14599,6 @@
       "url": "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/",
       "publishedAt": "2026-12-05T14:00:00.000Z",
       "excerpt": "Samsung could be barred from importing some Galaxy S25 phones after a patent ruling. Here's what the decision covers and what could happen next for owners.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How to access the redesigned ChatGPT app",
-      "url": "https://www.engadget.com/2335533/how-to-access-redesigned-chatgpt-app/",
-      "publishedAt": "2026-12-05T13:45:00.000Z",
-      "excerpt": "The redesigned ChatGPT app is reaching more subscribers, and it comes with a new way to get to OpenAI's Dot agents. Here's how to switch it on.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Why Walmart, United and more are under FTC investigation for surveillance pricing",
-      "url": "https://www.engadget.com/2333887/ftc-investigation-walmart-united-surveillance-pricing/",
-      "publishedAt": "2026-12-05T13:30:00.000Z",
-      "excerpt": "Federal regulators want to know if companies are using your data to charge you more. Here's what surveillance pricing is and why it's raising alarms.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Looking for a smartphone with a great camera? You'll want these 11 features",
-      "url": "https://www.engadget.com/2330819/smartphone-great-camera-features-you-want/",
-      "publishedAt": "2026-12-05T13:15:00.000Z",
-      "excerpt": "If you're looking to take the best possible photos with your next phone, cut through the marketing by understanding these camera specs.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How to find your Amazon Music Delivered 2026",
-      "url": "https://www.engadget.com/2333708/how-to-find-amazon-music-delivery-2026/",
-      "publishedAt": "2026-12-05T13:15:00.000Z",
-      "excerpt": "Only users in a limited number of countries can access the annual recap feature.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Engadget review recap: Motorola Signature 27, Snap Specs and more",
-      "url": "https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/",
-      "publishedAt": "2026-12-05T12:30:00.000Z",
-      "excerpt": "A roundup of recent reviews from Engadget.",
       "source": "Engadget",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14798,6 +14784,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Security Bite Podcast: Mac’s biggest privacy change in years, explained",
+      "url": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained/",
+      "publishedAt": "2026-12-05T18:00:48.000Z",
+      "excerpt": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated",
+      "source": "9to5Mac",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Data brokers are selling your family’s details to scammers. Here’s how to stop it",
       "url": "https://9to5mac.com/2026/12/05/data-brokers-selling-family-details-scammers-incogni/",
       "publishedAt": "2026-12-05T17:00:00.000Z",
@@ -14964,15 +14959,6 @@
       "url": "https://9to5mac.com/2026/12/04/retired-teacher-hid-airtags-inside-stuffed-animals-caught-thieves-stealing-donations-for-kids/",
       "publishedAt": "2026-12-04T16:05:05.000Z",
       "excerpt": "AirTags are designed to help you find lost items, but one retired teacher in North Texas found another convenient use for them: catching thieves who were stealing donations intended for kids. more…",
-      "source": "9to5Mac",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on",
-      "url": "https://9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on/",
-      "publishedAt": "2026-12-04T15:10:23.000Z",
-      "excerpt": "iOS 27.3 is coming soon , and it’s a big update for all iPhone users, but especially iPhone Duo owners. Here’s a new setting coming in iOS 27.3 that lots of iPhone Duo users will want to turn on. more…",
       "source": "9to5Mac",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -16573,10 +16559,28 @@
       "category": "Design"
     },
     {
+      "title": "Gifts Worthy of Your Femme: It’s Deeper Than Just Buying Feminine Things",
+      "url": "https://www.them.us/culture/community/femme-gift-guide",
+      "publishedAt": "2026-12-04T22:32:25.000Z",
+      "excerpt": "When it comes to shopping for femmes, some people think it’ll be a cinch. You’re just shopping for a woman, right? Wrong! Femmes are often the backbone of queer communities defending the most marginalized among us. They’re always willing to take a swing in the name of protection, especially if they ",
+      "source": "Them",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Florence Pugh Knows You Want Her to Play a Lesbian",
       "url": "https://www.them.us/entertainment/celebrity/florence-pugh-lesbian-role",
       "publishedAt": "2026-12-04T22:13:36.000Z",
       "excerpt": "In a new interview with The Hollywood Reporter , Florence Pugh revealed her thoughts about fans who have been wanting her to play a lesbian ever since she starred as Abigail “Abbie” Mortimer in the 2014 British psychological drama The Falling alongside Maisie Williams’ character Lydia “Lamb” Lamont.",
+      "source": "Them",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "A Transgender Woman in ICE Detention Says She Skips Meals So She Can Shower While the Men Eat",
+      "url": "https://www.them.us/politics/transgender-abuse-ice-detention",
+      "publishedAt": "2026-12-04T20:57:52.000Z",
+      "excerpt": "This story originally appeared on The Advocate . For four months, Christy Carrasco said, she was housed with men at the California City Detention Facility , even though the immigration detention center had a women’s section. “I was very afraid and knew I would be in danger, but they didn’t care and ",
       "source": "Them",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -16595,6 +16599,24 @@
       "url": "https://www.them.us/news/elliot-page-protests-nyu",
       "publishedAt": "2026-12-04T19:52:32.000Z",
       "excerpt": "Elliot Page and Chelsea Manning were among the crowd of protesters who gathered outside NYU Langone Health in Manhattan on Thursday, condemning the New York City hospital system’s decision to cease providing gender-affirming care for minors. The rally, organized by members of the Gender Liberation M",
+      "source": "Them",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "U.S. Supreme Court to Hear Parents’ Challenge to a Trans Youth Shelter Law Their Children Never Used",
+      "url": "https://www.them.us/politics/scotus-transgender-shelter-washington",
+      "publishedAt": "2026-12-04T18:57:28.000Z",
+      "excerpt": "This story originally appeared on The Advocate . When a teenager who has left home finds a bed at a licensed shelter in Washington state, the person who calls the parents can usually tell them firsthand where their child is and how they are doing. If the teenager is seeking gender-affirming care, st",
+      "source": "Them",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Senator Dick Durbin Calls Out Trump’s 300th Federal Judge Over His Record Attacking LGBTQ+ Rights",
+      "url": "https://www.them.us/politics/jesus-osete-trump-federal-judge",
+      "publishedAt": "2026-12-04T17:22:29.000Z",
+      "excerpt": "This story originally appeared on The Advocate . A Justice Department official who questioned the legal foundation of marriage equality became President Donald Trump ’s 300th confirmed federal judge Wednesday, despite objections from Sen. Dick Durbin about how the lawyer used his authority in the de",
       "source": "Them",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -16712,42 +16734,6 @@
       "url": "https://www.them.us/politics/maine-trans-healthcare",
       "publishedAt": "2026-12-02T20:06:07.000Z",
       "excerpt": "As rising numbers of transgender people seek gender-affirming health care in Maine, a new report found that it is becoming more difficult to receive these services. A new report from the Portland Press Herald in collaboration with the USC Annenberg Center for Health Journalism, found that trans peop",
-      "source": "Them",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "BluntBarbie Is at the Top of Our Wish List for The Body Season Two",
-      "url": "https://www.them.us/entertainment/tv-and-movies/the-body-season-two-bluntbarbie",
-      "publishedAt": "2026-12-02T19:02:58.000Z",
-      "excerpt": "Unless you’ve been living under the largest rock known to man, you're likely already on your second re-watch of Netflix’s aughties-themed sapphic drama The Body . While the show centers around the femme for femme pairing of Anya Butler and Elise Zakaria as they navigate “same-sex attraction” during ",
-      "source": "Them",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Sexy Queer Series ‘The Body’ Is Renewed for Second Season on Netflix",
-      "url": "https://www.them.us/entertainment/tv-and-movies/the-body-netflix-season-2",
-      "publishedAt": "2026-12-02T16:30:03.000Z",
-      "excerpt": "This story originally appeared on Out . Just like the sexually-fluid character Elise Zakaria in The Body , the \"daddies\" over at Netflix say \"I just like who I like!\" The streamer announced Wednesday that the hit teen sapphic series is renewed for a second season. The two women who created the popul",
-      "source": "Them",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Niecy Nash-Betts Reveals She’s Never Been to a Gay Bar: “I Just Got Here!”",
-      "url": "https://www.them.us/entertainment/celebrity/niecy-nash-betts-gay-bar",
-      "publishedAt": "2026-12-02T16:03:51.000Z",
-      "excerpt": "This story originally appeared on Out . What's on the agenda for 2027? To make the world a gayer place! Since coming out as queer and marrying her partner Jessica Betts in 2020, Niecy Nash-Betts has lived out and proud in all aspects of her fabulous life. The acclaimed actress is staying booked and ",
-      "source": "Them",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "La Bola Negra Is Finally on Netflix. Filter Out the Discourse and Watch It",
-      "url": "https://www.them.us/entertainment/tv-and-movies/la-bola-negra",
-      "publishedAt": "2026-12-02T06:12:06.000Z",
-      "excerpt": "La Bola Negra is on Netflix today, December 2. If you haven’t watched it yet, you should . This article could really just be those two sentences, but in the (unfortunately) likely event that you have at least caught wind of the tiresome discourse around the Spanish epic, I wanted to recap how we got",
       "source": "Them",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -22796,19 +22782,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "What exile was like for the first people called ‘refugees’",
-      "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+      "title": "There and back",
+      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
       "publishedAt": "2026-11-26T11:00:00.000Z",
-      "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
+      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
     },
     {
-      "title": "There and back",
-      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+      "title": "What exile was like for the first people called ‘refugees’",
+      "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
       "publishedAt": "2026-11-26T11:00:00.000Z",
-      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
+      "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -23901,15 +23887,6 @@
       "sourceRole": "community"
     },
     {
-      "title": "Knights and samurai and wizards and monsters and a walking castle",
-      "url": "https://www.metafilter.com/215400/Knights-and-samurai-and-wizards-and-monsters-and-a-walking-castle",
-      "publishedAt": "2026-12-04T17:33:03.000Z",
-      "excerpt": "Knights of the Wandering Castle is an ongoing webcomic by Luny . The mobile fortress Granborough perches atop the barren castle grounds of the conquered cities of Gaelia, its knights meting justice. Squires Blanc and Samson aspire to protect the innocent, but when they witness ignoble acts committed",
-      "source": "MetaFilter",
-      "category": "Discover",
-      "sourceRole": "community"
-    },
-    {
       "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
       "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
       "publishedAt": "2026-12-04T15:16:26.000Z",
@@ -24290,6 +24267,46 @@
       "discoveryChannel": "curator:Dense Discovery"
     },
     {
+      "title": "英國MI6局長示警AI或帶來風險 籲西方與中國設立熱線應對危機",
+      "url": "https://hk01.com/sns/article/60418634",
+      "publishedAt": "2026-12-05T18:14:28.000Z",
+      "excerpt": "英國軍情六處（MI6）局長梅特雷韋利（Blaise Metreweli）於12月5日示警，指人工智能（AI）技術可能帶來災難性風險，呼籲西方國家與中國合作防失控，包括設立熱線應對潛在危機。 路透社 5日報道，梅特雷韋利當日在多哈論壇（Doha Forum）發表演講，是她自去年十月執掌軍情六處以來第二次公開講話。 梅特雷韋利表示，AI帶來的風險是真實存在， 在最近幾週已對網絡安全產生的影響 ，而且相關技術也正被外國國家行為者用於加劇衝突，推動化學、生物或自主武器的研發。 2026年12月5日，卡達多哈，英國軍情六處（MI6）局長梅特雷韋利（Blaise Metreweli）在多哈論壇（Doha ",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "石硤尾連鎖快餐店疑塌假天花 女食客「中頭獎」 網民籲送院驗傷",
+      "url": "https://hk01.com/sns/article/60418633",
+      "publishedAt": "2026-12-05T18:02:15.000Z",
+      "excerpt": "有網民在Threads表示，昨晚（5日）7時半左右，和女友人在石硤尾窩仔街一間連鎖快餐店用膳，「差唔多食完嘢嘅時候，塊假天花突然間冧落嚟」，擊中女友人頭部，「衝力都幾大」，職員上前了解，女友人表示沒有大礙，「我哋又趕住走，就冇留低鬧，好彩佢冇事」。 從帖主加上特效的影片和相片可見，用餐區上一幅假天花板跌在地上，露出天花內喉管和電線等結構，該名女食客被擊中頭部後，仍然坐在該座位，並用手摸着左後腦，相信正自行檢查傷勢，一名女職員上前了解情況。 據了解，警方當時沒有接獲相關999報案。 許多網民留言指「你個朋友要去醫院， 仲有去埋醫院個警崗度報警， 個腦撼親要做掃描，如果唔係有瘀血，會死㗎」、「報警",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "方力申赴美特訓：曾因思鄉 邊游邊哭到看不清",
+      "url": "https://hk01.com/sns/article/60418283",
+      "publishedAt": "2026-12-05T18:00:03.000Z",
+      "excerpt": "",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "聖誕童裝2026｜一田、Daiso、3Coins 聖誕裝+頭飾 $88有交易",
+      "url": "https://hk01.com/sns/article/60417466",
+      "publishedAt": "2026-12-05T17:46:11.000Z",
+      "excerpt": "聖誕節將至，想為小朋友準備應節服飾，選購聖誕老人服裝、麋鹿造型服飾及節日頭飾，除了專門派對服裝店，3COINS、一田及DAISO等連鎖店亦有不同選擇，價錢由低至$10的頭飾至約$200的整套服裝都有。 3大連鎖店聖誕穿搭 兒童服裝、頭箍及髮夾低至$10起 1. 3COINS：高顏值連身裙套裝＋毛孩寵物聖誕頭套 日本生活雜貨店3COINS推出多款聖誕主題服飾及配件，當中包括聖誕老人造型髮箍、小熊聖誕頭箍及不同款式的聖誕帽，售價約$26，另外亦有不同造型的頭飾及髮夾，方便小朋友配搭日常服裝，增添節日氣氛。 店內亦有推出聖誕主題裙裝及褲裝套裝，設有80至90cm及100至110cm等不同尺寸，適合不",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "澳門聖誕好去處2026｜15+聖誕活動 倒掛聖誕樹/塔石市集/光影節",
+      "url": "https://hk01.com/sns/article/60418537",
+      "publishedAt": "2026-12-05T17:45:30.000Z",
+      "excerpt": "澳門聖誕2026｜又到聖誕節，澳門各區亦陸續換上節日新裝，不少大型酒店推出聖誕主題裝置，吸引旅客拍照打卡。澳門政府今年亦會在多個公共地方設置節日裝飾，並舉辦聖誕市集及光影活動。《01親子》為大家整合了多個2026年澳門聖誕打卡地點，方便大家計劃聖誕行程。 澳門聖誕好去處2026【1】澳門政府聖誕活動及公共打卡地點 澳門聖誕好去處2026【1.1】 塔石廣場｜聖誕市集免費玩旋轉木馬、小火車 澳門塔石廣場將於2026年12月18日至2027年1月2日舉辦聖誕市集，現場設有24個攤檔，售賣聖誕禮品及節日小食，包括手工藝品、雞蛋仔、可麗餅及蘋果批等。場內亦會設置大型聖誕樹、聖誕馬槽及多個打卡位，並安排",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
       "title": "方力申赴美特訓備戰奧運：訓練量翻倍 適應不了當地的訓練強度",
       "url": "https://hk01.com/sns/article/60418282",
       "publishedAt": "2026-12-05T17:00:00.000Z",
@@ -24330,14 +24347,6 @@
       "category": "Hong Kong"
     },
     {
-      "title": "跑鞋推薦2026/2027｜ASICS Nike等跑鞋最新上架｜跑手實測介紹",
-      "url": "https://hk01.com/sns/article/60398282",
-      "publishedAt": "2026-12-05T16:15:57.000Z",
-      "excerpt": "【跑鞋推薦2026/2027】跑鞋推薦合集，包括ASICS、Nike、adidas、On、New Balance等各大品牌，有資深跑手親身實測，亦有最新上市跑鞋款式資訊，無論是跑步減肥健身一族、跑步新手還是資深馬拉松跑手，買鞋前不妨先閱讀文中的詳細測試報告和鞋評。本文將持續更新各個品牌的最新上架跑鞋。 2026年12月更新：adidas ADIZERO EVO SL 2於12月1日全球上市，Nike Gyakusou系列再度推出新品，12月3日開始發售。 文章摘要： - 第一部份：資深跑手跑鞋實測，包括本地長跑好手黃芷銦及跑手T，以及在2026年芝加哥馬拉松完成「初馬」的市民跑手Jeff - ",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
       "title": "大圍老婦疑非法擺賣遭食環署票控 拒合作推跌職員驚動警方｜有片",
       "url": "https://hk01.com/sns/article/60418626",
       "publishedAt": "2026-12-05T16:06:48.000Z",
@@ -24346,26 +24355,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "彭博：美國擬放寬對華關鍵礦產限制 有條件下允軍工企進行採購",
-      "url": "https://hk01.com/sns/article/60418627",
-      "publishedAt": "2026-12-05T16:00:44.000Z",
-      "excerpt": "彭博社12月3日報道，美國五角大樓已經向各主要國防承包商表明，即使白宮更嚴格的限制措施在明年1月1日生效，國防部在緊急情況下仍會對中國關鍵礦產給予禁令豁免，以確保美軍獲取所需原材料。這突顯美國軍方在開發替代供應鏈方面仍面臨嚴峻挑戰。 彭博社 引述知情人士報道，供應商此前警告，若只能依賴美國本土和盟友貨源，將無法按時交付美軍在伊朗衝突等軍事行動中所需的導彈、彈藥和發動機等裝備。 美國雖將擺脫對中國關鍵原材料的依賴列為當務之急，但本土工業在擴產上舉步維艱，尤其是長期由中國主導的永磁材料（permanent magnets）和鎢（tungsten）等領域。今年7月，總統特朗普（Donald Trum",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
       "title": "Stray Kids啟德演唱會｜一文看周邊產品掃貨、寄存行李、美食體驗",
       "url": "https://hk01.com/sns/article/60418629",
       "publishedAt": "2026-12-05T15:59:34.000Z",
       "excerpt": "韓國組合Stray Kids今日（15日）在啟德主場館開演唱會，園方提議觀眾體驗「兩手空空睇騷」模式。由選購官方周邊產品、使用行李寄存服務、完成入場安檢，享用場內美食及配套設施，輕鬆自在看演唱會。 啟德體育園邀請武術運動員楊子瑩，體驗「兩手空空嚟睇騷」。（啟德體育園） Stray Kids 啟德演唱會體驗路線 第一站：選購官方周邊產品 周邊產品是演唱會體驗的一部分，為入場增添儀式感。啟德體育園建議提早到場，預留時間選購商品及拍照留念。 啟德體育園邀請武術運動員楊子瑩，體驗「兩手空空嚟睇騷」。（啟德體育園） 第二站：善用寄存服務輕裝上陣 買畢周邊產品後，如果觀眾有攜帶行李、手袋、長傘、水樽等物品",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "崔加寶曾擔憂讀障細仔蠢 周志賢長大高過鄭丹瑞躍升國際模特兒",
-      "url": "https://hk01.com/sns/article/60418560",
-      "publishedAt": "2026-12-05T15:59:10.000Z",
-      "excerpt": "前TVB「銀河十星」崔加寶（前名崔嘉寶）婚後息影相夫教子，日前她罕有帶同高大俊朗的三子周志賢（Dave），作客老友鄭丹瑞（阿旦）的YouTube節目《健康旦》接受專訪。片中穿上背心大騷精壯身形的Dave，一站起身即高出阿旦大半個頭，外形極具國際範！誰料這位如今在倫敦、米蘭及巴黎時裝週行騷的國際模特兒，自幼竟患讀寫障礙，一度令媽媽誤以為「生咁蠢嘅仔」，兩母子在節目中大談當年如何攜手走出陰霾，Dave更真情剖白：「我好驕傲有讀寫障礙！」 前TVB「銀河十星」崔加寶日前罕有帶同三子周志賢（Dave），作客鄭丹瑞的YouTube節目《健康旦》受訪。（YouTube@健康旦） 前TVB「銀河十星」崔加寶",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24394,18 +24387,18 @@
       "category": "Hong Kong"
     },
     {
-      "title": "政府擬2031年推飲料膠樽紙包責任制 設1000回收點 退還回贈1毫",
-      "url": "https://hk01.com/sns/article/60418580",
-      "publishedAt": "2026-12-05T14:02:02.000Z",
-      "excerpt": "政府就「塑膠飲料容器及紙包飲品盒生產者責任計劃」，周五（4日）向立法會提交文件，建議把容量介乎100毫升至2公升的飲料容器納入規管，要求飲料供應商承擔回收責任。市民可將容器退還至供應商、計劃營運者（例如回收商）或退還點，並獲現金或電子支付形式的回贈，每個不少於0.1元。生產者亦可額外提供同等價值的其他形式，例如超級市場現金券，供市民選擇。政府目標2031年全面推行計劃。 政府建議把容量介乎100毫升至2公升的飲料容器納入規管。（資料圖片） 政府不建議規管即場製作的珍珠奶茶等飲料 政府擬規管容量介乎100毫升至2公升之間的飲料，惟在餐飲處所的銷售點即場製作的飲料，例如以膠杯盛載和膠膜密封的珍珠奶",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
       "title": "傳兩童上巴士後車長逕自開車 家長追截拒開門 九巴：已解僱車長",
       "url": "https://hk01.com/sns/article/60418562",
       "publishedAt": "2026-12-05T13:17:37.000Z",
       "excerpt": "一名家長前日（12月3日）在社交平台發文，指控一名九巴40X號路線車長「嚴重罔顧兒童安全」，指兩名兒童已登車、但明知家長仍未上車的情況下，車長卻關門駛走，導致其兩名子女單獨被留在車上。此外，家長追前截停巴士後，車長卻仍拒絕開門，直至巴士公司其他職員介入才肯放行。 九巴回覆《香港01》查詢指，經仔細調查後已解僱該名車長，並認為有關行為惡劣；強調如發現任何涉嫌違規情況，必定會嚴厲跟進調查，有需要時會採取紀律處分。 帖主指涉事為一輛40X巴士，事發位置在葵涌邨巴士總站。(threads/ ctwan__) 兩小童先登車 家長摺BB車 九巴車長直接開車走 涉事家長在 帖文 中憶述，事發於12月3日下午",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "瀋海高速隧道26死10傷｜5名涉事人員被控制 乘客曾要求下車遭拒",
+      "url": "https://hk01.com/sns/article/60418571",
+      "publishedAt": "2026-12-05T10:24:55.000Z",
+      "excerpt": "12月5日0時許，瀋海高速寧德福鼎段吉坑隧道內發生重型半掛貨車起火事故，已造成26人遇難，10人受傷。此次事故中一輛從山東威海前往福建莆田的客車乘客傷亡嚴重，該客車司機成功逃生，目前被警方控制配合調查。事故原因調查取證和責任認定工作正在迅速展開，客車及貨車駕駛員等5人已被公安機關控制。 一名成功逃生的客車乘客憶述，事發時，大家在車上感到呼吸困難，要求下車，但被司機拒絕。 綜合《 央視新聞 》、《 新京報 》報道，12月5日0時許，瀋海高速寧鼎段吉坑隧道A道1874K+400路段，一輛車號為粵BFR903的重型半掛牽引車牽引粵BXA35掛號車起火併產生大量濃煙，導致途經隧道內的魯BC3986客車",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24418,34 +24411,18 @@
       "category": "Hong Kong"
     },
     {
+      "title": "黃浩然上《流行都市》穿白褲坐白毛巾？ 主持謝芷倫親解真相",
+      "url": "https://hk01.com/sns/article/60418202",
+      "publishedAt": "2026-12-05T06:00:18.000Z",
+      "excerpt": "黃浩然與沈震軒日前作客無綫資訊節目《流行都市》宣傳由陳恩碩編導、兩人輪流主演之沉浸式長壽音樂劇外傳《Ko's Coffee 的最後一小時》，並接受安德尊（大王）與謝芷倫訪問，豈料節目焦點卻意外落在兩人身下的橙色梳化！有眼利網民發現梳化上鋪了兩塊疑似白色布料，隨即截圖放上Threads直指「亮點：嘉賓坐著白毛巾🧐🧐」，引發網民瘋狂競猜，有人笑指怕黃浩然條白褲「染紅」、有人懷疑「張梳化十年無抹」，甚至嘲諷節目變「漏行都市」。事件熱議多日，兩位《流行都市》女主持林秀怡與謝芷倫先後現身留言，謝芷倫更親揭「白毛巾」真正身份！ 黃浩然與沈震軒日前作客無綫資訊節目《流行都市》，接受安德尊及謝芷倫訪問。 ",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
       "title": "九龍城狂亂駕駛．拘捕一刻｜交通警行人通道飛撲擒犯 撳地上孖葉",
       "url": "https://hk01.com/sns/article/60418488",
       "publishedAt": "2026-12-05T05:06:11.000Z",
       "excerpt": "一輛七人車昨日（4日）傍晚在油麻地、何文田及九龍城逃避警方追捕，期間「攝車罅」衝紅燈、迎面撞警車等，情況相當驚險。最終七人車在九龍城世運花園迴旋處失控撞欄，司機棄車逃跑，惟被警員成功追上拘捕。 由網上片段及讀者提供影片可見，男司機在世運公園內被警員追捕，跑落港鐵宋皇臺站，就在B1出口對開的行人通道內，被交通警從後飛撲壓在地上制服，動彈不得；交通警員馬上拔出手扣拘捕。 男司機跑至港鐵宋皇臺站B1出口，交通警從後飛撲將他壓在地上制服。（讀者提供） 黑色七人車失事撞欄，被捕人棄車逃走。（Threads/ncch_pix影片截圖） 被捕人棄車徙步狂奔。（Threads/ncch_pix影片截圖） 黑色",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "黃仁勳「指甲變色」成意外焦點 醫生指不像灰指甲：黑甲症或外傷",
-      "url": "https://hk01.com/sns/article/60418473",
-      "publishedAt": "2026-12-05T04:27:00.000Z",
-      "excerpt": "英偉達（又譯輝達，NVIDIA）CEO黃仁勳（Jensen Huang）3日赴美國參議院銀行委員會接受質詢，除了發言內容受到關注，他的指甲也意外成為網路討論焦點。 可以看到他的多根手指指甲呈現灰白、灰黑色，與一般指甲外觀略有不同，引發網友猜測是否感染灰指甲。對此，皮膚科醫生指出，這類指甲變色不一定是灰指甲，也可能與指甲色素沉著有關。 黃仁勳出席聽證會 多根指甲變色照片引發討論 本次聽證會上，現場記者拍下黃仁勳的手部照片，可以看到他的多根手指指甲呈現灰白色及灰黑色，顏色與一般指甲有所不同，意外引發網友討論。 黃仁勳多根手指指甲呈現灰白色及灰黑色，顏色與一般指甲有所不同，意外引發網友討論。（路透社",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "蔡天鳳案｜鄺球擁豪宅 還尚德邨公屋綠表購居屋 觸發房委改政策",
-      "url": "https://hk01.com/sns/article/60417871",
-      "publishedAt": "2026-12-05T04:00:16.000Z",
-      "excerpt": "2023年蔡天鳳碎屍案，揭發前家翁鄺球在持有何文田加多利山豪宅KADOORIA時，交還尚德邨尚義樓單位，以「綠表」資格優先購入荃灣一手居屋，引發社會對公營房屋資源分配的爭議，並促使房委會收緊綠表申請人擁有住宅物業的限制，令綠表與白表看齊，即所有成員兩年內都不能擁有香港物業。 【蔡天鳳案・專頁】 鄺家曾居於尚德邨尚義樓一段時間。 （資料圖片) 鄺家曾住尚德邨 擁豪宅後仍免地價優先購居屋 資料顯示，鄺球一家曾入住將軍澳尚德邨一單位一段時間，並空置一段時間，2019年10月鄺球以樓價7280萬元（折實約6000萬元）購入加多利山涉事豪宅，2020年7月，鄺球以綠表資格（免補地價）218.2萬元購入荃",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "蔡天鳳｜龍尾村單位業主父 斥鄺父子恐怖至極 強調不租賣擬自住",
-      "url": "https://hk01.com/sns/article/60418025",
-      "publishedAt": "2026-12-05T02:30:31.000Z",
-      "excerpt": "名媛蔡天鳳（Abby Choi）遭鄺氏三父子謀殺肢解案（HCCC 198/2025），8人陪審團退庭商議後，裁定三名被告鄺港傑、鄺球及鄺港智謀殺罪成。在法庭裁決及判刑之際，《香港01》獨家訪問大埔龍尾村涉事地下單位的業主父親，他坦言事件發生後只想面對與接受，連日來連新聞也沒有看，只盼外界給予空間讓他及家人淡忘事件、重過正常生活。 他強調「事唔係自己做，問心無愧」，指單位現時安放了亡母的神主牌及擺放其裝修工具；又代表身為業主的女兒表明「呢間屋點都唔會賣」，亦不會再出租，日後打算自住。談及兇徒在屋內肢解死者，他直斥對方埋沒良心、「呢種人真係恐怖到極點」。 涉案龍尾村單位業主父親指，「件事喺我哋心目",
       "source": "香港01",
       "category": "Hong Kong"
     },

@@ -2,12 +2,16 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T10:17:21.521Z",
-  "collectedAt": "2026-12-06T10:17:21.521Z",
+  "generatedAt": "2026-12-06T10:28:21.339Z",
+  "collectedAt": "2026-12-06T10:28:21.339Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 76,
+  "sourcesUpdated": 75,
   "sourceErrors": [
+    {
+      "source": "Hacker News",
+      "error": "HTTP 502"
+    },
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
@@ -201,6 +205,7 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50775795"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
     },
     {
@@ -370,7 +375,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "WIRED",
@@ -539,7 +544,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Ars Technica",
@@ -708,7 +713,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "MIT Technology Review",
@@ -877,7 +882,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "TechCrunch",
@@ -1046,7 +1051,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Next Web",
@@ -1145,7 +1150,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Slashdot",
@@ -1289,7 +1294,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Techmeme",
@@ -1463,7 +1468,7 @@
           "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Engadget",
@@ -1652,7 +1657,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "TechRadar",
@@ -1660,6 +1665,24 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "HP Smart Tank 7603 (7605) ink tank printer review: This cartridge-free machine does almost everything I want in a home office printer",
+          "url": "https://www.techradar.com/pro/hp-smart-tank-7603-ink-tank-printer-review",
+          "publishedAt": "2026-12-06T10:15:00.000Z",
+          "excerpt": "HP’s premium Smart Tank has what it takes for home and office printing, delivering almost everything I want in a home office cartridge-free ink tank printer.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Slouch Task One review: A slim-line model that perches between task seat and full-blown ergonomic office chair",
+          "url": "https://www.techradar.com/pro/slouch-task-one-office-chair-review",
+          "publishedAt": "2026-12-06T10:15:00.000Z",
+          "excerpt": "The Slouch Task One is sleek, streamlined office chair with a svelte silhouette that mixes the best features of a task seat and an ergonomic office chair.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "'Sovereignty is now a question of who can switch access to your data off': IT leaders increasingly fear geopolitics could cut off the tech they rely on every day",
           "url": "https://www.techradar.com/pro/sovereignty-is-now-a-question-of-who-can-switch-access-to-your-data-off-it-leaders-increasingly-fear-geopolitics-could-cut-off-the-tech-they-rely-on-every-day",
@@ -1821,27 +1844,9 @@
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Hetzner Cloud hosting review",
-          "url": "https://www.techradar.com/pro/hetzner-cloud-hosting-review",
-          "publishedAt": "2026-12-05T14:30:00.000Z",
-          "excerpt": "Hetzner Cloud combines inexpensive shared and dedicated virtual machines with a clean management console, free cloud firewalls, private networking, and more.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "What to watch on TV this weekend: Netflix, Disney+, Peacock",
-          "url": "https://www.techradar.com/entertainment/live/what-to-watch-on-tv-this-weekend",
-          "publishedAt": "2026-12-05T14:03:21.000Z",
-          "excerpt": "Your guide on what to watch across your favorite streaming services this weekend",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "9to5Mac",
@@ -2030,7 +2035,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Humanist Review",
@@ -2219,7 +2224,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "It’s Nice That",
@@ -2408,7 +2413,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Fast Company",
@@ -2552,7 +2557,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Creative Bloq",
@@ -2741,7 +2746,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Sidebar",
@@ -2950,7 +2955,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Creative Boom",
@@ -3119,7 +3124,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3288,7 +3293,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Creative Independent",
@@ -3377,7 +3382,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3546,7 +3551,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "A List Apart",
@@ -3715,7 +3720,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Them",
@@ -3904,7 +3909,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4093,7 +4098,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Atlantic",
@@ -4282,7 +4287,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The New Yorker",
@@ -4471,7 +4476,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Hyperallergic",
@@ -4706,7 +4711,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Vox",
@@ -4742,9 +4747,9 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "You went no contact. Here’s how to open lines of communication when you’re ready.",
+          "title": "How to reconnect with a loved one after an estrangement",
           "url": "https://www.vox.com/advice/512873/reconnect-loved-one-after-estrangement",
-          "publishedAt": "2026-12-04T16:55:00.000Z",
+          "publishedAt": "2026-12-04T13:00:00.000Z",
           "excerpt": "Maybe you’re not speaking to your grandma. Perhaps you haven’t seen your sibling in nearly a decade. Or it could be your partner’s wish to keep your kids at arm’s length from their grandparents. Every individual, every family has their reasons — and history — but what many people have in common is t",
           "source": "Vox",
           "category": "Culture",
@@ -4895,7 +4900,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5084,7 +5089,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Conversation",
@@ -5253,7 +5258,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Pew Research Center",
@@ -5422,7 +5427,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "404 Media",
@@ -5551,7 +5556,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Undark",
@@ -5650,7 +5655,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5839,7 +5844,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Noema",
@@ -6028,7 +6033,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "n+1",
@@ -6217,7 +6222,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Rest of World",
@@ -6322,7 +6327,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Quietus",
@@ -6491,7 +6496,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "BFI",
@@ -6660,7 +6665,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6829,7 +6834,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -6998,7 +7003,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Colossal",
@@ -7187,7 +7192,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Pudding",
@@ -7356,7 +7361,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7525,7 +7530,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7654,7 +7659,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Five Books",
@@ -7823,7 +7828,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Book Marks",
@@ -7992,7 +7997,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "London Review of Books",
@@ -8181,7 +8186,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Millions",
@@ -8350,7 +8355,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Literary Hub",
@@ -8519,7 +8524,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Rumpus",
@@ -8708,7 +8713,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8877,7 +8882,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Electric Literature",
@@ -9046,7 +9051,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Paris Review",
@@ -9135,7 +9140,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Offing",
@@ -9324,7 +9329,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Words Without Borders",
@@ -9513,7 +9518,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Mekong Review",
@@ -9702,7 +9707,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "The Marginalian",
@@ -9871,7 +9876,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Daily Nous",
@@ -10040,7 +10045,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Aeon",
@@ -10209,7 +10214,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Psyche",
@@ -10398,7 +10403,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Tricycle",
@@ -10567,7 +10572,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10712,7 +10717,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Kottke",
@@ -10921,7 +10926,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Longreads",
@@ -11130,7 +11135,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Waxy",
@@ -11359,7 +11364,7 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "MetaFilter",
@@ -11422,7 +11427,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11611,7 +11616,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Dense Discovery",
@@ -11820,7 +11825,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "香港01",
@@ -11989,7 +11994,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "有線新聞",
@@ -11997,6 +12002,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "港人戶口疑遭海外非法提款 三度「中招」失逾2.5萬 滙豐：正跟進調查",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531914/%E6%B8%AF%E4%BA%BA%E6%88%B6%E5%8F%A3%E7%96%91%E9%81%AD%E6%B5%B7%E5%A4%96%E9%9D%9E%E6%B3%95%E6%8F%90%E6%AC%BE-%E4%B8%89%E5%BA%A6-%E4%B8%AD%E6%8B%9B-%E5%A4%B1%E9%80%BE2-5",
+          "publishedAt": "2026-12-06T10:23:48.000Z",
+          "excerpt": "【有線新聞】有市民在滙豐銀行的存款疑於海外被非法提取，滙豐正跟進調查。 有市民在網上報稱，日前接到滙豐銀行短訊",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "日本九州多地暴雨 逾22萬人疏散、約2千戶停電 福岡馬拉松賽事取消",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531911/%E6%97%A5%E6%9C%AC%E4%B9%9D%E5%B7%9E%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%A8-%E9%80%BE22%E8%90%AC%E4%BA%BA%E7%96%8F%E6%95%A3-%E7%B4%842%E5%8D%83%E6%88%B6%E5%81%9C%E9%9B%BB",
@@ -12148,17 +12161,9 @@
           "excerpt": "【有線新聞】俄軍無人機攻擊烏克蘭扎波羅熱市中心，至少5人受傷，包括2名兒童。 有民眾在廣場的聖誕樹前揮舞烏克蘭",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "中九龍繞道｜首班A28X實測 將軍澳出機場約1小時15分 乘客冀加開班次",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531837/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93-%E9%A6%96%E7%8F%ADa28x%E5%AF%A6%E6%B8%AC-%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%87%BA%E6%A9%9F%E5%A0%B4%E7%B4%841%E5%B0%8F%E6%99%8215%E5%88%86",
-          "publishedAt": "2026-12-06T02:53:18.000Z",
-          "excerpt": "【有線新聞】首班駛經中九龍繞道九龍灣段的機場巴士A28X，吸引不少人試乘體驗，由將軍澳站總站到機場一號客運大樓",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Now 新聞",
@@ -12166,6 +12171,22 @@
       "kind": "nownews",
       "count": 20,
       "stories": [
+        {
+          "title": "中九龍繞道｜的士業：繁忙時段收入有望增加 市民：數百億隧道收8元合理（謝欣桐報道）",
+          "url": "https://news.now.com/home/local/player?newsId=672225",
+          "publishedAt": "2026-12-06T10:09:26.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "宏利應用程式疑遭入侵 逾7.5萬人資料外洩",
+          "url": "https://news.now.com/home/local/player?newsId=672226",
+          "publishedAt": "2026-12-06T10:09:26.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "時事全方位重點提要｜12月07日",
           "url": "https://news.now.com/home/local/player?newsId=672224",
@@ -12309,25 +12330,9 @@
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "城巴辦開篷巴士團 讓乘客體驗中九龍繞道九龍灣段",
-          "url": "https://news.now.com/home/local/player?newsId=672180",
-          "publishedAt": "2026-12-06T01:11:32.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "中九龍繞道九龍灣段通車 六號幹線全線開通",
-          "url": "https://news.now.com/home/local/player?newsId=672173",
-          "publishedAt": "2026-12-05T23:32:32.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12496,7 +12501,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12665,7 +12670,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "South China Morning Post",
@@ -12673,6 +12678,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Hiker, 65, dies after collapsing on Hong Kong’s Wilson Trail",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3377021/hiker-65-dies-after-collapsing-hong-kongs-wilson-trail",
+          "publishedAt": "2026-12-06T10:22:40.000Z",
+          "excerpt": "A 65-year-old hiker has died in hospital after collapsing while trekking with friends in Hong Kong’s Tai Tam Country Park. Police received a report at about 11.30am on Sunday that the man had suddenly fallen ill near the Twins, a pair of hills on southern Hong Kong Island, while hiking along Section",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
         {
           "title": "Standard Chartered suspends online services in Hong Kong to improve cybersecurity",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3377014/standard-chartered-suspends-online-services-hong-kong-improve-cybersecurity",
@@ -12701,7 +12714,7 @@
           "title": "More checks on union-related leave planned after skiving civil servants exposed",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3377005/more-checks-union-related-leave-planned-after-skiving-civil-servants-exposed",
           "publishedAt": "2026-12-06T05:41:46.000Z",
-          "excerpt": "Hong Kong’s hygiene authorities will ramp up checks on staff taking union-related time off, following the arrest of 13 hawker control officers who were implicated in a TV programme alleging that they had abused their leave. Albert Yuen Yuk-kin, the director of the Food and Environmental Hygiene Depa",
+          "excerpt": "Hong Kong’s hygiene authorities will ramp up checks on staff taking union-related time off, following the arrest of 13 hawker control officers who were implicated in a television programme alleging that they had abused their leave. Albert Yuen Yuk-kin, the director of the Food and Environmental Hygi",
           "source": "South China Morning Post",
           "category": "Hong Kong"
         },
@@ -12824,17 +12837,9 @@
           "excerpt": "A growing number of Hong Kong secondary schools are integrating AI into classrooms, using the technology to analyse exam weaknesses, help students draft homework critically and even check uniforms. The initiatives are among measures highlighted by schools this year after the Education Bureau asked a",
           "source": "South China Morning Post",
           "category": "Hong Kong"
-        },
-        {
-          "title": "3 suspects wanted by police for allegedly robbing man of HK$200,000 watch and cash",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376955/3-suspects-wanted-police-allegedly-robbing-man-hk200000-watch-and-cash",
-          "publishedAt": "2026-12-05T04:23:38.000Z",
-          "excerpt": "Hong Kong police are on the hunt for three suspects who robbed a man of a HK$200,000 (US$25,500) luxury watch and HK$6,000 in cash while threatening him with a knife and hammer. The force said it received a report on Friday night at around 7pm, with the 25-year-old victim saying he had arranged to m",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13003,7 +13008,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T10:17:21.521Z"
+      "lastSuccessfulAt": "2026-12-06T10:28:21.339Z"
     }
   ],
   "stories": [
@@ -14558,6 +14563,24 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "HP Smart Tank 7603 (7605) ink tank printer review: This cartridge-free machine does almost everything I want in a home office printer",
+      "url": "https://www.techradar.com/pro/hp-smart-tank-7603-ink-tank-printer-review",
+      "publishedAt": "2026-12-06T10:15:00.000Z",
+      "excerpt": "HP’s premium Smart Tank has what it takes for home and office printing, delivering almost everything I want in a home office cartridge-free ink tank printer.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Slouch Task One review: A slim-line model that perches between task seat and full-blown ergonomic office chair",
+      "url": "https://www.techradar.com/pro/slouch-task-one-office-chair-review",
+      "publishedAt": "2026-12-06T10:15:00.000Z",
+      "excerpt": "The Slouch Task One is sleek, streamlined office chair with a svelte silhouette that mixes the best features of a task seat and an ergonomic office chair.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "'Sovereignty is now a question of who can switch access to your data off': IT leaders increasingly fear geopolitics could cut off the tech they rely on every day",
       "url": "https://www.techradar.com/pro/sovereignty-is-now-a-question-of-who-can-switch-access-to-your-data-off-it-leaders-increasingly-fear-geopolitics-could-cut-off-the-tech-they-rely-on-every-day",
       "publishedAt": "2026-12-06T10:00:00.000Z",
@@ -14715,24 +14738,6 @@
       "url": "https://www.techradar.com/entertainment/football/england-vs-ukraine-free-2027-womens-world-cup-play-off-2nd-leg",
       "publishedAt": "2026-12-05T15:00:00.000Z",
       "excerpt": "All the ways to watch England vs Ukraine live streams online and from anywhere for free, in the 2027 Women's World Cup play-off 2nd leg.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Hetzner Cloud hosting review",
-      "url": "https://www.techradar.com/pro/hetzner-cloud-hosting-review",
-      "publishedAt": "2026-12-05T14:30:00.000Z",
-      "excerpt": "Hetzner Cloud combines inexpensive shared and dedicated virtual machines with a clean management console, free cloud firewalls, private networking, and more.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "What to watch on TV this weekend: Netflix, Disney+, Peacock",
-      "url": "https://www.techradar.com/entertainment/live/what-to-watch-on-tv-this-weekend",
-      "publishedAt": "2026-12-05T14:03:21.000Z",
-      "excerpt": "Your guide on what to watch across your favorite streaming services this weekend",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -17476,9 +17481,9 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "You went no contact. Here’s how to open lines of communication when you’re ready.",
+      "title": "How to reconnect with a loved one after an estrangement",
       "url": "https://www.vox.com/advice/512873/reconnect-loved-one-after-estrangement",
-      "publishedAt": "2026-12-04T16:55:00.000Z",
+      "publishedAt": "2026-12-04T13:00:00.000Z",
       "excerpt": "Maybe you’re not speaking to your grandma. Perhaps you haven’t seen your sibling in nearly a decade. Or it could be your partner’s wish to keep your kids at arm’s length from their grandparents. Every individual, every family has their reasons — and history — but what many people have in common is t",
       "source": "Vox",
       "category": "Culture",
@@ -24345,6 +24350,14 @@
       "category": "Hong Kong"
     },
     {
+      "title": "港人戶口疑遭海外非法提款 三度「中招」失逾2.5萬 滙豐：正跟進調查",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531914/%E6%B8%AF%E4%BA%BA%E6%88%B6%E5%8F%A3%E7%96%91%E9%81%AD%E6%B5%B7%E5%A4%96%E9%9D%9E%E6%B3%95%E6%8F%90%E6%AC%BE-%E4%B8%89%E5%BA%A6-%E4%B8%AD%E6%8B%9B-%E5%A4%B1%E9%80%BE2-5",
+      "publishedAt": "2026-12-06T10:23:48.000Z",
+      "excerpt": "【有線新聞】有市民在滙豐銀行的存款疑於海外被非法提取，滙豐正跟進調查。 有市民在網上報稱，日前接到滙豐銀行短訊",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "日本九州多地暴雨 逾22萬人疏散、約2千戶停電 福岡馬拉松賽事取消",
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531911/%E6%97%A5%E6%9C%AC%E4%B9%9D%E5%B7%9E%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%A8-%E9%80%BE22%E8%90%AC%E4%BA%BA%E7%96%8F%E6%95%A3-%E7%B4%842%E5%8D%83%E6%88%B6%E5%81%9C%E9%9B%BB",
       "publishedAt": "2026-12-06T09:48:21.000Z",
@@ -24497,11 +24510,19 @@
       "category": "Hong Kong"
     },
     {
-      "title": "中九龍繞道｜首班A28X實測 將軍澳出機場約1小時15分 乘客冀加開班次",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531837/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93-%E9%A6%96%E7%8F%ADa28x%E5%AF%A6%E6%B8%AC-%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%87%BA%E6%A9%9F%E5%A0%B4%E7%B4%841%E5%B0%8F%E6%99%8215%E5%88%86",
-      "publishedAt": "2026-12-06T02:53:18.000Z",
-      "excerpt": "【有線新聞】首班駛經中九龍繞道九龍灣段的機場巴士A28X，吸引不少人試乘體驗，由將軍澳站總站到機場一號客運大樓",
-      "source": "有線新聞",
+      "title": "中九龍繞道｜的士業：繁忙時段收入有望增加 市民：數百億隧道收8元合理（謝欣桐報道）",
+      "url": "https://news.now.com/home/local/player?newsId=672225",
+      "publishedAt": "2026-12-06T10:09:26.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "宏利應用程式疑遭入侵 逾7.5萬人資料外洩",
+      "url": "https://news.now.com/home/local/player?newsId=672226",
+      "publishedAt": "2026-12-06T10:09:26.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
@@ -24644,22 +24665,6 @@
       "title": "食環集體蛇王｜袁旭健︰只牽涉幾個害群之馬 顯示果斷處理決心",
       "url": "https://news.now.com/home/local/player?newsId=672181",
       "publishedAt": "2026-12-06T01:11:33.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "城巴辦開篷巴士團 讓乘客體驗中九龍繞道九龍灣段",
-      "url": "https://news.now.com/home/local/player?newsId=672180",
-      "publishedAt": "2026-12-06T01:11:32.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "中九龍繞道九龍灣段通車 六號幹線全線開通",
-      "url": "https://news.now.com/home/local/player?newsId=672173",
-      "publishedAt": "2026-12-05T23:32:32.000Z",
       "excerpt": "",
       "source": "Now 新聞",
       "category": "Hong Kong"
@@ -24985,6 +24990,14 @@
       "category": "Hong Kong"
     },
     {
+      "title": "Hiker, 65, dies after collapsing on Hong Kong’s Wilson Trail",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377021/hiker-65-dies-after-collapsing-hong-kongs-wilson-trail",
+      "publishedAt": "2026-12-06T10:22:40.000Z",
+      "excerpt": "A 65-year-old hiker has died in hospital after collapsing while trekking with friends in Hong Kong’s Tai Tam Country Park. Police received a report at about 11.30am on Sunday that the man had suddenly fallen ill near the Twins, a pair of hills on southern Hong Kong Island, while hiking along Section",
+      "source": "South China Morning Post",
+      "category": "Hong Kong"
+    },
+    {
       "title": "Standard Chartered suspends online services in Hong Kong to improve cybersecurity",
       "url": "https://www.scmp.com/news/hong-kong/society/article/3377014/standard-chartered-suspends-online-services-hong-kong-improve-cybersecurity",
       "publishedAt": "2026-12-06T07:49:20.000Z",
@@ -25012,7 +25025,7 @@
       "title": "More checks on union-related leave planned after skiving civil servants exposed",
       "url": "https://www.scmp.com/news/hong-kong/society/article/3377005/more-checks-union-related-leave-planned-after-skiving-civil-servants-exposed",
       "publishedAt": "2026-12-06T05:41:46.000Z",
-      "excerpt": "Hong Kong’s hygiene authorities will ramp up checks on staff taking union-related time off, following the arrest of 13 hawker control officers who were implicated in a TV programme alleging that they had abused their leave. Albert Yuen Yuk-kin, the director of the Food and Environmental Hygiene Depa",
+      "excerpt": "Hong Kong’s hygiene authorities will ramp up checks on staff taking union-related time off, following the arrest of 13 hawker control officers who were implicated in a television programme alleging that they had abused their leave. Albert Yuen Yuk-kin, the director of the Food and Environmental Hygi",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },
@@ -25133,14 +25146,6 @@
       "url": "https://www.scmp.com/news/hong-kong/education/article/3376930/should-ai-critique-writing-and-check-uniforms-hong-kong-schools",
       "publishedAt": "2026-12-05T04:26:49.000Z",
       "excerpt": "A growing number of Hong Kong secondary schools are integrating AI into classrooms, using the technology to analyse exam weaknesses, help students draft homework critically and even check uniforms. The initiatives are among measures highlighted by schools this year after the Education Bureau asked a",
-      "source": "South China Morning Post",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "3 suspects wanted by police for allegedly robbing man of HK$200,000 watch and cash",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376955/3-suspects-wanted-police-allegedly-robbing-man-hk200000-watch-and-cash",
-      "publishedAt": "2026-12-05T04:23:38.000Z",
-      "excerpt": "Hong Kong police are on the hunt for three suspects who robbed a man of a HK$200,000 (US$25,500) luxury watch and HK$6,000 in cash while threatening him with a knife and hammer. The force said it received a report on Friday night at around 7pm, with the 25-year-old victim saying he had arranged to m",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },

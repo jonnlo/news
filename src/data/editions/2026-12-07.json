@@ -2,15 +2,23 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-07",
-  "generatedAt": "2026-12-06T22:17:22.630Z",
-  "collectedAt": "2026-12-06T22:17:22.630Z",
+  "generatedAt": "2026-12-06T23:17:23.773Z",
+  "collectedAt": "2026-12-06T23:17:23.773Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 76,
+  "sourcesUpdated": 74,
   "sourceErrors": [
+    {
+      "source": "Hacker News",
+      "error": "HTTP 502"
+    },
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
     }
   ],
   "sources": [
@@ -201,6 +209,7 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50781297"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
     },
     {
@@ -370,7 +379,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "WIRED",
@@ -539,7 +548,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Ars Technica",
@@ -708,7 +717,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "MIT Technology Review",
@@ -877,7 +886,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "TechCrunch",
@@ -1046,7 +1055,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Next Web",
@@ -1145,7 +1154,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Slashdot",
@@ -1289,7 +1298,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Techmeme",
@@ -1463,7 +1472,7 @@
           "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Engadget",
@@ -1471,6 +1480,42 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Samsung's One UI 9 update may have slowed your phone down, but there's a fix",
+          "url": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
+          "publishedAt": "2026-12-06T23:00:00.000Z",
+          "excerpt": "Did Samsung's One UI 9 update leave your Galaxy phone lagging? Find out why post-update slowdowns happen and how to restore smooth performance.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "4 ways to make your old iPad feel faster",
+          "url": "https://www.engadget.com/2334804/ways-make-old-ipad-feel-faster/",
+          "publishedAt": "2026-12-06T22:30:00.000Z",
+          "excerpt": "Your older iPad might be a bit slower, but it doesn't have to be painfully slow when you put a few tips into practice.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "5 cool apps you should try out on your iPhone Duo",
+          "url": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/",
+          "publishedAt": "2026-12-06T22:15:00.000Z",
+          "excerpt": "Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "This Pixel Camera feature will make sure you look your best in every photo",
+          "url": "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
+          "publishedAt": "2026-12-06T22:00:00.000Z",
+          "excerpt": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "4 ways to test your PC's power supply and find out if it's failing",
           "url": "https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/",
@@ -1614,45 +1659,9 @@
           "source": "Engadget",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "How to schedule a text on your iPhone using the send later feature",
-          "url": "https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature/",
-          "publishedAt": "2026-12-06T17:45:00.000Z",
-          "excerpt": "As long as both you and the recipient are on iPhones, you can queue a text up 14 days ahead of time. You can even edit or cancel it as you please.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Which Windows laptop is most similar to the MacBook Pro?",
-          "url": "https://www.engadget.com/2334027/which-windows-laptop-similar-to-macbook-pro/",
-          "publishedAt": "2026-12-06T17:30:00.000Z",
-          "excerpt": "This Windows machine can go toe-to-toe with Apple's latest MBP when it comes to display quality and battery life, but still lags in one key aspect.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "The pros and cons of buying a larger TV",
-          "url": "https://www.engadget.com/2333880/pros-cons-buying-larger-tv/",
-          "publishedAt": "2026-12-06T17:15:00.000Z",
-          "excerpt": "A huge TV may be great for watch parties, video games and action movies, but there is such a thing as a television that's too big for your space.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "10 useful Samsung Galaxy Modes and Routines you're probably not using",
-          "url": "https://www.engadget.com/2330842/samsung-galaxy-phone-useful-modes-routines/",
-          "publishedAt": "2026-12-06T17:15:00.000Z",
-          "excerpt": "Don't waste time on boring, repetitive tasks when your Samsung phone can customize itself and take actions based on what you're doing.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "TechRadar",
@@ -1660,6 +1669,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Liquid Web VPS hosting review",
+          "url": "https://www.techradar.com/pro/liquid-web-vps-hosting-review",
+          "publishedAt": "2026-12-06T22:20:00.000Z",
+          "excerpt": "Liquid Web Cloud VPS gives technically confident users a low-cost route into a premium hosting provider’s VPS platform.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "‘With Echoes of Central Park, there was a natural opportunity for evolution in the story itself’ — The Division 2 DLC composer speaks on ‘taking up the mantle’ of an established score and how Ubisoft ‘encouraged me to explore my own interpretation’",
           "url": "https://www.techradar.com/gaming/with-echoes-of-central-park-there-was-a-natural-opportunity-for-evolution-in-the-story-itself-the-division-2-dlc-composer-speaks-on-taking-up-the-mantle-of-an-established-score-and-how-ubisoft-encouraged-me-to-explore-my-own-interpretation",
@@ -1814,15 +1832,6 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "HP Smart Tank 7603 (7605) ink tank printer review: This cartridge-free machine does almost everything I want in a home office printer",
-          "url": "https://www.techradar.com/pro/hp-smart-tank-7603-ink-tank-printer-review",
-          "publishedAt": "2026-12-06T10:15:00.000Z",
-          "excerpt": "HP’s premium Smart Tank has what it takes for home and office printing, delivering almost everything I want in a home office cartridge-free ink tank printer.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
           "title": "Slouch Task One review: A slim-line model that perches between task seat and full-blown ergonomic office chair",
           "url": "https://www.techradar.com/pro/slouch-task-one-office-chair-review",
           "publishedAt": "2026-12-06T10:15:00.000Z",
@@ -1832,16 +1841,16 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "How to watch UK Championship Snooker Final 2026: FREE live streams for Trump vs Wu",
-          "url": "https://www.techradar.com/entertainment/sport/how-to-watch-uk-championship-snooker-final-2026-trump-vs-wu-free",
-          "publishedAt": "2026-12-06T10:00:00.000Z",
-          "excerpt": "All the ways to watch UK Championship snooker final 2026 for free, with Trump vs Wu set to decide the outcome of the Triple Crown event at the York Barbican.",
+          "title": "HP Smart Tank 7603 (7605) ink tank printer review: This cartridge-free machine does almost everything I want in a home office printer",
+          "url": "https://www.techradar.com/pro/hp-smart-tank-7603-ink-tank-printer-review",
+          "publishedAt": "2026-12-06T10:15:00.000Z",
+          "excerpt": "HP’s premium Smart Tank has what it takes for home and office printing, delivering almost everything I want in a home office cartridge-free ink tank printer.",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "9to5Mac",
@@ -2030,7 +2039,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Humanist Review",
@@ -2219,7 +2228,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "It’s Nice That",
@@ -2408,7 +2417,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Fast Company",
@@ -2552,7 +2561,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Creative Bloq",
@@ -2741,7 +2750,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Sidebar",
@@ -2950,7 +2959,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Creative Boom",
@@ -3119,7 +3128,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3288,7 +3297,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Creative Independent",
@@ -3377,7 +3386,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3546,7 +3555,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "A List Apart",
@@ -3715,7 +3724,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Them",
@@ -3904,7 +3913,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4093,7 +4102,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Atlantic",
@@ -4282,7 +4291,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The New Yorker",
@@ -4471,7 +4480,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Hyperallergic",
@@ -4610,6 +4619,22 @@
       "count": 12,
       "stories": [
         {
+          "title": "How to Watch the 2027 Golden Globes Nominations Announcement",
+          "url": "https://www.indiewire.com/news/general-news/how-to-watch-2027-golden-globes-nominations-1235232924/",
+          "publishedAt": "2026-12-06T23:00:00.000Z",
+          "excerpt": "Because you know you won't be able to sleep while awards news is breaking.",
+          "source": "IndieWire",
+          "category": "Culture"
+        },
+        {
+          "title": "‘I See Buildings Fall Like Lightning’ Wins Top Prize at British Independent Film Awards",
+          "url": "https://www.indiewire.com/awards/results/i-see-buildings-fall-like-lightning-wins-bifa-1235233556/",
+          "publishedAt": "2026-12-06T22:45:34.000Z",
+          "excerpt": "Clio Barnard's film won five BIFA prizes, including Best Director and three from the crafts categories.",
+          "source": "IndieWire",
+          "category": "Culture"
+        },
+        {
           "title": "Costume Designer Trish Summerville Signed On to ‘Cliff Booth’ Without Knowing What Film David Fincher Was Making",
           "url": "https://www.indiewire.com/news/events/costume-designer-trish-summerville-cliff-booth-1235233603/",
           "publishedAt": "2026-12-06T20:30:00.000Z",
@@ -4688,25 +4713,9 @@
           "excerpt": "IndieWire Honors: Our 2026 Breakthrough Award winner used her acceptance speech to reflect on the long road to her first leading role and honor those who came before her.",
           "source": "IndieWire",
           "category": "Culture"
-        },
-        {
-          "title": "‘Josephine’ Director Beth de Araújo Calls for ‘Equal Financing for Films Directed by Women’",
-          "url": "https://www.indiewire.com/news/events/josephine-beth-de-araujo-financing-women-directors-1235233481/",
-          "publishedAt": "2026-12-05T17:00:00.000Z",
-          "excerpt": "IndieWire Honors: \"Josephine\" filmmaker Beth de Araújo used her Impact Award acceptance speech alongside her stars Gemma Chan and Mason Reeves to advocate for more financial support for women directors.",
-          "source": "IndieWire",
-          "category": "Culture"
-        },
-        {
-          "title": "The ‘Artificial’ Cast Is Already So Sick of Talking About AI, Ike Barinholtz Is Ready to Vomit",
-          "url": "https://www.indiewire.com/news/events/artificial-cast-indiewire-honors-ike-barinholtz-1235233138/",
-          "publishedAt": "2026-12-05T15:00:00.000Z",
-          "excerpt": "IndieWire Honors: Accepting the Ensemble Award at this season's show, Andrew Garfield, Monica Barbaro, and Barinholtz of the OpenAI film praised director Luca Guadagnino and the film's crew.",
-          "source": "IndieWire",
-          "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Vox",
@@ -4895,7 +4904,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5084,7 +5093,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Conversation",
@@ -5253,7 +5262,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Pew Research Center",
@@ -5422,7 +5431,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "404 Media",
@@ -5551,7 +5560,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Undark",
@@ -5650,7 +5659,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5839,7 +5848,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Noema",
@@ -6028,7 +6037,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "n+1",
@@ -6217,6 +6226,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
     },
     {
@@ -6322,7 +6332,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Quietus",
@@ -6491,7 +6501,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "BFI",
@@ -6660,7 +6670,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6829,7 +6839,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -6998,7 +7008,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Colossal",
@@ -7187,7 +7197,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Pudding",
@@ -7356,7 +7366,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7525,7 +7535,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7654,7 +7664,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Five Books",
@@ -7823,7 +7833,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Book Marks",
@@ -7992,7 +8002,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "London Review of Books",
@@ -8181,7 +8191,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Millions",
@@ -8350,7 +8360,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Literary Hub",
@@ -8519,7 +8529,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Rumpus",
@@ -8708,7 +8718,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8877,7 +8887,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Electric Literature",
@@ -9046,7 +9056,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Paris Review",
@@ -9135,7 +9145,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Offing",
@@ -9324,7 +9334,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Words Without Borders",
@@ -9513,7 +9523,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Mekong Review",
@@ -9702,7 +9712,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "The Marginalian",
@@ -9871,7 +9881,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Daily Nous",
@@ -10040,7 +10050,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Aeon",
@@ -10209,7 +10219,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Psyche",
@@ -10398,7 +10408,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Tricycle",
@@ -10567,7 +10577,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10712,7 +10722,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Kottke",
@@ -10921,7 +10931,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Longreads",
@@ -11130,7 +11140,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Waxy",
@@ -11359,14 +11369,23 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "MetaFilter",
       "category": "Discover",
       "kind": "rss",
-      "count": 9,
+      "count": 10,
       "stories": [
+        {
+          "title": "tinipedia: The least viewed Wikipedia articles of 2026",
+          "url": "https://www.metafilter.com/215421/tinipedia-The-least-viewed-Wikipedia-articles-of-2026",
+          "publishedAt": "2026-12-06T22:34:11.000Z",
+          "excerpt": "This project is a grand love letter to the thousands of Wikipedia volunteers that pay no mind to what is popular — who will commit to hours of research out of pure devotion to knowledge, on the off-chance that someone will someday find it useful enough to receive it as a gift.",
+          "source": "MetaFilter",
+          "category": "Discover",
+          "sourceRole": "community"
+        },
         {
           "title": "Nintentdo and the Minnesota State Lottery",
           "url": "https://www.metafilter.com/215420/Nintentdo-and-the-Minnesota-State-Lottery",
@@ -11449,7 +11468,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11638,7 +11657,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Dense Discovery",
@@ -11847,7 +11866,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "香港01",
@@ -11856,82 +11875,90 @@
       "count": 20,
       "stories": [
         {
-          "title": "十大屋苑周末10宗成交 創14周新高 買家年底加快入市",
-          "url": "https://hk01.com/sns/article/60418821",
-          "publishedAt": "2026-12-06T22:00:05.000Z",
-          "excerpt": "【十大屋苑／藍籌屋苑／中原】十大屋苑本周末錄得10宗成交，按周反彈150%，創14周新高，零成交屋苑亦收窄至4個。中原地產亞太區副主席兼住宅部總裁陳永傑表示，本周末油塘新盤繼續熱賣，昨日再度沽清次輪可售單位，高漲的交投氣氛延至二手市場，即使下周美國議息，市場普遍預期加息，但市民早有心理準備，有感大局已定，置業時已計算相關供款壓力及息口上升風險。相反，臨近年底，買家恐小陽春加快來臨，決定偷步入市，令二手交投回勇。 港島區方面，太古城本周末打破悶局，錄得1宗成交。元宮閣中層H室，實用面積705平方呎，屬三房兩廁設計，望斜角內園景，擁企理裝修，現連同租約以1150萬元易手，折合實用呎價16312元。",
+          "title": "陳楨怡自爆有41寸長腿教做運動保美腿 大方回應被讚靚到似醫美",
+          "url": "https://hk01.com/sns/article/60418819",
+          "publishedAt": "2026-12-06T23:15:19.000Z",
+          "excerpt": "陳楨怡在TVB劇集《玫瑰戰爭》的表現備受關注，除了角色引起討論外，不少網民亦十分留意她的一雙美腿。昨日（6日）她出席《玫瑰戰爭》宣傳活動時接受傳媒訪問時被問到雙腿長度，笑言從未量度過：「我又真係冇度過喎，我又真係冇度過幾多吋，四十幾囉，sorry，正常係幾多吋㗎？咁我唔知，咁保守啲41囉，好冇？」 陳楨怡自爆有41寸長腿。(胡凱欣 攝) 唔愛搽Cream 靠慢跑及跑斜坡防小腿起𦟌 談到美腿保養心得，陳楨怡坦言平時沒有特別護理，更指自己不愛塗潤膚霜：「冇喎，其實我又冇特別保養，因為我自己平時都唔係好鍾意搽cream。」她認為維持腿部線條主要靠運動，但亦要注意方式以免練出小腿肌：「我諗係主要可能",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "美司法部長：無證據顯示英偉達或黃仁勳涉及犯罪",
-          "url": "https://hk01.com/sns/article/60418836",
-          "publishedAt": "2026-12-06T21:51:10.000Z",
-          "excerpt": "美國司法部長布蘭奇（Todd Blanche）於12月6日表示，英偉達（Nvidia，又稱輝達）正在接受調查，但司法部沒有掌握任何證據顯示該公司，又或者其行政總裁黃仁勳涉及犯罪。 2026年8月14日，美國紐約，圖為美國新任司法部長布蘭奇參加會議，聽取特朗普講話（不在圖中）。（Reuters） 布蘭奇當日接受美國ABC訪問時稱，司法部正對購買英偉達產品的公司，如何將這些產品運往中國展開「多項調查」，「我們調查的是，這些公司是如何將伺服器運到中國的？為了做到這一點，他們必須對英偉達撒謊。所以存在偽造文件的情況。」 布蘭奇又稱，英偉達之所以受到調查，「並非因為他們可能犯下的罪行，而是因為他們的身份",
+          "title": "10歲女童患罕見病入無菌室缺錢治療 懂事勸母放棄：死了再生1個",
+          "url": "https://hk01.com/sns/article/60418749",
+          "publishedAt": "2026-12-06T23:10:45.000Z",
+          "excerpt": "孩子天真卻又早熟的懂事，往往最令人心碎。湖南1名10歲女童今年7月確診患上罕見的「慢性活動性EB病毒感染」並併發「嗜血細胞綜合症」，急需接受造血幹細胞移植保命，目前正在河南鄭州醫院的無菌移植病房留醫。面對龐大醫療開支，這名在河南鄭州求醫的女童問母親「我會不會死」，更懂事地勸父母放棄治療，直言「要是死了，你和爸爸再生1個」，令家人及無數網民心酸落淚。 晴晴勸母親放棄：「這個病要那麼多錢，我們回去吧。要是死了，你和爸爸再生1個。」（《小莉幫忙》影片截圖） 10歲女童患罕見病急需移植造血幹細胞 據內地傳媒 《小莉幫忙》 報道，來自湖南漣源市龍塘村的村民吳文靜，其10歲女兒晴晴（化名）於今年7月病發，",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "美軍：墜毀F-16戰機遭同袍錯誤鎖定目標 機師緊急彈射",
-          "url": "https://hk01.com/sns/article/60418846",
-          "publishedAt": "2026-12-06T20:57:16.000Z",
-          "excerpt": "美軍一架F-16戰機12月4日在霍爾木茲海峽（Strait of Hormuz）附近墜毀，美國中央司令部（CENTCOM）於6日表示，根據初步評估，機師因被另一架美軍戰機錯誤鎖定為目標，因此執行了緊急彈射。據《紐約時報》報道，軍方調查方向包括戰機有否實際遭到同袍誤擊（Friendly Fire）。 這張攝於2025年6月22日的設計圖片中，可以看到霍爾木茲海峽和伊朗的位置。（Reuters） 美國中央司令部6日表示，事件發生在一個高度動態的作戰環境，事發之前，伊朗伊斯蘭革命衛隊（IRGC）曾針對霍爾木茲海峽，以及其周邊地區的商船與美軍部隊，發動了多次無人機及導彈威脅。 中央司令部稱，目前仍對事",
+          "title": "普京：統俄黨應堅持務實發展道路 不能作出不切實際承諾",
+          "url": "https://hk01.com/sns/article/60418842",
+          "publishedAt": "2026-12-06T23:09:01.000Z",
+          "excerpt": "俄羅斯總統普京（Vladimir Putin，又譯普丁或蒲亭）12月6日在克里姆林宮會見執政統一俄羅斯黨（United Russia party）黨主席、俄聯邦安全會議副主席梅德韋傑夫（Dmitry Medvedev）時表示，統俄黨應繼續堅持務實的發展道路，加強自身建設，決不能作出「不切實際的承諾」。 2026年12月6日，俄羅斯總統普京（Vladimir Putin）在統俄黨第二十四次代表大會全體會議上發表講話。（Sputnik/Gavriil Grigorov/Pool via REUTERS ） 普京指出，不切實際的承諾有害無益，最終會損害經濟和社會領域發展，也會損害民眾利益。他同時表示",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "方力申自我設限的盲點：執著「香港第一」卻困住自己",
-          "url": "https://hk01.com/sns/article/60418327",
-          "publishedAt": "2026-12-06T20:00:12.000Z",
-          "excerpt": "",
+          "title": "帶．路共享｜黑龍江醫療隊支援非洲：手術送光明，山海見真情",
+          "url": "https://hk01.com/sns/article/60417787",
+          "publishedAt": "2026-12-06T23:00:51.000Z",
+          "excerpt": "帶．路共享｜黑龍江省第十一批醫療隊 黃沙漫卷的撒哈拉邊緣，毛里塔尼亞內陸城市基法安靜坐落。受自然條件與醫療資源限制，這裏的眼科診療力量薄弱，白內障是困擾當地群眾的主要致盲眼病。許多患者長期受視力衰退困擾，勞作、出行都舉步維艱。在共享基金會統籌支持下，我們是黑龍江省眼科醫院醫療隊，隨基金會團隊遠赴毛里塔尼亞基法市，開展消除白內障致盲項目。真正踏足這片土地，親身經歷、親眼所見，我們才真切體會到當地醫療的匱乏，也收穫了跨越國界的溫暖與友誼。 共享基金會援毛里塔尼亞黑龍江省第十一批醫療隊。（圖片由作者提供） 共享基金會援毛里塔尼亞黑龍江省第十一批醫療隊。（圖片由作者提供） 醫療隊為當地居民提供眼科篩查",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "艾森科特宣布成功組閣 內塔尼亞胡陣營促議員投反對票",
-          "url": "https://hk01.com/sns/article/60418843",
-          "publishedAt": "2026-12-06T19:55:52.000Z",
-          "excerpt": "獲以色列總統赫爾佐格（Isaac Herzog）授權組建新政府的正直黨（Yashar）黨魁艾森科特（Gadi Eisenkot），其28天組閣期限於12月6日屆滿。艾森科特同日宣布，他已成功組建新政府，並將在未來幾天內尋求信任投票，以取代看守政府總理內塔尼亞胡（Benjamin Netanyahu）。赫爾佐格對艾森科特表示祝賀，並表示希望下屆政府能夠代表所有人民。 2026年11月17日，正直黨領導人艾森科特（Gadi Eisenkot）出席國會黨團會議。（Reuters） 美國Axios報道，艾森科特在組閣期限屆滿前數小時，宣布已成功組閣的消息。報道指出，艾森科特目前仍未與極端正統派猶太教政",
+          "title": "恒大校長莫家豪：倡公私營建北都大學城 促鬆綁私立大學課程審批",
+          "url": "https://hk01.com/sns/article/60416826",
+          "publishedAt": "2026-12-06T23:00:40.000Z",
+          "excerpt": "特區政府近年力推香港成為「國際教育樞紐」，並積極規劃北部都會區發展大學城。恒生大學校長莫家豪接受專訪時指出，在海外學界眼中香港早已具備教育樞紐地位，加上地緣政治改變全球留學生流向，高教界有望成為香港新的經濟支柱。 不過，他提醒高教界切忌過度商業化與盲目「搶人」，否則只會令「留學香港」金漆招牌失色；同時建議政府借鏡馬來西亞企業結合「大學城」的模式容許私人企業與大學合作發展，又建議政府放寬成熟自資大學的課程審批，推動高等教育發展。 恒大校長莫家豪指出，香港在海外學術界已是國際教育樞紐。（方承恩攝） 留學香港迎地緣政治機遇 莫家豪：切忌過度商業化「搶人」砸招牌 香港近年提出全力發展成國際教育樞紐，莫",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "方力申承受多方壓力：曾遭對面校學生叫「食屎」咬牙撐住",
-          "url": "https://hk01.com/sns/article/60418326",
-          "publishedAt": "2026-12-06T19:00:48.000Z",
-          "excerpt": "",
+          "title": "名醫史泰祖沽村屋、轉買中環乙廈 昔日上水霸官地、 農地建泳池",
+          "url": "https://hk01.com/sns/article/60414985",
+          "publishedAt": "2026-12-06T23:00:33.000Z",
+          "excerpt": "【名人入市/史泰祖/中環乙廈/村屋】前香港醫學會會長、皮膚科名醫史泰祖向來鍾情買賣「磚頭」，最近更「棄村屋、投商廈」！他早前以2,480萬元沽出持有近19年的西貢村屋，帳面勁賺930萬元後，隨即轉戰中環寫字樓市場。他最新斥資1,150萬元，購入中環雲咸街南華大廈千呎單位以擴充自家診所，呎價較11年前買入的毗鄰單位足足平了約45%。 不過，說起史醫生與新界村屋的淵源，難免令人想起他2011年轟動一時的上水「園林別墅」霸佔官地風波。今次史醫生套現村屋轉投商廈，莫非當年一事令他對村屋市場留下「陰影」？ 沽西貢村屋套現2480萬 帳賺930萬 資料顯示，史泰祖早於今年9月底，以2,480萬元沽出西貢大",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "英超｜北倫敦打吡 阿仙奴作客1：1逼和熱刺",
-          "url": "https://hk01.com/sns/article/60418841",
-          "publishedAt": "2026-12-06T18:41:02.000Z",
-          "excerpt": "英超於當地周日（12月6日）舉行北倫敦打吡，熱刺1：1賽和阿仙奴。賽後熱刺以14戰積20分續排第10；阿仙奴則以14戰積31分續居榜首，領先次席曼城4分。 圖為2026年12月6日英超賽事，古度斯（Mohammed Kudus）入球為熱刺先開紀錄。（Reuters） 上半場37分鐘，古度斯（Mohammed Kudus）在安德魯羅拔臣（Andrew Robertson）助攻下取得入球，熱刺半場領先1：0。 換邊後，加比爾馬加希斯（Gabriel Magalhães）於74分鐘接應迪格蘭賴斯（Declan Rice）傳球，頭槌破網，兩軍打成1：1。 圖為2026年12月6日英超賽事，加比爾馬加希",
+          "title": "恒大新校長莫家豪曾辦補習社賺第一桶金 倡學生具備創業家精神",
+          "url": "https://hk01.com/sns/article/60416824",
+          "publishedAt": "2026-12-06T23:00:16.000Z",
+          "excerpt": "恒生大學本學年迎來新校長，由原任常務暨學術及研究副校長莫家豪升任校長一職。上任後他即頻頻在校園與學生接觸：與學生玩陀螺大戰、於飯堂任兩餸飯「𢳂餸師」、舉辦校長對話。 莫家豪接受《香港01》訪問時表示，恒大特色在於師生關係密切，認為學生「受教」且樂於溝通，並以個人經驗為例，期望學生能透過課堂以外的社團活動，以至做兼職、創業等體驗，學習創業家精神（Entrepreneurship），為未來成為領袖做好準備。 他透露，自己讀大學時由兼職替人補習，到後來開辦補習社成為「補習名師」賺得人生中的第一桶金。這次創業令他學懂如何計算風險和冒險，形容自己擔任大學管理層其實是「學術創業家」，特別是在AI世代，所",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "美參議院民主黨領袖舒默：不於2028年尋求連任 是交棒適當時機",
-          "url": "https://hk01.com/sns/article/60418840",
-          "publishedAt": "2026-12-06T18:12:33.000Z",
-          "excerpt": "美國代表紐約州的聯邦參議員、參議院民主黨領袖舒默（Chuck Schumer）於12月6日宣布，不會在2028年尋求連任，意味屆時結束近半世紀的國會生涯。不過，他仍將在未來兩年繼續帶領參議院民主黨團。他此前表示，打算利用擔任領袖的剩餘任期，推動黨內的各項經濟倡議。 2026年12月1日，美國民主黨參議員舒默（Chuck Schumer，左）擊敗同黨籍參議員范霍倫（Chris Van Hollen，右），成功連任參院民主黨領袖一職。2人在投票結束後，在華盛頓特區國會山莊接受採訪。（Reuters） 現年76歲的舒默1981年起在國會任職，曾於1981年至1999年間擔任眾議員，1998年當選參議",
+          "title": "體育地區小店︱曲棍球前港隊門將棄筍工 堅守全港最長壽專門店",
+          "url": "https://hk01.com/sns/article/60418832",
+          "publishedAt": "2026-12-06T23:00:11.000Z",
+          "excerpt": "曲棍球在香港一直屬於冷門運動，根據香港曲棍球總會目前註冊資料，共有72支男子球隊及44支女子球隊，假設每隊有25人，活躍參與者不過3000。就算連同青少年及兒童賽事（Mini Hockey）小球員，估計球手不會超過1萬。難以想像的是，有一間曲棍球運動用品專門店，在香港竟已屹立四分一世紀。 「一陣上唔上Tony度？」曾是本地曲棍球手之間比賽前後的常見話題，大家不見得每次上去都為了購物，很多時只想跟本身亦是球員的老闆張則桐（Tony）打牙骹，甚至把他的店舖當成聚腳點。到底一間專賣曲棍球用品的小店，如何能生存至今？ 位於佐敦的動向體育（Sports Direct）是香港現存「最長壽」的曲棍球用品專門",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "方力申剛入行被誤解「串」：問記者食飯未卻被反將一軍",
-          "url": "https://hk01.com/sns/article/60418324",
-          "publishedAt": "2026-12-06T18:00:04.000Z",
-          "excerpt": "",
+          "title": "黑工｜小紅書帖文宣傳跨境家務助理 稱持探親簽證、時薪僅100元",
+          "url": "https://hk01.com/sns/article/60417816",
+          "publishedAt": "2026-12-06T23:00:06.000Z",
+          "excerpt": "香港近年愈來愈多跨境黑工，入境處今年1月已在小紅書「放蛇」拘捕4名非法跨境工作的家務助理及裝修勞工。但跨境黑工屢見不鮮，《香港01》仍發現小紅書有大量帖文，聲稱有黑工可到香港煮飯及打掃，每月只需4000元。記者佯裝顧客查詢，中介直認有家務助理是持探親簽證，即違反逗留條件工作，時薪最低只是100元。 入境處稱有網上巡邏，若發現非法勞工來港的帖文，會「放蛇」執法及要求平台下架帖文。根據《入境條例》，僱主若僱用不可合法受僱的人，最高刑罰為罰款50萬元和監禁10年。 小紅書有大量帖文，聲稱有家務助理可到香港煮飯及打掃，每月只需4000元。（網上圖片） 每月4000元 包兩小時煮飯打掃 《香港01》發現",
           "source": "香港01",
           "category": "Hong Kong"
         },
         {
-          "title": "江華大仔陳耀淙結婚娶中學同學 拒發明星夢做公立醫院護士",
-          "url": "https://hk01.com/sns/article/60418835",
-          "publishedAt": "2026-12-06T17:33:37.000Z",
-          "excerpt": "江華與麥潔文結婚多年，育有一子一女。向來作風低調的兩夫婦近日傳出喜訊，30歲大仔陳耀淙（Bryan）正式榮升人夫，迎娶拍拖多年的中學同學！江華與麥潔文順利榮升「老爺奶奶」，一對新人更獲網民大讚「郎才女貌」、「最貼地星二代」。 雖然父母都在演藝圈出身，但陳耀淙並未跟隨腳步入行發明星夢，反而選擇投身醫護界，在公立醫院擔任護士。多年來憑藉腳踏實地的性格與陽光外形，一直被網民封為「最值得嫁的星二代」之一。 青梅竹馬修成正果 父母見證重要時刻 據知陳耀淙與太太是中學同學，兩人由校服到婚紗，愛情長跑多年感情依然深厚。婚禮現場氣氛溫馨感人，榮升老爺奶奶的江華與麥潔文全程笑容滿面，難掩喜悅之情。 見證大仔成家",
+          "title": "唐文龍廣州約會長髮索女被偶遇 西裝骨骨極溫柔疑曝光圈外女友",
+          "url": "https://hk01.com/sns/article/60418745",
+          "publishedAt": "2026-12-06T23:00:03.000Z",
+          "excerpt": "現年57歲的前TVB小生唐文龍，曾演出《十月初五的月光》、《妙手仁心II》、《棟篤神探》、《人生馬戲團》等多套經典劇集，靚仔有型，加上健碩的身型，吸納不少女粉絲。2005年約滿TVB後，唐文龍轉戰內地發展，近年才再度活躍於香港觀眾眼前，先後拍下劇集《溏心風暴3》、《解決師》及《一舞傾城》，更與麥長青、黃智賢、李思捷及曹永廉組成男團「Hey Brother」，被網民大讚年過半百依然帥氣不減。不過，唐文龍感情生活向來低調到極點，近日有網民在廣州一間餐廳「野生捕獲」唐文龍，同行更有一名身穿吊帶長裙的長髮索女，兩人「撐枱腳」有講有笑。相片在社交平台流出後，有網民猜測這位氣質美女是否就是他口中「穩定交往",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "大雪天氣｜天文台：日間炎熱約28度 新界高兩三度 早晚沿岸有霧",
+          "url": "https://hk01.com/sns/article/60418838",
+          "publishedAt": "2026-12-06T22:19:23.000Z",
+          "excerpt": "今日（12月7日）是二十四節氣的「大雪」，天文台清晨指出，潮濕偏南氣流正影響廣東沿岸。本港今早沿岸有霧，橫瀾島的能見度下降至1,000米以下。天文台預測，本港今日（12月7日）大致多雲，有一兩陣驟雨。早晚沿岸有霧。日間短暫時間有陽光及炎熱，市區最高氣溫約28度，新界再高兩三度。吹和緩南至東南風，初時高地風勢清勁。翻查資料，天文台有紀錄最熱的「大雪」是1968年，當日最高氣溫達27.2度；若今日市區氣溫攀升至預測的28度，將會打破歷史最高紀錄。 天文台展望，明日（8日）仍然潮濕，早晚能見度較低，日間炎熱。星期三（9日）漸轉吹東北風，有幾陣驟雨，氣溫逐漸下降。隨後一兩日清涼及有幾陣雨，最低氣溫約1",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -11976,18 +12003,10 @@
           "category": "Hong Kong"
         },
         {
-          "title": "中九龍繞道｜首日收費8元東行車流相若 打通將軍澳西行激增7倍車",
-          "url": "https://hk01.com/sns/article/60418785",
-          "publishedAt": "2026-12-06T10:46:08.000Z",
-          "excerpt": "中九龍繞道今天（6日）全線通車，即日起由免費使用，改為劃一徵收8元隧道費。《香港01》在通車前一周統計，中午12時至1時約1,478輛車在東行啟德出口駛出，再前往觀塘、九龍灣等地，未打通將軍澳前西行只有92輛車使用。究竟收費8元後，對車流量有沒有影響？《香港01》今天同樣時間統計，發現東行車流量相若，大約有1,436輛車，西行打通將軍澳後激增7倍車，共約736輛。 立法會交通事務委員會主席陳恒鑌表示，證明8元收費方案吸引，亦不會趕客，主要因為新路方便，交通暢順。被問到有否空間再降低收費，甚至實施不同時段不同收費方案，他說當時議員與政府討論到「牙血出埋」才可以令隧道費由雙位數改為個位數，相信當局",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "新田錦繡花園對開兩車相撞 綠Van剷迴旋處草被釀12傷 司機被捕",
-          "url": "https://hk01.com/sns/article/60418792",
-          "publishedAt": "2026-12-06T10:36:32.000Z",
-          "excerpt": "新界北新田發生多人受傷車禍。今日（6日）傍晚5時51分，一輛綠色專線小巴沿新潭路往元朗方向行駛，途至錦繡花園對開迴旋處時，疑與一輛私家車相撞，並失控剷向迴旋處草被。據報，車上有12人受傷，其中2人傷勢較為嚴重。多輛救護車趕至救援，警方封鎖現場調查車禍成因。 據了解，肇事小巴由姓譚男司機（73歲）駕駛，私家車則由姓林女司機（34歲）駕駛。事發時，小巴沿新潭路行駛，惟駛至上址時疑收掣不及，猛撼前方等待駛出迴旋處的私家車車尾、繼而撞向迴旋處中央島的石壆，並剷入草被。意外中，兩車司機及小巴內8男2女乘客受輕傷（38至68歲），他們均清醒送往博愛醫院治理。經初步調查，譚男涉嫌危險駕駛被捕，現正被扣留調查",
+          "title": "陳百祥76歲大壽放閃啜爆黃杏秀 尖沙咀擺壽宴許冠文鄺美雲齊到賀",
+          "url": "https://hk01.com/sns/article/60418761",
+          "publishedAt": "2026-12-06T10:11:07.000Z",
+          "excerpt": "人稱「叻哥」的陳百祥於12月3日迎來76歲大壽！向來在圈中人緣極佳的他，日前特別選址香港尖沙咀的高級酒店筵開數圍壽宴，邀請圈內外一眾知交好友齊聚一堂共慶盛事。當天現身的叻哥風采依舊，雖然已踏入76歲高齡，但他依然龍精虎猛、神采奕奕，身穿一件極具設計感的黑色圖案T恤，配上標誌性的時尚金髮，狀態簡直「無敵」，完全看不出歲月痕跡！ 陳百祥日前大擺壽宴賀76歲生日。（小紅書圖片） 陳百祥於尖沙咀設壽宴款待朋友。（小紅書圖片） 許冠文、鄺美雲、陳國坤夫婦齊賀壽 壽宴現場氣氛高雅熱鬧，一眾星級好友紛紛到場祝賀，包括金像影帝許冠文、鄺美雲、黃伊汶及陳國坤等重量級嘉賓皆有出席，現場星光璀璨，眾人在晚宴上言談甚",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -12016,7 +12035,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "有線新聞",
@@ -12185,7 +12204,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Now 新聞",
@@ -12354,7 +12373,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12523,7 +12542,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12531,6 +12550,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "中九龍繞道（九龍灣段）通車首個工作日 運輸署監察整體交通情況",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880529-20261207.htm",
+          "publishedAt": "2026-12-06T22:17:10.000Z",
+          "excerpt": "今日是中九龍繞道（九龍灣段）通車後首個工作日，運輸及物流局局長陳美寶早上視察交通情況後，將會見傳媒。 中九龍繞道（九龍灣段）昨日通車，標誌着全長12.5公里的六號幹線全線貫通。運輸署緊急事故交通協調中心已提升至最高級別的聯合督導模式運作，實時密切監察交通情況，包括與油麻地交匯處和藍田交匯處等現有道路網接駁路段的車流。中心會持續監察今日的整體交通情況，包括三條專營巴士路線全面改經整條六號幹線後的安排。 編輯：許敬軒",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "渣打：手機銀行服務已恢復 將盡快恢復網上銀行服務",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1880521-20261207.htm",
@@ -12682,17 +12709,9 @@
           "excerpt": "中九龍繞道（九龍灣段）今日通車，全長約3.4公里，當中約3.1公里是隧道，西面接駁中九龍繞道（油麻地段），東面連接將藍隧道。 香港汽車高級駕駛協會前執委林鴻傑今早以時速約70公里駕駛私家車，用了約3分鐘通過九龍灣段。林鴻傑認為，沿途路牌指示清晰，駕駛人士能夠容易選定行車線。他建議，由將藍隧道出往九龍方向，可以將往啟德的路牌，由現時臨時路牌改為恆常路牌，讓駕駛者更掌握路況。 九龍灣段連同早前已通車的油麻地段，加上將藍隧道，意味著全長12.5公里的6號幹線全線貫通。駕駛實測顯示，由油麻地前往將軍澳市中心，以及由將軍澳市中心到油麻地，全程分別約12分鐘。林鴻傑說，新路線可以避開九龍灣一帶和進入觀塘繞",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "陳茂波︰經濟穩中向好 招商引資取得一定進展",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880481-20261206.htm",
-          "publishedAt": "2026-12-06T05:32:15.000Z",
-          "excerpt": "財政司司長陳茂波表示，投資推廣署今年首十個月協助近600家企業，數目已超過去年全年，相關項目預計帶來近780億元投資及超過11200個職位；港投公司投資超過250個項目，其中11家已在港上市，形容招商引資取得一定進展。 陳茂波在網誌亦引述市場數據指出，本港整體甲級寫字樓空置率連續六個月下降，寫字樓租金大致持平；核心購物區街舖空置率連續三季回落，企業開始租用更多樓面、擴充業務。他說，經濟穩中向好，政府正加大力度，支持更多企業把高增值業務帶到香港，擴大營運。 陳茂波明日將率領20多人代表團啟程前往西安、重慶及成都訪問五天，包括出席推介會及圓桌討論，並到訪當地科研機構和企業。他指出，去年陝西、重慶、",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "South China Morning Post",
@@ -12700,6 +12719,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Can Hong Kong’s student housing boom keep growing as supply starts to build?",
+          "url": "https://www.scmp.com/business/article/3377009/can-hong-kongs-student-housing-boom-keep-growing-supply-starts-build",
+          "publishedAt": "2026-12-06T23:00:17.000Z",
+          "excerpt": "Rents for student housing in Hong Kong have outpaced those in major global markets such as London and Sydney, with annual growth hitting 9 per cent, as the sector emerges as an increasingly lucrative segment for investors, according to a new report. By contrast, student housing rents rose just 1.5 p",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
         {
           "title": "Hong Kong slams US-led accusations on activists’ jail terms as ‘untrue and biased’",
           "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377038/hong-kong-slams-us-led-accusations-activists-jail-terms-untrue-and-biased",
@@ -12851,17 +12878,9 @@
           "excerpt": "Hong Kong’s bid to become a hub for sports dispute resolution has made steady progress, with four cases resolved and more than 10 others being handled since the launch of a pilot scheme in February, according to the city’s deputy justice minister. Deputy Secretary for Justice Horace Cheung Kwok-kwan",
           "source": "South China Morning Post",
           "category": "Hong Kong"
-        },
-        {
-          "title": "Woman swindled out of almost HK$2m by fake tenant in romance investment scam",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376971/woman-swindled-out-almost-hk2m-fake-tenant-romance-investment-scam",
-          "publishedAt": "2026-12-05T08:21:51.000Z",
-          "excerpt": "A 58-year-old Hong Kong woman has been swindled out of nearly HK$2 million (US$255,300) in a love scam by a fraudster who posed as a prospective tenant and then as an investment expert. Police warned on Saturday that a single rental listing and contact number could give scammers an entry point to st",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13030,7 +13049,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-06T22:17:22.630Z"
+      "lastSuccessfulAt": "2026-12-06T23:17:23.773Z"
     }
   ],
   "stories": [
@@ -14405,6 +14424,42 @@
       "discoveryChannel": "curator:Techmeme"
     },
     {
+      "title": "Samsung's One UI 9 update may have slowed your phone down, but there's a fix",
+      "url": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
+      "publishedAt": "2026-12-06T23:00:00.000Z",
+      "excerpt": "Did Samsung's One UI 9 update leave your Galaxy phone lagging? Find out why post-update slowdowns happen and how to restore smooth performance.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "4 ways to make your old iPad feel faster",
+      "url": "https://www.engadget.com/2334804/ways-make-old-ipad-feel-faster/",
+      "publishedAt": "2026-12-06T22:30:00.000Z",
+      "excerpt": "Your older iPad might be a bit slower, but it doesn't have to be painfully slow when you put a few tips into practice.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "5 cool apps you should try out on your iPhone Duo",
+      "url": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/",
+      "publishedAt": "2026-12-06T22:15:00.000Z",
+      "excerpt": "Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "This Pixel Camera feature will make sure you look your best in every photo",
+      "url": "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
+      "publishedAt": "2026-12-06T22:00:00.000Z",
+      "excerpt": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "4 ways to test your PC's power supply and find out if it's failing",
       "url": "https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/",
       "publishedAt": "2026-12-06T21:45:00.000Z",
@@ -14549,38 +14604,11 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "How to schedule a text on your iPhone using the send later feature",
-      "url": "https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature/",
-      "publishedAt": "2026-12-06T17:45:00.000Z",
-      "excerpt": "As long as both you and the recipient are on iPhones, you can queue a text up 14 days ahead of time. You can even edit or cancel it as you please.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Which Windows laptop is most similar to the MacBook Pro?",
-      "url": "https://www.engadget.com/2334027/which-windows-laptop-similar-to-macbook-pro/",
-      "publishedAt": "2026-12-06T17:30:00.000Z",
-      "excerpt": "This Windows machine can go toe-to-toe with Apple's latest MBP when it comes to display quality and battery life, but still lags in one key aspect.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "The pros and cons of buying a larger TV",
-      "url": "https://www.engadget.com/2333880/pros-cons-buying-larger-tv/",
-      "publishedAt": "2026-12-06T17:15:00.000Z",
-      "excerpt": "A huge TV may be great for watch parties, video games and action movies, but there is such a thing as a television that's too big for your space.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "10 useful Samsung Galaxy Modes and Routines you're probably not using",
-      "url": "https://www.engadget.com/2330842/samsung-galaxy-phone-useful-modes-routines/",
-      "publishedAt": "2026-12-06T17:15:00.000Z",
-      "excerpt": "Don't waste time on boring, repetitive tasks when your Samsung phone can customize itself and take actions based on what you're doing.",
-      "source": "Engadget",
+      "title": "Liquid Web VPS hosting review",
+      "url": "https://www.techradar.com/pro/liquid-web-vps-hosting-review",
+      "publishedAt": "2026-12-06T22:20:00.000Z",
+      "excerpt": "Liquid Web Cloud VPS gives technically confident users a low-cost route into a premium hosting provider’s VPS platform.",
+      "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
     },
@@ -14738,15 +14766,6 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "HP Smart Tank 7603 (7605) ink tank printer review: This cartridge-free machine does almost everything I want in a home office printer",
-      "url": "https://www.techradar.com/pro/hp-smart-tank-7603-ink-tank-printer-review",
-      "publishedAt": "2026-12-06T10:15:00.000Z",
-      "excerpt": "HP’s premium Smart Tank has what it takes for home and office printing, delivering almost everything I want in a home office cartridge-free ink tank printer.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
       "title": "Slouch Task One review: A slim-line model that perches between task seat and full-blown ergonomic office chair",
       "url": "https://www.techradar.com/pro/slouch-task-one-office-chair-review",
       "publishedAt": "2026-12-06T10:15:00.000Z",
@@ -14756,10 +14775,10 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "How to watch UK Championship Snooker Final 2026: FREE live streams for Trump vs Wu",
-      "url": "https://www.techradar.com/entertainment/sport/how-to-watch-uk-championship-snooker-final-2026-trump-vs-wu-free",
-      "publishedAt": "2026-12-06T10:00:00.000Z",
-      "excerpt": "All the ways to watch UK Championship snooker final 2026 for free, with Trump vs Wu set to decide the outcome of the Triple Crown event at the York Barbican.",
+      "title": "HP Smart Tank 7603 (7605) ink tank printer review: This cartridge-free machine does almost everything I want in a home office printer",
+      "url": "https://www.techradar.com/pro/hp-smart-tank-7603-ink-tank-printer-review",
+      "publishedAt": "2026-12-06T10:15:00.000Z",
+      "excerpt": "HP’s premium Smart Tank has what it takes for home and office printing, delivering almost everything I want in a home office cartridge-free ink tank printer.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -17380,6 +17399,22 @@
       "category": "Culture"
     },
     {
+      "title": "How to Watch the 2027 Golden Globes Nominations Announcement",
+      "url": "https://www.indiewire.com/news/general-news/how-to-watch-2027-golden-globes-nominations-1235232924/",
+      "publishedAt": "2026-12-06T23:00:00.000Z",
+      "excerpt": "Because you know you won't be able to sleep while awards news is breaking.",
+      "source": "IndieWire",
+      "category": "Culture"
+    },
+    {
+      "title": "‘I See Buildings Fall Like Lightning’ Wins Top Prize at British Independent Film Awards",
+      "url": "https://www.indiewire.com/awards/results/i-see-buildings-fall-like-lightning-wins-bifa-1235233556/",
+      "publishedAt": "2026-12-06T22:45:34.000Z",
+      "excerpt": "Clio Barnard's film won five BIFA prizes, including Best Director and three from the crafts categories.",
+      "source": "IndieWire",
+      "category": "Culture"
+    },
+    {
       "title": "Costume Designer Trish Summerville Signed On to ‘Cliff Booth’ Without Knowing What Film David Fincher Was Making",
       "url": "https://www.indiewire.com/news/events/costume-designer-trish-summerville-cliff-booth-1235233603/",
       "publishedAt": "2026-12-06T20:30:00.000Z",
@@ -17456,22 +17491,6 @@
       "url": "https://www.indiewire.com/news/events/indiewire-honors-ruth-madeley-remembers-judy-heumann-1235233391/",
       "publishedAt": "2026-12-05T19:00:00.000Z",
       "excerpt": "IndieWire Honors: Our 2026 Breakthrough Award winner used her acceptance speech to reflect on the long road to her first leading role and honor those who came before her.",
-      "source": "IndieWire",
-      "category": "Culture"
-    },
-    {
-      "title": "‘Josephine’ Director Beth de Araújo Calls for ‘Equal Financing for Films Directed by Women’",
-      "url": "https://www.indiewire.com/news/events/josephine-beth-de-araujo-financing-women-directors-1235233481/",
-      "publishedAt": "2026-12-05T17:00:00.000Z",
-      "excerpt": "IndieWire Honors: \"Josephine\" filmmaker Beth de Araújo used her Impact Award acceptance speech alongside her stars Gemma Chan and Mason Reeves to advocate for more financial support for women directors.",
-      "source": "IndieWire",
-      "category": "Culture"
-    },
-    {
-      "title": "The ‘Artificial’ Cast Is Already So Sick of Talking About AI, Ike Barinholtz Is Ready to Vomit",
-      "url": "https://www.indiewire.com/news/events/artificial-cast-indiewire-honors-ike-barinholtz-1235233138/",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
-      "excerpt": "IndieWire Honors: Accepting the Ensemble Award at this season's show, Andrew Garfield, Monica Barbaro, and Barinholtz of the OpenAI film praised director Luca Guadagnino and the film's crew.",
       "source": "IndieWire",
       "category": "Culture"
     },
@@ -23778,6 +23797,15 @@
       "discoveryChannel": "curator:Waxy"
     },
     {
+      "title": "tinipedia: The least viewed Wikipedia articles of 2026",
+      "url": "https://www.metafilter.com/215421/tinipedia-The-least-viewed-Wikipedia-articles-of-2026",
+      "publishedAt": "2026-12-06T22:34:11.000Z",
+      "excerpt": "This project is a grand love letter to the thousands of Wikipedia volunteers that pay no mind to what is popular — who will commit to hours of research out of pure devotion to knowledge, on the off-chance that someone will someday find it useful enough to receive it as a gift.",
+      "source": "MetaFilter",
+      "category": "Discover",
+      "sourceRole": "community"
+    },
+    {
       "title": "Nintentdo and the Minnesota State Lottery",
       "url": "https://www.metafilter.com/215420/Nintentdo-and-the-Minnesota-State-Lottery",
       "publishedAt": "2026-12-06T20:23:51.000Z",
@@ -24239,82 +24267,90 @@
       "discoveryChannel": "curator:Dense Discovery"
     },
     {
-      "title": "十大屋苑周末10宗成交 創14周新高 買家年底加快入市",
-      "url": "https://hk01.com/sns/article/60418821",
-      "publishedAt": "2026-12-06T22:00:05.000Z",
-      "excerpt": "【十大屋苑／藍籌屋苑／中原】十大屋苑本周末錄得10宗成交，按周反彈150%，創14周新高，零成交屋苑亦收窄至4個。中原地產亞太區副主席兼住宅部總裁陳永傑表示，本周末油塘新盤繼續熱賣，昨日再度沽清次輪可售單位，高漲的交投氣氛延至二手市場，即使下周美國議息，市場普遍預期加息，但市民早有心理準備，有感大局已定，置業時已計算相關供款壓力及息口上升風險。相反，臨近年底，買家恐小陽春加快來臨，決定偷步入市，令二手交投回勇。 港島區方面，太古城本周末打破悶局，錄得1宗成交。元宮閣中層H室，實用面積705平方呎，屬三房兩廁設計，望斜角內園景，擁企理裝修，現連同租約以1150萬元易手，折合實用呎價16312元。",
+      "title": "陳楨怡自爆有41寸長腿教做運動保美腿 大方回應被讚靚到似醫美",
+      "url": "https://hk01.com/sns/article/60418819",
+      "publishedAt": "2026-12-06T23:15:19.000Z",
+      "excerpt": "陳楨怡在TVB劇集《玫瑰戰爭》的表現備受關注，除了角色引起討論外，不少網民亦十分留意她的一雙美腿。昨日（6日）她出席《玫瑰戰爭》宣傳活動時接受傳媒訪問時被問到雙腿長度，笑言從未量度過：「我又真係冇度過喎，我又真係冇度過幾多吋，四十幾囉，sorry，正常係幾多吋㗎？咁我唔知，咁保守啲41囉，好冇？」 陳楨怡自爆有41寸長腿。(胡凱欣 攝) 唔愛搽Cream 靠慢跑及跑斜坡防小腿起𦟌 談到美腿保養心得，陳楨怡坦言平時沒有特別護理，更指自己不愛塗潤膚霜：「冇喎，其實我又冇特別保養，因為我自己平時都唔係好鍾意搽cream。」她認為維持腿部線條主要靠運動，但亦要注意方式以免練出小腿肌：「我諗係主要可能",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "美司法部長：無證據顯示英偉達或黃仁勳涉及犯罪",
-      "url": "https://hk01.com/sns/article/60418836",
-      "publishedAt": "2026-12-06T21:51:10.000Z",
-      "excerpt": "美國司法部長布蘭奇（Todd Blanche）於12月6日表示，英偉達（Nvidia，又稱輝達）正在接受調查，但司法部沒有掌握任何證據顯示該公司，又或者其行政總裁黃仁勳涉及犯罪。 2026年8月14日，美國紐約，圖為美國新任司法部長布蘭奇參加會議，聽取特朗普講話（不在圖中）。（Reuters） 布蘭奇當日接受美國ABC訪問時稱，司法部正對購買英偉達產品的公司，如何將這些產品運往中國展開「多項調查」，「我們調查的是，這些公司是如何將伺服器運到中國的？為了做到這一點，他們必須對英偉達撒謊。所以存在偽造文件的情況。」 布蘭奇又稱，英偉達之所以受到調查，「並非因為他們可能犯下的罪行，而是因為他們的身份",
+      "title": "10歲女童患罕見病入無菌室缺錢治療 懂事勸母放棄：死了再生1個",
+      "url": "https://hk01.com/sns/article/60418749",
+      "publishedAt": "2026-12-06T23:10:45.000Z",
+      "excerpt": "孩子天真卻又早熟的懂事，往往最令人心碎。湖南1名10歲女童今年7月確診患上罕見的「慢性活動性EB病毒感染」並併發「嗜血細胞綜合症」，急需接受造血幹細胞移植保命，目前正在河南鄭州醫院的無菌移植病房留醫。面對龐大醫療開支，這名在河南鄭州求醫的女童問母親「我會不會死」，更懂事地勸父母放棄治療，直言「要是死了，你和爸爸再生1個」，令家人及無數網民心酸落淚。 晴晴勸母親放棄：「這個病要那麼多錢，我們回去吧。要是死了，你和爸爸再生1個。」（《小莉幫忙》影片截圖） 10歲女童患罕見病急需移植造血幹細胞 據內地傳媒 《小莉幫忙》 報道，來自湖南漣源市龍塘村的村民吳文靜，其10歲女兒晴晴（化名）於今年7月病發，",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "美軍：墜毀F-16戰機遭同袍錯誤鎖定目標 機師緊急彈射",
-      "url": "https://hk01.com/sns/article/60418846",
-      "publishedAt": "2026-12-06T20:57:16.000Z",
-      "excerpt": "美軍一架F-16戰機12月4日在霍爾木茲海峽（Strait of Hormuz）附近墜毀，美國中央司令部（CENTCOM）於6日表示，根據初步評估，機師因被另一架美軍戰機錯誤鎖定為目標，因此執行了緊急彈射。據《紐約時報》報道，軍方調查方向包括戰機有否實際遭到同袍誤擊（Friendly Fire）。 這張攝於2025年6月22日的設計圖片中，可以看到霍爾木茲海峽和伊朗的位置。（Reuters） 美國中央司令部6日表示，事件發生在一個高度動態的作戰環境，事發之前，伊朗伊斯蘭革命衛隊（IRGC）曾針對霍爾木茲海峽，以及其周邊地區的商船與美軍部隊，發動了多次無人機及導彈威脅。 中央司令部稱，目前仍對事",
+      "title": "普京：統俄黨應堅持務實發展道路 不能作出不切實際承諾",
+      "url": "https://hk01.com/sns/article/60418842",
+      "publishedAt": "2026-12-06T23:09:01.000Z",
+      "excerpt": "俄羅斯總統普京（Vladimir Putin，又譯普丁或蒲亭）12月6日在克里姆林宮會見執政統一俄羅斯黨（United Russia party）黨主席、俄聯邦安全會議副主席梅德韋傑夫（Dmitry Medvedev）時表示，統俄黨應繼續堅持務實的發展道路，加強自身建設，決不能作出「不切實際的承諾」。 2026年12月6日，俄羅斯總統普京（Vladimir Putin）在統俄黨第二十四次代表大會全體會議上發表講話。（Sputnik/Gavriil Grigorov/Pool via REUTERS ） 普京指出，不切實際的承諾有害無益，最終會損害經濟和社會領域發展，也會損害民眾利益。他同時表示",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "方力申自我設限的盲點：執著「香港第一」卻困住自己",
-      "url": "https://hk01.com/sns/article/60418327",
-      "publishedAt": "2026-12-06T20:00:12.000Z",
-      "excerpt": "",
+      "title": "帶．路共享｜黑龍江醫療隊支援非洲：手術送光明，山海見真情",
+      "url": "https://hk01.com/sns/article/60417787",
+      "publishedAt": "2026-12-06T23:00:51.000Z",
+      "excerpt": "帶．路共享｜黑龍江省第十一批醫療隊 黃沙漫卷的撒哈拉邊緣，毛里塔尼亞內陸城市基法安靜坐落。受自然條件與醫療資源限制，這裏的眼科診療力量薄弱，白內障是困擾當地群眾的主要致盲眼病。許多患者長期受視力衰退困擾，勞作、出行都舉步維艱。在共享基金會統籌支持下，我們是黑龍江省眼科醫院醫療隊，隨基金會團隊遠赴毛里塔尼亞基法市，開展消除白內障致盲項目。真正踏足這片土地，親身經歷、親眼所見，我們才真切體會到當地醫療的匱乏，也收穫了跨越國界的溫暖與友誼。 共享基金會援毛里塔尼亞黑龍江省第十一批醫療隊。（圖片由作者提供） 共享基金會援毛里塔尼亞黑龍江省第十一批醫療隊。（圖片由作者提供） 醫療隊為當地居民提供眼科篩查",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "艾森科特宣布成功組閣 內塔尼亞胡陣營促議員投反對票",
-      "url": "https://hk01.com/sns/article/60418843",
-      "publishedAt": "2026-12-06T19:55:52.000Z",
-      "excerpt": "獲以色列總統赫爾佐格（Isaac Herzog）授權組建新政府的正直黨（Yashar）黨魁艾森科特（Gadi Eisenkot），其28天組閣期限於12月6日屆滿。艾森科特同日宣布，他已成功組建新政府，並將在未來幾天內尋求信任投票，以取代看守政府總理內塔尼亞胡（Benjamin Netanyahu）。赫爾佐格對艾森科特表示祝賀，並表示希望下屆政府能夠代表所有人民。 2026年11月17日，正直黨領導人艾森科特（Gadi Eisenkot）出席國會黨團會議。（Reuters） 美國Axios報道，艾森科特在組閣期限屆滿前數小時，宣布已成功組閣的消息。報道指出，艾森科特目前仍未與極端正統派猶太教政",
+      "title": "恒大校長莫家豪：倡公私營建北都大學城 促鬆綁私立大學課程審批",
+      "url": "https://hk01.com/sns/article/60416826",
+      "publishedAt": "2026-12-06T23:00:40.000Z",
+      "excerpt": "特區政府近年力推香港成為「國際教育樞紐」，並積極規劃北部都會區發展大學城。恒生大學校長莫家豪接受專訪時指出，在海外學界眼中香港早已具備教育樞紐地位，加上地緣政治改變全球留學生流向，高教界有望成為香港新的經濟支柱。 不過，他提醒高教界切忌過度商業化與盲目「搶人」，否則只會令「留學香港」金漆招牌失色；同時建議政府借鏡馬來西亞企業結合「大學城」的模式容許私人企業與大學合作發展，又建議政府放寬成熟自資大學的課程審批，推動高等教育發展。 恒大校長莫家豪指出，香港在海外學術界已是國際教育樞紐。（方承恩攝） 留學香港迎地緣政治機遇 莫家豪：切忌過度商業化「搶人」砸招牌 香港近年提出全力發展成國際教育樞紐，莫",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "方力申承受多方壓力：曾遭對面校學生叫「食屎」咬牙撐住",
-      "url": "https://hk01.com/sns/article/60418326",
-      "publishedAt": "2026-12-06T19:00:48.000Z",
-      "excerpt": "",
+      "title": "名醫史泰祖沽村屋、轉買中環乙廈 昔日上水霸官地、 農地建泳池",
+      "url": "https://hk01.com/sns/article/60414985",
+      "publishedAt": "2026-12-06T23:00:33.000Z",
+      "excerpt": "【名人入市/史泰祖/中環乙廈/村屋】前香港醫學會會長、皮膚科名醫史泰祖向來鍾情買賣「磚頭」，最近更「棄村屋、投商廈」！他早前以2,480萬元沽出持有近19年的西貢村屋，帳面勁賺930萬元後，隨即轉戰中環寫字樓市場。他最新斥資1,150萬元，購入中環雲咸街南華大廈千呎單位以擴充自家診所，呎價較11年前買入的毗鄰單位足足平了約45%。 不過，說起史醫生與新界村屋的淵源，難免令人想起他2011年轟動一時的上水「園林別墅」霸佔官地風波。今次史醫生套現村屋轉投商廈，莫非當年一事令他對村屋市場留下「陰影」？ 沽西貢村屋套現2480萬 帳賺930萬 資料顯示，史泰祖早於今年9月底，以2,480萬元沽出西貢大",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "英超｜北倫敦打吡 阿仙奴作客1：1逼和熱刺",
-      "url": "https://hk01.com/sns/article/60418841",
-      "publishedAt": "2026-12-06T18:41:02.000Z",
-      "excerpt": "英超於當地周日（12月6日）舉行北倫敦打吡，熱刺1：1賽和阿仙奴。賽後熱刺以14戰積20分續排第10；阿仙奴則以14戰積31分續居榜首，領先次席曼城4分。 圖為2026年12月6日英超賽事，古度斯（Mohammed Kudus）入球為熱刺先開紀錄。（Reuters） 上半場37分鐘，古度斯（Mohammed Kudus）在安德魯羅拔臣（Andrew Robertson）助攻下取得入球，熱刺半場領先1：0。 換邊後，加比爾馬加希斯（Gabriel Magalhães）於74分鐘接應迪格蘭賴斯（Declan Rice）傳球，頭槌破網，兩軍打成1：1。 圖為2026年12月6日英超賽事，加比爾馬加希",
+      "title": "恒大新校長莫家豪曾辦補習社賺第一桶金 倡學生具備創業家精神",
+      "url": "https://hk01.com/sns/article/60416824",
+      "publishedAt": "2026-12-06T23:00:16.000Z",
+      "excerpt": "恒生大學本學年迎來新校長，由原任常務暨學術及研究副校長莫家豪升任校長一職。上任後他即頻頻在校園與學生接觸：與學生玩陀螺大戰、於飯堂任兩餸飯「𢳂餸師」、舉辦校長對話。 莫家豪接受《香港01》訪問時表示，恒大特色在於師生關係密切，認為學生「受教」且樂於溝通，並以個人經驗為例，期望學生能透過課堂以外的社團活動，以至做兼職、創業等體驗，學習創業家精神（Entrepreneurship），為未來成為領袖做好準備。 他透露，自己讀大學時由兼職替人補習，到後來開辦補習社成為「補習名師」賺得人生中的第一桶金。這次創業令他學懂如何計算風險和冒險，形容自己擔任大學管理層其實是「學術創業家」，特別是在AI世代，所",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "美參議院民主黨領袖舒默：不於2028年尋求連任 是交棒適當時機",
-      "url": "https://hk01.com/sns/article/60418840",
-      "publishedAt": "2026-12-06T18:12:33.000Z",
-      "excerpt": "美國代表紐約州的聯邦參議員、參議院民主黨領袖舒默（Chuck Schumer）於12月6日宣布，不會在2028年尋求連任，意味屆時結束近半世紀的國會生涯。不過，他仍將在未來兩年繼續帶領參議院民主黨團。他此前表示，打算利用擔任領袖的剩餘任期，推動黨內的各項經濟倡議。 2026年12月1日，美國民主黨參議員舒默（Chuck Schumer，左）擊敗同黨籍參議員范霍倫（Chris Van Hollen，右），成功連任參院民主黨領袖一職。2人在投票結束後，在華盛頓特區國會山莊接受採訪。（Reuters） 現年76歲的舒默1981年起在國會任職，曾於1981年至1999年間擔任眾議員，1998年當選參議",
+      "title": "體育地區小店︱曲棍球前港隊門將棄筍工 堅守全港最長壽專門店",
+      "url": "https://hk01.com/sns/article/60418832",
+      "publishedAt": "2026-12-06T23:00:11.000Z",
+      "excerpt": "曲棍球在香港一直屬於冷門運動，根據香港曲棍球總會目前註冊資料，共有72支男子球隊及44支女子球隊，假設每隊有25人，活躍參與者不過3000。就算連同青少年及兒童賽事（Mini Hockey）小球員，估計球手不會超過1萬。難以想像的是，有一間曲棍球運動用品專門店，在香港竟已屹立四分一世紀。 「一陣上唔上Tony度？」曾是本地曲棍球手之間比賽前後的常見話題，大家不見得每次上去都為了購物，很多時只想跟本身亦是球員的老闆張則桐（Tony）打牙骹，甚至把他的店舖當成聚腳點。到底一間專賣曲棍球用品的小店，如何能生存至今？ 位於佐敦的動向體育（Sports Direct）是香港現存「最長壽」的曲棍球用品專門",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "方力申剛入行被誤解「串」：問記者食飯未卻被反將一軍",
-      "url": "https://hk01.com/sns/article/60418324",
-      "publishedAt": "2026-12-06T18:00:04.000Z",
-      "excerpt": "",
+      "title": "黑工｜小紅書帖文宣傳跨境家務助理 稱持探親簽證、時薪僅100元",
+      "url": "https://hk01.com/sns/article/60417816",
+      "publishedAt": "2026-12-06T23:00:06.000Z",
+      "excerpt": "香港近年愈來愈多跨境黑工，入境處今年1月已在小紅書「放蛇」拘捕4名非法跨境工作的家務助理及裝修勞工。但跨境黑工屢見不鮮，《香港01》仍發現小紅書有大量帖文，聲稱有黑工可到香港煮飯及打掃，每月只需4000元。記者佯裝顧客查詢，中介直認有家務助理是持探親簽證，即違反逗留條件工作，時薪最低只是100元。 入境處稱有網上巡邏，若發現非法勞工來港的帖文，會「放蛇」執法及要求平台下架帖文。根據《入境條例》，僱主若僱用不可合法受僱的人，最高刑罰為罰款50萬元和監禁10年。 小紅書有大量帖文，聲稱有家務助理可到香港煮飯及打掃，每月只需4000元。（網上圖片） 每月4000元 包兩小時煮飯打掃 《香港01》發現",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "江華大仔陳耀淙結婚娶中學同學 拒發明星夢做公立醫院護士",
-      "url": "https://hk01.com/sns/article/60418835",
-      "publishedAt": "2026-12-06T17:33:37.000Z",
-      "excerpt": "江華與麥潔文結婚多年，育有一子一女。向來作風低調的兩夫婦近日傳出喜訊，30歲大仔陳耀淙（Bryan）正式榮升人夫，迎娶拍拖多年的中學同學！江華與麥潔文順利榮升「老爺奶奶」，一對新人更獲網民大讚「郎才女貌」、「最貼地星二代」。 雖然父母都在演藝圈出身，但陳耀淙並未跟隨腳步入行發明星夢，反而選擇投身醫護界，在公立醫院擔任護士。多年來憑藉腳踏實地的性格與陽光外形，一直被網民封為「最值得嫁的星二代」之一。 青梅竹馬修成正果 父母見證重要時刻 據知陳耀淙與太太是中學同學，兩人由校服到婚紗，愛情長跑多年感情依然深厚。婚禮現場氣氛溫馨感人，榮升老爺奶奶的江華與麥潔文全程笑容滿面，難掩喜悅之情。 見證大仔成家",
+      "title": "唐文龍廣州約會長髮索女被偶遇 西裝骨骨極溫柔疑曝光圈外女友",
+      "url": "https://hk01.com/sns/article/60418745",
+      "publishedAt": "2026-12-06T23:00:03.000Z",
+      "excerpt": "現年57歲的前TVB小生唐文龍，曾演出《十月初五的月光》、《妙手仁心II》、《棟篤神探》、《人生馬戲團》等多套經典劇集，靚仔有型，加上健碩的身型，吸納不少女粉絲。2005年約滿TVB後，唐文龍轉戰內地發展，近年才再度活躍於香港觀眾眼前，先後拍下劇集《溏心風暴3》、《解決師》及《一舞傾城》，更與麥長青、黃智賢、李思捷及曹永廉組成男團「Hey Brother」，被網民大讚年過半百依然帥氣不減。不過，唐文龍感情生活向來低調到極點，近日有網民在廣州一間餐廳「野生捕獲」唐文龍，同行更有一名身穿吊帶長裙的長髮索女，兩人「撐枱腳」有講有笑。相片在社交平台流出後，有網民猜測這位氣質美女是否就是他口中「穩定交往",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "大雪天氣｜天文台：日間炎熱約28度 新界高兩三度 早晚沿岸有霧",
+      "url": "https://hk01.com/sns/article/60418838",
+      "publishedAt": "2026-12-06T22:19:23.000Z",
+      "excerpt": "今日（12月7日）是二十四節氣的「大雪」，天文台清晨指出，潮濕偏南氣流正影響廣東沿岸。本港今早沿岸有霧，橫瀾島的能見度下降至1,000米以下。天文台預測，本港今日（12月7日）大致多雲，有一兩陣驟雨。早晚沿岸有霧。日間短暫時間有陽光及炎熱，市區最高氣溫約28度，新界再高兩三度。吹和緩南至東南風，初時高地風勢清勁。翻查資料，天文台有紀錄最熱的「大雪」是1968年，當日最高氣溫達27.2度；若今日市區氣溫攀升至預測的28度，將會打破歷史最高紀錄。 天文台展望，明日（8日）仍然潮濕，早晚能見度較低，日間炎熱。星期三（9日）漸轉吹東北風，有幾陣驟雨，氣溫逐漸下降。隨後一兩日清涼及有幾陣雨，最低氣溫約1",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24359,18 +24395,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "中九龍繞道｜首日收費8元東行車流相若 打通將軍澳西行激增7倍車",
-      "url": "https://hk01.com/sns/article/60418785",
-      "publishedAt": "2026-12-06T10:46:08.000Z",
-      "excerpt": "中九龍繞道今天（6日）全線通車，即日起由免費使用，改為劃一徵收8元隧道費。《香港01》在通車前一周統計，中午12時至1時約1,478輛車在東行啟德出口駛出，再前往觀塘、九龍灣等地，未打通將軍澳前西行只有92輛車使用。究竟收費8元後，對車流量有沒有影響？《香港01》今天同樣時間統計，發現東行車流量相若，大約有1,436輛車，西行打通將軍澳後激增7倍車，共約736輛。 立法會交通事務委員會主席陳恒鑌表示，證明8元收費方案吸引，亦不會趕客，主要因為新路方便，交通暢順。被問到有否空間再降低收費，甚至實施不同時段不同收費方案，他說當時議員與政府討論到「牙血出埋」才可以令隧道費由雙位數改為個位數，相信當局",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "新田錦繡花園對開兩車相撞 綠Van剷迴旋處草被釀12傷 司機被捕",
-      "url": "https://hk01.com/sns/article/60418792",
-      "publishedAt": "2026-12-06T10:36:32.000Z",
-      "excerpt": "新界北新田發生多人受傷車禍。今日（6日）傍晚5時51分，一輛綠色專線小巴沿新潭路往元朗方向行駛，途至錦繡花園對開迴旋處時，疑與一輛私家車相撞，並失控剷向迴旋處草被。據報，車上有12人受傷，其中2人傷勢較為嚴重。多輛救護車趕至救援，警方封鎖現場調查車禍成因。 據了解，肇事小巴由姓譚男司機（73歲）駕駛，私家車則由姓林女司機（34歲）駕駛。事發時，小巴沿新潭路行駛，惟駛至上址時疑收掣不及，猛撼前方等待駛出迴旋處的私家車車尾、繼而撞向迴旋處中央島的石壆，並剷入草被。意外中，兩車司機及小巴內8男2女乘客受輕傷（38至68歲），他們均清醒送往博愛醫院治理。經初步調查，譚男涉嫌危險駕駛被捕，現正被扣留調查",
+      "title": "陳百祥76歲大壽放閃啜爆黃杏秀 尖沙咀擺壽宴許冠文鄺美雲齊到賀",
+      "url": "https://hk01.com/sns/article/60418761",
+      "publishedAt": "2026-12-06T10:11:07.000Z",
+      "excerpt": "人稱「叻哥」的陳百祥於12月3日迎來76歲大壽！向來在圈中人緣極佳的他，日前特別選址香港尖沙咀的高級酒店筵開數圍壽宴，邀請圈內外一眾知交好友齊聚一堂共慶盛事。當天現身的叻哥風采依舊，雖然已踏入76歲高齡，但他依然龍精虎猛、神采奕奕，身穿一件極具設計感的黑色圖案T恤，配上標誌性的時尚金髮，狀態簡直「無敵」，完全看不出歲月痕跡！ 陳百祥日前大擺壽宴賀76歲生日。（小紅書圖片） 陳百祥於尖沙咀設壽宴款待朋友。（小紅書圖片） 許冠文、鄺美雲、陳國坤夫婦齊賀壽 壽宴現場氣氛高雅熱鬧，一眾星級好友紛紛到場祝賀，包括金像影帝許冠文、鄺美雲、黃伊汶及陳國坤等重量級嘉賓皆有出席，現場星光璀璨，眾人在晚宴上言談甚",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24879,6 +24907,14 @@
       "category": "Hong Kong"
     },
     {
+      "title": "中九龍繞道（九龍灣段）通車首個工作日 運輸署監察整體交通情況",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880529-20261207.htm",
+      "publishedAt": "2026-12-06T22:17:10.000Z",
+      "excerpt": "今日是中九龍繞道（九龍灣段）通車後首個工作日，運輸及物流局局長陳美寶早上視察交通情況後，將會見傳媒。 中九龍繞道（九龍灣段）昨日通車，標誌着全長12.5公里的六號幹線全線貫通。運輸署緊急事故交通協調中心已提升至最高級別的聯合督導模式運作，實時密切監察交通情況，包括與油麻地交匯處和藍田交匯處等現有道路網接駁路段的車流。中心會持續監察今日的整體交通情況，包括三條專營巴士路線全面改經整條六號幹線後的安排。 編輯：許敬軒",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "渣打：手機銀行服務已恢復 將盡快恢復網上銀行服務",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1880521-20261207.htm",
       "publishedAt": "2026-12-06T17:55:13.000Z",
@@ -25031,11 +25067,11 @@
       "category": "Hong Kong"
     },
     {
-      "title": "陳茂波︰經濟穩中向好 招商引資取得一定進展",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880481-20261206.htm",
-      "publishedAt": "2026-12-06T05:32:15.000Z",
-      "excerpt": "財政司司長陳茂波表示，投資推廣署今年首十個月協助近600家企業，數目已超過去年全年，相關項目預計帶來近780億元投資及超過11200個職位；港投公司投資超過250個項目，其中11家已在港上市，形容招商引資取得一定進展。 陳茂波在網誌亦引述市場數據指出，本港整體甲級寫字樓空置率連續六個月下降，寫字樓租金大致持平；核心購物區街舖空置率連續三季回落，企業開始租用更多樓面、擴充業務。他說，經濟穩中向好，政府正加大力度，支持更多企業把高增值業務帶到香港，擴大營運。 陳茂波明日將率領20多人代表團啟程前往西安、重慶及成都訪問五天，包括出席推介會及圓桌討論，並到訪當地科研機構和企業。他指出，去年陝西、重慶、",
-      "source": "香港電台中文本地新聞",
+      "title": "Can Hong Kong’s student housing boom keep growing as supply starts to build?",
+      "url": "https://www.scmp.com/business/article/3377009/can-hong-kongs-student-housing-boom-keep-growing-supply-starts-build",
+      "publishedAt": "2026-12-06T23:00:17.000Z",
+      "excerpt": "Rents for student housing in Hong Kong have outpaced those in major global markets such as London and Sydney, with annual growth hitting 9 per cent, as the sector emerges as an increasingly lucrative segment for investors, according to a new report. By contrast, student housing rents rose just 1.5 p",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
@@ -25187,14 +25223,6 @@
       "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376972/hong-kong-sports-dispute-resolution-scheme-resolves-4-cases-handles-over-10-more",
       "publishedAt": "2026-12-05T08:36:39.000Z",
       "excerpt": "Hong Kong’s bid to become a hub for sports dispute resolution has made steady progress, with four cases resolved and more than 10 others being handled since the launch of a pilot scheme in February, according to the city’s deputy justice minister. Deputy Secretary for Justice Horace Cheung Kwok-kwan",
-      "source": "South China Morning Post",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "Woman swindled out of almost HK$2m by fake tenant in romance investment scam",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376971/woman-swindled-out-almost-hk2m-fake-tenant-romance-investment-scam",
-      "publishedAt": "2026-12-05T08:21:51.000Z",
-      "excerpt": "A 58-year-old Hong Kong woman has been swindled out of nearly HK$2 million (US$255,300) in a love scam by a fraudster who posed as a prospective tenant and then as an investment expert. Police warned on Saturday that a single rental listing and contact number could give scammers an entry point to st",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },

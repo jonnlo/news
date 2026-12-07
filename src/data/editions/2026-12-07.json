@@ -2,15 +2,23 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T01:17:22.636Z",
-  "collectedAt": "2026-12-07T01:17:22.636Z",
+  "generatedAt": "2026-12-07T01:54:39.380Z",
+  "collectedAt": "2026-12-07T01:54:39.380Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 76,
+  "sourcesUpdated": 74,
   "sourceErrors": [
+    {
+      "source": "Slashdot",
+      "error": "Source returned no recognizable stories"
+    },
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
     }
   ],
   "sources": [
@@ -201,7 +209,7 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50784058"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Verge",
@@ -314,18 +322,18 @@
           "category": "Technology"
         },
         {
-          "title": "A great new app for saving almost anything",
-          "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-          "publishedAt": "2026-12-05T13:00:00.000Z",
-          "excerpt": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodg",
-          "source": "The Verge",
-          "category": "Technology"
-        },
-        {
           "title": "Solitaire is having a moment",
           "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
           "publishedAt": "2026-12-05T13:00:00.000Z",
           "excerpt": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks th",
+          "source": "The Verge",
+          "category": "Technology"
+        },
+        {
+          "title": "A great new app for saving almost anything",
+          "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+          "publishedAt": "2026-12-05T13:00:00.000Z",
+          "excerpt": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodg",
           "source": "The Verge",
           "category": "Technology"
         },
@@ -370,7 +378,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "WIRED",
@@ -539,7 +547,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Ars Technica",
@@ -708,7 +716,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "MIT Technology Review",
@@ -877,7 +885,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "TechCrunch",
@@ -1046,7 +1054,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Next Web",
@@ -1145,7 +1153,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Slashdot",
@@ -1289,6 +1297,7 @@
           "sourceRole": "community"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
     },
     {
@@ -1463,7 +1472,7 @@
           "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Engadget",
@@ -1471,6 +1480,24 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+          "url": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
+          "publishedAt": "2026-12-07T01:30:00.000Z",
+          "excerpt": "One of your PC's most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "What is screen discoloration and can it be fixed?",
+          "url": "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/",
+          "publishedAt": "2026-12-07T01:00:00.000Z",
+          "excerpt": "Tired of looking at a screen that's tinted yellow or pink? It's time to run some diagnostics to see if it's the display or something in your system's settings.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "The one PC part you should never buy used or refurbished",
           "url": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
@@ -1632,27 +1659,9 @@
           "source": "Engadget",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "What the different cloud icons mean on your Mac files",
-          "url": "https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning/",
-          "publishedAt": "2026-12-06T19:45:00.000Z",
-          "excerpt": "Apple doesn't do a great job of explaining what all the cloud icons mean in Finder, but they give you important clues about the cloud status of your files.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "The state with the most operational data centers probably isn't where you think",
-          "url": "https://www.engadget.com/2334329/state-with-most-data-centers-virginia/",
-          "publishedAt": "2026-12-06T19:30:00.000Z",
-          "excerpt": "One state is home to far more data centers than any other. Learn what drew them there and what residents and lawmakers are saying about it now.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "TechRadar",
@@ -1665,15 +1674,6 @@
           "url": "https://www.techradar.com/pro/could-wood-replace-metal-in-future-spacecraft-swiss-firm-is-sending-four-wooden-samples-to-the-iss-to-find-out",
           "publishedAt": "2026-12-07T00:05:00.000Z",
           "excerpt": "Swiss researchers are testing four densified wood samples outside the ISS to determine whether timber could replace aluminum in future spacecraft.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Quordle hints and answers for Monday, December 7 (game #1778)",
-          "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-7-december-2026",
-          "publishedAt": "2026-12-07T00:00:00.000Z",
-          "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
@@ -1692,6 +1692,15 @@
           "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-7-december-2026",
           "publishedAt": "2026-12-07T00:00:00.000Z",
           "excerpt": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Quordle hints and answers for Monday, December 7 (game #1778)",
+          "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-7-december-2026",
+          "publishedAt": "2026-12-07T00:00:00.000Z",
+          "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
@@ -1841,7 +1850,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "9to5Mac",
@@ -2030,7 +2039,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Humanist Review",
@@ -2219,7 +2228,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "It’s Nice That",
@@ -2408,7 +2417,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Fast Company",
@@ -2552,7 +2561,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Creative Bloq",
@@ -2741,7 +2750,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Sidebar",
@@ -2950,7 +2959,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Creative Boom",
@@ -3119,7 +3128,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3288,7 +3297,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Creative Independent",
@@ -3377,7 +3386,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3546,7 +3555,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "A List Apart",
@@ -3715,7 +3724,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Them",
@@ -3904,7 +3913,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4093,7 +4102,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Atlantic",
@@ -4282,7 +4291,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The New Yorker",
@@ -4471,7 +4480,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Hyperallergic",
@@ -4706,7 +4715,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Vox",
@@ -4895,7 +4904,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5084,7 +5093,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Conversation",
@@ -5253,7 +5262,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Pew Research Center",
@@ -5422,7 +5431,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "404 Media",
@@ -5551,7 +5560,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Undark",
@@ -5650,7 +5659,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5839,7 +5848,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Noema",
@@ -6028,7 +6037,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "n+1",
@@ -6217,6 +6226,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
     },
     {
@@ -6322,7 +6332,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Quietus",
@@ -6491,7 +6501,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "BFI",
@@ -6660,7 +6670,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6829,7 +6839,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -6998,7 +7008,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Colossal",
@@ -7187,7 +7197,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Pudding",
@@ -7356,7 +7366,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7525,7 +7535,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7654,7 +7664,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Five Books",
@@ -7823,7 +7833,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Book Marks",
@@ -7992,7 +8002,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "London Review of Books",
@@ -8181,7 +8191,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Millions",
@@ -8350,7 +8360,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Literary Hub",
@@ -8519,7 +8529,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Rumpus",
@@ -8708,7 +8718,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8877,7 +8887,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Electric Literature",
@@ -9046,7 +9056,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Paris Review",
@@ -9135,7 +9145,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Offing",
@@ -9324,7 +9334,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Words Without Borders",
@@ -9513,7 +9523,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Mekong Review",
@@ -9702,7 +9712,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "The Marginalian",
@@ -9871,7 +9881,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Daily Nous",
@@ -10040,7 +10050,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Aeon",
@@ -10209,7 +10219,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Psyche",
@@ -10398,7 +10408,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Tricycle",
@@ -10567,7 +10577,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10712,7 +10722,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Kottke",
@@ -10921,7 +10931,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Longreads",
@@ -11130,7 +11140,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Waxy",
@@ -11359,7 +11369,7 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "MetaFilter",
@@ -11458,7 +11468,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11647,7 +11657,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Dense Discovery",
@@ -11856,7 +11866,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "香港01",
@@ -11864,6 +11874,46 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "狂搖猛扯兼尿片塞嘴阻喊 深圳高薪月嫂被曝日日施暴致嬰兒腦出血",
+          "url": "https://hk01.com/sns/article/60418813",
+          "publishedAt": "2026-12-07T01:44:23.000Z",
+          "excerpt": "深圳驚傳恐怖虐嬰案。12月4日，有網民發CCTV影片，揭發一名入職僅數日的月嫂，對出生僅十多天的嬰兒施以連番暴力，包括大力搖晃、用力扯抱、拍打，甚至用尿片捂嘴阻止嬰兒哭泣。 家屬帶嬰兒到醫院接受電腦掃描（CT）後，驚揭嬰兒出現腦出血。涉事母親查看影片後情緒崩潰，目前正進行司法鑑定，誓要透過法律途徑追究對方責任。 一名入職僅數日的月嫂，對出生僅十多天的嬰兒施以連番暴力，包括大力搖晃、用力扯抱、拍打，甚至用尿片捂嘴阻止嬰兒哭泣。（南國早報） 一名入職僅數日的月嫂，對出生僅十多天的嬰兒施以連番暴力。（南國早報） 月嫂的行為包括大力搖晃、用力扯抱、拍打，甚至用尿片捂嘴阻止嬰兒哭泣。（南國早報） 月嫂的",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "陳家亮成浸會大學下任校長唯一候選人 校董會料下午開會商討任命",
+          "url": "https://hk01.com/sns/article/60418863",
+          "publishedAt": "2026-12-07T01:38:21.000Z",
+          "excerpt": "浸會大學今日（7日）舉辦香港浸會大學校長遴選會公開論壇，中大醫學院前院長陳家亮獲確認為浸會大學新校長唯一候選人，預計今日下午浸大校董會將會開會通過委任陳家亮為下屆浸會大學校長，並於明年2月上任。現任校長衛炳江於2021年2月出任浸大校長，任期將於明年1月31日屆滿，之後只會出任光子學講座教授，任期至2031年1月31日止。 衞炳江。 （資料圖片） 衞炳江明年卸任浸大校長 出任浸大校長五年多的衞炳江，原本今年1月31日完成第六任校長任期。浸大校董會在其任期結束前半年才宣布，續任衞炳江18個月，至明年7月31日，之後留在浸大，轉任光子學講座教授至2031年1月31日。大學校長任期一般有五年，當時浸",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "美股周一起邁入每周五天、每天23小時交易 亞洲投資者迎新機會",
+          "url": "https://hk01.com/sns/article/60418862",
+          "publishedAt": "2026-12-07T01:31:24.000Z",
+          "excerpt": "美國主要證券交易所正轉向每周五天、每天23小時交易，並將於亞洲各地股市交易正熱絡的周一﹙7日﹚上午開市。 華爾街新增的通宵交易時段，將從新加坡時間上午10時持續至下午5時左右，讓亞洲投資者在工作時間內有更多管道買賣美股。 彭博報道指出，這次交易時段擴大，意味著老牌交易所進軍美股通宵交易市場。此前，這個市場一直由另類交易系統提供服務，而近年來亞洲投資者在這些平台上的交易日益活躍。如今，他們將有更多機會即時因應太平洋兩岸的企業財報、經濟數據及地緣政治情勢變化。 2025年8月27日，圖為英偉達標誌、電腦晶片與3D打印機械人手掌模型的示意圖。（Reuters） 報道指出，美國與亞洲交易所的交易時段重",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "2026韓劇3部強勢霸氣女主劇！薛仁雅獨戰兇手 金智媛制裁變態醫",
+          "url": "https://hk01.com/sns/article/60418742",
+          "publishedAt": "2026-12-07T01:30:29.000Z",
+          "excerpt": "2026年韓劇吹起強勢女主角風潮，薛仁雅、秦基周及金智媛近期分別憑《我的有罪之人》、《鐵拳教育》及《Doctor X：白色黑手黨時代》成為焦點。3人跳出傳統柔弱框架，在劇中化身退役特種部隊女警、鐵腕女督察及天才外科醫生，各憑頂尖身手與專業底氣大殺四方，令大批觀眾直呼過癮。 薛仁雅在《我的有罪之人》中化身退役特種部隊女警。（IG@tvn_drama） 秦基周在《鐵拳教育》中化身鐵腕女督察。（《鐵拳教育》劇照） 金智媛在《Doctor X：白色黑手黨時代》中化身天才外科醫生。（IG@sbsdrama.official） 1.薛仁雅變全能保鏢 車禍後獨戰兇手 在改編自人氣網絡小說與漫畫《為什麼不知道",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "袁記雲餃母企袁記食品首掛報25.26元 高開逾3%",
+          "url": "https://hk01.com/sns/article/60418858",
+          "publishedAt": "2026-12-07T01:24:07.000Z",
+          "excerpt": "港股「餃子第一股」袁記食品(3364)公布招股結果，最終定價每股24.48元，接近招股價範圍23元至28元的下限。 香港公開發售部分共有約1.5萬人申請，超額認購逾21倍，認購一手﹙100股﹚中籤比率10.01%。認購2,500股方穩獲一手。 該集團今日首季掛牌，開報25.26元，較招股價高3.18%，一手帳賺78元。 袁記食品去年收入按年升9.1%至約28億元人民幣，而利潤則按年升40%至2億元。今年首五個月，收入按年升39.8%至13.06億元人民幣，期內利潤升175.6%至約1.57億元人民幣。 袁記集資近4億元，擬將所得款項淨額中，約20%用於數字化與智能化建設；約52%用於通過擴大海",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
         {
           "title": "西環國光書局營業至12.11 屹立逾半世紀 店方：一切將成為歷史",
           "url": "https://hk01.com/sns/article/60418856",
@@ -11897,14 +11947,6 @@
           "category": "Hong Kong"
         },
         {
-          "title": "思哲研究所｜東京JR月台案：單一犯罪如何被操弄成全面排華浪潮？",
-          "url": "https://hk01.com/sns/article/60418100",
-          "publishedAt": "2026-12-07T01:00:55.000Z",
-          "excerpt": "思哲研究所專欄 ｜李冠儒博士 11月30日晚間6時40分左右，19歲日本女大生簗瀨遙在東京JR馬喰町站無月台門月台候車時，遭人從背後推落軌道並遭進站列車撞擊身亡。疑犯張雨軒供稱自己特意挑選「沒有設置月台幕門的車站」及「比自己矮小、無法反抗的女性」下手，並聲稱是因為當日下午致電在中國的母親要求其赴日遭拒，遂以為「在日本犯下殺人罪行，引發騷動就能見到母親」。截至目前，沒有任何證據指向與仇日教育相關，如今卻變成了日本仇華者的狂歡。中國外交部被斷章取義及攻擊，客觀報道的日本媒體被辱罵，無辜的在日華人被打壓，民族主義者正將該命案轉化為仇中運動。 中國外交部如何被斷章取義？ 首先，我們必須閱讀中國外交部在",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
           "title": "高等教育變局．三｜當「引人才」遇上青年就業寒冬",
           "url": "https://hk01.com/sns/article/60409256",
           "publishedAt": "2026-12-07T01:00:11.000Z",
@@ -11913,42 +11955,10 @@
           "category": "Hong Kong"
         },
         {
-          "title": "何家勁罕揭66歲家底 北上開廠變富商揚言買車「如細路仔買玩具」",
-          "url": "https://hk01.com/sns/article/60418730",
-          "publishedAt": "2026-12-07T01:00:09.000Z",
-          "excerpt": "現年66歲的何家勁，昔日憑經典劇集《包青天》中英俊瀟灑、正氣凜然的「展昭」一角紅遍大江南北，至今仍被不少劇迷奉為「最帥展昭」。近年淡出幕前並長居內地發展健康食品生意的他，將廠房打理得有聲有色，外傳身家早已過億。近日，其旗下社交平台「何家勁食品工廠總部」上載了一段「展昭何家勁買車」的短片，曝光其最新動向。 何家勁食品生意做得有聲有色。（何家勁微博圖片） 何家勁長居內地。 白色西裝型爆現身 形容買車如「細路仔買玩具」 片中所見，保養得宜、身形依然挺拔的何家勁，身穿一身剪裁合身的白色雙排扣西裝配襯牛仔褲，造型有型有款，精神奕奕現身車行睇車。談及今次買車的心態，向來率直的他更發表一番男人愛車論，笑指不",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "太子非華裔男街頭遭3男襲擊 歹徒乘私家車逃 警列傷人調查",
-          "url": "https://hk01.com/sns/article/60418855",
-          "publishedAt": "2026-12-07T00:38:26.000Z",
-          "excerpt": "今日（7日）早上6時53分，一名非華裔男子在荔枝角道大南街休憩處遭3名男子以硬物襲擊受傷，歹徒逞兇後登上一輛白色私家車逃去，事主的同行朋友見狀立即報警求助。 救援人員到場，發現事主頭、手及腳受傷，隨後由救護車送往伊利沙伯醫院治理。案件列作傷人處理，警方正調查事件及追緝涉案歹徒。 現場遺下一地血漬及醫療用品。（翁鈺輝攝） 現場遺下一地血漬及醫療用品。（翁鈺輝攝） 警員圍封現場調查。（翁鈺輝攝） 現場是荔枝角道大南街休憩處。（翁鈺輝攝） 傷者被送到伊利沙伯醫院治理。（資料圖片）",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "水瓶座男性格13大特質 | 喜歡一個人的舉動+好感暗示有這些",
-          "url": "https://hk01.com/sns/article/60417919",
-          "publishedAt": "2026-12-07T00:00:54.000Z",
-          "excerpt": "水瓶座男生獨特的魅力，讓他們在愛情中別具一格，日期為1月20日至2月18日。水瓶座男生注重獨立自主，對新事物充滿好奇與探索慾望。他們理性直接，卻也渴望真摯的愛。水瓶男喜歡你的暗示／小動作？本文將進入水瓶座男生的世界，探討水瓶座男生的8大性格特質，以及水瓶男對你有好感時的5大表現。 水瓶座男性格特質 水瓶座男性格特質1. 堅持獨立自主 水瓶座男生極其重視個人空間和崇尚自由，喜歡一個人靜靜思考，不喜歡被其他人所打擾。即便在戀愛中，水瓶座男生也會堅持獨立自主，不會因為愛情，而放棄自己的生活方式和興趣愛好，也不喜歡向另一半報告行蹤。 水瓶座男性格特質2. 探索新事物 他們喜歡嘗試新事物，強烈的好奇心驅",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
           "title": "黑工｜小紅書帖文宣傳跨境家務助理 稱持探親簽證、時薪僅100元",
           "url": "https://hk01.com/sns/article/60417816",
           "publishedAt": "2026-12-06T23:00:06.000Z",
           "excerpt": "香港近年愈來愈多跨境黑工，入境處今年1月已在小紅書「放蛇」拘捕4名非法跨境工作的家務助理及裝修勞工。但跨境黑工屢見不鮮，《香港01》仍發現小紅書有大量帖文，聲稱有黑工可到香港煮飯及打掃，每月只需4000元。記者佯裝顧客查詢，中介直認有家務助理是持探親簽證，即違反逗留條件工作，時薪最低只是100元。 入境處稱有網上巡邏，若發現非法勞工來港的帖文，會「放蛇」執法及要求平台下架帖文。根據《入境條例》，僱主若僱用不可合法受僱的人，最高刑罰為罰款50萬元和監禁10年。 小紅書有大量帖文，聲稱有家務助理可到香港煮飯及打掃，每月只需4000元。（網上圖片） 每月4000元 包兩小時煮飯打掃 《香港01》發現",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "大雪天氣｜天文台：日間炎熱約28度 新界高兩三度 早晚沿岸有霧",
-          "url": "https://hk01.com/sns/article/60418838",
-          "publishedAt": "2026-12-06T22:19:23.000Z",
-          "excerpt": "今日（12月7日）是二十四節氣的「大雪」，天文台清晨指出，潮濕偏南氣流正影響廣東沿岸。本港今早沿岸有霧，橫瀾島的能見度下降至1,000米以下。天文台預測，本港今日（12月7日）大致多雲，有一兩陣驟雨。早晚沿岸有霧。日間短暫時間有陽光及炎熱，市區最高氣溫約28度，新界再高兩三度。吹和緩南至東南風，初時高地風勢清勁。翻查資料，天文台有紀錄最熱的「大雪」是1968年，當日最高氣溫達27.2度；若今日市區氣溫攀升至預測的28度，將會打破歷史最高紀錄。 天文台展望，明日（8日）仍然潮濕，早晚能見度較低，日間炎熱。星期三（9日）漸轉吹東北風，有幾陣驟雨，氣溫逐漸下降。隨後一兩日清涼及有幾陣雨，最低氣溫約1",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -12025,7 +12035,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "有線新聞",
@@ -12033,6 +12043,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "中九龍繞道全段通車首個工作日 乘客坐巴士特別班次體驗",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532007/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93%E5%85%A8%E6%AE%B5%E9%80%9A%E8%BB%8A%E9%A6%96%E5%80%8B%E5%B7%A5%E4%BD%9C%E6%97%A5-%E4%B9%98%E5%AE%A2%E5%9D%90%E5%B7%B4%E5%A3%AB%E7%89%B9%E5%88%A5",
+          "publishedAt": "2026-12-07T01:29:24.000Z",
+          "excerpt": "中九龍繞道全段通車首個工作日，有市民在荃灣西試坐第一班6時55分開出，駛經新路往將軍澳的290E。 荃灣西巴士",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "美國司法部飛機短暫停留莫斯科後離開",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532000/%E7%BE%8E%E5%9C%8B%E5%8F%B8%E6%B3%95%E9%83%A8%E9%A3%9B%E6%A9%9F%E7%9F%AD%E6%9A%AB%E5%81%9C%E7%95%99%E8%8E%AB%E6%96%AF%E7%A7%91%E5%BE%8C%E9%9B%A2%E9%96%8B",
@@ -12184,17 +12202,9 @@
           "excerpt": "【有線新聞】烏克蘭連續第4年在戰爭中紀念武裝部隊日，總統澤連斯基聲稱俄羅斯傷亡總數已近200萬人。俄羅斯總統普",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "公安部原副部長孟慶豐涉嚴重違法違紀受查",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531927/%E5%85%AC%E5%AE%89%E9%83%A8%E5%8E%9F%E5%89%AF%E9%83%A8%E9%95%B7%E5%AD%9F%E6%85%B6%E8%B1%90%E6%B6%89%E5%9A%B4%E9%87%8D%E9%81%95%E6%B3%95%E9%81%95%E7%B4%80%E5%8F%97%E6%9F%A5",
-          "publishedAt": "2026-12-06T10:58:04.000Z",
-          "excerpt": "【有線新聞】公安部原副部長孟慶豐受查。 中央紀委、國家監委公告孟慶豐受查的消息，指孟慶豐涉嫌嚴重違法違紀，正接",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Now 新聞",
@@ -12202,6 +12212,22 @@
       "kind": "nownews",
       "count": 20,
       "stories": [
+        {
+          "title": "中九龍繞道全線通車 巴士公司正考慮更多路線行走",
+          "url": "https://news.now.com/home/local/player?newsId=672270",
+          "publishedAt": "2026-12-07T01:25:42.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "記者實測｜大角咀經中九龍繞道往將軍澳 塞完連翔道入繞道暢通無阻",
+          "url": "https://news.now.com/home/local/player?newsId=672267",
+          "publishedAt": "2026-12-07T01:22:42.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "記者實測｜將軍澳經中九龍繞道出油麻地 將藍隧道一度塞車要緩慢行駛",
           "url": "https://news.now.com/home/local/player?newsId=672266",
@@ -12345,25 +12371,9 @@
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "大鳴大放｜藥械監管與資料安全(一)",
-          "url": "https://news.now.com/home/local/player?newsId=672188",
-          "publishedAt": "2026-12-06T11:00:00.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "中九龍繞道｜的士業：繁忙時段收入有望增加 市民：數百億隧道收8元合理",
-          "url": "https://news.now.com/home/local/player?newsId=672225",
-          "publishedAt": "2026-12-06T10:09:26.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12532,7 +12542,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12540,6 +12550,46 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "【重溫】2026年12月7日《社評摘要》",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880543-20261207.htm",
+          "publishedAt": "2026-12-07T01:31:42.000Z",
+          "excerpt": "匯集各大報章社論及評論精華，多角度呈現各方觀點。",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "【重溫】2026年12月7日《報章摘要》",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880544-20261207.htm",
+          "publishedAt": "2026-12-07T01:31:31.000Z",
+          "excerpt": "每日搜羅本港主要報章要聞，緊貼社會動態。",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "黎家盈太空操作天韻相機 項目負責人稱產出影像達預期但亦遇挑戰",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880550-20261207.htm",
+          "publishedAt": "2026-12-07T01:20:45.000Z",
+          "excerpt": "進駐天宮逾半年的香港載荷專家黎家盈，早前乘搭神舟二十三號載人飛船返回地球。科大土木及環境工程學系講座教授蘇慧接受本台節目《看神州》訪問說，有土生土長的香港人登上國家太空站，說明香港有能力承擔國家重大的航天任務，培養一流航天人才，對本地科研工作者、年輕一代有激勵作用。 黎家盈在太空站操作科大牽頭研製的溫室氣體探測儀「天韻相機」。項目負責人蘇慧表示，「天韻相機」運行狀態良好，產出影像非常清晰，達到預期，同時遇到意想不到的挑戰，例如「天韻相機」拍攝的圖像曾出現黑屏，光譜分光後的曲線亦跟預想有偏差，但經團隊攻關、分析原因，已經找到解決方法。 蘇慧指，「天韻相機」能精準定位溫室氣體排放源，精確度達到環境",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "陳恒鑌稱中九龍繞道九龍灣段通車有分流作用 九巴稱節省行車時間",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880549-20261207.htm",
+          "publishedAt": "2026-12-07T01:17:37.000Z",
+          "excerpt": "中九龍繞道（九龍灣段）昨日通車，標誌全長12.5公里的六號幹線全線貫通。立法會交通事務委員會主席、民建聯的陳恒鑌表示，昨日曾試行新路，整體暢順，亦相信能對觀塘繞道、龍翔道起分流作用。 不過，陳恒鑌在本台節目《千禧年代》指出，由將軍澳西行的路段，路牌有改善空間，指示未夠清晰或會引起混亂，他會向運輸署反映。 他又說，目前有三條專營巴士線行經全段六號幹線，相信試行數天便得知有關數據，包括整體能節省幾多時間，以便作出調整，讓更多巴士線轉行中九龍繞道。 九巴目前有一條巴士線290E，在繁忙時間改行六號幹線，車務總監楊晉瑋在同一節目說，根據今早最新數據，由荃灣西前往將軍澳，行車時間大約節省15分鐘；而由將",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "中九龍繞道（九龍灣段）啟用首個工作日 早上繞道車流暢順",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880547-20261207.htm",
+          "publishedAt": "2026-12-07T01:08:04.000Z",
+          "excerpt": "今日是中九龍繞道（九龍灣段）啟用後的首個工作日，在啟德承昌道附近的天橋觀察所見，早上8時許，駛經繞道的車流暢順。 城巴和九巴安排幾條巴士線取道這中九龍繞道（九龍灣段）的新路線，當中包括由將軍澳分別來往長沙灣、機場和荃灣的路線。 巴士公司預計，由將軍澳前往西九龍高鐵站及佐敦的車程，最快只需大約15分鐘；前往葵芳約25分鐘；前往機場約40分鐘。 在康城的巴士站，早上有市民排隊乘搭途經中九龍繞道的巴士。 有前往荔枝角的市民表示，以往途經佐敦一帶會塞車，現時駛經中九龍繞道相信不會擠塞，車程可節省15至20分鐘，出門時間比前鬆動，亦可以選擇乘搭遲一班車。 有前往佐敦的市民預計車程可以節省約10分鐘，同時",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "中原及美聯周末10大屋苑成交均創14星期新高",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1880538-20261207.htm",
@@ -12659,49 +12709,9 @@
           "excerpt": "食環署13名人員涉嫌騙取部門批准參與工會事務，但擅離職守，涉嫌串謀詐騙被捕，署長袁旭健表示，會加強人員在工作時間，申請參與工會活動的審批核實機制，被問到會否展開「部門首長責任制」第二級調查，袁旭健說，問責要有全面和客觀基礎。 編輯：劉景輝",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "市民乘開篷巴士團體驗中九龍繞道路段",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880499-20261206.htm",
-          "publishedAt": "2026-12-06T11:06:40.000Z",
-          "excerpt": "有專營巴士公司特別在今早安排開篷巴士團，讓市民率先體驗使用新開通的中九龍繞道（九龍灣段），有乘客表示，使用新路段，車程時間最穩定，日後會優先選擇。 編輯：劉景輝",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "38歲男子銅鑼灣一間酒吧暈倒 證實死亡",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880502-20261206.htm",
-          "publishedAt": "2026-12-06T10:54:34.000Z",
-          "excerpt": "一名38歲男子在銅鑼灣一間酒吧暈倒，現場證實死亡。 警方下午1時許接報，指該名男子在耀華街一間酒吧懷疑暈倒，現場證實不治，死因有待驗屍後確定，警方列作「屍體發現」處理。 編輯：李俊傑",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "有市民稱滙豐戶口遭海外提款 滙豐︰不確認個別個案",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880490-20261206.htm",
-          "publishedAt": "2026-12-06T08:44:35.000Z",
-          "excerpt": "有市民在社交網站表示，滙豐銀行戶口遭人在海外提款，接獲銀行攔截可疑提款的短訊後，才發現戶口紀錄已有款項被成功轉走，隨即聯絡銀行凍結提款卡。 滙豐發言人表示，不評論或確認個別個案，會就任何信用卡或提款卡未經授權使用或提款作出調查；如果客戶已妥善保管其信用卡或提款卡，並且未有洩露個人資料，客戶將無需承擔責任。 發言人又說，客戶如果發現任何可疑交易，應立即與滙豐聯絡，以便凍結有關信用卡或提款卡並展開調查。發言人呼籲，客戶如果暫時毋須海外提款服務，可透過有關流動應用程式，將限額設定為「0」。 編輯：李俊傑",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "消委會推「選擇資訊通」應用程式 提供產品測試及投訴實錄等資訊",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880488-20261206.htm",
-          "publishedAt": "2026-12-06T08:26:55.000Z",
-          "excerpt": "消費者委員會推出流動應用程式「選擇資訊通」，提供最新消費資訊。財政司司長陳茂波出席有關應用程式啟動禮並致辭時表示，消委會的《選擇》陪伴香港走過半個世紀，而現今消費環境與50年前相當不同，資訊科技及人工智能改變搜集資料及購物消費方式，消費者喜好亦轉變得很快。 陳茂波期望「選擇資訊通」及消委會未來工作會緊貼市民生活，關心消費者「衣食住行」以至消費遇到的問題，讓訪港旅客消費時更有信心，亦照顧社會上不同年齡層需要。 消委會表示，新推出的應用程式「選擇資訊通」將提供最新產品測試、市場調查及投訴實錄，歷年網上版《選擇》文章均可免費查閱及瀏覽；另設聊天機械人提供消費貼士與文章摘要等。 編輯：李俊傑",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "宏利有應用程式疑遭黑客入侵 或影響逾6萬客戶及6千多名經紀",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880487-20261206.htm",
-          "publishedAt": "2026-12-06T07:59:12.000Z",
-          "excerpt": "宏利一個主要供醫生提交表格及醫療資料的應用程式遭未經授權存取，懷疑遭黑客未經授權入侵。私隱專員公署前日接獲相關機構的資料外洩事故通報，事故可能影響約6500多名經紀，以及68600多名客戶的個人資料，相關機構正在確認受影響的個人資料類別。 宏利香港表示，本月3日發現一個並非供客戶直接使用的應用程式遭未經授權存取，當中載有部分客戶及代理人的資料。事件並未涉及任何密碼資料。公司已立即採取管控措施阻截未經授權的存取，並已向香港及澳門相關執法、私隱及監管機構通報事件。 宏利表示，應用程式不屬於宏利核心資訊科技系統，核心服務均未受影響，繼續如常運作。公司將直接通知受影響人士。 宏利又說，對事件可能引起客",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "South China Morning Post",
@@ -12870,7 +12880,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13039,7 +13049,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T01:17:22.636Z"
+      "lastSuccessfulAt": "2026-12-07T01:54:39.380Z"
     }
   ],
   "stories": [
@@ -13328,18 +13338,18 @@
       "category": "Technology"
     },
     {
-      "title": "A great new app for saving almost anything",
-      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
-      "excerpt": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodg",
-      "source": "The Verge",
-      "category": "Technology"
-    },
-    {
       "title": "Solitaire is having a moment",
       "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
       "publishedAt": "2026-12-05T13:00:00.000Z",
       "excerpt": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks th",
+      "source": "The Verge",
+      "category": "Technology"
+    },
+    {
+      "title": "A great new app for saving almost anything",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "excerpt": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodg",
       "source": "The Verge",
       "category": "Technology"
     },
@@ -14414,6 +14424,24 @@
       "discoveryChannel": "curator:Techmeme"
     },
     {
+      "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+      "url": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
+      "publishedAt": "2026-12-07T01:30:00.000Z",
+      "excerpt": "One of your PC's most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "What is screen discoloration and can it be fixed?",
+      "url": "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/",
+      "publishedAt": "2026-12-07T01:00:00.000Z",
+      "excerpt": "Tired of looking at a screen that's tinted yellow or pink? It's time to run some diagnostics to see if it's the display or something in your system's settings.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "The one PC part you should never buy used or refurbished",
       "url": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
       "publishedAt": "2026-12-07T00:45:00.000Z",
@@ -14576,37 +14604,10 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "What the different cloud icons mean on your Mac files",
-      "url": "https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning/",
-      "publishedAt": "2026-12-06T19:45:00.000Z",
-      "excerpt": "Apple doesn't do a great job of explaining what all the cloud icons mean in Finder, but they give you important clues about the cloud status of your files.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "The state with the most operational data centers probably isn't where you think",
-      "url": "https://www.engadget.com/2334329/state-with-most-data-centers-virginia/",
-      "publishedAt": "2026-12-06T19:30:00.000Z",
-      "excerpt": "One state is home to far more data centers than any other. Learn what drew them there and what residents and lawmakers are saying about it now.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
       "title": "Could wood replace metal in future spacecraft? Swiss firm is sending four wooden samples to the ISS to find out",
       "url": "https://www.techradar.com/pro/could-wood-replace-metal-in-future-spacecraft-swiss-firm-is-sending-four-wooden-samples-to-the-iss-to-find-out",
       "publishedAt": "2026-12-07T00:05:00.000Z",
       "excerpt": "Swiss researchers are testing four densified wood samples outside the ISS to determine whether timber could replace aluminum in future spacecraft.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Quordle hints and answers for Monday, December 7 (game #1778)",
-      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-7-december-2026",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14625,6 +14626,15 @@
       "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-7-december-2026",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "excerpt": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Quordle hints and answers for Monday, December 7 (game #1778)",
+      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-7-december-2026",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -24257,6 +24267,46 @@
       "discoveryChannel": "curator:Dense Discovery"
     },
     {
+      "title": "狂搖猛扯兼尿片塞嘴阻喊 深圳高薪月嫂被曝日日施暴致嬰兒腦出血",
+      "url": "https://hk01.com/sns/article/60418813",
+      "publishedAt": "2026-12-07T01:44:23.000Z",
+      "excerpt": "深圳驚傳恐怖虐嬰案。12月4日，有網民發CCTV影片，揭發一名入職僅數日的月嫂，對出生僅十多天的嬰兒施以連番暴力，包括大力搖晃、用力扯抱、拍打，甚至用尿片捂嘴阻止嬰兒哭泣。 家屬帶嬰兒到醫院接受電腦掃描（CT）後，驚揭嬰兒出現腦出血。涉事母親查看影片後情緒崩潰，目前正進行司法鑑定，誓要透過法律途徑追究對方責任。 一名入職僅數日的月嫂，對出生僅十多天的嬰兒施以連番暴力，包括大力搖晃、用力扯抱、拍打，甚至用尿片捂嘴阻止嬰兒哭泣。（南國早報） 一名入職僅數日的月嫂，對出生僅十多天的嬰兒施以連番暴力。（南國早報） 月嫂的行為包括大力搖晃、用力扯抱、拍打，甚至用尿片捂嘴阻止嬰兒哭泣。（南國早報） 月嫂的",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "陳家亮成浸會大學下任校長唯一候選人 校董會料下午開會商討任命",
+      "url": "https://hk01.com/sns/article/60418863",
+      "publishedAt": "2026-12-07T01:38:21.000Z",
+      "excerpt": "浸會大學今日（7日）舉辦香港浸會大學校長遴選會公開論壇，中大醫學院前院長陳家亮獲確認為浸會大學新校長唯一候選人，預計今日下午浸大校董會將會開會通過委任陳家亮為下屆浸會大學校長，並於明年2月上任。現任校長衛炳江於2021年2月出任浸大校長，任期將於明年1月31日屆滿，之後只會出任光子學講座教授，任期至2031年1月31日止。 衞炳江。 （資料圖片） 衞炳江明年卸任浸大校長 出任浸大校長五年多的衞炳江，原本今年1月31日完成第六任校長任期。浸大校董會在其任期結束前半年才宣布，續任衞炳江18個月，至明年7月31日，之後留在浸大，轉任光子學講座教授至2031年1月31日。大學校長任期一般有五年，當時浸",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "美股周一起邁入每周五天、每天23小時交易 亞洲投資者迎新機會",
+      "url": "https://hk01.com/sns/article/60418862",
+      "publishedAt": "2026-12-07T01:31:24.000Z",
+      "excerpt": "美國主要證券交易所正轉向每周五天、每天23小時交易，並將於亞洲各地股市交易正熱絡的周一﹙7日﹚上午開市。 華爾街新增的通宵交易時段，將從新加坡時間上午10時持續至下午5時左右，讓亞洲投資者在工作時間內有更多管道買賣美股。 彭博報道指出，這次交易時段擴大，意味著老牌交易所進軍美股通宵交易市場。此前，這個市場一直由另類交易系統提供服務，而近年來亞洲投資者在這些平台上的交易日益活躍。如今，他們將有更多機會即時因應太平洋兩岸的企業財報、經濟數據及地緣政治情勢變化。 2025年8月27日，圖為英偉達標誌、電腦晶片與3D打印機械人手掌模型的示意圖。（Reuters） 報道指出，美國與亞洲交易所的交易時段重",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "2026韓劇3部強勢霸氣女主劇！薛仁雅獨戰兇手 金智媛制裁變態醫",
+      "url": "https://hk01.com/sns/article/60418742",
+      "publishedAt": "2026-12-07T01:30:29.000Z",
+      "excerpt": "2026年韓劇吹起強勢女主角風潮，薛仁雅、秦基周及金智媛近期分別憑《我的有罪之人》、《鐵拳教育》及《Doctor X：白色黑手黨時代》成為焦點。3人跳出傳統柔弱框架，在劇中化身退役特種部隊女警、鐵腕女督察及天才外科醫生，各憑頂尖身手與專業底氣大殺四方，令大批觀眾直呼過癮。 薛仁雅在《我的有罪之人》中化身退役特種部隊女警。（IG@tvn_drama） 秦基周在《鐵拳教育》中化身鐵腕女督察。（《鐵拳教育》劇照） 金智媛在《Doctor X：白色黑手黨時代》中化身天才外科醫生。（IG@sbsdrama.official） 1.薛仁雅變全能保鏢 車禍後獨戰兇手 在改編自人氣網絡小說與漫畫《為什麼不知道",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "袁記雲餃母企袁記食品首掛報25.26元 高開逾3%",
+      "url": "https://hk01.com/sns/article/60418858",
+      "publishedAt": "2026-12-07T01:24:07.000Z",
+      "excerpt": "港股「餃子第一股」袁記食品(3364)公布招股結果，最終定價每股24.48元，接近招股價範圍23元至28元的下限。 香港公開發售部分共有約1.5萬人申請，超額認購逾21倍，認購一手﹙100股﹚中籤比率10.01%。認購2,500股方穩獲一手。 該集團今日首季掛牌，開報25.26元，較招股價高3.18%，一手帳賺78元。 袁記食品去年收入按年升9.1%至約28億元人民幣，而利潤則按年升40%至2億元。今年首五個月，收入按年升39.8%至13.06億元人民幣，期內利潤升175.6%至約1.57億元人民幣。 袁記集資近4億元，擬將所得款項淨額中，約20%用於數字化與智能化建設；約52%用於通過擴大海",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
       "title": "西環國光書局營業至12.11 屹立逾半世紀 店方：一切將成為歷史",
       "url": "https://hk01.com/sns/article/60418856",
       "publishedAt": "2026-12-07T01:10:56.000Z",
@@ -24289,14 +24339,6 @@
       "category": "Hong Kong"
     },
     {
-      "title": "思哲研究所｜東京JR月台案：單一犯罪如何被操弄成全面排華浪潮？",
-      "url": "https://hk01.com/sns/article/60418100",
-      "publishedAt": "2026-12-07T01:00:55.000Z",
-      "excerpt": "思哲研究所專欄 ｜李冠儒博士 11月30日晚間6時40分左右，19歲日本女大生簗瀨遙在東京JR馬喰町站無月台門月台候車時，遭人從背後推落軌道並遭進站列車撞擊身亡。疑犯張雨軒供稱自己特意挑選「沒有設置月台幕門的車站」及「比自己矮小、無法反抗的女性」下手，並聲稱是因為當日下午致電在中國的母親要求其赴日遭拒，遂以為「在日本犯下殺人罪行，引發騷動就能見到母親」。截至目前，沒有任何證據指向與仇日教育相關，如今卻變成了日本仇華者的狂歡。中國外交部被斷章取義及攻擊，客觀報道的日本媒體被辱罵，無辜的在日華人被打壓，民族主義者正將該命案轉化為仇中運動。 中國外交部如何被斷章取義？ 首先，我們必須閱讀中國外交部在",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
       "title": "高等教育變局．三｜當「引人才」遇上青年就業寒冬",
       "url": "https://hk01.com/sns/article/60409256",
       "publishedAt": "2026-12-07T01:00:11.000Z",
@@ -24305,42 +24347,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "何家勁罕揭66歲家底 北上開廠變富商揚言買車「如細路仔買玩具」",
-      "url": "https://hk01.com/sns/article/60418730",
-      "publishedAt": "2026-12-07T01:00:09.000Z",
-      "excerpt": "現年66歲的何家勁，昔日憑經典劇集《包青天》中英俊瀟灑、正氣凜然的「展昭」一角紅遍大江南北，至今仍被不少劇迷奉為「最帥展昭」。近年淡出幕前並長居內地發展健康食品生意的他，將廠房打理得有聲有色，外傳身家早已過億。近日，其旗下社交平台「何家勁食品工廠總部」上載了一段「展昭何家勁買車」的短片，曝光其最新動向。 何家勁食品生意做得有聲有色。（何家勁微博圖片） 何家勁長居內地。 白色西裝型爆現身 形容買車如「細路仔買玩具」 片中所見，保養得宜、身形依然挺拔的何家勁，身穿一身剪裁合身的白色雙排扣西裝配襯牛仔褲，造型有型有款，精神奕奕現身車行睇車。談及今次買車的心態，向來率直的他更發表一番男人愛車論，笑指不",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "太子非華裔男街頭遭3男襲擊 歹徒乘私家車逃 警列傷人調查",
-      "url": "https://hk01.com/sns/article/60418855",
-      "publishedAt": "2026-12-07T00:38:26.000Z",
-      "excerpt": "今日（7日）早上6時53分，一名非華裔男子在荔枝角道大南街休憩處遭3名男子以硬物襲擊受傷，歹徒逞兇後登上一輛白色私家車逃去，事主的同行朋友見狀立即報警求助。 救援人員到場，發現事主頭、手及腳受傷，隨後由救護車送往伊利沙伯醫院治理。案件列作傷人處理，警方正調查事件及追緝涉案歹徒。 現場遺下一地血漬及醫療用品。（翁鈺輝攝） 現場遺下一地血漬及醫療用品。（翁鈺輝攝） 警員圍封現場調查。（翁鈺輝攝） 現場是荔枝角道大南街休憩處。（翁鈺輝攝） 傷者被送到伊利沙伯醫院治理。（資料圖片）",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "水瓶座男性格13大特質 | 喜歡一個人的舉動+好感暗示有這些",
-      "url": "https://hk01.com/sns/article/60417919",
-      "publishedAt": "2026-12-07T00:00:54.000Z",
-      "excerpt": "水瓶座男生獨特的魅力，讓他們在愛情中別具一格，日期為1月20日至2月18日。水瓶座男生注重獨立自主，對新事物充滿好奇與探索慾望。他們理性直接，卻也渴望真摯的愛。水瓶男喜歡你的暗示／小動作？本文將進入水瓶座男生的世界，探討水瓶座男生的8大性格特質，以及水瓶男對你有好感時的5大表現。 水瓶座男性格特質 水瓶座男性格特質1. 堅持獨立自主 水瓶座男生極其重視個人空間和崇尚自由，喜歡一個人靜靜思考，不喜歡被其他人所打擾。即便在戀愛中，水瓶座男生也會堅持獨立自主，不會因為愛情，而放棄自己的生活方式和興趣愛好，也不喜歡向另一半報告行蹤。 水瓶座男性格特質2. 探索新事物 他們喜歡嘗試新事物，強烈的好奇心驅",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
       "title": "黑工｜小紅書帖文宣傳跨境家務助理 稱持探親簽證、時薪僅100元",
       "url": "https://hk01.com/sns/article/60417816",
       "publishedAt": "2026-12-06T23:00:06.000Z",
       "excerpt": "香港近年愈來愈多跨境黑工，入境處今年1月已在小紅書「放蛇」拘捕4名非法跨境工作的家務助理及裝修勞工。但跨境黑工屢見不鮮，《香港01》仍發現小紅書有大量帖文，聲稱有黑工可到香港煮飯及打掃，每月只需4000元。記者佯裝顧客查詢，中介直認有家務助理是持探親簽證，即違反逗留條件工作，時薪最低只是100元。 入境處稱有網上巡邏，若發現非法勞工來港的帖文，會「放蛇」執法及要求平台下架帖文。根據《入境條例》，僱主若僱用不可合法受僱的人，最高刑罰為罰款50萬元和監禁10年。 小紅書有大量帖文，聲稱有家務助理可到香港煮飯及打掃，每月只需4000元。（網上圖片） 每月4000元 包兩小時煮飯打掃 《香港01》發現",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "大雪天氣｜天文台：日間炎熱約28度 新界高兩三度 早晚沿岸有霧",
-      "url": "https://hk01.com/sns/article/60418838",
-      "publishedAt": "2026-12-06T22:19:23.000Z",
-      "excerpt": "今日（12月7日）是二十四節氣的「大雪」，天文台清晨指出，潮濕偏南氣流正影響廣東沿岸。本港今早沿岸有霧，橫瀾島的能見度下降至1,000米以下。天文台預測，本港今日（12月7日）大致多雲，有一兩陣驟雨。早晚沿岸有霧。日間短暫時間有陽光及炎熱，市區最高氣溫約28度，新界再高兩三度。吹和緩南至東南風，初時高地風勢清勁。翻查資料，天文台有紀錄最熱的「大雪」是1968年，當日最高氣溫達27.2度；若今日市區氣溫攀升至預測的28度，將會打破歷史最高紀錄。 天文台展望，明日（8日）仍然潮濕，早晚能見度較低，日間炎熱。星期三（9日）漸轉吹東北風，有幾陣驟雨，氣溫逐漸下降。隨後一兩日清涼及有幾陣雨，最低氣溫約1",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24414,6 +24424,14 @@
       "publishedAt": "2026-12-06T08:06:06.000Z",
       "excerpt": "今日（6日）上午11時38分，警方接獲報案，指3名男子結伴到衛奕信徑第一段行山，途至近孖崗山時，其中一人頭暈嘔吐，繼而暈倒昏迷。救援人員趕抵為其施行心肺復甦術（CPR）急救，並由政府飛行服務隊協助送往東區醫院，抵院時人員仍為事主不斷做心外壓急救；惟下午1時21分，事主被證實不治。 消息稱，男事主姓林，62歲，本身患有心臟病。據了解， 今日上午10時許 ，事主與同行朋友由赤柱峽道出發，沿衛奕信徑第一段行山。眾人行至孖崗山、登上約200級樓梯後，事主感到疲倦，停下休息，期間嘔吐大作、隨即暈倒；同行朋友大驚報警，惜為時已晚。 事主被送往東區醫院搶救後，終告不治。（蔡正邦攝） 翻查資料 ，孖崗山其中一",
       "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "中九龍繞道全段通車首個工作日 乘客坐巴士特別班次體驗",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532007/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93%E5%85%A8%E6%AE%B5%E9%80%9A%E8%BB%8A%E9%A6%96%E5%80%8B%E5%B7%A5%E4%BD%9C%E6%97%A5-%E4%B9%98%E5%AE%A2%E5%9D%90%E5%B7%B4%E5%A3%AB%E7%89%B9%E5%88%A5",
+      "publishedAt": "2026-12-07T01:29:24.000Z",
+      "excerpt": "中九龍繞道全段通車首個工作日，有市民在荃灣西試坐第一班6時55分開出，駛經新路往將軍澳的290E。 荃灣西巴士",
+      "source": "有線新聞",
       "category": "Hong Kong"
     },
     {
@@ -24569,11 +24587,19 @@
       "category": "Hong Kong"
     },
     {
-      "title": "公安部原副部長孟慶豐涉嚴重違法違紀受查",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531927/%E5%85%AC%E5%AE%89%E9%83%A8%E5%8E%9F%E5%89%AF%E9%83%A8%E9%95%B7%E5%AD%9F%E6%85%B6%E8%B1%90%E6%B6%89%E5%9A%B4%E9%87%8D%E9%81%95%E6%B3%95%E9%81%95%E7%B4%80%E5%8F%97%E6%9F%A5",
-      "publishedAt": "2026-12-06T10:58:04.000Z",
-      "excerpt": "【有線新聞】公安部原副部長孟慶豐受查。 中央紀委、國家監委公告孟慶豐受查的消息，指孟慶豐涉嫌嚴重違法違紀，正接",
-      "source": "有線新聞",
+      "title": "中九龍繞道全線通車 巴士公司正考慮更多路線行走",
+      "url": "https://news.now.com/home/local/player?newsId=672270",
+      "publishedAt": "2026-12-07T01:25:42.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "記者實測｜大角咀經中九龍繞道往將軍澳 塞完連翔道入繞道暢通無阻",
+      "url": "https://news.now.com/home/local/player?newsId=672267",
+      "publishedAt": "2026-12-07T01:22:42.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
@@ -24716,22 +24742,6 @@
       "title": "大鳴大放｜藥械監管與資料安全(二)",
       "url": "https://news.now.com/home/local/player?newsId=672189",
       "publishedAt": "2026-12-06T11:01:00.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "大鳴大放｜藥械監管與資料安全(一)",
-      "url": "https://news.now.com/home/local/player?newsId=672188",
-      "publishedAt": "2026-12-06T11:00:00.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "中九龍繞道｜的士業：繁忙時段收入有望增加 市民：數百億隧道收8元合理",
-      "url": "https://news.now.com/home/local/player?newsId=672225",
-      "publishedAt": "2026-12-06T10:09:26.000Z",
       "excerpt": "",
       "source": "Now 新聞",
       "category": "Hong Kong"
@@ -24897,6 +24907,46 @@
       "category": "Hong Kong"
     },
     {
+      "title": "【重溫】2026年12月7日《社評摘要》",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880543-20261207.htm",
+      "publishedAt": "2026-12-07T01:31:42.000Z",
+      "excerpt": "匯集各大報章社論及評論精華，多角度呈現各方觀點。",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "【重溫】2026年12月7日《報章摘要》",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880544-20261207.htm",
+      "publishedAt": "2026-12-07T01:31:31.000Z",
+      "excerpt": "每日搜羅本港主要報章要聞，緊貼社會動態。",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "黎家盈太空操作天韻相機 項目負責人稱產出影像達預期但亦遇挑戰",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880550-20261207.htm",
+      "publishedAt": "2026-12-07T01:20:45.000Z",
+      "excerpt": "進駐天宮逾半年的香港載荷專家黎家盈，早前乘搭神舟二十三號載人飛船返回地球。科大土木及環境工程學系講座教授蘇慧接受本台節目《看神州》訪問說，有土生土長的香港人登上國家太空站，說明香港有能力承擔國家重大的航天任務，培養一流航天人才，對本地科研工作者、年輕一代有激勵作用。 黎家盈在太空站操作科大牽頭研製的溫室氣體探測儀「天韻相機」。項目負責人蘇慧表示，「天韻相機」運行狀態良好，產出影像非常清晰，達到預期，同時遇到意想不到的挑戰，例如「天韻相機」拍攝的圖像曾出現黑屏，光譜分光後的曲線亦跟預想有偏差，但經團隊攻關、分析原因，已經找到解決方法。 蘇慧指，「天韻相機」能精準定位溫室氣體排放源，精確度達到環境",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "陳恒鑌稱中九龍繞道九龍灣段通車有分流作用 九巴稱節省行車時間",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880549-20261207.htm",
+      "publishedAt": "2026-12-07T01:17:37.000Z",
+      "excerpt": "中九龍繞道（九龍灣段）昨日通車，標誌全長12.5公里的六號幹線全線貫通。立法會交通事務委員會主席、民建聯的陳恒鑌表示，昨日曾試行新路，整體暢順，亦相信能對觀塘繞道、龍翔道起分流作用。 不過，陳恒鑌在本台節目《千禧年代》指出，由將軍澳西行的路段，路牌有改善空間，指示未夠清晰或會引起混亂，他會向運輸署反映。 他又說，目前有三條專營巴士線行經全段六號幹線，相信試行數天便得知有關數據，包括整體能節省幾多時間，以便作出調整，讓更多巴士線轉行中九龍繞道。 九巴目前有一條巴士線290E，在繁忙時間改行六號幹線，車務總監楊晉瑋在同一節目說，根據今早最新數據，由荃灣西前往將軍澳，行車時間大約節省15分鐘；而由將",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "中九龍繞道（九龍灣段）啟用首個工作日 早上繞道車流暢順",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880547-20261207.htm",
+      "publishedAt": "2026-12-07T01:08:04.000Z",
+      "excerpt": "今日是中九龍繞道（九龍灣段）啟用後的首個工作日，在啟德承昌道附近的天橋觀察所見，早上8時許，駛經繞道的車流暢順。 城巴和九巴安排幾條巴士線取道這中九龍繞道（九龍灣段）的新路線，當中包括由將軍澳分別來往長沙灣、機場和荃灣的路線。 巴士公司預計，由將軍澳前往西九龍高鐵站及佐敦的車程，最快只需大約15分鐘；前往葵芳約25分鐘；前往機場約40分鐘。 在康城的巴士站，早上有市民排隊乘搭途經中九龍繞道的巴士。 有前往荔枝角的市民表示，以往途經佐敦一帶會塞車，現時駛經中九龍繞道相信不會擠塞，車程可節省15至20分鐘，出門時間比前鬆動，亦可以選擇乘搭遲一班車。 有前往佐敦的市民預計車程可以節省約10分鐘，同時",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "中原及美聯周末10大屋苑成交均創14星期新高",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1880538-20261207.htm",
       "publishedAt": "2026-12-06T23:53:13.000Z",
@@ -25013,46 +25063,6 @@
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1880497-20261206.htm",
       "publishedAt": "2026-12-06T11:08:16.000Z",
       "excerpt": "食環署13名人員涉嫌騙取部門批准參與工會事務，但擅離職守，涉嫌串謀詐騙被捕，署長袁旭健表示，會加強人員在工作時間，申請參與工會活動的審批核實機制，被問到會否展開「部門首長責任制」第二級調查，袁旭健說，問責要有全面和客觀基礎。 編輯：劉景輝",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "市民乘開篷巴士團體驗中九龍繞道路段",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880499-20261206.htm",
-      "publishedAt": "2026-12-06T11:06:40.000Z",
-      "excerpt": "有專營巴士公司特別在今早安排開篷巴士團，讓市民率先體驗使用新開通的中九龍繞道（九龍灣段），有乘客表示，使用新路段，車程時間最穩定，日後會優先選擇。 編輯：劉景輝",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "38歲男子銅鑼灣一間酒吧暈倒 證實死亡",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880502-20261206.htm",
-      "publishedAt": "2026-12-06T10:54:34.000Z",
-      "excerpt": "一名38歲男子在銅鑼灣一間酒吧暈倒，現場證實死亡。 警方下午1時許接報，指該名男子在耀華街一間酒吧懷疑暈倒，現場證實不治，死因有待驗屍後確定，警方列作「屍體發現」處理。 編輯：李俊傑",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "有市民稱滙豐戶口遭海外提款 滙豐︰不確認個別個案",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880490-20261206.htm",
-      "publishedAt": "2026-12-06T08:44:35.000Z",
-      "excerpt": "有市民在社交網站表示，滙豐銀行戶口遭人在海外提款，接獲銀行攔截可疑提款的短訊後，才發現戶口紀錄已有款項被成功轉走，隨即聯絡銀行凍結提款卡。 滙豐發言人表示，不評論或確認個別個案，會就任何信用卡或提款卡未經授權使用或提款作出調查；如果客戶已妥善保管其信用卡或提款卡，並且未有洩露個人資料，客戶將無需承擔責任。 發言人又說，客戶如果發現任何可疑交易，應立即與滙豐聯絡，以便凍結有關信用卡或提款卡並展開調查。發言人呼籲，客戶如果暫時毋須海外提款服務，可透過有關流動應用程式，將限額設定為「0」。 編輯：李俊傑",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "消委會推「選擇資訊通」應用程式 提供產品測試及投訴實錄等資訊",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880488-20261206.htm",
-      "publishedAt": "2026-12-06T08:26:55.000Z",
-      "excerpt": "消費者委員會推出流動應用程式「選擇資訊通」，提供最新消費資訊。財政司司長陳茂波出席有關應用程式啟動禮並致辭時表示，消委會的《選擇》陪伴香港走過半個世紀，而現今消費環境與50年前相當不同，資訊科技及人工智能改變搜集資料及購物消費方式，消費者喜好亦轉變得很快。 陳茂波期望「選擇資訊通」及消委會未來工作會緊貼市民生活，關心消費者「衣食住行」以至消費遇到的問題，讓訪港旅客消費時更有信心，亦照顧社會上不同年齡層需要。 消委會表示，新推出的應用程式「選擇資訊通」將提供最新產品測試、市場調查及投訴實錄，歷年網上版《選擇》文章均可免費查閱及瀏覽；另設聊天機械人提供消費貼士與文章摘要等。 編輯：李俊傑",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "宏利有應用程式疑遭黑客入侵 或影響逾6萬客戶及6千多名經紀",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880487-20261206.htm",
-      "publishedAt": "2026-12-06T07:59:12.000Z",
-      "excerpt": "宏利一個主要供醫生提交表格及醫療資料的應用程式遭未經授權存取，懷疑遭黑客未經授權入侵。私隱專員公署前日接獲相關機構的資料外洩事故通報，事故可能影響約6500多名經紀，以及68600多名客戶的個人資料，相關機構正在確認受影響的個人資料類別。 宏利香港表示，本月3日發現一個並非供客戶直接使用的應用程式遭未經授權存取，當中載有部分客戶及代理人的資料。事件並未涉及任何密碼資料。公司已立即採取管控措施阻截未經授權的存取，並已向香港及澳門相關執法、私隱及監管機構通報事件。 宏利表示，應用程式不屬於宏利核心資訊科技系統，核心服務均未受影響，繼續如常運作。公司將直接通知受影響人士。 宏利又說，對事件可能引起客",
       "source": "香港電台中文本地新聞",
       "category": "Hong Kong"
     },

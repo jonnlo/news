@@ -2,15 +2,19 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T09:17:22.967Z",
-  "collectedAt": "2026-12-07T09:17:22.967Z",
+  "generatedAt": "2026-12-07T10:17:22.969Z",
+  "collectedAt": "2026-12-07T10:17:22.969Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 76,
+  "sourcesUpdated": 75,
   "sourceErrors": [
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
     }
   ],
   "sources": [
@@ -21,6 +25,15 @@
       "count": 20,
       "stories": [
         {
+          "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+          "publishedAt": "2026-12-07T07:08:03.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50792109"
+        },
+        {
           "title": "Quantifying the Mathocalypse",
           "url": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
           "publishedAt": "2026-12-07T05:41:56.000Z",
@@ -28,15 +41,6 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50791555"
-        },
-        {
-          "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-          "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-          "publishedAt": "2026-12-07T03:57:18.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50790856"
         },
         {
           "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
@@ -91,15 +95,6 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50790089"
-        },
-        {
-          "title": "\"ARR\" Stands for \"Fraud\"",
-          "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
-          "publishedAt": "2026-12-06T23:45:32.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50789142"
         },
         {
           "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
@@ -199,9 +194,18 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50784883"
+        },
+        {
+          "title": "LLM UI smells and how to avoid them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "publishedAt": "2026-12-06T13:36:11.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50783703"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Verge",
@@ -370,7 +374,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "WIRED",
@@ -539,7 +543,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Ars Technica",
@@ -708,7 +712,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "MIT Technology Review",
@@ -877,7 +881,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "TechCrunch",
@@ -1046,7 +1050,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Next Web",
@@ -1054,6 +1058,33 @@
       "kind": "rss",
       "count": 10,
       "stories": [
+        {
+          "title": "Diraq wins £14M UK contract to build two quantum computers",
+          "url": "https://thenextweb.com/news/diraq-uk-quantum-proqure-14m",
+          "publishedAt": "2026-12-07T09:49:53.000Z",
+          "excerpt": "Diraq, a quantum computing company founded in Sydney, has won a £14m contract from Innovate UK to build and deploy two quantum computers in Britain. The company is also setting up a laboratory at the University of Cambridge’s Cavendish Laboratory, its first base in the UK. The contract comes under P",
+          "source": "The Next Web",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "UK defence AI startup Arondite raises $30M Series A led by HV",
+          "url": "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai",
+          "publishedAt": "2026-12-07T09:32:11.000Z",
+          "excerpt": "Arondite, a London defence technology company, has raised $30M in a Series A round led by HV Capital, the German investor that also backed ARX Robotics. Schroders Capital and Paladin Capital Group joined the round, along with existing investors Index Ventures, Concept Ventures and Creator Fund. The ",
+          "source": "The Next Web",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "LG Energy Solution restarts seven US battery plants after cyberattack",
+          "url": "https://thenextweb.com/news/lg-energy-solution-cyberattack-plants-restart",
+          "publishedAt": "2026-12-07T09:16:05.000Z",
+          "excerpt": "LG Energy Solution, one of the world’s largest makers of electric vehicle batteries, restarted production at seven of its 15 plants on Monday, a day after a cyberattack forced it to stop manufacturing everywhere. All seven restarted plants are in the US. Among them are the company’s own factories in",
+          "source": "The Next Web",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Meta says it removed 1.5 million Australian teen accounts in a year",
           "url": "https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts",
@@ -1116,36 +1147,9 @@
           "source": "The Next Web",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "DeepSeek may stop releasing its most powerful AI models as open weights",
-          "url": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models",
-          "publishedAt": "2026-12-06T15:59:26.000Z",
-          "excerpt": "DeepSeek, the Chinese lab known for giving away its AI models, may stop releasing its most powerful ones as open weights. Its new safety policy, published on Thursday, holds back any model that matches the world’s leading systems in one of four risk areas. Such a model stays closed unless DeepSeek d",
-          "source": "The Next Web",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Bill Gates asks Congress to favour human jobs and vet AI before release",
-          "url": "https://thenextweb.com/news/bill-gates-congress-ai-open-letter-100-days",
-          "publishedAt": "2026-12-06T15:33:24.000Z",
-          "excerpt": "Bill Gates has asked the incoming US Congress to make AI its highest priority. In an open letter published on Friday, he set out seven steps for lawmakers’ first 100 days, starting in January. His list includes tax rules that favour hiring people over automation and safety checks on the most advance",
-          "source": "The Next Web",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Anthropic investor Jaan Tallinn tells the BBC AI training should pause",
-          "url": "https://thenextweb.com/news/tallinn-ai-training-moratorium-anthropic-pacing-nasdaq-100",
-          "publishedAt": "2026-12-06T15:25:33.000Z",
-          "excerpt": "Jaan Tallinn, the Skype co-founder and an early investor in Anthropic, wants a halt on AI training. He told Laura Kuenssberg of the BBC that he expects “extinction in the next few years” if AI is not kept under human control. His warning closes a week in which Anthropic published its own data on how",
-          "source": "The Next Web",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Slashdot",
@@ -1289,7 +1293,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Techmeme",
@@ -1297,6 +1301,39 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines (Daniel Thomas/Financial Times)",
+          "url": "https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a",
+          "publishedAt": "2026-12-07T09:45:00.000Z",
+          "excerpt": "Daniel Thomas / Financial Times : The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines &nbsp; &mdash;&nbsp; The technology is leading to faster discoveries for key metals such as copper, lithi",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261207/p24#a261207p24",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
+        {
+          "title": "Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI (Sarah Neville/Financial Times)",
+          "url": "https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a",
+          "publishedAt": "2026-12-07T09:30:01.000Z",
+          "excerpt": "Sarah Neville / Financial Times : Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI &nbsp; &mdash;&nbsp; Doctors and nurses are increasingly using the technology for diagnosing and treating illnes",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261207/p23#a261207p23",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
+        {
+          "title": "Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints (Bloomberg)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
+          "publishedAt": "2026-12-07T09:20:00.000Z",
+          "excerpt": "Bloomberg : Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints &nbsp; &mdash;&nbsp; American AI labs will widen their lead over Chinese rivals in 2027, when US chip trade restrictions and escalating",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261207/p22#a261207p22",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
         {
           "title": "The Jensen Huang scandal could force Nvidia to reveal the dollar value of its transactions with Megaspeed, a figure the company has so far avoided disclosing (Jonathan Weil/Wall Street Journal)",
           "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?st=3Tng9t&reflink=article_copyURL_share",
@@ -1428,42 +1465,9 @@
           "sourceUrl": "https://www.techmeme.com/261207/p10#a261207p10",
           "sourceRole": "curator",
           "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Battery maker LG Energy Solution halts production at its plants after a cyberattack; LG CNS reports suspected cyber intrusions at other LG affiliates (Reuters)",
-          "url": "https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/",
-          "publishedAt": "2026-12-07T07:10:01.000Z",
-          "excerpt": "Reuters : Battery maker LG Energy Solution halts production at its plants after a cyberattack; LG CNS reports suspected cyber intrusions at other LG affiliates &nbsp; &mdash;&nbsp; South Korean battery maker LG Energy Solution (LGES) (373220.KS) said on Monday it had resumed production at 7 of its 1",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261207/p9#a261207p9",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Research: as of April, 2.9% of US consumers paid for AI services from OpenAI, Anthropic, Google, or xAI; nearly all chose basic plans costing $30/month or less (Andrew Lisa/Fortune)",
-          "url": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/",
-          "publishedAt": "2026-12-07T07:00:01.000Z",
-          "excerpt": "Andrew Lisa / Fortune : Research: as of April, 2.9% of US consumers paid for AI services from OpenAI, Anthropic, Google, or xAI; nearly all chose basic plans costing $30/month or less &nbsp; &mdash;&nbsp; Amazon went public in 1997, but the company, now worth about $2.8 trillion, didn't turn a profi",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261207/p8#a261207p8",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Greg Brockman has become OpenAI's de facto number two, overseeing more than half the company, as he is tasked with bringing discipline and focus before its IPO (Financial Times)",
-          "url": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8",
-          "publishedAt": "2026-12-07T06:50:09.000Z",
-          "excerpt": "Financial Times : Greg Brockman has become OpenAI's de facto number two, overseeing more than half the company, as he is tasked with bringing discipline and focus before its IPO &nbsp; &mdash;&nbsp; The pragmatic engineer has stepped out of Sam Altman's shadow and is tasked with bringing discipline ",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261207/p7#a261207p7",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Engadget",
@@ -1652,7 +1656,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "TechRadar",
@@ -1660,6 +1664,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "From data to token: Rethinking compute and storage for edge AI",
+          "url": "https://www.techradar.com/pro/from-data-to-token-rethinking-compute-and-storage-for-edge-ai",
+          "publishedAt": "2026-12-07T10:05:13.000Z",
+          "excerpt": "As AI inference scales, efficiency, not raw compute, will decide who wins at the edge.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "AdGuard VPN has just made mobile privacy automatic — and faster to start",
           "url": "https://www.techradar.com/vpn/vpn-services/adguard-vpn-has-just-made-mobile-privacy-automatic-and-faster-to-start",
@@ -1697,15 +1710,6 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Quordle hints and answers for Monday, December 7 (game #1778)",
-          "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-7-december-2026",
-          "publishedAt": "2026-12-07T00:00:00.000Z",
-          "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
           "title": "NYT Connections hints and answers for Monday, December 7 (game #1275)",
           "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-7-december-2026",
           "publishedAt": "2026-12-07T00:00:00.000Z",
@@ -1719,6 +1723,15 @@
           "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-7-december-2026",
           "publishedAt": "2026-12-07T00:00:00.000Z",
           "excerpt": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Quordle hints and answers for Monday, December 7 (game #1778)",
+          "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-7-december-2026",
+          "publishedAt": "2026-12-07T00:00:00.000Z",
+          "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
@@ -1830,18 +1843,9 @@
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "How to watch Tottenham vs Arsenal: FREE live streams, team news, TV channels & kick-off time for Premier League 2026/27 fixture",
-          "url": "https://www.techradar.com/entertainment/football/watch-tottenham-vs-arsenal-premier-league-2026-27-free",
-          "publishedAt": "2026-12-06T13:45:00.000Z",
-          "excerpt": "How you can watch Tottenham vs Arsenal in the Premier League for free online from anywhere in the world, with TV channels, kick-off time included.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "9to5Mac",
@@ -2030,7 +2034,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Humanist Review",
@@ -2219,7 +2223,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "It’s Nice That",
@@ -2408,7 +2412,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Fast Company",
@@ -2552,7 +2556,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Creative Bloq",
@@ -2741,7 +2745,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Sidebar",
@@ -2950,7 +2954,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Creative Boom",
@@ -3119,7 +3123,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3288,7 +3292,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Creative Independent",
@@ -3377,7 +3381,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3546,7 +3550,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "A List Apart",
@@ -3715,7 +3719,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Them",
@@ -3904,7 +3908,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4093,7 +4097,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Atlantic",
@@ -4282,7 +4286,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The New Yorker",
@@ -4471,7 +4475,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Hyperallergic",
@@ -4706,7 +4710,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Vox",
@@ -4895,7 +4899,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5084,7 +5088,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Conversation",
@@ -5253,7 +5257,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Pew Research Center",
@@ -5422,7 +5426,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "404 Media",
@@ -5551,7 +5555,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Undark",
@@ -5650,7 +5654,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5839,7 +5843,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Noema",
@@ -6028,7 +6032,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "n+1",
@@ -6217,6 +6221,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
     },
     {
@@ -6322,7 +6327,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Quietus",
@@ -6358,7 +6363,7 @@
           "title": "Under the Paving Stones, The Beat! May ’68 on Vinyl",
           "url": "https://thequietus.com/culture/books/josh-macphee-barricade-sounds-playlist/",
           "publishedAt": "2026-12-05T06:00:00.000Z",
-          "excerpt": "To celebrate the release of his new book, BARRICADE SOUNDS: Music and May ‘68, author Josh MacPhee gives us a rundown of ten records that provided a soundtrack to the événements on the streets of Paris When most people think about the raucous events of May and June 1968 in France, they don’t think a",
+          "excerpt": "To celebrate the release of his new book, Barricade Sounds: Music and May ‘68, author Josh MacPhee gives us a rundown of ten records that provided a soundtrack to the événements on the streets of Paris When most people think about the raucous events of May and June 1968 in France, they don’t think a",
           "source": "The Quietus",
           "category": "Arts"
         },
@@ -6491,7 +6496,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "BFI",
@@ -6660,7 +6665,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6829,7 +6834,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -6998,7 +7003,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Colossal",
@@ -7187,7 +7192,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Pudding",
@@ -7356,7 +7361,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7525,7 +7530,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7654,7 +7659,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Five Books",
@@ -7823,7 +7828,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Book Marks",
@@ -7992,7 +7997,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "London Review of Books",
@@ -8181,7 +8186,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Millions",
@@ -8350,7 +8355,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Literary Hub",
@@ -8519,7 +8524,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Rumpus",
@@ -8708,7 +8713,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8877,7 +8882,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Electric Literature",
@@ -9046,7 +9051,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Paris Review",
@@ -9135,7 +9140,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Offing",
@@ -9324,7 +9329,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Words Without Borders",
@@ -9513,7 +9518,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Mekong Review",
@@ -9702,7 +9707,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "The Marginalian",
@@ -9871,7 +9876,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Daily Nous",
@@ -10040,7 +10045,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Aeon",
@@ -10209,7 +10214,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Psyche",
@@ -10398,7 +10403,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Tricycle",
@@ -10567,7 +10572,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10712,7 +10717,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Kottke",
@@ -10921,7 +10926,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Longreads",
@@ -10929,6 +10934,16 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "A Year in Reading: The Waves",
+          "url": "https://longreads.com/2026/12/07/year-in-reading-waves-grief/",
+          "publishedAt": "2026-12-07T10:00:00.000Z",
+          "excerpt": "Grief comes in waves. So, it turns out, did my reading.",
+          "source": "Longreads",
+          "category": "Discover",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Longreads"
+        },
         {
           "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
           "url": "https://longreads.com/2026/12/04/pedro-pascal-interview/",
@@ -11118,19 +11133,9 @@
           "category": "Discover",
           "sourceRole": "curator",
           "discoveryChannel": "curator:Longreads"
-        },
-        {
-          "title": "The Secret Life of the NBA’s Most Mysterious Blogger",
-          "url": "https://longreads.com/2026/11/24/bob-windrem-netsdaily-brooklyn-nets-journalism/",
-          "publishedAt": "2026-11-24T19:45:24.000Z",
-          "excerpt": "\"For decades, Bob Windrem has obsessively chronicled the Brooklyn Nets under a pseudonym. But the man behind NetsDaily has spent much of his life chasing secrets—and keeping a few of his own.\"",
-          "source": "Longreads",
-          "category": "Discover",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Waxy",
@@ -11359,7 +11364,7 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "MetaFilter",
@@ -11476,7 +11481,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11665,7 +11670,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Dense Discovery",
@@ -11874,7 +11879,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "香港01",
@@ -11883,82 +11888,114 @@
       "count": 20,
       "stories": [
         {
+          "title": "副總理張國清兼任上海市委書記 接替落馬陳吉寧",
+          "url": "https://hk01.com/sns/article/60419157",
+          "publishedAt": "2026-12-07T10:11:52.000Z",
+          "excerpt": "新華社12月7日報道，中共中央決定：國務院副總理張國清兼任上海市委委員、常委、書記。 陳吉寧。（上海發布） 11月24日晚上，中共中央政治局委員、上海市委書記陳吉寧，因為「涉嫌嚴重違紀違法」而被中紀委調查。",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "港投公司公布投資組合2026資金組別資管公司名單",
+          "url": "https://hk01.com/sns/article/60419155",
+          "publishedAt": "2026-12-07T10:07:20.000Z",
+          "excerpt": "香港投資管理有限公司公布，「新資本投資者入境計劃」下「投資組合」2026資金組別獲委任的資產管理公司。 港投公司早前為「新計劃」下「投資組合」的「2026資金組別」發出資產管理公司提案邀請。經遴選決定委任以下機構，包括以風險投資、私募投資、私募信貸及對冲基金為策略的資產管理公司，以及資產管理公司夥拍科技企業的「跨界組隊」，分別為盤實資本與華登高科、CMC資本、普洛斯、戈壁創投、藍馳創投與百圖生科、NextGen Partners、太盟投資集團、普樂資本與概念資本、華富建業資產管理與海闊天空創投、善水資本及惠理集團與英矽智能。 港投公司，上述資產管理公司均在提案中提出在香港擴展業務的具體方案，展",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "長者運動班｜油尖旺區67大免費課程！八段錦/太極/瑜伽/報名日期",
+          "url": "https://hk01.com/sns/article/60419066",
+          "publishedAt": "2026-12-07T10:05:25.000Z",
+          "excerpt": "長者免費運動班｜長者想舒展筋骨，嘗試不同的運動？不妨參考地區康健中心舉辦的運動班！中心每個月都會推出各種活動供會員報名參加，而且大部分均可免費參加！今次《香港01》長者生活頻道「01金齡」將會為大家介紹油尖旺地區康健中心2027年1月最新的免費運動班、工作坊，讓大家可以一起動起來，保持身體健康！ 油尖旺地區康健中心（官方圖片） 油尖旺地區康健中心 報名資格／時間／地點 油尖旺地區康健中心1月有多達67個運動班，而且種類非常多，有瑜伽、武術、普拉提、太極、八段錦等等！運動班主要由專業教練、導師、物理治療師或社區健康工作主任帶領，以確保參加者可以安全參與活動，如活動報名人數多於限額，將會以抽籤方式",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "方力申日吃24隻雞蛋激減22磅！營養師揭塞血管4壞處+食幾隻有數計",
+          "url": "https://hk01.com/sns/article/60419056",
+          "publishedAt": "2026-12-07T10:04:45.000Z",
+          "excerpt": "方力申｜雞蛋營養｜46歲的方力申早前完成了《方力申港澳慈善游2026》，最終以8小時37分24秒創下「香港至澳門游泳用時最短（男性）」健力士世界紀錄，更成功籌得1,500萬善款，獲網民激讚。為了應付體力上的需要，方力申會嚴格調節飲食，近日他更在訪問中自爆曾進行「地獄式減肥法」——日吃24隻烚雞蛋！然而，這樣吃蛋究竟有沒有問題？還是在「玩命」？我們曾就此訪問了營養師。 46歲的方力申以8小時37分24秒創下「香港至澳門游泳用時最短（男性）」健力士世界紀錄。（大會提供） 方力申更成功籌得1,500萬善款，獲網民激讚。（凝動香港體育基金YouTube截圖） 方力申為演唱會減肥 日吃24隻烚蛋甩掉10",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "專訪｜首屆「未來GO！」企劃 助港青揚威國際",
+          "url": "https://hk01.com/sns/article/60417620",
+          "publishedAt": "2026-12-07T10:03:38.000Z",
+          "excerpt": "對年輕一代而言，夢想是推動前行的一大動力，但追夢路上往往要面對各種各樣的挑戰。美心集團日式連鎖餐飲總經理葉育康接受《香港01》訪問時指，元氣壽司（又譯：元気寿司 / Genki Sushi）一直致力支持小朋友及青少年多元發展，去年特別藉品牌30周年推出「未來GO！」企劃，透過資金贊助、專業指導等支援，助年輕一代向夢想前行。 由元氣壽司主辦、香港中華基督教青年會協辦的「未來GO！」企劃，自去年起為有夢想、有潛質的青少年提供全方位支援，讓他們可以有機會加強訓練、購置器材、開發以連繫社區資源為本的應用程式、推動本地漁業可持續發展，以至出國比賽及接觸國際大舞台等等，向着夢想邁前一大步。葉育康指，企劃反",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "港版Working Holiday？荔枝窩士多包食住體驗鄉村 老闆證已辦4年",
+          "url": "https://hk01.com/sns/article/60419100",
+          "publishedAt": "2026-12-07T10:02:50.000Z",
+          "excerpt": "近日社交平台Threads流傳一張攝於新界東北荔枝窩的告示照片，顯示當地「明記士多」推出「打工換宿」計劃，標榜「包食、包住」體驗鄉村文化，同場更貼出村屋單房短期出租告示，月租低至800元，引發網民熱議。《香港01》致電明記士多查詢，老闆「春哥」親口證實該「打工換宿」義工計劃已持續舉辦4年，至今仍然有效，並透露已接獲市民來電查詢，有意於今個聖誕假期入村體驗。 近日社交平台Threads流傳一張攝於新界東北荔枝窩的告示照片，顯示當地「明記士多」推出「打工換宿」計劃，標榜「包食、包住」體驗鄉村文化。（Threads@kcleehk4937） 老闆證實非舊告示 辦足4年「冇收錢、純屬義工」 從網民分享",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "張藝謀長子執導《死期將至》內地版 范丞丞變大明星難逃生死循環",
+          "url": "https://hk01.com/sns/article/60418990",
+          "publishedAt": "2026-12-07T10:00:46.000Z",
+          "excerpt": "改編自韓國人氣網漫《我死了又死》（即韓劇《死期將至》原作）的奇幻喜劇電影《再來一次》，今日（12月7日）發布首支先導預告並官宣主演陣容。該片由張藝謀長子張壹男自編自導，范丞丞與趙今麥首度大銀幕搭檔領銜主演，講述失意法學備考青年「路回」（范丞丞飾）每次重開便隨機換身成大明星等不同身份，並在兇險處境中拼命求生的奇幻闖關故事。 相較韓版《死期將至》的暗黑驚悚路線，內地電影版在保留原著「多次換身重來」的核心設定下，將劇情本土化為充滿黑色幽默的求生喜劇，以身份反差解構當代年輕人的焦慮與生存韌性。 電影《再來一次》由張藝謀長子張壹男編劇及執導，范丞丞與趙今麥首度大銀幕搭檔領銜主演。（微博@趙今麥angel",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "微軟2026年大洗牌 | 六款產品退場！Xbox 2TB版停產Publisher謝幕",
+          "url": "https://hk01.com/sns/article/60419031",
+          "publishedAt": "2026-12-07T10:00:44.000Z",
+          "excerpt": "微軟2026年大洗牌 | 科技巨頭微軟（Microsoft）在2026年展開大規模產品線重整，先後將六款軟件、應用程式及遊戲主機送入「歷史博物館」。這份退場名單涵蓋教育版系統、經典辦公軟件以至高容量主機。表面上是產品自然更替，背後實則反映微軟向「雲端訂閱制」全面傾斜，以及受全球AI晶片潮衝擊下的硬件供應鏈現實。 微軟2026年大洗牌。（Microsoft） Windows 11 SE與Outlook Lite退場 在軟件與作業系統方面，微軟今年徹底放棄了針對低規格設備的「輕量化」路線。早於2021年推出、原意在中小學教育市場抗衡Google Chromebook的Windows 11 SE，已",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "黑客藉AI襲擾亞洲多家企業 LG電池廠停擺、日企IPO急撤回",
+          "url": "https://hk01.com/sns/article/60419075",
+          "publishedAt": "2026-12-07T10:00:27.000Z",
+          "excerpt": "亞洲多家企業接連遭受網絡攻擊，不僅波及日常運營工作、客戶資料，還影響股價和融資計劃，當前人工智能驅使的黑客工具正加劇威脅。 據路透社報道 ，韓國電池製造商LG能源解決方案公司（LG Energy Solution，LGES）12月7日表示，由於前一日受網攻影響，暫停國內外電池生產，股價隨即下跌3%。同集團的IT服務提供者LG CNS亦在其管理的雲端電腦系統發現疑似入侵痕跡。 日本方面，貝恩資本（Bain Capital）旗下WHI Holdings因集中處理網攻事件，撤回IPO計劃；日本科技公司樂天（Rakuten）早前亦因經紀子公司數據外洩，取消規模達2000億日圓（約97.5億港元）的公司",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "順豐免費代寄信到芬蘭聖誕老人村！3步寄件步驟＋4招提升回信率",
+          "url": "https://hk01.com/sns/article/60419014",
+          "publishedAt": "2026-12-07T10:00:20.000Z",
+          "excerpt": "臨近聖誕，除了約朋友食飯，去尖沙咀看燈飾，不少人都想添一份儀式感，親手寫張聖誕卡寄給海外的聖誕老人。順豐香港再度推出「給聖誕老人的信」節日活動，幫大家將心意免費直送到芬蘭聖誕老人村！想知有甚麼尺寸限制，或者如何寫才容易收到聖誕老人的親筆回信？即睇以下攻略！ 聖誕老人村郵局估計，聖誕期間每日收到超過三萬封來自全球各地的信件。（Reuters） 零郵費寄到北極圈！順豐免費代寄活動詳情 順豐香港由即日起至2026年12月24日期間，推出 「給聖誕老人的信」活動 ，費用全免。大家只要在指定順豐站營業時間內將信件投入活動收集箱，順豐就會統一幫大家免費寄去遠在北極圈的芬蘭羅瓦涅米聖誕老人村。 簡單3步寄出",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "團結香港基金倡發展三類可再生能源 善用北都閒置土地建太陽能場",
+          "url": "https://hk01.com/sns/article/60419061",
+          "publishedAt": "2026-12-07T09:53:26.000Z",
+          "excerpt": "政府目標在2035年令零碳能源在發電燃料組合中的比例提升至60至70%，團結香港基金指目前進度遠落後於上述目標。基金發布《釋放本地綠電潛力 提速發展香港可再生能源》研究，提到本港可發展太陽能、轉廢為能及離岸風電三類本地綠電，其中，太陽能部署最靈活、技術成熟，成本亦持續下降，最適合作為本港現階段優先發展的可再生能源。 基金建議趁北都發展空窗期，在「非優先發展區」的閒置土地興建太陽能場，並指該區有500公頃土地有潛力興建太陽能場，料每年可提供4.5億度電，佔全港用電量1%。基金估算，若全港設100座1兆瓦以上的大型太陽能場，每個三人家庭每月電費或只上升4毫至8毫。 團結香港基金早前進行《釋放本地綠",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "少年搶劫涉斬傷老翁 老翁接受手術後中風死亡 少年否認誤殺開審",
+          "url": "https://hk01.com/sns/article/60419133",
+          "publishedAt": "2026-12-07T09:27:59.000Z",
+          "excerpt": "少年到上水機舖搶劫一名七旬老翁，並斬傷老翁的左腳，惟老翁因這個傷勢，不但要切走「菠蘿蓋」，他手術後急性中風，再引發連串的併發症，留醫3個多月不治，少年被控誤殺罪，他否認指控，案件（HCCC 141/2025）今（7日）在高等法院開審。控方指，老翁遭被告斬傷膝頭而引發一連串醫療併發症，最終死亡。 被告已承認搶劫及處理贓物罪 被告趙子泓（現年22歲，無業）被控於2023年2月16日，在香港非法殺害徐顯棠。趙否認誤殺罪，但承認交替控罪有意圖而傷人罪，早前亦已承認搶劫罪及處理贓物罪。案件由法官游德康及全男班陪審團共同審理。 被告趙子泓在高等法院就誤殺罪受審。(葉志明攝) 被告搶走財物時斬傷徐的膝頭 控",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "少年闖和宜合村疑爆竊｜天眼直擊警員狂奔追上山 押16歲仔上警車",
+          "url": "https://hk01.com/sns/article/60419103",
+          "publishedAt": "2026-12-07T09:23:34.000Z",
+          "excerpt": "周日（6日）網上流傳一段影片，可見當時正值夜深時分，一名警員捉着一名少年下山坡，並偕另外兩名警員圍着少年問話及搜身。據了解，少年與另外4名外籍同黨，周日凌晨在荃灣和宜合村附近，用電筒照向村屋的門窗，形跡可疑。警方接報到場後，截停該名16歲少年，並在他身上搜出一條六角匙。經調查後，他涉嫌「外出時備有偷竊用物品」及「遊蕩」被捕。 有村民向《香港01》提供閉路電視片段，顯示凌晨12時38分，一輛警車停泊於村內停車場，數名警員下車，懷疑發現疑人蹤影，隨即以電筒照向山邊，拔足狂奔衝上山邊並一路高呼：「咪走呀！」另一段凌晨1時21分的片段則拍得，大批警員將該名少年帶下山並押上警車。此外，片段中亦可聽到不停",
+          "source": "香港01",
+          "category": "Hong Kong"
+        },
+        {
           "title": "澳洲駐港領事食「澳牛」 問餐廳鮮奶是否澳洲牛奶？｜政壇諸事町",
           "url": "https://hk01.com/sns/article/60419118",
           "publishedAt": "2026-12-07T09:07:30.000Z",
           "excerpt": "佐敦的餐廳「澳洲牛奶公司」受旅客歡迎，其服務態度評價兩極，有人感覺受氣，也有人認為只是效率高，口硬心軟。澳洲駐港總領事館領事Kade Newell日前到「澳牛」品嘗聞名的滑嫩炒蛋多士，全程拍片以廣東話溝通。有女侍應更笑容滿面與他握手，用英文表示「Welcome to Hong Kong」。他統計只花27秒便出餐，形容效率「快到癲」。期間，他問店員餐廳鮮奶是否澳洲牛奶，網民讚相當風趣。 澳洲駐港總領事館領事Kade Newell日前到「澳牛」品嘗聞名的滑嫩炒蛋多士，全程拍片以廣東話溝通。 澳洲駐港總領事館領事Kade Newell日前到「澳牛」品嘗聞名的滑嫩炒蛋多士，全程拍片以廣東話溝通。 Ka",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "上環聯興潮州飯店結業 李嘉誠、蔡瀾曾捧場！ 世一鑊氣名菜收爐",
-          "url": "https://hk01.com/sns/article/60419098",
-          "publishedAt": "2026-12-07T09:04:43.000Z",
-          "excerpt": "上環市政大廈二樓熟食中心的老字號「聯興潮州飯店」，昨日（7日）已完成最後一日營業，正式結業。這間由「兩興」時代計起、扎根港島逾一甲子的潮州菜館，隨着孫氏後人在社交平台公布祖父母退休、父母亦決定不接手，為三代人的爐火畫上句號。有熟客感嘆，被譽為「世一」的招牌沙嗲牛河，自此只能留在回憶裡。 上環市政大廈二樓熟食中心的老字號「聯興潮州飯店」，昨日（7日）已完成最後一日營業，正式結業。（網上圖片） 裝修成「榮休」契機 聯興結業的消息，由負責人的孫兒在社交平台上率先公布。他寫道：「Last Day….. 爺爺嫲嫲退休喇，由兩興到聯興，辛苦咗幾十年，要嘆吓世界喇」。帖文引來食客追問會否續營，他在留言區代家",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "海傲灣一房424.5萬沽、7年半蝕三成 六號幹線全線通車都無用！",
-          "url": "https://hk01.com/sns/article/60419114",
-          "publishedAt": "2026-12-07T09:04:27.000Z",
-          "excerpt": "六號幹線正式全線通車，連接油塘及茶果嶺一帶道路網，不過未見帶動油塘區樓價上升。最新油塘海傲灣有高層一房新近以424.5萬元沽出，較4個月前中層戶賣平約5%。上手業主持貨逾7年半轉手，最終帳蝕175.5萬元或三成離場。 中原地產首席分區營業經理洪金興表示，是次成交為油塘海傲灣2座高層C室，實用面積265平方呎，屬一房間隔，單位座向正南方，望海景。原業主最初以440萬元叫價放盤，經雙方議價後，單位減價15.5萬元，終以424.5萬元沽出，呎價16,019元。 油塘海傲灣。（香港01攝） 較4個月前中層戶賣平約5.7% 參考同類成交單位屬同座中層E室，實用面積相同，在2026年8月以450萬元沽出，",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "前台灣情報局長汪希苓逝世享年97歲 曾因主導「江南案」判囚終身",
-          "url": "https://hk01.com/sns/article/60419097",
-          "publishedAt": "2026-12-07T09:03:14.000Z",
-          "excerpt": "台灣前「國防部」情報局長、海軍退役中將汪希苓於12月6日傍晚逝世，享年97歲。汪希苓早年曾因台海戰功獲選戰鬥英雄，更是推動台海軍取得潛艦的關鍵推手，卻在情報局長任內因主導暗殺旅美作家劉宜良（筆名江南），引發震撼國際的「江南案」，最終身陷囹圄。 随着汪希苓的辭世，1984年震驚台美的「江南案」，其最核心的決策與執行層面主要親歷者均已先後離世。 台灣前「國防部」情報局長、海軍退役中將汪希苓於12月6日傍晚逝世，享年97歲。（中時新聞網） 銅山港海戰建功 奠定台灣海軍水下戰力 據《中時新聞網》，汪希苓1929年生於浙江杭州，抗戰期間考入海軍並曾赴美受訓。1954年銅山港海戰中，他擔任火力支援艦「聯仁",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "曼谷機場插隊被制止 中國女飛抵青島堵截圍毆泰遊客 終賠¥1.1萬",
-          "url": "https://hk01.com/sns/article/60418870",
-          "publishedAt": "2026-12-07T09:02:58.000Z",
-          "excerpt": "山東青島膠東國際機場日前發生1宗跨國圍毆事件。1名中國女子在泰國曼谷機場辦理登機手續時，疑因插隊遭泰國遊客當眾制止而懷恨在心；雙方乘搭同一航班飛抵山東青島後，該名女子聯同友人涉嫌在機場出口圍堵對方，不但向泰國遊客潑灑啫喱及拳打腳踢，其間更反喊「打人」。最終經當地警方介入調查，涉事中國女子認錯，並向傷者賠償合共1.1萬人民幣（約1.3萬港元）。 山東青島膠東國際機場日前發生1宗跨國圍毆事件。（網上影片截圖） 消息指，涉事女子及其友人提前站在出口處，蓄意阻擋泰國遊客離開，並向其中一人潑灑啫喱及起腳猛踢，導致事主長褲留下清晰鞋印。（網上影片截圖） 曼谷機場插隊被揭發 機艙內表敵意更偷拍 據泰國媒體 ",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "大圍生煎包｜工人卸貨跌落馬路照執回盤 拆解五秒定律食安風險",
-          "url": "https://hk01.com/sns/article/60418980",
-          "publishedAt": "2026-12-07T09:01:36.000Z",
-          "excerpt": "食物安全｜近日社交平台 Threads 流傳一段影片，拍得大圍積信街一間主打生煎包及小籠包的食肆門外，有搬運工人疑似在搬運過程中將貨物打翻，多盤未經密封的生包點直接散落在馬路上，工人更將跌落地面的包點拾起放回盤中，引來網民嘲諷「衛生程度：印度」。事件引起不少街坊對食安的憂慮，但生包點之後明明會經過高溫煎炸或蒸煮，細菌難道不會被高溫殺死？ （截圖自社交平台Threads） 從網民拍攝的片段所見，當時該店鐵閘半掩，疑正值開舖前補貨時段。一輛白色輕型貨車停泊在店舖附近的路邊，車前輪旁邊直接放了數盤裝滿白色生包點的膠篩，底部僅靠一層薄塑料與石屎路面相隔，完全沒有使用墊高卡板阻隔地面灰塵與污水。期間一名",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "肝病可大可小 定期驗身及早識別風險",
-          "url": "https://hk01.com/sns/article/60419119",
-          "publishedAt": "2026-12-07T09:01:02.000Z",
-          "excerpt": "不少港人要到身體出現明顯不適才會求醫，但肝臟疾病早期往往沒有徵狀。肝臟疾病可大可小，高風險人士應定期接受身體檢查，及早了解肝臟狀況。與此同時，香港剛引入首款及唯一獲批治療代謝功能障礙相關脂肪性肝炎（MASH）的GLP-1受體促效劑，為患者帶來新的治療選擇。 本港逾四分之一成年人患有脂肪肝，但此症十分「沉默」，病情往往悄然發展，患者難以察覺。香港中文大學一項全港性研究發現，本港約27%成年人（約一百萬人）患有脂肪肝，當中逾40,000人可能已出現嚴重肝結疤及併發症。 脂肪肝若持續發展，當中不少港人會患上MASH。數據顯示，12%至40%的脂肪肝患者會發展成MASH。MASH是脂肪肝的進展階段，肝",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "黃仁勳的政治噩夢剛剛開始",
-          "url": "https://hk01.com/sns/article/60418941",
-          "publishedAt": "2026-12-07T09:00:59.000Z",
-          "excerpt": "首都華盛頓國會山向來不缺戲劇性，但12月初的兩場聽證會，卻將全球市值最高科技公司的掌門人推向了政治祭壇。 對於上月因婚外情醜聞辭職、僅11天後便在總統特朗普（Donald Trump）力挺下復職的英偉達（Nvidia）行政總裁黃仁勳而言，喘息期尚未結束，更兇險的風暴已然成型。 12月1日至3日，黃仁勳先後接受了眾議院閉門取證與參議院公開質詢。焦點集中在兩件事：一是他與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）的婚外情，美方情報機構懷疑後者與中國情報體系有關；二是Megaspeed採購數十億美元英偉達晶片，涉嫌違規轉運至中國。黃仁勳承認私德有虧，並首次鬆口承認搭載英偉",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "陳妍希陳曉兒子首曝光清晰正臉 T台行騷極有星味 網讚似足媽媽",
-          "url": "https://hk01.com/sns/article/60418897",
-          "publishedAt": "2026-12-07T09:00:52.000Z",
-          "excerpt": "陳妍希和前夫陳曉的兒子「小星星」12月20日就要滿10歲了！陳妍希12月6日在微博曬出一系列照片，寫下「陳星星首秀」，分享兒子當起模特兒走秀的樣貌。這也是她首次公開兒子的完整長相。 陳妍希去年2月和陳曉離婚，結束8年婚姻。她之後依然留在中國內地經營演藝事業，兒子小星星主要跟着她生活，不時出現在她的社媒。日前兒子也和她一起現身《我家那閨女2026》節目，乖巧貼心地幫忙做家事，表現聰明伶俐。 陳妍希與陳曉的兒子首曝光長相。（微博@陳妍希 michelle） 更多陳妍希分享兒子的照片： 陳妍希與陳曉的兒子小星星整張臉清晰曝光。（微博@陳妍希 michelle） 陳妍希與陳曉的兒子小星星整張臉清晰曝光",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "《男兒當入樽》聖地爆公害 遊客脫光隨處排泄 市府擲千萬設公廁",
-          "url": "https://hk01.com/sns/article/60418965",
-          "publishedAt": "2026-12-07T09:00:50.000Z",
-          "excerpt": "日本人氣動漫《男兒當入樽》打卡聖地、神奈川鎌倉市江之電「鎌倉高校前站」附近的平交道近年持續面對觀光公害（Overtourism，又稱「過度旅遊」）困擾，包括有外國人在公園直接脫光，用自來水清洗身體或是闖入住宅區排泄等情況。鎌倉市政府因此計劃在該平交道附近道路興建公廁，希望解決有關亂象。 朝日電視台 12月7日報道，鎌倉市政府表示，計劃設置男廁，以及輪椅使用者亦能使用的女廁，估計耗資約4000萬日圓（約195萬港元），當中三分之二費用來自日本政府的補貼，工程預計在2027年1月完成。 鎌倉高校前站本來只是一個無人小站，主要供附近高中生和居民使用，設施簡陋。慕名而來的遊客大量來訪之下，附近唯一一間",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -11971,34 +12008,10 @@
           "category": "Hong Kong"
         },
         {
-          "title": "日語能力試JLPT爆作弊 考生涉戴微型耳機被帶走 多個試場延開考",
-          "url": "https://hk01.com/sns/article/60418740",
-          "publishedAt": "2026-12-07T08:54:01.000Z",
-          "excerpt": "日本語能力試驗（JLPT，日檢）N1及N2今日（6日）全球開考，有網民指香港多個試場考聽力前，有監考員帶走多個考生離開，疑似有考生作弊。《香港01》正向協辦港區考試的「香港日本語教育研究會」查詢，記者致電研究會，有職員回應指正在調查個案。 日本語能力試驗（JLPT，日檢）N1及N2今日（6日）全球開考，有網民指香港多個試場考聽力前，有監考員帶走多個考生離開，疑似有考生作弊。圖為協辦港區考試的「香港日本語教育研究會」辦公室。（羅日昇攝） JLPT是全球規模最大、專為非母語人士而設的日語能力考試，分為N1到N5五種級別，當中以N1級難度最高。日檢昨日（6日）全球開考，香港多個試場於早上8時35分起",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "六旬侍應涉巴士上用「飛機杯」 警認記錄時求其作時間 侍應罪脫",
-          "url": "https://hk01.com/sns/article/60419112",
-          "publishedAt": "2026-12-07T08:52:53.000Z",
-          "excerpt": "六旬男侍應涉在城巴上層使用「飛機杯」搖晃下體，一名女童發現並通知車長，侍應否認作出有違公德的行為，案件（STCC1507/2026）早前審理後，今（7日）在沙田裁判法院裁決。 裁判官陳志輝指，負責錄取口供的警員被問其紀錄是否「求其作個時間」，回應時直認不諱，盤問下又更改口供，部份紀錄亦沒有被告和警員簽名，陳官拒接納供詞為呈堂證供，不排除被告只是啟動了飛機杯，認為其行為極不智，裁定他罪名不成立。 被告楊惠文（61歲，侍應）被控一項作出有違公德的行為罪，指他於2026年2月23日，在沙田近翠擁華庭於城巴VX6288（路線581往西沙方向）上，作出性質猥褻、淫褻，及令人憎惡的有違公德行為，即用飛機杯",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
           "title": "再有區議員疑派錯月曆 紅字標示所有周六被解讀假期｜政壇諸事町",
           "url": "https://hk01.com/sns/article/60419077",
           "publishedAt": "2026-12-07T08:15:55.000Z",
           "excerpt": "臨到年尾，不少區議員向街坊派新一年月曆，今日（9日）有網民發現印有元朗地區委員會界別區議員何曉雯名字的2027年月曆懷疑出錯。以2027年1月為例，所有星期六、日都以紅字標示日子。一般而言，香港的月曆以紅字標示的日子代表「紅日」，會被解讀為假期，然而相關月曆在一月所標示為紅色的星期六，本身都不是假期。 元朗地區委員會界別區議員何曉雯。（何曉雯FB） 印有元朗地區委員會界別區議員何曉雯名字的月曆。（Threads） 淘寶、拼多多月曆將周六日以紅字印刷 內地雙休制度將星期六與星期日劃為法定休息日，因此市面上的印刷月曆，通常會將周六及周日以紅字印刷，以區分工作日，如網購平台「淘寶」、「拼多多」都有類",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "兩個人能否幸福走過一輩子看細節 研究揭恩愛的伴侶都有6種特質",
-          "url": "https://hk01.com/sns/article/60407906",
-          "publishedAt": "2026-12-07T07:47:29.000Z",
-          "excerpt": "幸福的感情從來不是偶然，而是由日常累積的細節與習慣所形塑。心理學研究一再指出，影響戀愛品質的，不僅是激情與浪漫，而是雙方在生活裡的互動方式。 哈佛成人發展研究（Harvard Study of Adult Development）更明確指出，良好的人際與親密關係，比財富與智力更能預測長期幸福與健康。換句話說，愛情能否長久，取決於伴侶在細節上的經營。以下6大習慣，正是穩定幸福伴侶共同具備的特質，趕緊來看看你們是否都有做到。 幸福伴侶的6大特質（點擊放大瀏覽）▼▼▼ 揭秘幸福伴侶必備6大相處特質（IG@tvn_drama；01製圖） 1. 彼此支持，成為最堅實的後盾（01製圖） 1. 彼此支持，成",
           "source": "香港01",
           "category": "Hong Kong"
         },
@@ -12030,20 +12043,12 @@
           "title": "新蒲崗斧山道彩虹道交界兩九巴相撞30傷 其中一車「大銀幕」爆裂",
           "url": "https://hk01.com/sns/article/60418970",
           "publishedAt": "2026-12-07T04:53:51.000Z",
-          "excerpt": "新蒲崗發生巴士相撞車禍，多人受傷。今日（7日）中午12時許，警方接報指，彩虹道242號近采頤花園，有兩輛巴士相撞，造成30人受傷。幸傷者傷勢不算嚴重，30名傷者分別被送往聯合醫院、伊利沙伯醫院及廣華醫院治理。 現場可見，其中一輛巴士車頭嚴重損毀，擋風玻璃碎裂；有傷者腳部受傷，坐於巴士車廂接受治理；另有大批乘客坐於花槽壆邊待援。多名傷者相繼送院，有人需要臥擔架床及戴上頭部固定器。《香港01》正向九巴查詢。 新蒲崗彩虹道近采頤花園有兩輛巴士相撞，多名傷者送院。（馬耀文攝） 現場消息稱，一輛九巴84M在斧山道燈位候燈、準備右轉彩虹道；惟尾隨另一輛九巴11C從後撞上。 受車禍影響，斧山道（往彩虹道方向",
-          "source": "香港01",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "消息：前民主黨秘書長張賢登逝世 曾是第二梯隊、查｢真兄弟事件｣",
-          "url": "https://hk01.com/sns/article/60418922",
-          "publishedAt": "2026-12-07T04:10:23.000Z",
-          "excerpt": "多個消息來源向《香港01》透露，前民主黨秘書長張賢登逝世，終年約60歲。 張賢登（資料圖片） 張賢登（資料圖片） 1994年港同盟及匯點宣佈合併，民主黨誕生。（民主黨網頁） 張賢登自港同盟時期起已是核心成員，民主黨成立後曾任秘書長、中委等重要職務，也是民主黨的創黨成員之一，一度是黨內第二梯隊中堅。回歸前九十年代張賢登曾出任元朗區議員，2003年當選元朗區議會宏逸選區當選，為民主黨在天水圍區取得零的突破。翌年，張賢登與何俊仁合組名單出選新界西立法會議席，只有何俊仁當選進入議會。張賢登2007年競逐連任宏逸選區，敗給民建聯姚國威。 匯點與港同盟合併成民主黨。（民主黨圖片） 陳竟明。 （鄭翠碧攝） ",
+          "excerpt": "新蒲崗發生巴士相撞車禍，多人受傷。今日（7日）中午12時許，警方接報指，斧山與彩虹道近采頤花園，有兩輛巴士相撞，造成30人受傷。幸傷者傷勢不算嚴重，30名傷者分別被送往聯合醫院、伊利沙伯醫院及廣華醫院治理。 現場可見，其中一輛巴士車頭嚴重損毀，擋風玻璃碎裂；有傷者腳部受傷，坐於巴士車廂接受治理；另有大批乘客坐於花槽壆邊待援。多名傷者相繼送院，有人需要臥擔架床及戴上頭部固定器。 九巴表示 ，已即時暫停兩名車長的駕駛職務，配合警方調查事故原因。 新蒲崗彩虹道近采頤花園有兩輛巴士相撞，多名傷者送院。（馬耀文攝） 現場消息稱，一輛九巴84M在斧山道燈位候燈、準備右轉彩虹道；惟尾隨另一輛九巴11C從後撞",
           "source": "香港01",
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "有線新聞",
@@ -12051,6 +12056,54 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "「大雪」最低氣溫錄25.5度破12月紀錄 服裝店嘆影響生意 料周四五轉涼跌至16度",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532294/%E5%A4%A7%E9%9B%AA-%E6%9C%80%E4%BD%8E%E6%B0%A3%E6%BA%AB%E9%8C%8425-5%E5%BA%A6%E7%A0%B412%E6%9C%88%E7%B4%80%E9%8C%84-%E6%9C%8D%E8%A3%9D%E5%BA%97%E5%98%86%E5%BD%B1%E9%9F%BF",
+          "publishedAt": "2026-12-07T10:10:33.000Z",
+          "excerpt": "【有線新聞】這個冬天的和暖天氣再破紀錄，天文台錄得最低氣溫25.5度，是有記錄以來12月的最高紀錄。已到廿四節",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "江西已停產煙花爆竹工廠爆炸 一重傷一輕傷",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/532283/%E6%B1%9F%E8%A5%BF%E5%B7%B2%E5%81%9C%E7%94%A2%E7%85%99%E8%8A%B1%E7%88%86%E7%AB%B9%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8-%E4%B8%80%E9%87%8D%E5%82%B7%E4%B8%80%E8%BC%95%E5%82%B7",
+          "publishedAt": "2026-12-07T09:30:06.000Z",
+          "excerpt": "【有線新聞】江西一間已停產的煙花爆竹工廠發生爆炸，造成一人重傷一人輕傷。 畫面見到的是發生事故的煙花爆竹廠，一",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "股市直播室(07/12/2026) 中央政治局會議提出穩市機制 恒指收市升幅縮至79點",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/532275/%E8%82%A1%E5%B8%82%E7%9B%B4%E6%92%AD%E5%AE%A407-12-2026-%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E6%9C%83%E8%AD%B0%E6%8F%90%E5%87%BA%E7%A9%A9%E5%B8%82%E6%A9%9F%E5%88%B6-%E6%81%92%E6%8C%87",
+          "publishedAt": "2026-12-07T09:27:39.000Z",
+          "excerpt": "主持：麥嘉恩 嘉賓：黃瑋傑 輝立證券董事 收市焦點： 。中央政治局會議提出完善資本市場穩市機制 。恒指曾升27",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "港交所夥上金所推人民幣計價、實物交割期金合約",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/532279/%E6%B8%AF%E4%BA%A4%E6%89%80%E5%A4%A5%E4%B8%8A%E9%87%91%E6%89%80%E6%8E%A8%E4%BA%BA%E6%B0%91%E5%B9%A3%E8%A8%88%E5%83%B9-%E5%AF%A6%E7%89%A9%E4%BA%A4%E5%89%B2%E6%9C%9F%E9%87%91%E5%90%88%E7%B4%84",
+          "publishedAt": "2026-12-07T09:26:32.000Z",
+          "excerpt": "【有線新聞】港交所與上海黃金交易所合作，推出以人民幣計價的黃金期貨合約，並設有實物交割安排。 新合約計劃於明年",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "財經HOY視野｜鎧俠計劃發行美國存託股份刺激股價急升",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/532274/%E8%B2%A1%E7%B6%93hoy%E8%A6%96%E9%87%8E-%E9%8E%A7%E4%BF%A0%E8%A8%88%E5%8A%83%E7%99%BC%E8%A1%8C%E7%BE%8E%E5%9C%8B%E5%AD%98%E8%A8%97%E8%82%A1%E4%BB%BD%E5%88%BA%E6%BF%80%E8%82%A1%E5%83%B9",
+          "publishedAt": "2026-12-07T09:23:34.000Z",
+          "excerpt": "主持：鄭嘉樂 嘉賓主持：獨立股評人胡孟青 焦點： 。日本存儲晶片巨頭鎧俠計劃發行美國存託股份（ADS），同時回",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "匯金天下｜本周超級議息 料聯儲局加息0.25厘",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/532267/%E5%8C%AF%E9%87%91%E5%A4%A9%E4%B8%8B-%E6%9C%AC%E5%91%A8%E8%B6%85%E7%B4%9A%E8%AD%B0%E6%81%AF-%E6%96%99%E8%81%AF%E5%84%B2%E5%B1%80%E5%8A%A0%E6%81%AF0-25%E5%8E%98",
+          "publishedAt": "2026-12-07T09:18:41.000Z",
+          "excerpt": "主持：鄭嘉樂 嘉賓主持：東亞銀行投資策略師吳永強 焦點： 。上周急跌至4萬美元邊緣的比特幣在4.6萬美元水平徘",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "浸大校董會成員晤校長唯一候選人陳家亮",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532261/%E6%B5%B8%E5%A4%A7%E6%A0%A1%E8%91%A3%E6%9C%83%E6%88%90%E5%93%A1%E6%99%A4%E6%A0%A1%E9%95%B7%E5%94%AF%E4%B8%80%E5%80%99%E9%81%B8%E4%BA%BA%E9%99%B3%E5%AE%B6%E4%BA%AE",
@@ -12162,57 +12215,9 @@
           "excerpt": "【有線新聞】第十六屆中國航展在珠海開幕，在航展首日的飛行表演環節，解放軍海陸空三軍多款新型裝備首次亮相。 「打",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "行政長官選舉活動建議指引 公眾諮詢兩星期",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532221/%E8%A1%8C%E6%94%BF%E9%95%B7%E5%AE%98%E9%81%B8%E8%88%89%E6%B4%BB%E5%8B%95%E5%BB%BA%E8%AD%B0%E6%8C%87%E5%BC%95-%E5%85%AC%E7%9C%BE%E8%AB%AE%E8%A9%A2%E5%85%A9%E6%98%9F%E6%9C%9F",
-          "publishedAt": "2026-12-07T08:32:12.000Z",
-          "excerpt": "【有線新聞】2027年行政長官選舉將於明年舉行，選舉管理委員會公布就行政長官選舉活動建議指引作公眾諮詢，諮詢期",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "美股開啟23小時交易時代 港股成交不足二千億 收升79點",
-          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/532218/%E7%BE%8E%E8%82%A1%E9%96%8B%E5%95%9F23%E5%B0%8F%E6%99%82%E4%BA%A4%E6%98%93%E6%99%82%E4%BB%A3-%E6%B8%AF%E8%82%A1%E6%88%90%E4%BA%A4%E4%B8%8D%E8%B6%B3%E4%BA%8C%E5%8D%83%E5%84%84-%E6%94%B6",
-          "publishedAt": "2026-12-07T08:19:52.000Z",
-          "excerpt": "【有線新聞】中央政治局會議提出完善資本市場穩市機制，港股午後造好，恒生指數曾升逾250點。 恒指早段反覆，中央",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "F1煞科戰阿布扎比站 紅牛韋特本封王",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532203/f1%E7%85%9E%E7%A7%91%E6%88%B0%E9%98%BF%E5%B8%83%E6%89%8E%E6%AF%94%E7%AB%99-%E7%B4%85%E7%89%9B%E9%9F%8B%E7%89%B9%E6%9C%AC%E5%B0%81%E7%8E%8B",
-          "publishedAt": "2026-12-07T07:56:04.000Z",
-          "excerpt": "【有線新聞】一級方程式賽車煞科，紅牛的韋特本阿布扎比站封王。 韋特本第4位出發，紅牛隊友夏查生涯首次頭位起步，",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "李家超晤盧森堡副首相 冀加強財富管理、數字金融等合作",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532192/%E6%9D%8E%E5%AE%B6%E8%B6%85%E6%99%A4%E7%9B%A7%E6%A3%AE%E5%A0%A1%E5%89%AF%E9%A6%96%E7%9B%B8-%E5%86%80%E5%8A%A0%E5%BC%B7%E8%B2%A1%E5%AF%8C%E7%AE%A1%E7%90%86-%E6%95%B8%E5%AD%97%E9%87%91",
-          "publishedAt": "2026-12-07T07:33:03.000Z",
-          "excerpt": "【有線新聞】行政長官李家超與盧森堡副首相貝泰爾會面。 李家超與貝泰爾會面期間，討論如何進一步加強香港與盧森堡合",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "彩虹道巴士撞相撞33人傷 疑天雨路滑收掣不及肇禍",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532126/%E5%BD%A9%E8%99%B9%E9%81%93%E5%85%A9%E5%B7%B4%E5%A3%AB%E7%9B%B8%E6%92%9E-%E5%88%9D%E6%AD%A515%E4%BA%BA%E5%82%B7",
-          "publishedAt": "2026-12-07T07:00:51.000Z",
-          "excerpt": "【有線新聞】彩虹斧山道有兩輛巴士相撞，三十三人受傷。 多名乘客受傷，坐在花槽石壆，救護員即場為他們分流及包紮傷",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "警方救援迷路行山人士",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532139/%E8%AD%A6%E6%96%B9%E6%95%91%E6%8F%B4%E8%BF%B7%E8%B7%AF%E8%A1%8C%E5%B1%B1%E4%BA%BA%E5%A3%AB",
-          "publishedAt": "2026-12-07T06:38:17.000Z",
-          "excerpt": "【有線新聞】警方表示，昨晚7時20分，隸屬港島總區衝鋒隊的野外巡邏隊接獲一宗行山人士迷路報案，隨即聯同消防處人",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Now 新聞",
@@ -12221,7 +12226,7 @@
       "count": 20,
       "stories": [
         {
-          "title": "西貢破邊洲聖誕起再推預約制 「甩底」罰半年無得預約 擬明年中推收費料100元以內(容裕礽報道)",
+          "title": "西貢破邊洲聖誕起再推預約制 「甩底」罰半年無得預約 擬明年中推收費料100元以內",
           "url": "https://news.now.com/home/local/player?newsId=672348",
           "publishedAt": "2026-12-07T09:03:24.000Z",
           "excerpt": "",
@@ -12381,7 +12386,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12550,7 +12555,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12558,6 +12563,22 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "新蒲崗兩巴相撞 九巴：已暫停兩名車長駕駛職務",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880619-20261207.htm",
+          "publishedAt": "2026-12-07T09:49:29.000Z",
+          "excerpt": "兩輛巴士中午在新蒲崗相撞，至少30人受傷。九巴表示，已即時暫停兩名車長的駕駛職務，並會配合警方調查事故原因。 九巴表示，事發在中午約12時半，一架行駛「11C」路線的巴士與行駛「84M」路線的巴士，於斧山道及彩虹道交界發生交通事故。九巴已派職員為受影響乘客及車長提供協助。 警方表示，中午接報有一架巴士的車頭，撞到另一架巴士的車尾，共33人受傷。 編輯：鍾慧儀",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "浸大委任中大醫學院前院長陳家亮為下任校長",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880614-20261207.htm",
+          "publishedAt": "2026-12-07T09:15:49.000Z",
+          "excerpt": "香港浸會大學宣布，任命中大醫學院前院長陳家亮為下任校長，將接替現任校長衞炳江，適時公布到任安排。 浸大表示，校長遴選委員會早前展開全球公開招聘，委員一致推薦陳家亮出任校長，浸大校董會今天接納並通過委員會建議。 陳家亮表示深感榮幸，將以謙卑之心，與浸大的教職員、學生、校友、校董會和諮議會成員，以及一直支持浸大發展的捐款人及各界友好彼此學習，共同承傳浸大70年來以校訓「篤信力行」為本的精神與傳統。 浸大介紹，陳家亮為國際知名醫生科學家、世界頂尖消化系統疾病權威，亦獲選為科睿唯安（Clarivate）「全球最廣獲徵引研究人員」，重新制定多項消化疾病的國際臨床指引，亦推動政府大腸癌篩查計劃。他現為北京",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "新蒲崗兩輛巴士相撞33人受傷 其中一輛巴士擋風玻璃撞凹",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1880612-20261207.htm",
@@ -12663,7 +12684,7 @@
           "category": "Hong Kong"
         },
         {
-          "title": "新蒲崗兩輛巴士相撞至少20人受傷 其中一輛巴士擋風玻璃撞凹",
+          "title": "新蒲崗兩輛巴士相撞至少20人受傷 救護員到場救援",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1880580-20261207.htm",
           "publishedAt": "2026-12-07T05:09:13.000Z",
           "excerpt": "新蒲崗兩部巴士發生碰撞，警方說，至少20人受傷，全部人清醒接受治理。 事發在中午12時許，警方接報指，新蒲崗彩虹道采頤花園附近，有兩部巴士碰撞，初步至少20人受傷，救護人員接報到場救援。 網上圖片所見，其中一輛巴士的擋風玻璃被撞凹，並呈現裂紋。 編輯：黃佩珊",
@@ -12701,25 +12722,9 @@
           "excerpt": "浸會大學校長衞炳江任期明年7月31日結束，中大醫學院前院長陳家亮獲推薦為浸大新任校長唯一候選人。 陳家亮今早在九龍塘浸會大學校園與各持份者，包括校友和校董會成員見面，出席的包括校董會成員湯文亮。 香港浸會大學基金成員周錫英會後接受訪問時形容陳家亮謙卑，對方的醫學背景能幫助浸會大學未來的發展。他又引述陳家亮表示，自己並非最聰明、最能幹的人，但期望集合身邊最聰明、最能幹的人才，強調工作需要團隊合作，並非一人所能處理。 編輯：黃佩珊",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "陳茂波：上市制度隨經濟轉變而調整 助力未來產業發展",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880568-20261207.htm",
-          "publishedAt": "2026-12-07T03:30:12.000Z",
-          "excerpt": "在立法會財經事務委員會會議上，有議員關注，太空經濟、航空航天等產業發展周期長、融資難，希望政府檢討《上市規則》第18C章，甚至設立專章，支持商業航運航天企業來港上市。 財政司司長陳茂波表示，港股受多種因素影響，除了歐美市場，亦與內地經濟情況、特定時候的政策措施有關，相信待市場消化訊息及整固後，前景仍較積極正面。 陳茂波又指，上市制度一向隨著經濟轉變而作調整，包括18C章，強調會整體檢視，讓股市更貼近經濟發展現實，助力未來產業、發展中產業，能夠更方便用到市場資金。 他表示，非常歡迎境外企業，例如中亞的基建及物流公司來港上市，交易所亦會積極留意。他說，希望市場多元化，來港上市公司更國際化。 至於長",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "國家藥監局稱與港方在藥械監管法規等領域持續深化合作",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880569-20261207.htm",
-          "publishedAt": "2026-12-07T03:21:32.000Z",
-          "excerpt": "國家藥品監督管理局副局長雷平在本港出席藥物及醫療器械監督管理中心成立典禮。他致辭時說，這是香港藥品監管史上的大事，也是「一國兩制」下，國家藥監體系建設的大事。從特區政府提出願景，短短幾年間變成現實，背後是特區對公眾用藥安全的高度重視，是對香港長遠競爭力的一次戰略性投入，更體現了特區政府在醫藥健康領域的治理魅力，國家藥監局對此高度讚賞，由衷欽佩。 雷平說，中心的成立標誌香港藥械監管工作進入全新階段，亦即從第二層審批跨越到第一層審批，意味香港從跟隨規則走向參與塑造規則，這是監管雄心的跨越，亦是國際都會應有的底氣。他指出，監管機構的國際信譽是靠一次次科學審評、一份份檢查報告、一款款貨批產品，日積月累",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "South China Morning Post",
@@ -12727,6 +12732,30 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Hong Kong police probe 11 reports of unauthorised HSBC ATM withdrawals in Britain",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377154/hong-kong-police-probe-11-reports-unauthorised-hsbc-atm-withdrawals-britain",
+          "publishedAt": "2026-12-07T10:03:27.000Z",
+          "excerpt": "Hong Kong police have escalated their investigation into a spate of unauthorised ATM withdrawals in Britain involving local HSBC customers after receiving at least 11 reports across the city, the South China Morning Post has learned. The Eastern police district, which covers Shau Kei Wan, Chai Wan a",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "Asia-Pacific likely to see more sports, athleisure brands’ expansion in 2027, CBRE says",
+          "url": "https://www.scmp.com/business/article/3376968/asia-pacific-likely-see-more-sports-athleisure-brands-expansion-2027-cbre-says",
+          "publishedAt": "2026-12-07T10:00:13.000Z",
+          "excerpt": "Asia-Pacific’s retail property market is tipped to see more leasing demand coming from sports and athleisure brands amid consumers’ rising awareness of wellness and self-care, according to CBRE. The consultancy’s latest Asia-Pacific market sentiment survey of leasing market professionals showed that",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "Hong Kong rated highly by Muslim tourists, but lacks religious facilities: study",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377147/hong-kong-rated-highly-muslim-tourists-lacks-religious-facilities-study",
+          "publishedAt": "2026-12-07T09:44:02.000Z",
+          "excerpt": "Hong Kong needs to improve its religious and prayer facilities, as well as accommodation and other infrastructure, to better cater to Muslim travellers despite high overall satisfaction, a survey has found. Polytechnic University’s school of hotel and tourism management on Monday launched a Muslim-f",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
         {
           "title": "New centre to help bring medications to Hong Kong patients sooner, John Lee says",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377118/new-centre-help-bring-medications-hong-kong-patients-sooner-john-lee-says",
@@ -12862,33 +12891,9 @@
           "excerpt": "A 62-year-old hiker has died in hospital after collapsing while trekking with friends in Hong Kong’s Tai Tam Country Park. Police received a report at about 11.30am on Sunday that the man had suddenly fallen ill near the Twins – a pair of hills on southern Hong Kong Island – while hiking along Secti",
           "source": "South China Morning Post",
           "category": "Hong Kong"
-        },
-        {
-          "title": "Standard Chartered suspends online services in Hong Kong to improve cybersecurity",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3377014/standard-chartered-suspends-online-services-hong-kong-improve-cybersecurity",
-          "publishedAt": "2026-12-06T07:49:20.000Z",
-          "excerpt": "Standard Chartered Bank Hong Kong has temporarily suspended its online banking services on Sunday to “implement additional security measures”, without specifying when the platform will resume. The suspension was confirmed by a spokeswoman for the bank in a reply to the South China Morning Post on Su",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "2 HSBC clients in Hong Kong report losing money through UK ATM withdrawals",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377008/2-hsbc-clients-hong-kong-report-losing-money-through-uk-atm-withdrawals",
-          "publishedAt": "2026-12-06T06:23:29.000Z",
-          "excerpt": "HSBC Hong Kong will investigate unauthorised ATM withdrawals in Britain after two customers in the city reported losing money, with the bank’s security system blocking subsequent withdrawal attempts. The two victims shared similar accounts on the social media platform Threads on Sunday, posting tran",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "Manulife, Hong Kong Baptist Hospital hit amid wave of AI cyberattacks in city",
-          "url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
-          "publishedAt": "2026-12-06T06:00:35.000Z",
-          "excerpt": "Data breaches at insurer Manulife’s Hong Kong arm and Hong Kong Baptist Hospital have heightened cybersecurity concerns in the city, where about 300 private institutions have sought government help with emergency checks of their online systems amid a wave of AI-driven cyberattacks. Personal details ",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -12896,6 +12901,54 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "衞生署公布退伍軍人病個案最新情況",
+          "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700535.htm",
+          "publishedAt": "2026-12-07T10:00:00.000Z",
+          "excerpt": "​衞生署衞生防護中心（中心）今日（十二月七日）公布退伍軍人病個案最新數字，並提醒市民應使用和保養妥善設計的人造供水系統，易受感染人士則需時刻採取相關預防措施。 在十一月二十九日至十二月五日期間，中心錄得五宗社區感染退伍軍人病個案，涉及兩男三女，年齡介乎69至87歲，全部有長期病患。詳情如下︰ &nbsp; 75歲男病人，居於油尖旺區； 77歲男病人，居於中西區； 69歲女病人，居於沙田區； 78歲女病人，居於北區；及 87歲女病人，居於大埔區。 &nbsp; 中心正展開流行病學調查，以找出可能的感染源頭和高風險接觸因素。初步調查顯示上述個案屬散發個案，沒有資料顯示有關個案與本港早前錄得的其他確",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "一名女子因違反有關經辦職業介紹所的規定被定罪",
+          "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700587.htm",
+          "publishedAt": "2026-12-07T09:53:09.000Z",
+          "excerpt": "​一名女子因違反《僱傭條例》（第57章）第XII部有關經辦職業介紹所的規定被勞工處檢控。該女子今日（十二月七日）在九龍城裁判法院被裁定罪名成立及罰款四千元。 勞工處於二○二六年三月接獲一名僱主的投訴，經調查後認為有足夠證據顯示一名女子在並非職業介紹所牌照或豁免證明書的持有人或持有人的相關人士的情況下，協助管理職業介紹所，遂提出檢控。 任何機構或人士，如在香港經營為他人覓取職位或向僱主提供員工為目的的業務，均受《僱傭條例》第XII部及《職業介紹所規例》（第57A章）規管。不論其經營模式或所介紹的職位類別，所有職業介紹所從事有關業務前，必須先領有勞工處發出的職業介紹所牌照。除職業介紹所牌照的持有人",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "香港環境卓越大獎表揚為環保作出貢獻的企業機構 （附圖）",
+          "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700511.htm",
+          "publishedAt": "2026-12-07T09:52:00.000Z",
+          "excerpt": "下稿代環境運動委員會發出： 環境運動委員會（環運會）今日（十二月七日）在香港會議展覽中心舉行香港環境卓越大獎頒獎典禮，以表揚在二○二五年度為環保作出卓越貢獻的企業、機構和學校。 行政長官李家超在視像致辭中表示，為對接國家「雙碳」目標，特區政府在《香港特別行政區經濟和社會發展第一個五年規劃（2026&mdash;2030年）》訂立清晰的綠色轉型藍圖和明確指標，當中包括四項與環境表現相關的約束性指標，並會透過多管齊下的策略，全力推動香港綠色低碳轉型。他期望得獎企業和機構發揮示範作用，與政府攜手帶動更多企業和市民實踐低碳生活，共建更綠色宜居的香港，向二○五○年前實現碳中和的目標邁進。 頒獎典禮的其他",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "加拿大、美國、英國和日本部分地區禽肉及禽類產品暫停進口",
+          "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700488.htm",
+          "publishedAt": "2026-12-07T09:50:00.000Z",
+          "excerpt": "食物環境衞生署食物安全中心（中心）今日（十二月七日）宣布，因應世界動物衞生組織通報，指加拿大艾伯塔省Vulcan縣、美國猶他州Cache縣、英國柴郡的柴郡西及切斯特區和赫里福德郡爆發高致病性H5N1禽流感，以及日本農林水產省通報指日本宮崎縣爆發高致病性H5禽流感，中心即時指示業界暫停從上述地區進口禽肉及禽類產品（包括禽蛋），以保障本港公眾健康。 &nbsp; 中心發言人說，根據政府統計處的資料，本港今年首九個月並沒有從加拿大進口禽肉或禽蛋。同期，本港從美國進口約三萬三千二百七十公噸冰鮮和冷藏禽肉及約九千二百三十三萬隻禽蛋、從英國進口約六百八十公噸冰鮮和冷藏禽肉及約二十二萬隻禽蛋，以及從日本進口",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "律政司副司長率法律界代表團出席跨境用工合規與爭議「防—控—解」對接會 助大灣區企業安全「出海」（附圖）",
+          "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700479.htm",
+          "publishedAt": "2026-12-07T09:45:00.000Z",
+          "excerpt": "​律政司副司長張國鈞博士今日（十二月七日）率領十多名法律專家前往深圳前海，出席粵港澳大灣區企業出海發展賦能活動第三期，精準對接準備內地企業的法律需求。 是次跨境用工合規與爭議「防&mdash;控&mdash;解」對接會由律政司以及深圳市前海深港現代服務業合作區管理局（前海管理局）合辦，深圳方安排了逾二十家涵蓋高新科技、消費電子、能源、製造、物流、生物化工及影視娛樂等不同領域的內地企業參與。另一方面，律政司因應該批企業的需求，專門組織十多名跨境用工合規及跨境用工爭議解決方面的法律專家與企業精準對接。張國鈞博士、深圳市委常委、政法委書記張禮衛，以及前海管理局副局長夏厦出席並致辭。 張國鈞博士表示，",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "​漁護署將於破邊洲段實施第二階段預約制",
+          "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700522.htm",
+          "publishedAt": "2026-12-07T09:30:39.000Z",
+          "excerpt": "漁農自然護理署（漁護署）今日（十二月七日）公布，由十二月二十五日起，每逢周末、與周末相連的公眾假期及內地黃金周假期，於西貢萬宜水庫東壩的萬宜地質步道&mdash;破邊洲段實施第二階段預約制，以更有效控制人數及人流。預約制只適用於破邊洲段，進入萬宜水庫東壩的其他範圍無須預約。 &nbsp; 政府早前於九月五日至十月七日期間，於周末及長假期在破邊洲段試行網上預約。試行期間整體運作暢順，預約率平均超過九成。預約制有效分流訪客、減少擠迫情況、提升訪客體驗，以及有助減低山徑及植被的損耗，受訪的大部分訪客亦滿意有關安排。 &nbsp; 漁護署發言人表示：「鑑於預約制對控制破邊洲段人流有效，而即將踏入行山旺",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
         {
           "title": "香港最新外匯儲備資產數字",
           "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700444.htm",
@@ -13007,60 +13060,21 @@
           "excerpt": "以下是醫務衞生局局長盧寵茂教授今日（十二月七日）出席藥物及醫療器械監督管理中心成立暨首屆會議的致辭： 尊敬的李家超行政長官、羅永綱副主任（中央人民政府駐香港特別行政區聯絡辦公室副主任）、趙旭東局長（國務院港澳事務辦公室五局局長）、雷平副局長（國家藥品監督管理局副局長）、黃璐琦副局長（國家中醫藥管理局副局長）、張長偉副特派員（中華人民共和國外交部駐香港特別行政區特派員公署副特派員）、各位來賓： 謹代表香港特別行政區（特區）政府醫務衞生局歡迎各位出席藥物及醫療器械監督管理中心（藥械監管中心）成立大會，共同見證香港藥械監管發展的歷史時刻。我要特別感謝行政長官與國家各部委今日親臨現場主禮，充分體現對推",
           "source": "香港政府新聞公報",
           "category": "Hong Kong"
-        },
-        {
-          "title": "商經局局長率領商貿代表團訪問印尼",
-          "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700246.htm",
-          "publishedAt": "2026-12-07T03:00:00.000Z",
-          "excerpt": "商務及經濟發展局局長丘應樺今日（十二月七日）下午率領商貿代表團啓程前往印尼雅加達，推廣香港龐大機遇及加強兩地經貿聯繫。 &nbsp; 由香港主要商會和企業代表組成的代表團將出席商務高峰會，並會與當地業界及相關機構進行交流，了解當地最新發展及探討兩地商界的合作機遇。此外，丘應樺將與當地高層官員會面，並出席慶祝香港駐雅加達經濟貿易辦事處成立十周年晚宴。 &nbsp; 丘應樺將於十二月九日返港。在他離港期間，商務及經濟發展局副局長陳百里博士將署理商務及經濟發展局局長職務。",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "行政長官出席藥物及醫療器械監督管理中心成立暨首屆會議致辭（附圖／短片）",
-          "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700232.htm",
-          "publishedAt": "2026-12-07T02:36:00.000Z",
-          "excerpt": "以下是行政長官李家超今日（十二月七日）出席藥物及醫療器械監督管理中心成立暨首屆會議的致辭： Deputy Director Luo Yonggang (Deputy Director of the Liaison Office of the Central People's Government in the Hong Kong Special Administrative Region (HKSAR)), Deputy Commissioner Lei Ping (Deputy Commissioner of the National Medical Products Administrat",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "衞生署正跟進香港浸信會醫院網絡安全事件",
-          "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600622.htm",
-          "publishedAt": "2026-12-06T13:45:00.000Z",
-          "excerpt": "衞生署今日（十二月六日）表示，十二月四日下午接獲香港浸信會醫院通報，指其網站內部分個人資料遭未經授權存取。衞生署高度關注事件，隨即展開調查，亦已要求該院於四星期內向署方提交詳細調查報告。 &nbsp; 根據香港浸信會醫院提供的資料，經其調查發現，該院網站內部分個人資料上月曾遭未經授權存取，相關資料包括姓名、性別、出生日期、電話、通訊地址和電郵地址。該院表示已通知相關執法和監管機構及受影響人士。 &nbsp; 衞生署已要求香港浸信會醫院採取所需措施，確保事件不會影響其運作及臨床服務。衞生署亦已要求該院於四星期內就事件向署方提交詳細調查報告。 &nbsp; 衞生署會繼續跟進及調查事件，並根據調查結",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "香港海關於機場偵破四宗旅客販毒案件（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600599.htm",
-          "publishedAt": "2026-12-06T12:52:00.000Z",
-          "excerpt": "香港海關一連兩日（十二月五日及六日）在香港國際機場偵破四宗行李藏毒的販毒案件，四宗案件合共檢獲約二十點三公斤懷疑大麻花、三點六公斤懷疑冰毒及九十九支未完稅香煙，估計市值共約六百萬。 首宗案件中，香港海關透過與內地海關進行情報交流及風險評估，於昨日（十二月五日）截查一名從泰國曼谷飛抵本港的四十歲內地男旅客。海關人員清關時，在其手提行李中發現一批約六點五公斤懷疑大麻花及九十九支未完稅香煙，遂把他拘捕。 &nbsp; 第二宗案件中，香港海關透過與內地海關進行情報交流及風險評估，於今日（十二月六日）截查一名從泰國曼谷飛抵本港的二十七歲內地男旅客。海關人員清關時，在其手提行李中發現一批約六公斤懷疑大麻花",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "香港特區立法會強烈不滿和堅決反對美國聯同個別國家發表所謂中國人權狀況聯合聲明",
-          "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600586.htm",
-          "publishedAt": "2026-12-06T12:45:00.000Z",
-          "excerpt": "下稿代立法會秘書處發出： 香港特別行政區（香港特區）立法會發言人今日（十二月六日）表示，強烈不滿和堅決反對美國聯同個別國家發表所謂中國人權狀況聯合聲明，就中國內政包括香港特區事務散播虛假信息，攻擊中國人權狀況，又肆&zwj;意抹黑香港的人權、自由及法治情況。立法會堅定支持國家維護主&zwj;權、安全、發展利益的立場，嚴厲譴責個別國家一再將人權問題政&zwj;治&zwj;化、搞雙重標準的虛偽行徑。 立法會發言人表示，正如中國常駐聯合國代表團發言人所指，中國等89個國家已發表聯合聲明，一致發出反對將人權問題政治化和雙重標準的強烈呼聲，重申新疆、香港、西藏事務是中國內政，反對以人權為藉口干涉別國內政",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "特區政府強烈不滿和堅決反對美國等國發表所謂中國人權狀況聯合聲明",
-          "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600555.htm",
-          "publishedAt": "2026-12-06T11:25:16.000Z",
-          "excerpt": "香港特別行政區（特區）政府今日（十二月六日）就美國等國發表所謂中國人權狀況聯合聲明，以失實和偏頗的言論，污衊抹黑香港特區維護國家安全及保障人權方面的情況，表示強烈譴責，並必須嚴厲直斥其非。 特區政府發言人強調：「香港特區是中華人民共和國不可分離的部分，在『一國兩制』下是一個享有高度自治權、直轄於中央人民政府的地方行政區域。『一國兩制』以《憲法》和《基本法》為法律依據實施，為基本權利和自由提供憲制上的保證，包括法律面前一律平等的權利保證，更在法治和獨立司法權之下得以鞏固。」 「香港特區堅決維護國家主權、安全和發展利益，全面準確貫徹『一國兩制』方針的最高原則。特區政府會繼續堅定不移全面準確實施《香",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-07T09:17:22.967Z"
+      "lastSuccessfulAt": "2026-12-07T10:17:22.969Z"
     }
   ],
   "stories": [
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "publishedAt": "2026-12-07T07:08:03.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50792109"
+    },
     {
       "title": "Quantifying the Mathocalypse",
       "url": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
@@ -13069,15 +13083,6 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=50791555"
-    },
-    {
-      "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-      "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-      "publishedAt": "2026-12-07T03:57:18.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50790856"
     },
     {
       "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
@@ -13132,15 +13137,6 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=50790089"
-    },
-    {
-      "title": "\"ARR\" Stands for \"Fraud\"",
-      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
-      "publishedAt": "2026-12-06T23:45:32.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50789142"
     },
     {
       "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
@@ -13240,6 +13236,15 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=50784883"
+    },
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "publishedAt": "2026-12-06T13:36:11.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50783703"
     },
     {
       "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
@@ -14042,6 +14047,33 @@
       "category": "Technology"
     },
     {
+      "title": "Diraq wins £14M UK contract to build two quantum computers",
+      "url": "https://thenextweb.com/news/diraq-uk-quantum-proqure-14m",
+      "publishedAt": "2026-12-07T09:49:53.000Z",
+      "excerpt": "Diraq, a quantum computing company founded in Sydney, has won a £14m contract from Innovate UK to build and deploy two quantum computers in Britain. The company is also setting up a laboratory at the University of Cambridge’s Cavendish Laboratory, its first base in the UK. The contract comes under P",
+      "source": "The Next Web",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "UK defence AI startup Arondite raises $30M Series A led by HV",
+      "url": "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai",
+      "publishedAt": "2026-12-07T09:32:11.000Z",
+      "excerpt": "Arondite, a London defence technology company, has raised $30M in a Series A round led by HV Capital, the German investor that also backed ARX Robotics. Schroders Capital and Paladin Capital Group joined the round, along with existing investors Index Ventures, Concept Ventures and Creator Fund. The ",
+      "source": "The Next Web",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "LG Energy Solution restarts seven US battery plants after cyberattack",
+      "url": "https://thenextweb.com/news/lg-energy-solution-cyberattack-plants-restart",
+      "publishedAt": "2026-12-07T09:16:05.000Z",
+      "excerpt": "LG Energy Solution, one of the world’s largest makers of electric vehicle batteries, restarted production at seven of its 15 plants on Monday, a day after a cyberattack forced it to stop manufacturing everywhere. All seven restarted plants are in the US. Among them are the company’s own factories in",
+      "source": "The Next Web",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Meta says it removed 1.5 million Australian teen accounts in a year",
       "url": "https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts",
       "publishedAt": "2026-12-07T08:38:15.000Z",
@@ -14100,33 +14132,6 @@
       "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord",
       "publishedAt": "2026-12-06T16:18:53.000Z",
       "excerpt": "The six companies that signed the White House’s AI accord have agreed to hire external safety auditors by 31 December. SpaceX, Google, Meta, Nvidia, OpenAI, and Anthropic also set deadlines for safety teams, internal controls, and board reviews. Semafor’s Ashley Gold reported the deadlines on Thursd",
-      "source": "The Next Web",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "DeepSeek may stop releasing its most powerful AI models as open weights",
-      "url": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models",
-      "publishedAt": "2026-12-06T15:59:26.000Z",
-      "excerpt": "DeepSeek, the Chinese lab known for giving away its AI models, may stop releasing its most powerful ones as open weights. Its new safety policy, published on Thursday, holds back any model that matches the world’s leading systems in one of four risk areas. Such a model stays closed unless DeepSeek d",
-      "source": "The Next Web",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Bill Gates asks Congress to favour human jobs and vet AI before release",
-      "url": "https://thenextweb.com/news/bill-gates-congress-ai-open-letter-100-days",
-      "publishedAt": "2026-12-06T15:33:24.000Z",
-      "excerpt": "Bill Gates has asked the incoming US Congress to make AI its highest priority. In an open letter published on Friday, he set out seven steps for lawmakers’ first 100 days, starting in January. His list includes tax rules that favour hiring people over automation and safety checks on the most advance",
-      "source": "The Next Web",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Anthropic investor Jaan Tallinn tells the BBC AI training should pause",
-      "url": "https://thenextweb.com/news/tallinn-ai-training-moratorium-anthropic-pacing-nasdaq-100",
-      "publishedAt": "2026-12-06T15:25:33.000Z",
-      "excerpt": "Jaan Tallinn, the Skype co-founder and an early investor in Anthropic, wants a halt on AI training. He told Laura Kuenssberg of the BBC that he expects “extinction in the next few years” if AI is not kept under human control. His warning closes a week in which Anthropic published its own data on how",
       "source": "The Next Web",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14267,6 +14272,39 @@
       "sourceRole": "community"
     },
     {
+      "title": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines (Daniel Thomas/Financial Times)",
+      "url": "https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a",
+      "publishedAt": "2026-12-07T09:45:00.000Z",
+      "excerpt": "Daniel Thomas / Financial Times : The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines &nbsp; &mdash;&nbsp; The technology is leading to faster discoveries for key metals such as copper, lithi",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261207/p24#a261207p24",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
+      "title": "Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI (Sarah Neville/Financial Times)",
+      "url": "https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a",
+      "publishedAt": "2026-12-07T09:30:01.000Z",
+      "excerpt": "Sarah Neville / Financial Times : Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI &nbsp; &mdash;&nbsp; Doctors and nurses are increasingly using the technology for diagnosing and treating illnes",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261207/p23#a261207p23",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
+      "title": "Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
+      "publishedAt": "2026-12-07T09:20:00.000Z",
+      "excerpt": "Bloomberg : Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints &nbsp; &mdash;&nbsp; American AI labs will widen their lead over Chinese rivals in 2027, when US chip trade restrictions and escalating",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261207/p22#a261207p22",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
       "title": "The Jensen Huang scandal could force Nvidia to reveal the dollar value of its transactions with Megaspeed, a figure the company has so far avoided disclosing (Jonathan Weil/Wall Street Journal)",
       "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?st=3Tng9t&reflink=article_copyURL_share",
       "publishedAt": "2026-12-07T09:10:01.000Z",
@@ -14395,39 +14433,6 @@
       "source": "Techmeme",
       "category": "Technology",
       "sourceUrl": "https://www.techmeme.com/261207/p10#a261207p10",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Battery maker LG Energy Solution halts production at its plants after a cyberattack; LG CNS reports suspected cyber intrusions at other LG affiliates (Reuters)",
-      "url": "https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/",
-      "publishedAt": "2026-12-07T07:10:01.000Z",
-      "excerpt": "Reuters : Battery maker LG Energy Solution halts production at its plants after a cyberattack; LG CNS reports suspected cyber intrusions at other LG affiliates &nbsp; &mdash;&nbsp; South Korean battery maker LG Energy Solution (LGES) (373220.KS) said on Monday it had resumed production at 7 of its 1",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261207/p9#a261207p9",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Research: as of April, 2.9% of US consumers paid for AI services from OpenAI, Anthropic, Google, or xAI; nearly all chose basic plans costing $30/month or less (Andrew Lisa/Fortune)",
-      "url": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/",
-      "publishedAt": "2026-12-07T07:00:01.000Z",
-      "excerpt": "Andrew Lisa / Fortune : Research: as of April, 2.9% of US consumers paid for AI services from OpenAI, Anthropic, Google, or xAI; nearly all chose basic plans costing $30/month or less &nbsp; &mdash;&nbsp; Amazon went public in 1997, but the company, now worth about $2.8 trillion, didn't turn a profi",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261207/p8#a261207p8",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Greg Brockman has become OpenAI's de facto number two, overseeing more than half the company, as he is tasked with bringing discipline and focus before its IPO (Financial Times)",
-      "url": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8",
-      "publishedAt": "2026-12-07T06:50:09.000Z",
-      "excerpt": "Financial Times : Greg Brockman has become OpenAI's de facto number two, overseeing more than half the company, as he is tasked with bringing discipline and focus before its IPO &nbsp; &mdash;&nbsp; The pragmatic engineer has stepped out of Sam Altman's shadow and is tasked with bringing discipline ",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261207/p7#a261207p7",
       "sourceRole": "curator",
       "discoveryChannel": "curator:Techmeme"
     },
@@ -14612,6 +14617,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "From data to token: Rethinking compute and storage for edge AI",
+      "url": "https://www.techradar.com/pro/from-data-to-token-rethinking-compute-and-storage-for-edge-ai",
+      "publishedAt": "2026-12-07T10:05:13.000Z",
+      "excerpt": "As AI inference scales, efficiency, not raw compute, will decide who wins at the edge.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "AdGuard VPN has just made mobile privacy automatic — and faster to start",
       "url": "https://www.techradar.com/vpn/vpn-services/adguard-vpn-has-just-made-mobile-privacy-automatic-and-faster-to-start",
       "publishedAt": "2026-12-07T08:58:45.000Z",
@@ -14648,15 +14662,6 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Quordle hints and answers for Monday, December 7 (game #1778)",
-      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-7-december-2026",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
       "title": "NYT Connections hints and answers for Monday, December 7 (game #1275)",
       "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-7-december-2026",
       "publishedAt": "2026-12-07T00:00:00.000Z",
@@ -14670,6 +14675,15 @@
       "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-7-december-2026",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "excerpt": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Quordle hints and answers for Monday, December 7 (game #1778)",
+      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-7-december-2026",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14778,15 +14792,6 @@
       "url": "https://www.techradar.com/home/energy-saving/make-your-heating-more-efficient-this-winter-ahead-of-januarys-energy-price-cap-rise-dimplex-ceo-ciaran-murphy-shares-6-easy-tweaks-to-lower-your-household-bills",
       "publishedAt": "2026-12-06T15:00:00.000Z",
       "excerpt": "Average energy bills are set to rise by over £400 per year, but there are steps you can take to make your heating more efficient and reduce your energy use.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How to watch Tottenham vs Arsenal: FREE live streams, team news, TV channels & kick-off time for Premier League 2026/27 fixture",
-      "url": "https://www.techradar.com/entertainment/football/watch-tottenham-vs-arsenal-premier-league-2026-27-free",
-      "publishedAt": "2026-12-06T13:45:00.000Z",
-      "excerpt": "How you can watch Tottenham vs Arsenal in the Premier League for free online from anywhere in the world, with TV channels, kick-off time included.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -19056,7 +19061,7 @@
       "title": "Under the Paving Stones, The Beat! May ’68 on Vinyl",
       "url": "https://thequietus.com/culture/books/josh-macphee-barricade-sounds-playlist/",
       "publishedAt": "2026-12-05T06:00:00.000Z",
-      "excerpt": "To celebrate the release of his new book, BARRICADE SOUNDS: Music and May ‘68, author Josh MacPhee gives us a rundown of ten records that provided a soundtrack to the événements on the streets of Paris When most people think about the raucous events of May and June 1968 in France, they don’t think a",
+      "excerpt": "To celebrate the release of his new book, Barricade Sounds: Music and May ‘68, author Josh MacPhee gives us a rundown of ten records that provided a soundtrack to the événements on the streets of Paris When most people think about the raucous events of May and June 1968 in France, they don’t think a",
       "source": "The Quietus",
       "category": "Arts"
     },
@@ -23385,6 +23390,16 @@
       "discoveryChannel": "curator:Kottke"
     },
     {
+      "title": "A Year in Reading: The Waves",
+      "url": "https://longreads.com/2026/12/07/year-in-reading-waves-grief/",
+      "publishedAt": "2026-12-07T10:00:00.000Z",
+      "excerpt": "Grief comes in waves. So, it turns out, did my reading.",
+      "source": "Longreads",
+      "category": "Discover",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Longreads"
+    },
+    {
       "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
       "url": "https://longreads.com/2026/12/04/pedro-pascal-interview/",
       "publishedAt": "2026-12-04T11:00:00.000Z",
@@ -23569,16 +23584,6 @@
       "url": "https://longreads.com/2026/11/25/ruidoso-flood-new-mexico-2025/",
       "publishedAt": "2026-11-25T11:00:00.000Z",
       "excerpt": "\"On July 8, 2025, three people at an RV park died in a flood. Some first responders say the tragedy could have been avoided, while leaders insist they did all they could.\"",
-      "source": "Longreads",
-      "category": "Discover",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Longreads"
-    },
-    {
-      "title": "The Secret Life of the NBA’s Most Mysterious Blogger",
-      "url": "https://longreads.com/2026/11/24/bob-windrem-netsdaily-brooklyn-nets-journalism/",
-      "publishedAt": "2026-11-24T19:45:24.000Z",
-      "excerpt": "\"For decades, Bob Windrem has obsessively chronicled the Brooklyn Nets under a pseudonym. But the man behind NetsDaily has spent much of his life chasing secrets—and keeping a few of his own.\"",
       "source": "Longreads",
       "category": "Discover",
       "sourceRole": "curator",
@@ -24293,82 +24298,114 @@
       "discoveryChannel": "curator:Dense Discovery"
     },
     {
+      "title": "副總理張國清兼任上海市委書記 接替落馬陳吉寧",
+      "url": "https://hk01.com/sns/article/60419157",
+      "publishedAt": "2026-12-07T10:11:52.000Z",
+      "excerpt": "新華社12月7日報道，中共中央決定：國務院副總理張國清兼任上海市委委員、常委、書記。 陳吉寧。（上海發布） 11月24日晚上，中共中央政治局委員、上海市委書記陳吉寧，因為「涉嫌嚴重違紀違法」而被中紀委調查。",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "港投公司公布投資組合2026資金組別資管公司名單",
+      "url": "https://hk01.com/sns/article/60419155",
+      "publishedAt": "2026-12-07T10:07:20.000Z",
+      "excerpt": "香港投資管理有限公司公布，「新資本投資者入境計劃」下「投資組合」2026資金組別獲委任的資產管理公司。 港投公司早前為「新計劃」下「投資組合」的「2026資金組別」發出資產管理公司提案邀請。經遴選決定委任以下機構，包括以風險投資、私募投資、私募信貸及對冲基金為策略的資產管理公司，以及資產管理公司夥拍科技企業的「跨界組隊」，分別為盤實資本與華登高科、CMC資本、普洛斯、戈壁創投、藍馳創投與百圖生科、NextGen Partners、太盟投資集團、普樂資本與概念資本、華富建業資產管理與海闊天空創投、善水資本及惠理集團與英矽智能。 港投公司，上述資產管理公司均在提案中提出在香港擴展業務的具體方案，展",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "長者運動班｜油尖旺區67大免費課程！八段錦/太極/瑜伽/報名日期",
+      "url": "https://hk01.com/sns/article/60419066",
+      "publishedAt": "2026-12-07T10:05:25.000Z",
+      "excerpt": "長者免費運動班｜長者想舒展筋骨，嘗試不同的運動？不妨參考地區康健中心舉辦的運動班！中心每個月都會推出各種活動供會員報名參加，而且大部分均可免費參加！今次《香港01》長者生活頻道「01金齡」將會為大家介紹油尖旺地區康健中心2027年1月最新的免費運動班、工作坊，讓大家可以一起動起來，保持身體健康！ 油尖旺地區康健中心（官方圖片） 油尖旺地區康健中心 報名資格／時間／地點 油尖旺地區康健中心1月有多達67個運動班，而且種類非常多，有瑜伽、武術、普拉提、太極、八段錦等等！運動班主要由專業教練、導師、物理治療師或社區健康工作主任帶領，以確保參加者可以安全參與活動，如活動報名人數多於限額，將會以抽籤方式",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "方力申日吃24隻雞蛋激減22磅！營養師揭塞血管4壞處+食幾隻有數計",
+      "url": "https://hk01.com/sns/article/60419056",
+      "publishedAt": "2026-12-07T10:04:45.000Z",
+      "excerpt": "方力申｜雞蛋營養｜46歲的方力申早前完成了《方力申港澳慈善游2026》，最終以8小時37分24秒創下「香港至澳門游泳用時最短（男性）」健力士世界紀錄，更成功籌得1,500萬善款，獲網民激讚。為了應付體力上的需要，方力申會嚴格調節飲食，近日他更在訪問中自爆曾進行「地獄式減肥法」——日吃24隻烚雞蛋！然而，這樣吃蛋究竟有沒有問題？還是在「玩命」？我們曾就此訪問了營養師。 46歲的方力申以8小時37分24秒創下「香港至澳門游泳用時最短（男性）」健力士世界紀錄。（大會提供） 方力申更成功籌得1,500萬善款，獲網民激讚。（凝動香港體育基金YouTube截圖） 方力申為演唱會減肥 日吃24隻烚蛋甩掉10",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "專訪｜首屆「未來GO！」企劃 助港青揚威國際",
+      "url": "https://hk01.com/sns/article/60417620",
+      "publishedAt": "2026-12-07T10:03:38.000Z",
+      "excerpt": "對年輕一代而言，夢想是推動前行的一大動力，但追夢路上往往要面對各種各樣的挑戰。美心集團日式連鎖餐飲總經理葉育康接受《香港01》訪問時指，元氣壽司（又譯：元気寿司 / Genki Sushi）一直致力支持小朋友及青少年多元發展，去年特別藉品牌30周年推出「未來GO！」企劃，透過資金贊助、專業指導等支援，助年輕一代向夢想前行。 由元氣壽司主辦、香港中華基督教青年會協辦的「未來GO！」企劃，自去年起為有夢想、有潛質的青少年提供全方位支援，讓他們可以有機會加強訓練、購置器材、開發以連繫社區資源為本的應用程式、推動本地漁業可持續發展，以至出國比賽及接觸國際大舞台等等，向着夢想邁前一大步。葉育康指，企劃反",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "港版Working Holiday？荔枝窩士多包食住體驗鄉村 老闆證已辦4年",
+      "url": "https://hk01.com/sns/article/60419100",
+      "publishedAt": "2026-12-07T10:02:50.000Z",
+      "excerpt": "近日社交平台Threads流傳一張攝於新界東北荔枝窩的告示照片，顯示當地「明記士多」推出「打工換宿」計劃，標榜「包食、包住」體驗鄉村文化，同場更貼出村屋單房短期出租告示，月租低至800元，引發網民熱議。《香港01》致電明記士多查詢，老闆「春哥」親口證實該「打工換宿」義工計劃已持續舉辦4年，至今仍然有效，並透露已接獲市民來電查詢，有意於今個聖誕假期入村體驗。 近日社交平台Threads流傳一張攝於新界東北荔枝窩的告示照片，顯示當地「明記士多」推出「打工換宿」計劃，標榜「包食、包住」體驗鄉村文化。（Threads@kcleehk4937） 老闆證實非舊告示 辦足4年「冇收錢、純屬義工」 從網民分享",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "張藝謀長子執導《死期將至》內地版 范丞丞變大明星難逃生死循環",
+      "url": "https://hk01.com/sns/article/60418990",
+      "publishedAt": "2026-12-07T10:00:46.000Z",
+      "excerpt": "改編自韓國人氣網漫《我死了又死》（即韓劇《死期將至》原作）的奇幻喜劇電影《再來一次》，今日（12月7日）發布首支先導預告並官宣主演陣容。該片由張藝謀長子張壹男自編自導，范丞丞與趙今麥首度大銀幕搭檔領銜主演，講述失意法學備考青年「路回」（范丞丞飾）每次重開便隨機換身成大明星等不同身份，並在兇險處境中拼命求生的奇幻闖關故事。 相較韓版《死期將至》的暗黑驚悚路線，內地電影版在保留原著「多次換身重來」的核心設定下，將劇情本土化為充滿黑色幽默的求生喜劇，以身份反差解構當代年輕人的焦慮與生存韌性。 電影《再來一次》由張藝謀長子張壹男編劇及執導，范丞丞與趙今麥首度大銀幕搭檔領銜主演。（微博@趙今麥angel",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "微軟2026年大洗牌 | 六款產品退場！Xbox 2TB版停產Publisher謝幕",
+      "url": "https://hk01.com/sns/article/60419031",
+      "publishedAt": "2026-12-07T10:00:44.000Z",
+      "excerpt": "微軟2026年大洗牌 | 科技巨頭微軟（Microsoft）在2026年展開大規模產品線重整，先後將六款軟件、應用程式及遊戲主機送入「歷史博物館」。這份退場名單涵蓋教育版系統、經典辦公軟件以至高容量主機。表面上是產品自然更替，背後實則反映微軟向「雲端訂閱制」全面傾斜，以及受全球AI晶片潮衝擊下的硬件供應鏈現實。 微軟2026年大洗牌。（Microsoft） Windows 11 SE與Outlook Lite退場 在軟件與作業系統方面，微軟今年徹底放棄了針對低規格設備的「輕量化」路線。早於2021年推出、原意在中小學教育市場抗衡Google Chromebook的Windows 11 SE，已",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "黑客藉AI襲擾亞洲多家企業 LG電池廠停擺、日企IPO急撤回",
+      "url": "https://hk01.com/sns/article/60419075",
+      "publishedAt": "2026-12-07T10:00:27.000Z",
+      "excerpt": "亞洲多家企業接連遭受網絡攻擊，不僅波及日常運營工作、客戶資料，還影響股價和融資計劃，當前人工智能驅使的黑客工具正加劇威脅。 據路透社報道 ，韓國電池製造商LG能源解決方案公司（LG Energy Solution，LGES）12月7日表示，由於前一日受網攻影響，暫停國內外電池生產，股價隨即下跌3%。同集團的IT服務提供者LG CNS亦在其管理的雲端電腦系統發現疑似入侵痕跡。 日本方面，貝恩資本（Bain Capital）旗下WHI Holdings因集中處理網攻事件，撤回IPO計劃；日本科技公司樂天（Rakuten）早前亦因經紀子公司數據外洩，取消規模達2000億日圓（約97.5億港元）的公司",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "順豐免費代寄信到芬蘭聖誕老人村！3步寄件步驟＋4招提升回信率",
+      "url": "https://hk01.com/sns/article/60419014",
+      "publishedAt": "2026-12-07T10:00:20.000Z",
+      "excerpt": "臨近聖誕，除了約朋友食飯，去尖沙咀看燈飾，不少人都想添一份儀式感，親手寫張聖誕卡寄給海外的聖誕老人。順豐香港再度推出「給聖誕老人的信」節日活動，幫大家將心意免費直送到芬蘭聖誕老人村！想知有甚麼尺寸限制，或者如何寫才容易收到聖誕老人的親筆回信？即睇以下攻略！ 聖誕老人村郵局估計，聖誕期間每日收到超過三萬封來自全球各地的信件。（Reuters） 零郵費寄到北極圈！順豐免費代寄活動詳情 順豐香港由即日起至2026年12月24日期間，推出 「給聖誕老人的信」活動 ，費用全免。大家只要在指定順豐站營業時間內將信件投入活動收集箱，順豐就會統一幫大家免費寄去遠在北極圈的芬蘭羅瓦涅米聖誕老人村。 簡單3步寄出",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "團結香港基金倡發展三類可再生能源 善用北都閒置土地建太陽能場",
+      "url": "https://hk01.com/sns/article/60419061",
+      "publishedAt": "2026-12-07T09:53:26.000Z",
+      "excerpt": "政府目標在2035年令零碳能源在發電燃料組合中的比例提升至60至70%，團結香港基金指目前進度遠落後於上述目標。基金發布《釋放本地綠電潛力 提速發展香港可再生能源》研究，提到本港可發展太陽能、轉廢為能及離岸風電三類本地綠電，其中，太陽能部署最靈活、技術成熟，成本亦持續下降，最適合作為本港現階段優先發展的可再生能源。 基金建議趁北都發展空窗期，在「非優先發展區」的閒置土地興建太陽能場，並指該區有500公頃土地有潛力興建太陽能場，料每年可提供4.5億度電，佔全港用電量1%。基金估算，若全港設100座1兆瓦以上的大型太陽能場，每個三人家庭每月電費或只上升4毫至8毫。 團結香港基金早前進行《釋放本地綠",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "少年搶劫涉斬傷老翁 老翁接受手術後中風死亡 少年否認誤殺開審",
+      "url": "https://hk01.com/sns/article/60419133",
+      "publishedAt": "2026-12-07T09:27:59.000Z",
+      "excerpt": "少年到上水機舖搶劫一名七旬老翁，並斬傷老翁的左腳，惟老翁因這個傷勢，不但要切走「菠蘿蓋」，他手術後急性中風，再引發連串的併發症，留醫3個多月不治，少年被控誤殺罪，他否認指控，案件（HCCC 141/2025）今（7日）在高等法院開審。控方指，老翁遭被告斬傷膝頭而引發一連串醫療併發症，最終死亡。 被告已承認搶劫及處理贓物罪 被告趙子泓（現年22歲，無業）被控於2023年2月16日，在香港非法殺害徐顯棠。趙否認誤殺罪，但承認交替控罪有意圖而傷人罪，早前亦已承認搶劫罪及處理贓物罪。案件由法官游德康及全男班陪審團共同審理。 被告趙子泓在高等法院就誤殺罪受審。(葉志明攝) 被告搶走財物時斬傷徐的膝頭 控",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "少年闖和宜合村疑爆竊｜天眼直擊警員狂奔追上山 押16歲仔上警車",
+      "url": "https://hk01.com/sns/article/60419103",
+      "publishedAt": "2026-12-07T09:23:34.000Z",
+      "excerpt": "周日（6日）網上流傳一段影片，可見當時正值夜深時分，一名警員捉着一名少年下山坡，並偕另外兩名警員圍着少年問話及搜身。據了解，少年與另外4名外籍同黨，周日凌晨在荃灣和宜合村附近，用電筒照向村屋的門窗，形跡可疑。警方接報到場後，截停該名16歲少年，並在他身上搜出一條六角匙。經調查後，他涉嫌「外出時備有偷竊用物品」及「遊蕩」被捕。 有村民向《香港01》提供閉路電視片段，顯示凌晨12時38分，一輛警車停泊於村內停車場，數名警員下車，懷疑發現疑人蹤影，隨即以電筒照向山邊，拔足狂奔衝上山邊並一路高呼：「咪走呀！」另一段凌晨1時21分的片段則拍得，大批警員將該名少年帶下山並押上警車。此外，片段中亦可聽到不停",
+      "source": "香港01",
+      "category": "Hong Kong"
+    },
+    {
       "title": "澳洲駐港領事食「澳牛」 問餐廳鮮奶是否澳洲牛奶？｜政壇諸事町",
       "url": "https://hk01.com/sns/article/60419118",
       "publishedAt": "2026-12-07T09:07:30.000Z",
       "excerpt": "佐敦的餐廳「澳洲牛奶公司」受旅客歡迎，其服務態度評價兩極，有人感覺受氣，也有人認為只是效率高，口硬心軟。澳洲駐港總領事館領事Kade Newell日前到「澳牛」品嘗聞名的滑嫩炒蛋多士，全程拍片以廣東話溝通。有女侍應更笑容滿面與他握手，用英文表示「Welcome to Hong Kong」。他統計只花27秒便出餐，形容效率「快到癲」。期間，他問店員餐廳鮮奶是否澳洲牛奶，網民讚相當風趣。 澳洲駐港總領事館領事Kade Newell日前到「澳牛」品嘗聞名的滑嫩炒蛋多士，全程拍片以廣東話溝通。 澳洲駐港總領事館領事Kade Newell日前到「澳牛」品嘗聞名的滑嫩炒蛋多士，全程拍片以廣東話溝通。 Ka",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "上環聯興潮州飯店結業 李嘉誠、蔡瀾曾捧場！ 世一鑊氣名菜收爐",
-      "url": "https://hk01.com/sns/article/60419098",
-      "publishedAt": "2026-12-07T09:04:43.000Z",
-      "excerpt": "上環市政大廈二樓熟食中心的老字號「聯興潮州飯店」，昨日（7日）已完成最後一日營業，正式結業。這間由「兩興」時代計起、扎根港島逾一甲子的潮州菜館，隨着孫氏後人在社交平台公布祖父母退休、父母亦決定不接手，為三代人的爐火畫上句號。有熟客感嘆，被譽為「世一」的招牌沙嗲牛河，自此只能留在回憶裡。 上環市政大廈二樓熟食中心的老字號「聯興潮州飯店」，昨日（7日）已完成最後一日營業，正式結業。（網上圖片） 裝修成「榮休」契機 聯興結業的消息，由負責人的孫兒在社交平台上率先公布。他寫道：「Last Day….. 爺爺嫲嫲退休喇，由兩興到聯興，辛苦咗幾十年，要嘆吓世界喇」。帖文引來食客追問會否續營，他在留言區代家",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "海傲灣一房424.5萬沽、7年半蝕三成 六號幹線全線通車都無用！",
-      "url": "https://hk01.com/sns/article/60419114",
-      "publishedAt": "2026-12-07T09:04:27.000Z",
-      "excerpt": "六號幹線正式全線通車，連接油塘及茶果嶺一帶道路網，不過未見帶動油塘區樓價上升。最新油塘海傲灣有高層一房新近以424.5萬元沽出，較4個月前中層戶賣平約5%。上手業主持貨逾7年半轉手，最終帳蝕175.5萬元或三成離場。 中原地產首席分區營業經理洪金興表示，是次成交為油塘海傲灣2座高層C室，實用面積265平方呎，屬一房間隔，單位座向正南方，望海景。原業主最初以440萬元叫價放盤，經雙方議價後，單位減價15.5萬元，終以424.5萬元沽出，呎價16,019元。 油塘海傲灣。（香港01攝） 較4個月前中層戶賣平約5.7% 參考同類成交單位屬同座中層E室，實用面積相同，在2026年8月以450萬元沽出，",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "前台灣情報局長汪希苓逝世享年97歲 曾因主導「江南案」判囚終身",
-      "url": "https://hk01.com/sns/article/60419097",
-      "publishedAt": "2026-12-07T09:03:14.000Z",
-      "excerpt": "台灣前「國防部」情報局長、海軍退役中將汪希苓於12月6日傍晚逝世，享年97歲。汪希苓早年曾因台海戰功獲選戰鬥英雄，更是推動台海軍取得潛艦的關鍵推手，卻在情報局長任內因主導暗殺旅美作家劉宜良（筆名江南），引發震撼國際的「江南案」，最終身陷囹圄。 随着汪希苓的辭世，1984年震驚台美的「江南案」，其最核心的決策與執行層面主要親歷者均已先後離世。 台灣前「國防部」情報局長、海軍退役中將汪希苓於12月6日傍晚逝世，享年97歲。（中時新聞網） 銅山港海戰建功 奠定台灣海軍水下戰力 據《中時新聞網》，汪希苓1929年生於浙江杭州，抗戰期間考入海軍並曾赴美受訓。1954年銅山港海戰中，他擔任火力支援艦「聯仁",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "曼谷機場插隊被制止 中國女飛抵青島堵截圍毆泰遊客 終賠¥1.1萬",
-      "url": "https://hk01.com/sns/article/60418870",
-      "publishedAt": "2026-12-07T09:02:58.000Z",
-      "excerpt": "山東青島膠東國際機場日前發生1宗跨國圍毆事件。1名中國女子在泰國曼谷機場辦理登機手續時，疑因插隊遭泰國遊客當眾制止而懷恨在心；雙方乘搭同一航班飛抵山東青島後，該名女子聯同友人涉嫌在機場出口圍堵對方，不但向泰國遊客潑灑啫喱及拳打腳踢，其間更反喊「打人」。最終經當地警方介入調查，涉事中國女子認錯，並向傷者賠償合共1.1萬人民幣（約1.3萬港元）。 山東青島膠東國際機場日前發生1宗跨國圍毆事件。（網上影片截圖） 消息指，涉事女子及其友人提前站在出口處，蓄意阻擋泰國遊客離開，並向其中一人潑灑啫喱及起腳猛踢，導致事主長褲留下清晰鞋印。（網上影片截圖） 曼谷機場插隊被揭發 機艙內表敵意更偷拍 據泰國媒體 ",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "大圍生煎包｜工人卸貨跌落馬路照執回盤 拆解五秒定律食安風險",
-      "url": "https://hk01.com/sns/article/60418980",
-      "publishedAt": "2026-12-07T09:01:36.000Z",
-      "excerpt": "食物安全｜近日社交平台 Threads 流傳一段影片，拍得大圍積信街一間主打生煎包及小籠包的食肆門外，有搬運工人疑似在搬運過程中將貨物打翻，多盤未經密封的生包點直接散落在馬路上，工人更將跌落地面的包點拾起放回盤中，引來網民嘲諷「衛生程度：印度」。事件引起不少街坊對食安的憂慮，但生包點之後明明會經過高溫煎炸或蒸煮，細菌難道不會被高溫殺死？ （截圖自社交平台Threads） 從網民拍攝的片段所見，當時該店鐵閘半掩，疑正值開舖前補貨時段。一輛白色輕型貨車停泊在店舖附近的路邊，車前輪旁邊直接放了數盤裝滿白色生包點的膠篩，底部僅靠一層薄塑料與石屎路面相隔，完全沒有使用墊高卡板阻隔地面灰塵與污水。期間一名",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "肝病可大可小 定期驗身及早識別風險",
-      "url": "https://hk01.com/sns/article/60419119",
-      "publishedAt": "2026-12-07T09:01:02.000Z",
-      "excerpt": "不少港人要到身體出現明顯不適才會求醫，但肝臟疾病早期往往沒有徵狀。肝臟疾病可大可小，高風險人士應定期接受身體檢查，及早了解肝臟狀況。與此同時，香港剛引入首款及唯一獲批治療代謝功能障礙相關脂肪性肝炎（MASH）的GLP-1受體促效劑，為患者帶來新的治療選擇。 本港逾四分之一成年人患有脂肪肝，但此症十分「沉默」，病情往往悄然發展，患者難以察覺。香港中文大學一項全港性研究發現，本港約27%成年人（約一百萬人）患有脂肪肝，當中逾40,000人可能已出現嚴重肝結疤及併發症。 脂肪肝若持續發展，當中不少港人會患上MASH。數據顯示，12%至40%的脂肪肝患者會發展成MASH。MASH是脂肪肝的進展階段，肝",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "黃仁勳的政治噩夢剛剛開始",
-      "url": "https://hk01.com/sns/article/60418941",
-      "publishedAt": "2026-12-07T09:00:59.000Z",
-      "excerpt": "首都華盛頓國會山向來不缺戲劇性，但12月初的兩場聽證會，卻將全球市值最高科技公司的掌門人推向了政治祭壇。 對於上月因婚外情醜聞辭職、僅11天後便在總統特朗普（Donald Trump）力挺下復職的英偉達（Nvidia）行政總裁黃仁勳而言，喘息期尚未結束，更兇險的風暴已然成型。 12月1日至3日，黃仁勳先後接受了眾議院閉門取證與參議院公開質詢。焦點集中在兩件事：一是他與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）的婚外情，美方情報機構懷疑後者與中國情報體系有關；二是Megaspeed採購數十億美元英偉達晶片，涉嫌違規轉運至中國。黃仁勳承認私德有虧，並首次鬆口承認搭載英偉",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "陳妍希陳曉兒子首曝光清晰正臉 T台行騷極有星味 網讚似足媽媽",
-      "url": "https://hk01.com/sns/article/60418897",
-      "publishedAt": "2026-12-07T09:00:52.000Z",
-      "excerpt": "陳妍希和前夫陳曉的兒子「小星星」12月20日就要滿10歲了！陳妍希12月6日在微博曬出一系列照片，寫下「陳星星首秀」，分享兒子當起模特兒走秀的樣貌。這也是她首次公開兒子的完整長相。 陳妍希去年2月和陳曉離婚，結束8年婚姻。她之後依然留在中國內地經營演藝事業，兒子小星星主要跟着她生活，不時出現在她的社媒。日前兒子也和她一起現身《我家那閨女2026》節目，乖巧貼心地幫忙做家事，表現聰明伶俐。 陳妍希與陳曉的兒子首曝光長相。（微博@陳妍希 michelle） 更多陳妍希分享兒子的照片： 陳妍希與陳曉的兒子小星星整張臉清晰曝光。（微博@陳妍希 michelle） 陳妍希與陳曉的兒子小星星整張臉清晰曝光",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "《男兒當入樽》聖地爆公害 遊客脫光隨處排泄 市府擲千萬設公廁",
-      "url": "https://hk01.com/sns/article/60418965",
-      "publishedAt": "2026-12-07T09:00:50.000Z",
-      "excerpt": "日本人氣動漫《男兒當入樽》打卡聖地、神奈川鎌倉市江之電「鎌倉高校前站」附近的平交道近年持續面對觀光公害（Overtourism，又稱「過度旅遊」）困擾，包括有外國人在公園直接脫光，用自來水清洗身體或是闖入住宅區排泄等情況。鎌倉市政府因此計劃在該平交道附近道路興建公廁，希望解決有關亂象。 朝日電視台 12月7日報道，鎌倉市政府表示，計劃設置男廁，以及輪椅使用者亦能使用的女廁，估計耗資約4000萬日圓（約195萬港元），當中三分之二費用來自日本政府的補貼，工程預計在2027年1月完成。 鎌倉高校前站本來只是一個無人小站，主要供附近高中生和居民使用，設施簡陋。慕名而來的遊客大量來訪之下，附近唯一一間",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24381,34 +24418,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "日語能力試JLPT爆作弊 考生涉戴微型耳機被帶走 多個試場延開考",
-      "url": "https://hk01.com/sns/article/60418740",
-      "publishedAt": "2026-12-07T08:54:01.000Z",
-      "excerpt": "日本語能力試驗（JLPT，日檢）N1及N2今日（6日）全球開考，有網民指香港多個試場考聽力前，有監考員帶走多個考生離開，疑似有考生作弊。《香港01》正向協辦港區考試的「香港日本語教育研究會」查詢，記者致電研究會，有職員回應指正在調查個案。 日本語能力試驗（JLPT，日檢）N1及N2今日（6日）全球開考，有網民指香港多個試場考聽力前，有監考員帶走多個考生離開，疑似有考生作弊。圖為協辦港區考試的「香港日本語教育研究會」辦公室。（羅日昇攝） JLPT是全球規模最大、專為非母語人士而設的日語能力考試，分為N1到N5五種級別，當中以N1級難度最高。日檢昨日（6日）全球開考，香港多個試場於早上8時35分起",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "六旬侍應涉巴士上用「飛機杯」 警認記錄時求其作時間 侍應罪脫",
-      "url": "https://hk01.com/sns/article/60419112",
-      "publishedAt": "2026-12-07T08:52:53.000Z",
-      "excerpt": "六旬男侍應涉在城巴上層使用「飛機杯」搖晃下體，一名女童發現並通知車長，侍應否認作出有違公德的行為，案件（STCC1507/2026）早前審理後，今（7日）在沙田裁判法院裁決。 裁判官陳志輝指，負責錄取口供的警員被問其紀錄是否「求其作個時間」，回應時直認不諱，盤問下又更改口供，部份紀錄亦沒有被告和警員簽名，陳官拒接納供詞為呈堂證供，不排除被告只是啟動了飛機杯，認為其行為極不智，裁定他罪名不成立。 被告楊惠文（61歲，侍應）被控一項作出有違公德的行為罪，指他於2026年2月23日，在沙田近翠擁華庭於城巴VX6288（路線581往西沙方向）上，作出性質猥褻、淫褻，及令人憎惡的有違公德行為，即用飛機杯",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
       "title": "再有區議員疑派錯月曆 紅字標示所有周六被解讀假期｜政壇諸事町",
       "url": "https://hk01.com/sns/article/60419077",
       "publishedAt": "2026-12-07T08:15:55.000Z",
       "excerpt": "臨到年尾，不少區議員向街坊派新一年月曆，今日（9日）有網民發現印有元朗地區委員會界別區議員何曉雯名字的2027年月曆懷疑出錯。以2027年1月為例，所有星期六、日都以紅字標示日子。一般而言，香港的月曆以紅字標示的日子代表「紅日」，會被解讀為假期，然而相關月曆在一月所標示為紅色的星期六，本身都不是假期。 元朗地區委員會界別區議員何曉雯。（何曉雯FB） 印有元朗地區委員會界別區議員何曉雯名字的月曆。（Threads） 淘寶、拼多多月曆將周六日以紅字印刷 內地雙休制度將星期六與星期日劃為法定休息日，因此市面上的印刷月曆，通常會將周六及周日以紅字印刷，以區分工作日，如網購平台「淘寶」、「拼多多」都有類",
-      "source": "香港01",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "兩個人能否幸福走過一輩子看細節 研究揭恩愛的伴侶都有6種特質",
-      "url": "https://hk01.com/sns/article/60407906",
-      "publishedAt": "2026-12-07T07:47:29.000Z",
-      "excerpt": "幸福的感情從來不是偶然，而是由日常累積的細節與習慣所形塑。心理學研究一再指出，影響戀愛品質的，不僅是激情與浪漫，而是雙方在生活裡的互動方式。 哈佛成人發展研究（Harvard Study of Adult Development）更明確指出，良好的人際與親密關係，比財富與智力更能預測長期幸福與健康。換句話說，愛情能否長久，取決於伴侶在細節上的經營。以下6大習慣，正是穩定幸福伴侶共同具備的特質，趕緊來看看你們是否都有做到。 幸福伴侶的6大特質（點擊放大瀏覽）▼▼▼ 揭秘幸福伴侶必備6大相處特質（IG@tvn_drama；01製圖） 1. 彼此支持，成為最堅實的後盾（01製圖） 1. 彼此支持，成",
       "source": "香港01",
       "category": "Hong Kong"
     },
@@ -24440,16 +24453,56 @@
       "title": "新蒲崗斧山道彩虹道交界兩九巴相撞30傷 其中一車「大銀幕」爆裂",
       "url": "https://hk01.com/sns/article/60418970",
       "publishedAt": "2026-12-07T04:53:51.000Z",
-      "excerpt": "新蒲崗發生巴士相撞車禍，多人受傷。今日（7日）中午12時許，警方接報指，彩虹道242號近采頤花園，有兩輛巴士相撞，造成30人受傷。幸傷者傷勢不算嚴重，30名傷者分別被送往聯合醫院、伊利沙伯醫院及廣華醫院治理。 現場可見，其中一輛巴士車頭嚴重損毀，擋風玻璃碎裂；有傷者腳部受傷，坐於巴士車廂接受治理；另有大批乘客坐於花槽壆邊待援。多名傷者相繼送院，有人需要臥擔架床及戴上頭部固定器。《香港01》正向九巴查詢。 新蒲崗彩虹道近采頤花園有兩輛巴士相撞，多名傷者送院。（馬耀文攝） 現場消息稱，一輛九巴84M在斧山道燈位候燈、準備右轉彩虹道；惟尾隨另一輛九巴11C從後撞上。 受車禍影響，斧山道（往彩虹道方向",
+      "excerpt": "新蒲崗發生巴士相撞車禍，多人受傷。今日（7日）中午12時許，警方接報指，斧山與彩虹道近采頤花園，有兩輛巴士相撞，造成30人受傷。幸傷者傷勢不算嚴重，30名傷者分別被送往聯合醫院、伊利沙伯醫院及廣華醫院治理。 現場可見，其中一輛巴士車頭嚴重損毀，擋風玻璃碎裂；有傷者腳部受傷，坐於巴士車廂接受治理；另有大批乘客坐於花槽壆邊待援。多名傷者相繼送院，有人需要臥擔架床及戴上頭部固定器。 九巴表示 ，已即時暫停兩名車長的駕駛職務，配合警方調查事故原因。 新蒲崗彩虹道近采頤花園有兩輛巴士相撞，多名傷者送院。（馬耀文攝） 現場消息稱，一輛九巴84M在斧山道燈位候燈、準備右轉彩虹道；惟尾隨另一輛九巴11C從後撞",
       "source": "香港01",
       "category": "Hong Kong"
     },
     {
-      "title": "消息：前民主黨秘書長張賢登逝世 曾是第二梯隊、查｢真兄弟事件｣",
-      "url": "https://hk01.com/sns/article/60418922",
-      "publishedAt": "2026-12-07T04:10:23.000Z",
-      "excerpt": "多個消息來源向《香港01》透露，前民主黨秘書長張賢登逝世，終年約60歲。 張賢登（資料圖片） 張賢登（資料圖片） 1994年港同盟及匯點宣佈合併，民主黨誕生。（民主黨網頁） 張賢登自港同盟時期起已是核心成員，民主黨成立後曾任秘書長、中委等重要職務，也是民主黨的創黨成員之一，一度是黨內第二梯隊中堅。回歸前九十年代張賢登曾出任元朗區議員，2003年當選元朗區議會宏逸選區當選，為民主黨在天水圍區取得零的突破。翌年，張賢登與何俊仁合組名單出選新界西立法會議席，只有何俊仁當選進入議會。張賢登2007年競逐連任宏逸選區，敗給民建聯姚國威。 匯點與港同盟合併成民主黨。（民主黨圖片） 陳竟明。 （鄭翠碧攝） ",
-      "source": "香港01",
+      "title": "「大雪」最低氣溫錄25.5度破12月紀錄 服裝店嘆影響生意 料周四五轉涼跌至16度",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532294/%E5%A4%A7%E9%9B%AA-%E6%9C%80%E4%BD%8E%E6%B0%A3%E6%BA%AB%E9%8C%8425-5%E5%BA%A6%E7%A0%B412%E6%9C%88%E7%B4%80%E9%8C%84-%E6%9C%8D%E8%A3%9D%E5%BA%97%E5%98%86%E5%BD%B1%E9%9F%BF",
+      "publishedAt": "2026-12-07T10:10:33.000Z",
+      "excerpt": "【有線新聞】這個冬天的和暖天氣再破紀錄，天文台錄得最低氣溫25.5度，是有記錄以來12月的最高紀錄。已到廿四節",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "江西已停產煙花爆竹工廠爆炸 一重傷一輕傷",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/532283/%E6%B1%9F%E8%A5%BF%E5%B7%B2%E5%81%9C%E7%94%A2%E7%85%99%E8%8A%B1%E7%88%86%E7%AB%B9%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8-%E4%B8%80%E9%87%8D%E5%82%B7%E4%B8%80%E8%BC%95%E5%82%B7",
+      "publishedAt": "2026-12-07T09:30:06.000Z",
+      "excerpt": "【有線新聞】江西一間已停產的煙花爆竹工廠發生爆炸，造成一人重傷一人輕傷。 畫面見到的是發生事故的煙花爆竹廠，一",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "股市直播室(07/12/2026) 中央政治局會議提出穩市機制 恒指收市升幅縮至79點",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/532275/%E8%82%A1%E5%B8%82%E7%9B%B4%E6%92%AD%E5%AE%A407-12-2026-%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E6%9C%83%E8%AD%B0%E6%8F%90%E5%87%BA%E7%A9%A9%E5%B8%82%E6%A9%9F%E5%88%B6-%E6%81%92%E6%8C%87",
+      "publishedAt": "2026-12-07T09:27:39.000Z",
+      "excerpt": "主持：麥嘉恩 嘉賓：黃瑋傑 輝立證券董事 收市焦點： 。中央政治局會議提出完善資本市場穩市機制 。恒指曾升27",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "港交所夥上金所推人民幣計價、實物交割期金合約",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/532279/%E6%B8%AF%E4%BA%A4%E6%89%80%E5%A4%A5%E4%B8%8A%E9%87%91%E6%89%80%E6%8E%A8%E4%BA%BA%E6%B0%91%E5%B9%A3%E8%A8%88%E5%83%B9-%E5%AF%A6%E7%89%A9%E4%BA%A4%E5%89%B2%E6%9C%9F%E9%87%91%E5%90%88%E7%B4%84",
+      "publishedAt": "2026-12-07T09:26:32.000Z",
+      "excerpt": "【有線新聞】港交所與上海黃金交易所合作，推出以人民幣計價的黃金期貨合約，並設有實物交割安排。 新合約計劃於明年",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "財經HOY視野｜鎧俠計劃發行美國存託股份刺激股價急升",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/532274/%E8%B2%A1%E7%B6%93hoy%E8%A6%96%E9%87%8E-%E9%8E%A7%E4%BF%A0%E8%A8%88%E5%8A%83%E7%99%BC%E8%A1%8C%E7%BE%8E%E5%9C%8B%E5%AD%98%E8%A8%97%E8%82%A1%E4%BB%BD%E5%88%BA%E6%BF%80%E8%82%A1%E5%83%B9",
+      "publishedAt": "2026-12-07T09:23:34.000Z",
+      "excerpt": "主持：鄭嘉樂 嘉賓主持：獨立股評人胡孟青 焦點： 。日本存儲晶片巨頭鎧俠計劃發行美國存託股份（ADS），同時回",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "匯金天下｜本周超級議息 料聯儲局加息0.25厘",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/532267/%E5%8C%AF%E9%87%91%E5%A4%A9%E4%B8%8B-%E6%9C%AC%E5%91%A8%E8%B6%85%E7%B4%9A%E8%AD%B0%E6%81%AF-%E6%96%99%E8%81%AF%E5%84%B2%E5%B1%80%E5%8A%A0%E6%81%AF0-25%E5%8E%98",
+      "publishedAt": "2026-12-07T09:18:41.000Z",
+      "excerpt": "主持：鄭嘉樂 嘉賓主持：東亞銀行投資策略師吳永強 焦點： 。上周急跌至4萬美元邊緣的比特幣在4.6萬美元水平徘",
+      "source": "有線新聞",
       "category": "Hong Kong"
     },
     {
@@ -24565,55 +24618,7 @@
       "category": "Hong Kong"
     },
     {
-      "title": "行政長官選舉活動建議指引 公眾諮詢兩星期",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532221/%E8%A1%8C%E6%94%BF%E9%95%B7%E5%AE%98%E9%81%B8%E8%88%89%E6%B4%BB%E5%8B%95%E5%BB%BA%E8%AD%B0%E6%8C%87%E5%BC%95-%E5%85%AC%E7%9C%BE%E8%AB%AE%E8%A9%A2%E5%85%A9%E6%98%9F%E6%9C%9F",
-      "publishedAt": "2026-12-07T08:32:12.000Z",
-      "excerpt": "【有線新聞】2027年行政長官選舉將於明年舉行，選舉管理委員會公布就行政長官選舉活動建議指引作公眾諮詢，諮詢期",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "美股開啟23小時交易時代 港股成交不足二千億 收升79點",
-      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/532218/%E7%BE%8E%E8%82%A1%E9%96%8B%E5%95%9F23%E5%B0%8F%E6%99%82%E4%BA%A4%E6%98%93%E6%99%82%E4%BB%A3-%E6%B8%AF%E8%82%A1%E6%88%90%E4%BA%A4%E4%B8%8D%E8%B6%B3%E4%BA%8C%E5%8D%83%E5%84%84-%E6%94%B6",
-      "publishedAt": "2026-12-07T08:19:52.000Z",
-      "excerpt": "【有線新聞】中央政治局會議提出完善資本市場穩市機制，港股午後造好，恒生指數曾升逾250點。 恒指早段反覆，中央",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "F1煞科戰阿布扎比站 紅牛韋特本封王",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532203/f1%E7%85%9E%E7%A7%91%E6%88%B0%E9%98%BF%E5%B8%83%E6%89%8E%E6%AF%94%E7%AB%99-%E7%B4%85%E7%89%9B%E9%9F%8B%E7%89%B9%E6%9C%AC%E5%B0%81%E7%8E%8B",
-      "publishedAt": "2026-12-07T07:56:04.000Z",
-      "excerpt": "【有線新聞】一級方程式賽車煞科，紅牛的韋特本阿布扎比站封王。 韋特本第4位出發，紅牛隊友夏查生涯首次頭位起步，",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "李家超晤盧森堡副首相 冀加強財富管理、數字金融等合作",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532192/%E6%9D%8E%E5%AE%B6%E8%B6%85%E6%99%A4%E7%9B%A7%E6%A3%AE%E5%A0%A1%E5%89%AF%E9%A6%96%E7%9B%B8-%E5%86%80%E5%8A%A0%E5%BC%B7%E8%B2%A1%E5%AF%8C%E7%AE%A1%E7%90%86-%E6%95%B8%E5%AD%97%E9%87%91",
-      "publishedAt": "2026-12-07T07:33:03.000Z",
-      "excerpt": "【有線新聞】行政長官李家超與盧森堡副首相貝泰爾會面。 李家超與貝泰爾會面期間，討論如何進一步加強香港與盧森堡合",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "彩虹道巴士撞相撞33人傷 疑天雨路滑收掣不及肇禍",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532126/%E5%BD%A9%E8%99%B9%E9%81%93%E5%85%A9%E5%B7%B4%E5%A3%AB%E7%9B%B8%E6%92%9E-%E5%88%9D%E6%AD%A515%E4%BA%BA%E5%82%B7",
-      "publishedAt": "2026-12-07T07:00:51.000Z",
-      "excerpt": "【有線新聞】彩虹斧山道有兩輛巴士相撞，三十三人受傷。 多名乘客受傷，坐在花槽石壆，救護員即場為他們分流及包紮傷",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "警方救援迷路行山人士",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/532139/%E8%AD%A6%E6%96%B9%E6%95%91%E6%8F%B4%E8%BF%B7%E8%B7%AF%E8%A1%8C%E5%B1%B1%E4%BA%BA%E5%A3%AB",
-      "publishedAt": "2026-12-07T06:38:17.000Z",
-      "excerpt": "【有線新聞】警方表示，昨晚7時20分，隸屬港島總區衝鋒隊的野外巡邏隊接獲一宗行山人士迷路報案，隨即聯同消防處人",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "西貢破邊洲聖誕起再推預約制 「甩底」罰半年無得預約 擬明年中推收費料100元以內(容裕礽報道)",
+      "title": "西貢破邊洲聖誕起再推預約制 「甩底」罰半年無得預約 擬明年中推收費料100元以內",
       "url": "https://news.now.com/home/local/player?newsId=672348",
       "publishedAt": "2026-12-07T09:03:24.000Z",
       "excerpt": "",
@@ -24933,6 +24938,22 @@
       "category": "Hong Kong"
     },
     {
+      "title": "新蒲崗兩巴相撞 九巴：已暫停兩名車長駕駛職務",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880619-20261207.htm",
+      "publishedAt": "2026-12-07T09:49:29.000Z",
+      "excerpt": "兩輛巴士中午在新蒲崗相撞，至少30人受傷。九巴表示，已即時暫停兩名車長的駕駛職務，並會配合警方調查事故原因。 九巴表示，事發在中午約12時半，一架行駛「11C」路線的巴士與行駛「84M」路線的巴士，於斧山道及彩虹道交界發生交通事故。九巴已派職員為受影響乘客及車長提供協助。 警方表示，中午接報有一架巴士的車頭，撞到另一架巴士的車尾，共33人受傷。 編輯：鍾慧儀",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "浸大委任中大醫學院前院長陳家亮為下任校長",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880614-20261207.htm",
+      "publishedAt": "2026-12-07T09:15:49.000Z",
+      "excerpt": "香港浸會大學宣布，任命中大醫學院前院長陳家亮為下任校長，將接替現任校長衞炳江，適時公布到任安排。 浸大表示，校長遴選委員會早前展開全球公開招聘，委員一致推薦陳家亮出任校長，浸大校董會今天接納並通過委員會建議。 陳家亮表示深感榮幸，將以謙卑之心，與浸大的教職員、學生、校友、校董會和諮議會成員，以及一直支持浸大發展的捐款人及各界友好彼此學習，共同承傳浸大70年來以校訓「篤信力行」為本的精神與傳統。 浸大介紹，陳家亮為國際知名醫生科學家、世界頂尖消化系統疾病權威，亦獲選為科睿唯安（Clarivate）「全球最廣獲徵引研究人員」，重新制定多項消化疾病的國際臨床指引，亦推動政府大腸癌篩查計劃。他現為北京",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "新蒲崗兩輛巴士相撞33人受傷 其中一輛巴士擋風玻璃撞凹",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1880612-20261207.htm",
       "publishedAt": "2026-12-07T09:06:52.000Z",
@@ -25037,7 +25058,7 @@
       "category": "Hong Kong"
     },
     {
-      "title": "新蒲崗兩輛巴士相撞至少20人受傷 其中一輛巴士擋風玻璃撞凹",
+      "title": "新蒲崗兩輛巴士相撞至少20人受傷 救護員到場救援",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1880580-20261207.htm",
       "publishedAt": "2026-12-07T05:09:13.000Z",
       "excerpt": "新蒲崗兩部巴士發生碰撞，警方說，至少20人受傷，全部人清醒接受治理。 事發在中午12時許，警方接報指，新蒲崗彩虹道采頤花園附近，有兩部巴士碰撞，初步至少20人受傷，救護人員接報到場救援。 網上圖片所見，其中一輛巴士的擋風玻璃被撞凹，並呈現裂紋。 編輯：黃佩珊",
@@ -25077,19 +25098,27 @@
       "category": "Hong Kong"
     },
     {
-      "title": "陳茂波：上市制度隨經濟轉變而調整 助力未來產業發展",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880568-20261207.htm",
-      "publishedAt": "2026-12-07T03:30:12.000Z",
-      "excerpt": "在立法會財經事務委員會會議上，有議員關注，太空經濟、航空航天等產業發展周期長、融資難，希望政府檢討《上市規則》第18C章，甚至設立專章，支持商業航運航天企業來港上市。 財政司司長陳茂波表示，港股受多種因素影響，除了歐美市場，亦與內地經濟情況、特定時候的政策措施有關，相信待市場消化訊息及整固後，前景仍較積極正面。 陳茂波又指，上市制度一向隨著經濟轉變而作調整，包括18C章，強調會整體檢視，讓股市更貼近經濟發展現實，助力未來產業、發展中產業，能夠更方便用到市場資金。 他表示，非常歡迎境外企業，例如中亞的基建及物流公司來港上市，交易所亦會積極留意。他說，希望市場多元化，來港上市公司更國際化。 至於長",
-      "source": "香港電台中文本地新聞",
+      "title": "Hong Kong police probe 11 reports of unauthorised HSBC ATM withdrawals in Britain",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377154/hong-kong-police-probe-11-reports-unauthorised-hsbc-atm-withdrawals-britain",
+      "publishedAt": "2026-12-07T10:03:27.000Z",
+      "excerpt": "Hong Kong police have escalated their investigation into a spate of unauthorised ATM withdrawals in Britain involving local HSBC customers after receiving at least 11 reports across the city, the South China Morning Post has learned. The Eastern police district, which covers Shau Kei Wan, Chai Wan a",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
-      "title": "國家藥監局稱與港方在藥械監管法規等領域持續深化合作",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880569-20261207.htm",
-      "publishedAt": "2026-12-07T03:21:32.000Z",
-      "excerpt": "國家藥品監督管理局副局長雷平在本港出席藥物及醫療器械監督管理中心成立典禮。他致辭時說，這是香港藥品監管史上的大事，也是「一國兩制」下，國家藥監體系建設的大事。從特區政府提出願景，短短幾年間變成現實，背後是特區對公眾用藥安全的高度重視，是對香港長遠競爭力的一次戰略性投入，更體現了特區政府在醫藥健康領域的治理魅力，國家藥監局對此高度讚賞，由衷欽佩。 雷平說，中心的成立標誌香港藥械監管工作進入全新階段，亦即從第二層審批跨越到第一層審批，意味香港從跟隨規則走向參與塑造規則，這是監管雄心的跨越，亦是國際都會應有的底氣。他指出，監管機構的國際信譽是靠一次次科學審評、一份份檢查報告、一款款貨批產品，日積月累",
-      "source": "香港電台中文本地新聞",
+      "title": "Asia-Pacific likely to see more sports, athleisure brands’ expansion in 2027, CBRE says",
+      "url": "https://www.scmp.com/business/article/3376968/asia-pacific-likely-see-more-sports-athleisure-brands-expansion-2027-cbre-says",
+      "publishedAt": "2026-12-07T10:00:13.000Z",
+      "excerpt": "Asia-Pacific’s retail property market is tipped to see more leasing demand coming from sports and athleisure brands amid consumers’ rising awareness of wellness and self-care, according to CBRE. The consultancy’s latest Asia-Pacific market sentiment survey of leasing market professionals showed that",
+      "source": "South China Morning Post",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "Hong Kong rated highly by Muslim tourists, but lacks religious facilities: study",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377147/hong-kong-rated-highly-muslim-tourists-lacks-religious-facilities-study",
+      "publishedAt": "2026-12-07T09:44:02.000Z",
+      "excerpt": "Hong Kong needs to improve its religious and prayer facilities, as well as accommodation and other infrastructure, to better cater to Muslim travellers despite high overall satisfaction, a survey has found. Polytechnic University’s school of hotel and tourism management on Monday launched a Muslim-f",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
@@ -25229,27 +25258,51 @@
       "category": "Hong Kong"
     },
     {
-      "title": "Standard Chartered suspends online services in Hong Kong to improve cybersecurity",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377014/standard-chartered-suspends-online-services-hong-kong-improve-cybersecurity",
-      "publishedAt": "2026-12-06T07:49:20.000Z",
-      "excerpt": "Standard Chartered Bank Hong Kong has temporarily suspended its online banking services on Sunday to “implement additional security measures”, without specifying when the platform will resume. The suspension was confirmed by a spokeswoman for the bank in a reply to the South China Morning Post on Su",
-      "source": "South China Morning Post",
+      "title": "衞生署公布退伍軍人病個案最新情況",
+      "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700535.htm",
+      "publishedAt": "2026-12-07T10:00:00.000Z",
+      "excerpt": "​衞生署衞生防護中心（中心）今日（十二月七日）公布退伍軍人病個案最新數字，並提醒市民應使用和保養妥善設計的人造供水系統，易受感染人士則需時刻採取相關預防措施。 在十一月二十九日至十二月五日期間，中心錄得五宗社區感染退伍軍人病個案，涉及兩男三女，年齡介乎69至87歲，全部有長期病患。詳情如下︰ &nbsp; 75歲男病人，居於油尖旺區； 77歲男病人，居於中西區； 69歲女病人，居於沙田區； 78歲女病人，居於北區；及 87歲女病人，居於大埔區。 &nbsp; 中心正展開流行病學調查，以找出可能的感染源頭和高風險接觸因素。初步調查顯示上述個案屬散發個案，沒有資料顯示有關個案與本港早前錄得的其他確",
+      "source": "香港政府新聞公報",
       "category": "Hong Kong"
     },
     {
-      "title": "2 HSBC clients in Hong Kong report losing money through UK ATM withdrawals",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377008/2-hsbc-clients-hong-kong-report-losing-money-through-uk-atm-withdrawals",
-      "publishedAt": "2026-12-06T06:23:29.000Z",
-      "excerpt": "HSBC Hong Kong will investigate unauthorised ATM withdrawals in Britain after two customers in the city reported losing money, with the bank’s security system blocking subsequent withdrawal attempts. The two victims shared similar accounts on the social media platform Threads on Sunday, posting tran",
-      "source": "South China Morning Post",
+      "title": "一名女子因違反有關經辦職業介紹所的規定被定罪",
+      "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700587.htm",
+      "publishedAt": "2026-12-07T09:53:09.000Z",
+      "excerpt": "​一名女子因違反《僱傭條例》（第57章）第XII部有關經辦職業介紹所的規定被勞工處檢控。該女子今日（十二月七日）在九龍城裁判法院被裁定罪名成立及罰款四千元。 勞工處於二○二六年三月接獲一名僱主的投訴，經調查後認為有足夠證據顯示一名女子在並非職業介紹所牌照或豁免證明書的持有人或持有人的相關人士的情況下，協助管理職業介紹所，遂提出檢控。 任何機構或人士，如在香港經營為他人覓取職位或向僱主提供員工為目的的業務，均受《僱傭條例》第XII部及《職業介紹所規例》（第57A章）規管。不論其經營模式或所介紹的職位類別，所有職業介紹所從事有關業務前，必須先領有勞工處發出的職業介紹所牌照。除職業介紹所牌照的持有人",
+      "source": "香港政府新聞公報",
       "category": "Hong Kong"
     },
     {
-      "title": "Manulife, Hong Kong Baptist Hospital hit amid wave of AI cyberattacks in city",
-      "url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
-      "publishedAt": "2026-12-06T06:00:35.000Z",
-      "excerpt": "Data breaches at insurer Manulife’s Hong Kong arm and Hong Kong Baptist Hospital have heightened cybersecurity concerns in the city, where about 300 private institutions have sought government help with emergency checks of their online systems amid a wave of AI-driven cyberattacks. Personal details ",
-      "source": "South China Morning Post",
+      "title": "香港環境卓越大獎表揚為環保作出貢獻的企業機構 （附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700511.htm",
+      "publishedAt": "2026-12-07T09:52:00.000Z",
+      "excerpt": "下稿代環境運動委員會發出： 環境運動委員會（環運會）今日（十二月七日）在香港會議展覽中心舉行香港環境卓越大獎頒獎典禮，以表揚在二○二五年度為環保作出卓越貢獻的企業、機構和學校。 行政長官李家超在視像致辭中表示，為對接國家「雙碳」目標，特區政府在《香港特別行政區經濟和社會發展第一個五年規劃（2026&mdash;2030年）》訂立清晰的綠色轉型藍圖和明確指標，當中包括四項與環境表現相關的約束性指標，並會透過多管齊下的策略，全力推動香港綠色低碳轉型。他期望得獎企業和機構發揮示範作用，與政府攜手帶動更多企業和市民實踐低碳生活，共建更綠色宜居的香港，向二○五○年前實現碳中和的目標邁進。 頒獎典禮的其他",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "加拿大、美國、英國和日本部分地區禽肉及禽類產品暫停進口",
+      "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700488.htm",
+      "publishedAt": "2026-12-07T09:50:00.000Z",
+      "excerpt": "食物環境衞生署食物安全中心（中心）今日（十二月七日）宣布，因應世界動物衞生組織通報，指加拿大艾伯塔省Vulcan縣、美國猶他州Cache縣、英國柴郡的柴郡西及切斯特區和赫里福德郡爆發高致病性H5N1禽流感，以及日本農林水產省通報指日本宮崎縣爆發高致病性H5禽流感，中心即時指示業界暫停從上述地區進口禽肉及禽類產品（包括禽蛋），以保障本港公眾健康。 &nbsp; 中心發言人說，根據政府統計處的資料，本港今年首九個月並沒有從加拿大進口禽肉或禽蛋。同期，本港從美國進口約三萬三千二百七十公噸冰鮮和冷藏禽肉及約九千二百三十三萬隻禽蛋、從英國進口約六百八十公噸冰鮮和冷藏禽肉及約二十二萬隻禽蛋，以及從日本進口",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "律政司副司長率法律界代表團出席跨境用工合規與爭議「防—控—解」對接會 助大灣區企業安全「出海」（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700479.htm",
+      "publishedAt": "2026-12-07T09:45:00.000Z",
+      "excerpt": "​律政司副司長張國鈞博士今日（十二月七日）率領十多名法律專家前往深圳前海，出席粵港澳大灣區企業出海發展賦能活動第三期，精準對接準備內地企業的法律需求。 是次跨境用工合規與爭議「防&mdash;控&mdash;解」對接會由律政司以及深圳市前海深港現代服務業合作區管理局（前海管理局）合辦，深圳方安排了逾二十家涵蓋高新科技、消費電子、能源、製造、物流、生物化工及影視娛樂等不同領域的內地企業參與。另一方面，律政司因應該批企業的需求，專門組織十多名跨境用工合規及跨境用工爭議解決方面的法律專家與企業精準對接。張國鈞博士、深圳市委常委、政法委書記張禮衛，以及前海管理局副局長夏厦出席並致辭。 張國鈞博士表示，",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "​漁護署將於破邊洲段實施第二階段預約制",
+      "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700522.htm",
+      "publishedAt": "2026-12-07T09:30:39.000Z",
+      "excerpt": "漁農自然護理署（漁護署）今日（十二月七日）公布，由十二月二十五日起，每逢周末、與周末相連的公眾假期及內地黃金周假期，於西貢萬宜水庫東壩的萬宜地質步道&mdash;破邊洲段實施第二階段預約制，以更有效控制人數及人流。預約制只適用於破邊洲段，進入萬宜水庫東壩的其他範圍無須預約。 &nbsp; 政府早前於九月五日至十月七日期間，於周末及長假期在破邊洲段試行網上預約。試行期間整體運作暢順，預約率平均超過九成。預約制有效分流訪客、減少擠迫情況、提升訪客體驗，以及有助減低山徑及植被的損耗，受訪的大部分訪客亦滿意有關安排。 &nbsp; 漁護署發言人表示：「鑑於預約制對控制破邊洲段人流有效，而即將踏入行山旺",
+      "source": "香港政府新聞公報",
       "category": "Hong Kong"
     },
     {
@@ -25361,54 +25414,6 @@
       "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700203.htm",
       "publishedAt": "2026-12-07T03:25:00.000Z",
       "excerpt": "以下是醫務衞生局局長盧寵茂教授今日（十二月七日）出席藥物及醫療器械監督管理中心成立暨首屆會議的致辭： 尊敬的李家超行政長官、羅永綱副主任（中央人民政府駐香港特別行政區聯絡辦公室副主任）、趙旭東局長（國務院港澳事務辦公室五局局長）、雷平副局長（國家藥品監督管理局副局長）、黃璐琦副局長（國家中醫藥管理局副局長）、張長偉副特派員（中華人民共和國外交部駐香港特別行政區特派員公署副特派員）、各位來賓： 謹代表香港特別行政區（特區）政府醫務衞生局歡迎各位出席藥物及醫療器械監督管理中心（藥械監管中心）成立大會，共同見證香港藥械監管發展的歷史時刻。我要特別感謝行政長官與國家各部委今日親臨現場主禮，充分體現對推",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "商經局局長率領商貿代表團訪問印尼",
-      "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700246.htm",
-      "publishedAt": "2026-12-07T03:00:00.000Z",
-      "excerpt": "商務及經濟發展局局長丘應樺今日（十二月七日）下午率領商貿代表團啓程前往印尼雅加達，推廣香港龐大機遇及加強兩地經貿聯繫。 &nbsp; 由香港主要商會和企業代表組成的代表團將出席商務高峰會，並會與當地業界及相關機構進行交流，了解當地最新發展及探討兩地商界的合作機遇。此外，丘應樺將與當地高層官員會面，並出席慶祝香港駐雅加達經濟貿易辦事處成立十周年晚宴。 &nbsp; 丘應樺將於十二月九日返港。在他離港期間，商務及經濟發展局副局長陳百里博士將署理商務及經濟發展局局長職務。",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "行政長官出席藥物及醫療器械監督管理中心成立暨首屆會議致辭（附圖／短片）",
-      "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700232.htm",
-      "publishedAt": "2026-12-07T02:36:00.000Z",
-      "excerpt": "以下是行政長官李家超今日（十二月七日）出席藥物及醫療器械監督管理中心成立暨首屆會議的致辭： Deputy Director Luo Yonggang (Deputy Director of the Liaison Office of the Central People's Government in the Hong Kong Special Administrative Region (HKSAR)), Deputy Commissioner Lei Ping (Deputy Commissioner of the National Medical Products Administrat",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "衞生署正跟進香港浸信會醫院網絡安全事件",
-      "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600622.htm",
-      "publishedAt": "2026-12-06T13:45:00.000Z",
-      "excerpt": "衞生署今日（十二月六日）表示，十二月四日下午接獲香港浸信會醫院通報，指其網站內部分個人資料遭未經授權存取。衞生署高度關注事件，隨即展開調查，亦已要求該院於四星期內向署方提交詳細調查報告。 &nbsp; 根據香港浸信會醫院提供的資料，經其調查發現，該院網站內部分個人資料上月曾遭未經授權存取，相關資料包括姓名、性別、出生日期、電話、通訊地址和電郵地址。該院表示已通知相關執法和監管機構及受影響人士。 &nbsp; 衞生署已要求香港浸信會醫院採取所需措施，確保事件不會影響其運作及臨床服務。衞生署亦已要求該院於四星期內就事件向署方提交詳細調查報告。 &nbsp; 衞生署會繼續跟進及調查事件，並根據調查結",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "香港海關於機場偵破四宗旅客販毒案件（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600599.htm",
-      "publishedAt": "2026-12-06T12:52:00.000Z",
-      "excerpt": "香港海關一連兩日（十二月五日及六日）在香港國際機場偵破四宗行李藏毒的販毒案件，四宗案件合共檢獲約二十點三公斤懷疑大麻花、三點六公斤懷疑冰毒及九十九支未完稅香煙，估計市值共約六百萬。 首宗案件中，香港海關透過與內地海關進行情報交流及風險評估，於昨日（十二月五日）截查一名從泰國曼谷飛抵本港的四十歲內地男旅客。海關人員清關時，在其手提行李中發現一批約六點五公斤懷疑大麻花及九十九支未完稅香煙，遂把他拘捕。 &nbsp; 第二宗案件中，香港海關透過與內地海關進行情報交流及風險評估，於今日（十二月六日）截查一名從泰國曼谷飛抵本港的二十七歲內地男旅客。海關人員清關時，在其手提行李中發現一批約六公斤懷疑大麻花",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "香港特區立法會強烈不滿和堅決反對美國聯同個別國家發表所謂中國人權狀況聯合聲明",
-      "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600586.htm",
-      "publishedAt": "2026-12-06T12:45:00.000Z",
-      "excerpt": "下稿代立法會秘書處發出： 香港特別行政區（香港特區）立法會發言人今日（十二月六日）表示，強烈不滿和堅決反對美國聯同個別國家發表所謂中國人權狀況聯合聲明，就中國內政包括香港特區事務散播虛假信息，攻擊中國人權狀況，又肆&zwj;意抹黑香港的人權、自由及法治情況。立法會堅定支持國家維護主&zwj;權、安全、發展利益的立場，嚴厲譴責個別國家一再將人權問題政&zwj;治&zwj;化、搞雙重標準的虛偽行徑。 立法會發言人表示，正如中國常駐聯合國代表團發言人所指，中國等89個國家已發表聯合聲明，一致發出反對將人權問題政治化和雙重標準的強烈呼聲，重申新疆、香港、西藏事務是中國內政，反對以人權為藉口干涉別國內政",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "特區政府強烈不滿和堅決反對美國等國發表所謂中國人權狀況聯合聲明",
-      "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600555.htm",
-      "publishedAt": "2026-12-06T11:25:16.000Z",
-      "excerpt": "香港特別行政區（特區）政府今日（十二月六日）就美國等國發表所謂中國人權狀況聯合聲明，以失實和偏頗的言論，污衊抹黑香港特區維護國家安全及保障人權方面的情況，表示強烈譴責，並必須嚴厲直斥其非。 特區政府發言人強調：「香港特區是中華人民共和國不可分離的部分，在『一國兩制』下是一個享有高度自治權、直轄於中央人民政府的地方行政區域。『一國兩制』以《憲法》和《基本法》為法律依據實施，為基本權利和自由提供憲制上的保證，包括法律面前一律平等的權利保證，更在法治和獨立司法權之下得以鞏固。」 「香港特區堅決維護國家主權、安全和發展利益，全面準確貫徹『一國兩制』方針的最高原則。特區政府會繼續堅定不移全面準確實施《香",
       "source": "香港政府新聞公報",
       "category": "Hong Kong"
     }

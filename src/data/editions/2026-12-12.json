@@ -2,15 +2,23 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T13:17:25.586Z",
-  "collectedAt": "2026-12-12T13:17:25.586Z",
+  "generatedAt": "2026-12-12T14:17:33.421Z",
+  "collectedAt": "2026-12-12T14:17:33.421Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 75,
+  "sourcesUpdated": 73,
   "sourceErrors": [
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Mekong Review",
+      "error": "fetch failed"
     },
     {
       "source": "香港01",
@@ -24,6 +32,24 @@
       "kind": "hackernews",
       "count": 20,
       "stories": [
+        {
+          "title": "Which UK city leaves you with the most money after rent?",
+          "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+          "publishedAt": "2026-12-12T12:44:34.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50865159"
+        },
+        {
+          "title": "What the Old Internet Was and Why It Was Better",
+          "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+          "publishedAt": "2026-12-12T11:29:24.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50864711"
+        },
         {
           "title": "Majority of proposed data centres in Texas do not have customers",
           "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
@@ -77,15 +103,6 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50862859"
-        },
-        {
-          "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "url": "https://rdui.app",
-          "publishedAt": "2026-12-12T03:38:42.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50862399"
         },
         {
           "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
@@ -151,15 +168,6 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50859459"
         },
         {
-          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "publishedAt": "2026-12-11T21:12:51.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50859326"
-        },
-        {
           "title": "GPT-6.3 Astra",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
           "publishedAt": "2026-12-11T18:57:48.000Z",
@@ -178,24 +186,6 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50857365"
         },
         {
-          "title": "Lean is cool, but have you heard of Dafny?",
-          "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-          "publishedAt": "2026-12-11T17:42:32.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50856392"
-        },
-        {
-          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "url": "https://arxiv.org/abs/2509.24372",
-          "publishedAt": "2026-12-11T17:12:56.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50855968"
-        },
-        {
           "title": "Ask HN: Technical books for learning AI?",
           "url": "https://news.ycombinator.com/item?id=50854831",
           "publishedAt": "2026-12-11T15:57:15.000Z",
@@ -203,9 +193,27 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50854831"
+        },
+        {
+          "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+          "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
+          "publishedAt": "2026-12-11T15:56:12.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50854813"
+        },
+        {
+          "title": "Radius",
+          "url": "https://earendil.com/posts/radius/",
+          "publishedAt": "2026-12-11T14:57:28.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50853931"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Verge",
@@ -213,6 +221,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+          "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+          "publishedAt": "2026-12-12T14:00:00.000Z",
+          "excerpt": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching t",
+          "source": "The Verge",
+          "category": "Technology"
+        },
         {
           "title": "Time to get back into Fortnite",
           "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
@@ -364,17 +380,9 @@
           "excerpt": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
           "source": "The Verge",
           "category": "Technology"
-        },
-        {
-          "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
-          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
-          "publishedAt": "2026-12-11T15:00:00.000Z",
-          "excerpt": "I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if they were CDs. Then the other day, I turned the solar sensor that Metal Gear Solid creator Hideo Kojima shipped in his Boktai vampire hunting games into a solar-powered analog button",
-          "source": "The Verge",
-          "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "WIRED",
@@ -527,7 +535,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Ars Technica",
@@ -696,7 +704,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "MIT Technology Review",
@@ -865,7 +873,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "TechCrunch",
@@ -1034,7 +1042,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Next Web",
@@ -1133,7 +1141,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Slashdot",
@@ -1277,7 +1285,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Techmeme",
@@ -1451,7 +1459,7 @@
           "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Engadget",
@@ -1459,6 +1467,51 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "What actually shows up on TSA's airport security body scanners?",
+          "url": "https://www.engadget.com/2337895/tsa-airport-body-scanners-what-shows-up/",
+          "publishedAt": "2026-12-12T14:00:00.000Z",
+          "excerpt": "If you've ever been suspicious about what the TSA can see, the truth is much less obscene than you might think.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Why your Windows laptop has the 'ran into a problem' screen and how to fix it",
+          "url": "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/",
+          "publishedAt": "2026-12-12T13:45:00.000Z",
+          "excerpt": "Here are some common issues that can cause it.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "How much energy does one AI question actually use?",
+          "url": "https://www.engadget.com/2337885/how-much-energy-one-ai-question-uses/",
+          "publishedAt": "2026-12-12T13:30:00.000Z",
+          "excerpt": "Wondering how much electricity one AI question actually uses? We break down per-prompt energy and water stats for ChatGPT, Gemini and Claude.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "7 great gifts for any iPhone user",
+          "url": "https://www.engadget.com/2343844/best-gifts-for-iphone-users/",
+          "publishedAt": "2026-12-12T13:15:00.000Z",
+          "excerpt": "If you're shopping for an iPhone owner, you have plenty of gift options they'll love, at a range of prices.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Want to find your Spotify Wrapped Audio Twin? So do many others, and they're petitioning for it",
+          "url": "https://www.engadget.com/2341930/spotify-wrapped-audio-twin-find-yours-petitions/",
+          "publishedAt": "2026-12-12T13:15:00.000Z",
+          "excerpt": "Spotify says it has no plans to let matched listeners connect.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
           "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
@@ -1593,54 +1646,9 @@
           "source": "Engadget",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Android's Quick Share can automatically back up photos to Windows PCs",
-          "url": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/",
-          "publishedAt": "2026-12-10T21:00:00.000Z",
-          "excerpt": "Tired of cloud storage limits or hunting for a USB cable? Quick Share can automatically back up Android photos to your Windows PC, but what about Samsung?",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
-          "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
-          "publishedAt": "2026-12-10T20:04:46.000Z",
-          "excerpt": "\"Managed Financing\" is only available from participating resellers in South Africa for now.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Adobe announces integration with Meta's Muse AI agent",
-          "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
-          "publishedAt": "2026-12-10T19:45:22.000Z",
-          "excerpt": "It's the latest place you can integrate Photoshop and the like into your AI workflows.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Unemployment websites in at least 17 states have been hit by major cyberattacks",
-          "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
-          "publishedAt": "2026-12-10T19:11:08.000Z",
-          "excerpt": "Some of the states have taken the systems completely offline.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks",
-          "url": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/",
-          "publishedAt": "2026-12-10T18:40:18.000Z",
-          "excerpt": "Hackers can't use AI to access documents on film that's locked in a cold storage vault.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "TechRadar",
@@ -1649,10 +1657,10 @@
       "count": 20,
       "stories": [
         {
-          "title": "How to watch Liverpool vs Leeds: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture",
-          "url": "https://www.techradar.com/entertainment/football/watch-liverpool-vs-leeds-live-streams-premier-league-2026-27",
-          "publishedAt": "2026-12-12T13:00:00.000Z",
-          "excerpt": "How you can watch Liverpool vs Leeds in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
+          "title": "Fake GTA VI PC installers seen distributing infostealers and backdoors",
+          "url": "https://www.techradar.com/pro/security/fake-gta-vi-pc-installers-seen-distributing-infostealers-and-backdoors",
+          "publishedAt": "2026-12-12T14:00:00.000Z",
+          "excerpt": "No, GTA VI is not out for PC yet - these are just criminals going after your passwords.",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
@@ -1662,6 +1670,15 @@
           "url": "https://www.techradar.com/audio/earbuds-airpods/bose-noise-cancelling-wired-earbuds-review",
           "publishedAt": "2026-12-12T13:00:00.000Z",
           "excerpt": "The Bose Noise Cancelling Wired Earbuds keep you zoned in on your music — and they sound absolutely spectacular.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "How to watch Liverpool vs Leeds: Live streams, TV channels, Team news & kick-off time for Premier League 2026/27 fixture",
+          "url": "https://www.techradar.com/entertainment/football/watch-liverpool-vs-leeds-live-streams-premier-league-2026-27",
+          "publishedAt": "2026-12-12T13:00:00.000Z",
+          "excerpt": "How you can watch Liverpool vs Leeds in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
@@ -1818,18 +1835,9 @@
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Forget locaI, on-prem and cloud AI – HP says the future is ambient compute",
-          "url": "https://www.techradar.com/pro/forget-locai-on-prem-and-cloud-ai-hp-says-the-future-is-ambient-compute",
-          "publishedAt": "2026-12-11T20:00:00.000Z",
-          "excerpt": "HP Advanced Compute Solutions exec wants a future where AI workloads are intelligently distributed between endpoints, on-prem infrastructure and cloud.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "9to5Mac",
@@ -2018,7 +2026,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Humanist Review",
@@ -2207,7 +2215,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "It’s Nice That",
@@ -2396,7 +2404,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Fast Company",
@@ -2540,7 +2548,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Creative Bloq",
@@ -2548,6 +2556,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "2026 was the year portable drawing tablets finally grew up",
+          "url": "https://www.creativebloq.com/features/2026-was-the-year-portable-drawing-tablets-finally-grew-up",
+          "publishedAt": "2026-12-12T14:00:00.000Z",
+          "excerpt": "Four mobile drawing tablets made taking your art studio with you a genuinely workable proposition.",
+          "source": "Creative Bloq",
+          "category": "Design",
+          "sourceRole": "publisher"
+        },
         {
           "title": "I fear for the future of Adobe and Canva, and here's why",
           "url": "https://www.creativebloq.com/news/i-fear-for-the-future-of-adobe-and-canva-and-heres-why",
@@ -2718,18 +2735,9 @@
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "This Unreal Engine 5 indie snowboarding game ditches realism for cel-shading and Y2K design",
-          "url": "https://www.creativebloq.com/features/this-unreal-engine-5-indie-snowboarding-game-ditches-realism-for-cel-shading-and-y2k-design",
-          "publishedAt": "2026-12-10T11:20:24.000Z",
-          "excerpt": "The retro-inspired HyperYuki: Snowboard Syndicate is SSX crossed with Jet Set Radio.",
-          "source": "Creative Bloq",
-          "category": "Design",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Sidebar",
@@ -2938,7 +2946,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Creative Boom",
@@ -3107,7 +3115,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3276,7 +3284,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Creative Independent",
@@ -3365,7 +3373,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3534,7 +3542,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "A List Apart",
@@ -3703,7 +3711,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Them",
@@ -3892,7 +3900,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4081,7 +4089,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Atlantic",
@@ -4090,7 +4098,16 @@
       "count": 20,
       "stories": [
         {
-          "title": "Prepare for the Post-Consumerist Economy",
+          "title": "So I Hired an AI Wife",
+          "url": "https://www.theatlantic.com/technology/2026/12/i-hired-an-ai-wife/689706/?utm_source=feed",
+          "publishedAt": "2026-12-12T13:57:51.000Z",
+          "excerpt": "It was surprisingly effective—but having a bot as the middleman between my family and me was disturbing.",
+          "source": "The Atlantic",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "The Austerity Economy Is Coming",
           "url": "https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/?utm_source=feed",
           "publishedAt": "2026-12-12T12:00:00.000Z",
           "excerpt": "Holiday shopping will soon feel very different.",
@@ -4259,18 +4276,9 @@
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "A Legendary Working-Class Hero",
-          "url": "https://www.theatlantic.com/culture/2026/12/michael-caine-working-class-actor-death/689655/?utm_source=feed",
-          "publishedAt": "2026-12-07T21:15:16.000Z",
-          "excerpt": "Michael Caine, who died last week, used his background to his advantage.",
-          "source": "The Atlantic",
-          "category": "Culture",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The New Yorker",
@@ -4459,7 +4467,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Hyperallergic",
@@ -4694,7 +4702,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Vox",
@@ -4883,7 +4891,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5072,7 +5080,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Conversation",
@@ -5241,7 +5249,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Pew Research Center",
@@ -5410,7 +5418,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "404 Media",
@@ -5539,7 +5547,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Undark",
@@ -5638,7 +5646,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5827,7 +5835,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Noema",
@@ -6016,7 +6024,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "n+1",
@@ -6205,6 +6213,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
     },
     {
@@ -6310,7 +6319,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Quietus",
@@ -6479,7 +6488,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "BFI",
@@ -6648,7 +6657,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6817,7 +6826,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -6986,7 +6995,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Colossal",
@@ -7175,7 +7184,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Pudding",
@@ -7344,7 +7353,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7513,7 +7522,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7642,7 +7651,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Five Books",
@@ -7811,7 +7820,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Book Marks",
@@ -7980,7 +7989,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "London Review of Books",
@@ -8169,7 +8178,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Millions",
@@ -8338,7 +8347,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Literary Hub",
@@ -8507,7 +8516,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Rumpus",
@@ -8696,7 +8705,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8865,7 +8874,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Electric Literature",
@@ -9034,7 +9043,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Paris Review",
@@ -9123,7 +9132,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "The Offing",
@@ -9312,7 +9321,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Words Without Borders",
@@ -9501,7 +9510,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Mekong Review",
@@ -9690,6 +9699,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
     },
     {
@@ -9859,7 +9869,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Daily Nous",
@@ -10028,7 +10038,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Aeon",
@@ -10197,7 +10207,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Psyche",
@@ -10251,19 +10261,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Someone else’s war",
-          "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
+          "title": "Your daydreams are stranger than you think",
+          "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
           "publishedAt": "2026-12-08T11:00:00.000Z",
-          "excerpt": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
+          "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
         },
         {
-          "title": "Your daydreams are stranger than you think",
-          "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+          "title": "Someone else’s war",
+          "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
           "publishedAt": "2026-12-08T11:00:00.000Z",
-          "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
+          "excerpt": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
@@ -10359,19 +10369,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "What exile was like for the first people called ‘refugees’",
-          "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+          "title": "There and back",
+          "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
           "publishedAt": "2026-11-26T11:00:00.000Z",
-          "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
+          "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
         },
         {
-          "title": "There and back",
-          "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+          "title": "What exile was like for the first people called ‘refugees’",
+          "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
           "publishedAt": "2026-11-26T11:00:00.000Z",
-          "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
+          "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
@@ -10386,7 +10396,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Tricycle",
@@ -10555,7 +10565,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10700,7 +10710,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Kottke",
@@ -10909,7 +10919,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Longreads",
@@ -11118,7 +11128,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Waxy",
@@ -11347,7 +11357,7 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "MetaFilter",
@@ -11446,7 +11456,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11635,7 +11645,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Dense Discovery",
@@ -11844,7 +11854,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "香港01",
@@ -12023,6 +12033,30 @@
       "count": 20,
       "stories": [
         {
+          "title": "資料外洩｜菲臘牙科醫院病人預約系統遭入侵 逾3.2萬人受影響",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534325/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E8%8F%B2%E8%87%98%E7%89%99%E7%A7%91%E9%86%AB%E9%99%A2%E7%97%85%E4%BA%BA%E9%A0%90%E7%B4%84%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E6%B6%89",
+          "publishedAt": "2026-12-12T13:58:15.000Z",
+          "excerpt": "【有線新聞】香港大學菲臘牙科醫院病人預約系統遭入侵，逾3.2萬個人資料疑外洩。 院方周二發現預約系統有未獲授權",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "長沙灣爆地下鹹水管 水務署爭取周日下午6時半前完成維修恢復供水",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534341/%E9%95%B7%E6%B2%99%E7%81%A3%E7%88%86%E5%9C%B0%E4%B8%8B%E9%B9%B9%E6%B0%B4%E7%AE%A1-%E6%B0%B4%E5%8B%99%E7%BD%B2%E7%88%AD%E5%8F%96%E5%91%A8%E6%97%A5%E4%B8%8B%E5%8D%886%E6%99%82%E5%8D%8A%E5%89%8D",
+          "publishedAt": "2026-12-12T13:25:48.000Z",
+          "excerpt": "【有線新聞】長沙灣有地下鹹水管爆裂，水務署爭取星期日下午六時半前完成維修及恢復沖廁水供應。 馬路瀝青被噴出的鹹",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "紅磡紅樂道公園雜物起火十多分鐘救熄 女住戶聞異味無需送院",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534349/%E7%B4%85%E7%A3%A1%E7%B4%85%E6%A8%82%E9%81%93%E5%85%AC%E5%9C%92%E9%9B%9C%E7%89%A9%E8%B5%B7%E7%81%AB%E5%8D%81%E5%A4%9A%E5%88%86%E9%90%98%E6%95%91%E7%86%84-%E5%A5%B3%E4%BD%8F%E6%88%B6%E8%81%9E",
+          "publishedAt": "2026-12-12T13:23:11.000Z",
+          "excerpt": "【有線新聞】紅磡有公園發生火警。 火警救熄後仍然有煙冒出，消防員射水降溫。晚上七時許，警方接獲多個報案，指紅樂",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
           "title": "加泰羅尼亞政府前主席流亡逾9年後受惠特赦 重回巴塞羅那：是一種勝利",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534338/%E5%8A%A0%E6%B3%B0%E7%BE%85%E5%B0%BC%E4%BA%9E%E6%94%BF%E5%BA%9C%E5%89%8D%E4%B8%BB%E5%B8%AD%E6%B5%81%E4%BA%A1%E9%80%BE9%E5%B9%B4%E5%BE%8C%E5%8F%97%E6%83%A0%E7%89%B9%E8%B5%A6-%E9%87%8D%E5%9B%9E",
           "publishedAt": "2026-12-12T12:30:43.000Z",
@@ -12035,14 +12069,6 @@
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534331/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%82%B8%E8%97%A5%E5%BB%A0%E7%88%86%E7%82%B8-%E4%B8%AD%E5%9C%8B%E5%A4%A7%E4%BD%BF%E9%A4%A8-14%E4%B8%AD%E5%9C%8B%E5%85%AC%E6%B0%91%E5%8F%97%E6%B3%A2",
           "publishedAt": "2026-12-12T12:04:09.000Z",
           "excerpt": "【有線新聞】塞爾維亞首都貝爾格萊德郊區有國防工業設施爆炸引發大火，最少7人死亡，逾千人受傷，有消防員殉職，數千",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "資料外洩｜菲臘牙科醫院病人預約系統遭入侵 涉約兩萬病人個人資料",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534325/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E8%8F%B2%E8%87%98%E7%89%99%E7%A7%91%E9%86%AB%E9%99%A2%E7%97%85%E4%BA%BA%E9%A0%90%E7%B4%84%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E6%B6%89",
-          "publishedAt": "2026-12-12T11:38:15.000Z",
-          "excerpt": "【有線新聞】香港大學菲臘牙科醫院病人預約系統遭入侵，約2萬病人個人資料疑外洩。 院方周二發現系統有未獲授權活動",
           "source": "有線新聞",
           "category": "Hong Kong"
         },
@@ -12165,25 +12191,9 @@
           "excerpt": "【有線新聞】柴灣一名64歲女子感染大鼠戊型肝炎，是今年第五宗個案，她到訪過的多個處所都有鼠蹤。 衞生防護中心和",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "珊瑚礁普查2026│海下灣珊瑚灘珊瑚覆蓋率近9成 全港最高 近2成普查地點錄珊瑚白化現象",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534247/%E7%8F%8A%E7%91%9A%E7%A4%81%E6%99%AE%E6%9F%A52026%E2%94%82%E6%B5%B7%E4%B8%8B%E7%81%A3%E7%8F%8A%E7%91%9A%E7%81%98%E7%8F%8A%E7%91%9A%E8%A6%86%E8%93%8B%E7%8E%87%E8%BF%919%E6%88%90-%E5%85%A8",
-          "publishedAt": "2026-12-12T08:27:18.000Z",
-          "excerpt": "漁護署公布「香港珊瑚礁普查2026」的普查結果，指出本港珊瑚今年整體健康狀況大致良好，物種多樣性維持高水平。",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "深水埗運動場男子倒斃廁格｜跑友稱職員關門即熄燈催離場 陳凱欣批嚴重疏忽：責任不能外判",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534250/%E6%B7%B1%E6%B0%B4%E5%9F%97%E9%81%8B%E5%8B%95%E5%A0%B4%E7%94%B7%E5%AD%90%E5%80%92%E6%96%83%E5%BB%81%E6%A0%BC-%E8%B7%91%E5%8F%8B%E7%A8%B1%E8%81%B7%E5%93%A1%E9%97%9C%E9%96%80%E5%8D%B3%E7%86%84",
-          "publishedAt": "2026-12-12T08:24:30.000Z",
-          "excerpt": "【有線新聞】有在事發運動場跑步的市民表示，職員一到關門時間就會馬上關燈，叫跑步的人盡快離開。有立法會議員指事件",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Now 新聞",
@@ -12191,6 +12201,30 @@
       "kind": "nownews",
       "count": 20,
       "stories": [
+        {
+          "title": "單車總會頒發35萬獎金表揚港隊運動員",
+          "url": "https://news.now.com/home/local/player?newsId=673039",
+          "publishedAt": "2026-12-12T13:24:26.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "菲臘牙科醫院病人預約系統遭入侵 外洩3萬人資料",
+          "url": "https://news.now.com/home/local/player?newsId=673037",
+          "publishedAt": "2026-12-12T13:10:26.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "長沙灣鹹水管爆裂 路面嚴重損毀",
+          "url": "https://news.now.com/home/local/player?newsId=673036",
+          "publishedAt": "2026-12-12T13:06:26.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "霍啟山婚禮 多名政商界人士到賀",
           "url": "https://news.now.com/home/local/player?newsId=673034",
@@ -12326,33 +12360,9 @@
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "李家超遊工展會花逾3400元購物 籲市民趁節日盡情消費",
-          "url": "https://news.now.com/home/local/player?newsId=673008",
-          "publishedAt": "2026-12-12T07:11:40.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "工展會開鑼 市民提早辦年貨 商戶料聖誕檔期生意升",
-          "url": "https://news.now.com/home/local/player?newsId=673007",
-          "publishedAt": "2026-12-12T07:08:40.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "水務署擬5年更換350公里高風險水管 首階段斥逾547億元 爆裂嚴重滲漏減兩至三成",
-          "url": "https://news.now.com/home/local/player?newsId=673006",
-          "publishedAt": "2026-12-12T07:04:40.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12521,7 +12531,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12690,7 +12700,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "South China Morning Post",
@@ -12702,7 +12712,7 @@
           "title": "Elite gather for billionaire heir Eric Fok’s wedding to actress Narana Erdyneeva",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3377845/elite-gather-billionaire-heir-eric-foks-wedding-actress-narana-erdyneeva",
           "publishedAt": "2026-12-12T13:11:18.000Z",
-          "excerpt": "Hong Kong’s elite descended on Wan Chai on Saturday for the star-studded wedding of billionaire heir Eric Fok Kai-shan and Russian-Mongolian model and actress Narana Erdyneeva in one of the biggest society events of the year. The private reception at the luxury Grand Hyatt hotel drew a who’s who of ",
+          "excerpt": "Hong Kong’s elite descended on Wan Chai on Saturday for the star-studded wedding of billionaire heir Eric Fok Kai-shan and Russian-Mongolian model and actress Narana Erdyneeva in one of the biggest society events of the year. The private reception, attended by more than 800 guests, at the luxury Gra",
           "source": "South China Morning Post",
           "category": "Hong Kong"
         },
@@ -12859,7 +12869,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13028,10 +13038,28 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-12T13:17:25.586Z"
+      "lastSuccessfulAt": "2026-12-12T14:17:33.421Z"
     }
   ],
   "stories": [
+    {
+      "title": "Which UK city leaves you with the most money after rent?",
+      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "publishedAt": "2026-12-12T12:44:34.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50865159"
+    },
+    {
+      "title": "What the Old Internet Was and Why It Was Better",
+      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "publishedAt": "2026-12-12T11:29:24.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50864711"
+    },
     {
       "title": "Majority of proposed data centres in Texas do not have customers",
       "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
@@ -13085,15 +13113,6 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=50862859"
-    },
-    {
-      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-      "url": "https://rdui.app",
-      "publishedAt": "2026-12-12T03:38:42.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50862399"
     },
     {
       "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
@@ -13159,15 +13178,6 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50859459"
     },
     {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "publishedAt": "2026-12-11T21:12:51.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50859326"
-    },
-    {
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "publishedAt": "2026-12-11T18:57:48.000Z",
@@ -13186,24 +13196,6 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50857365"
     },
     {
-      "title": "Lean is cool, but have you heard of Dafny?",
-      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-      "publishedAt": "2026-12-11T17:42:32.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50856392"
-    },
-    {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "publishedAt": "2026-12-11T17:12:56.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50855968"
-    },
-    {
       "title": "Ask HN: Technical books for learning AI?",
       "url": "https://news.ycombinator.com/item?id=50854831",
       "publishedAt": "2026-12-11T15:57:15.000Z",
@@ -13211,6 +13203,32 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=50854831"
+    },
+    {
+      "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+      "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
+      "publishedAt": "2026-12-11T15:56:12.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50854813"
+    },
+    {
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "publishedAt": "2026-12-11T14:57:28.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50853931"
+    },
+    {
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "publishedAt": "2026-12-12T14:00:00.000Z",
+      "excerpt": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching t",
+      "source": "The Verge",
+      "category": "Technology"
     },
     {
       "title": "Time to get back into Fortnite",
@@ -13361,14 +13379,6 @@
       "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
       "publishedAt": "2026-12-11T15:00:00.000Z",
       "excerpt": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
-      "source": "The Verge",
-      "category": "Technology"
-    },
-    {
-      "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
-      "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
-      "publishedAt": "2026-12-11T15:00:00.000Z",
-      "excerpt": "I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if they were CDs. Then the other day, I turned the solar sensor that Metal Gear Solid creator Hideo Kojima shipped in his Boktai vampire hunting games into a solar-powered analog button",
       "source": "The Verge",
       "category": "Technology"
     },
@@ -14387,6 +14397,51 @@
       "discoveryChannel": "curator:Techmeme"
     },
     {
+      "title": "What actually shows up on TSA's airport security body scanners?",
+      "url": "https://www.engadget.com/2337895/tsa-airport-body-scanners-what-shows-up/",
+      "publishedAt": "2026-12-12T14:00:00.000Z",
+      "excerpt": "If you've ever been suspicious about what the TSA can see, the truth is much less obscene than you might think.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Why your Windows laptop has the 'ran into a problem' screen and how to fix it",
+      "url": "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/",
+      "publishedAt": "2026-12-12T13:45:00.000Z",
+      "excerpt": "Here are some common issues that can cause it.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "How much energy does one AI question actually use?",
+      "url": "https://www.engadget.com/2337885/how-much-energy-one-ai-question-uses/",
+      "publishedAt": "2026-12-12T13:30:00.000Z",
+      "excerpt": "Wondering how much electricity one AI question actually uses? We break down per-prompt energy and water stats for ChatGPT, Gemini and Claude.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "7 great gifts for any iPhone user",
+      "url": "https://www.engadget.com/2343844/best-gifts-for-iphone-users/",
+      "publishedAt": "2026-12-12T13:15:00.000Z",
+      "excerpt": "If you're shopping for an iPhone owner, you have plenty of gift options they'll love, at a range of prices.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Want to find your Spotify Wrapped Audio Twin? So do many others, and they're petitioning for it",
+      "url": "https://www.engadget.com/2341930/spotify-wrapped-audio-twin-find-yours-petitions/",
+      "publishedAt": "2026-12-12T13:15:00.000Z",
+      "excerpt": "Spotify says it has no plans to let matched listeners connect.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
       "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
       "publishedAt": "2026-12-11T21:50:15.000Z",
@@ -14522,55 +14577,10 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Android's Quick Share can automatically back up photos to Windows PCs",
-      "url": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/",
-      "publishedAt": "2026-12-10T21:00:00.000Z",
-      "excerpt": "Tired of cloud storage limits or hunting for a USB cable? Quick Share can automatically back up Android photos to your Windows PC, but what about Samsung?",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
-      "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
-      "publishedAt": "2026-12-10T20:04:46.000Z",
-      "excerpt": "\"Managed Financing\" is only available from participating resellers in South Africa for now.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Adobe announces integration with Meta's Muse AI agent",
-      "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
-      "publishedAt": "2026-12-10T19:45:22.000Z",
-      "excerpt": "It's the latest place you can integrate Photoshop and the like into your AI workflows.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Unemployment websites in at least 17 states have been hit by major cyberattacks",
-      "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
-      "publishedAt": "2026-12-10T19:11:08.000Z",
-      "excerpt": "Some of the states have taken the systems completely offline.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks",
-      "url": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/",
-      "publishedAt": "2026-12-10T18:40:18.000Z",
-      "excerpt": "Hackers can't use AI to access documents on film that's locked in a cold storage vault.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How to watch Liverpool vs Leeds: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture",
-      "url": "https://www.techradar.com/entertainment/football/watch-liverpool-vs-leeds-live-streams-premier-league-2026-27",
-      "publishedAt": "2026-12-12T13:00:00.000Z",
-      "excerpt": "How you can watch Liverpool vs Leeds in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
+      "title": "Fake GTA VI PC installers seen distributing infostealers and backdoors",
+      "url": "https://www.techradar.com/pro/security/fake-gta-vi-pc-installers-seen-distributing-infostealers-and-backdoors",
+      "publishedAt": "2026-12-12T14:00:00.000Z",
+      "excerpt": "No, GTA VI is not out for PC yet - these are just criminals going after your passwords.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14580,6 +14590,15 @@
       "url": "https://www.techradar.com/audio/earbuds-airpods/bose-noise-cancelling-wired-earbuds-review",
       "publishedAt": "2026-12-12T13:00:00.000Z",
       "excerpt": "The Bose Noise Cancelling Wired Earbuds keep you zoned in on your music — and they sound absolutely spectacular.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "How to watch Liverpool vs Leeds: Live streams, TV channels, Team news & kick-off time for Premier League 2026/27 fixture",
+      "url": "https://www.techradar.com/entertainment/football/watch-liverpool-vs-leeds-live-streams-premier-league-2026-27",
+      "publishedAt": "2026-12-12T13:00:00.000Z",
+      "excerpt": "How you can watch Liverpool vs Leeds in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14733,15 +14752,6 @@
       "url": "https://www.techradar.com/entertainment/how-to-watch/what-to-watch-this-weekend-best-picks-on-netflix-prime-disney-and-more",
       "publishedAt": "2026-12-11T22:00:03.000Z",
       "excerpt": "Stuck on what to watch this weekend? Here's a few pointer that'll help you find the perfect movie or TV show, and a helpful guide on how to watch them from anywhere",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Forget locaI, on-prem and cloud AI – HP says the future is ambient compute",
-      "url": "https://www.techradar.com/pro/forget-locai-on-prem-and-cloud-ai-hp-says-the-future-is-ambient-compute",
-      "publishedAt": "2026-12-11T20:00:00.000Z",
-      "excerpt": "HP Advanced Compute Solutions exec wants a future where AI workloads are intelligently distributed between endpoints, on-prem infrastructure and cloud.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -15422,6 +15432,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "2026 was the year portable drawing tablets finally grew up",
+      "url": "https://www.creativebloq.com/features/2026-was-the-year-portable-drawing-tablets-finally-grew-up",
+      "publishedAt": "2026-12-12T14:00:00.000Z",
+      "excerpt": "Four mobile drawing tablets made taking your art studio with you a genuinely workable proposition.",
+      "source": "Creative Bloq",
+      "category": "Design",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "I fear for the future of Adobe and Canva, and here's why",
       "url": "https://www.creativebloq.com/news/i-fear-for-the-future-of-adobe-and-canva-and-heres-why",
       "publishedAt": "2026-12-12T11:10:36.000Z",
@@ -15588,15 +15607,6 @@
       "url": "https://www.creativebloq.com/news/yes-youtube-has-a-new-font-no-youre-not-the-only-one-who-hates-it",
       "publishedAt": "2026-12-10T11:33:48.000Z",
       "excerpt": "Here's how to get the old font back.",
-      "source": "Creative Bloq",
-      "category": "Design",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "This Unreal Engine 5 indie snowboarding game ditches realism for cel-shading and Y2K design",
-      "url": "https://www.creativebloq.com/features/this-unreal-engine-5-indie-snowboarding-game-ditches-realism-for-cel-shading-and-y2k-design",
-      "publishedAt": "2026-12-10T11:20:24.000Z",
-      "excerpt": "The retro-inspired HyperYuki: Snowboard Syndicate is SSX crossed with Jet Set Radio.",
       "source": "Creative Bloq",
       "category": "Design",
       "sourceRole": "publisher"
@@ -16882,7 +16892,16 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Prepare for the Post-Consumerist Economy",
+      "title": "So I Hired an AI Wife",
+      "url": "https://www.theatlantic.com/technology/2026/12/i-hired-an-ai-wife/689706/?utm_source=feed",
+      "publishedAt": "2026-12-12T13:57:51.000Z",
+      "excerpt": "It was surprisingly effective—but having a bot as the middleman between my family and me was disturbing.",
+      "source": "The Atlantic",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "The Austerity Economy Is Coming",
       "url": "https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/?utm_source=feed",
       "publishedAt": "2026-12-12T12:00:00.000Z",
       "excerpt": "Holiday shopping will soon feel very different.",
@@ -17048,15 +17067,6 @@
       "url": "https://www.theatlantic.com/culture/2026/12/best-movies-2026-the-odyssey-all-of-a-sudden/689460/?utm_source=feed",
       "publishedAt": "2026-12-08T12:00:00.000Z",
       "excerpt": "This year, Hollywood lured theatergoers back with cinematic triumphs of all sorts.",
-      "source": "The Atlantic",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "A Legendary Working-Class Hero",
-      "url": "https://www.theatlantic.com/culture/2026/12/michael-caine-working-class-actor-death/689655/?utm_source=feed",
-      "publishedAt": "2026-12-07T21:15:16.000Z",
-      "excerpt": "Michael Caine, who died last week, used his background to his advantage.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -22709,19 +22719,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Someone else’s war",
-      "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
+      "title": "Your daydreams are stranger than you think",
+      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
       "publishedAt": "2026-12-08T11:00:00.000Z",
-      "excerpt": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
+      "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
     },
     {
-      "title": "Your daydreams are stranger than you think",
-      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+      "title": "Someone else’s war",
+      "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
       "publishedAt": "2026-12-08T11:00:00.000Z",
-      "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
+      "excerpt": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -22817,19 +22827,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "What exile was like for the first people called ‘refugees’",
-      "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+      "title": "There and back",
+      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
       "publishedAt": "2026-11-26T11:00:00.000Z",
-      "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
+      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
     },
     {
-      "title": "There and back",
-      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+      "title": "What exile was like for the first people called ‘refugees’",
+      "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
       "publishedAt": "2026-11-26T11:00:00.000Z",
-      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
+      "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -24390,6 +24400,30 @@
       "category": "Hong Kong"
     },
     {
+      "title": "資料外洩｜菲臘牙科醫院病人預約系統遭入侵 逾3.2萬人受影響",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534325/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E8%8F%B2%E8%87%98%E7%89%99%E7%A7%91%E9%86%AB%E9%99%A2%E7%97%85%E4%BA%BA%E9%A0%90%E7%B4%84%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E6%B6%89",
+      "publishedAt": "2026-12-12T13:58:15.000Z",
+      "excerpt": "【有線新聞】香港大學菲臘牙科醫院病人預約系統遭入侵，逾3.2萬個人資料疑外洩。 院方周二發現預約系統有未獲授權",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "長沙灣爆地下鹹水管 水務署爭取周日下午6時半前完成維修恢復供水",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534341/%E9%95%B7%E6%B2%99%E7%81%A3%E7%88%86%E5%9C%B0%E4%B8%8B%E9%B9%B9%E6%B0%B4%E7%AE%A1-%E6%B0%B4%E5%8B%99%E7%BD%B2%E7%88%AD%E5%8F%96%E5%91%A8%E6%97%A5%E4%B8%8B%E5%8D%886%E6%99%82%E5%8D%8A%E5%89%8D",
+      "publishedAt": "2026-12-12T13:25:48.000Z",
+      "excerpt": "【有線新聞】長沙灣有地下鹹水管爆裂，水務署爭取星期日下午六時半前完成維修及恢復沖廁水供應。 馬路瀝青被噴出的鹹",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "紅磡紅樂道公園雜物起火十多分鐘救熄 女住戶聞異味無需送院",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534349/%E7%B4%85%E7%A3%A1%E7%B4%85%E6%A8%82%E9%81%93%E5%85%AC%E5%9C%92%E9%9B%9C%E7%89%A9%E8%B5%B7%E7%81%AB%E5%8D%81%E5%A4%9A%E5%88%86%E9%90%98%E6%95%91%E7%86%84-%E5%A5%B3%E4%BD%8F%E6%88%B6%E8%81%9E",
+      "publishedAt": "2026-12-12T13:23:11.000Z",
+      "excerpt": "【有線新聞】紅磡有公園發生火警。 火警救熄後仍然有煙冒出，消防員射水降溫。晚上七時許，警方接獲多個報案，指紅樂",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "加泰羅尼亞政府前主席流亡逾9年後受惠特赦 重回巴塞羅那：是一種勝利",
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534338/%E5%8A%A0%E6%B3%B0%E7%BE%85%E5%B0%BC%E4%BA%9E%E6%94%BF%E5%BA%9C%E5%89%8D%E4%B8%BB%E5%B8%AD%E6%B5%81%E4%BA%A1%E9%80%BE9%E5%B9%B4%E5%BE%8C%E5%8F%97%E6%83%A0%E7%89%B9%E8%B5%A6-%E9%87%8D%E5%9B%9E",
       "publishedAt": "2026-12-12T12:30:43.000Z",
@@ -24402,14 +24436,6 @@
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534331/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%82%B8%E8%97%A5%E5%BB%A0%E7%88%86%E7%82%B8-%E4%B8%AD%E5%9C%8B%E5%A4%A7%E4%BD%BF%E9%A4%A8-14%E4%B8%AD%E5%9C%8B%E5%85%AC%E6%B0%91%E5%8F%97%E6%B3%A2",
       "publishedAt": "2026-12-12T12:04:09.000Z",
       "excerpt": "【有線新聞】塞爾維亞首都貝爾格萊德郊區有國防工業設施爆炸引發大火，最少7人死亡，逾千人受傷，有消防員殉職，數千",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "資料外洩｜菲臘牙科醫院病人預約系統遭入侵 涉約兩萬病人個人資料",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534325/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E8%8F%B2%E8%87%98%E7%89%99%E7%A7%91%E9%86%AB%E9%99%A2%E7%97%85%E4%BA%BA%E9%A0%90%E7%B4%84%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E6%B6%89",
-      "publishedAt": "2026-12-12T11:38:15.000Z",
-      "excerpt": "【有線新聞】香港大學菲臘牙科醫院病人預約系統遭入侵，約2萬病人個人資料疑外洩。 院方周二發現系統有未獲授權活動",
       "source": "有線新聞",
       "category": "Hong Kong"
     },
@@ -24534,19 +24560,27 @@
       "category": "Hong Kong"
     },
     {
-      "title": "珊瑚礁普查2026│海下灣珊瑚灘珊瑚覆蓋率近9成 全港最高 近2成普查地點錄珊瑚白化現象",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534247/%E7%8F%8A%E7%91%9A%E7%A4%81%E6%99%AE%E6%9F%A52026%E2%94%82%E6%B5%B7%E4%B8%8B%E7%81%A3%E7%8F%8A%E7%91%9A%E7%81%98%E7%8F%8A%E7%91%9A%E8%A6%86%E8%93%8B%E7%8E%87%E8%BF%919%E6%88%90-%E5%85%A8",
-      "publishedAt": "2026-12-12T08:27:18.000Z",
-      "excerpt": "漁護署公布「香港珊瑚礁普查2026」的普查結果，指出本港珊瑚今年整體健康狀況大致良好，物種多樣性維持高水平。",
-      "source": "有線新聞",
+      "title": "單車總會頒發35萬獎金表揚港隊運動員",
+      "url": "https://news.now.com/home/local/player?newsId=673039",
+      "publishedAt": "2026-12-12T13:24:26.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
-      "title": "深水埗運動場男子倒斃廁格｜跑友稱職員關門即熄燈催離場 陳凱欣批嚴重疏忽：責任不能外判",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534250/%E6%B7%B1%E6%B0%B4%E5%9F%97%E9%81%8B%E5%8B%95%E5%A0%B4%E7%94%B7%E5%AD%90%E5%80%92%E6%96%83%E5%BB%81%E6%A0%BC-%E8%B7%91%E5%8F%8B%E7%A8%B1%E8%81%B7%E5%93%A1%E9%97%9C%E9%96%80%E5%8D%B3%E7%86%84",
-      "publishedAt": "2026-12-12T08:24:30.000Z",
-      "excerpt": "【有線新聞】有在事發運動場跑步的市民表示，職員一到關門時間就會馬上關燈，叫跑步的人盡快離開。有立法會議員指事件",
-      "source": "有線新聞",
+      "title": "菲臘牙科醫院病人預約系統遭入侵 外洩3萬人資料",
+      "url": "https://news.now.com/home/local/player?newsId=673037",
+      "publishedAt": "2026-12-12T13:10:26.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "長沙灣鹹水管爆裂 路面嚴重損毀",
+      "url": "https://news.now.com/home/local/player?newsId=673036",
+      "publishedAt": "2026-12-12T13:06:26.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
@@ -24681,30 +24715,6 @@
       "title": "莫雅破紀錄五奪全球最佳騎師獎",
       "url": "https://news.now.com/home/local/player?newsId=673010",
       "publishedAt": "2026-12-12T07:18:40.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "李家超遊工展會花逾3400元購物 籲市民趁節日盡情消費",
-      "url": "https://news.now.com/home/local/player?newsId=673008",
-      "publishedAt": "2026-12-12T07:11:40.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "工展會開鑼 市民提早辦年貨 商戶料聖誕檔期生意升",
-      "url": "https://news.now.com/home/local/player?newsId=673007",
-      "publishedAt": "2026-12-12T07:08:40.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "水務署擬5年更換350公里高風險水管 首階段斥逾547億元 爆裂嚴重滲漏減兩至三成",
-      "url": "https://news.now.com/home/local/player?newsId=673006",
-      "publishedAt": "2026-12-12T07:04:40.000Z",
       "excerpt": "",
       "source": "Now 新聞",
       "category": "Hong Kong"
@@ -25033,7 +25043,7 @@
       "title": "Elite gather for billionaire heir Eric Fok’s wedding to actress Narana Erdyneeva",
       "url": "https://www.scmp.com/news/hong-kong/society/article/3377845/elite-gather-billionaire-heir-eric-foks-wedding-actress-narana-erdyneeva",
       "publishedAt": "2026-12-12T13:11:18.000Z",
-      "excerpt": "Hong Kong’s elite descended on Wan Chai on Saturday for the star-studded wedding of billionaire heir Eric Fok Kai-shan and Russian-Mongolian model and actress Narana Erdyneeva in one of the biggest society events of the year. The private reception at the luxury Grand Hyatt hotel drew a who’s who of ",
+      "excerpt": "Hong Kong’s elite descended on Wan Chai on Saturday for the star-studded wedding of billionaire heir Eric Fok Kai-shan and Russian-Mongolian model and actress Narana Erdyneeva in one of the biggest society events of the year. The private reception, attended by more than 800 guests, at the luxury Gra",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },

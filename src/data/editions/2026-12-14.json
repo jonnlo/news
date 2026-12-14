@@ -2,15 +2,23 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T04:17:24.457Z",
-  "collectedAt": "2026-12-14T04:17:24.457Z",
+  "generatedAt": "2026-12-14T05:17:26.561Z",
+  "collectedAt": "2026-12-14T05:17:26.561Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 75,
+  "sourcesUpdated": 73,
   "sourceErrors": [
+    {
+      "source": "Slashdot",
+      "error": "Source returned no recognizable stories"
+    },
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
     },
     {
       "source": "香港01",
@@ -24,6 +32,15 @@
       "kind": "hackernews",
       "count": 20,
       "stories": [
+        {
+          "title": "MIT professors envision a new university to address engineer shortage",
+          "url": "https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57",
+          "publishedAt": "2026-12-14T03:58:33.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50884989"
+        },
         {
           "title": "Show HN: A robot that physically operate an iPhone",
           "url": "https://github.com/physiclaw/PhysiClaw",
@@ -194,18 +211,9 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50876644"
-        },
-        {
-          "title": "Ask HN: Best podcasts of 2026?",
-          "url": "https://news.ycombinator.com/item?id=50876124",
-          "publishedAt": "2026-12-13T13:22:22.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50876124"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Verge",
@@ -374,7 +382,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "WIRED",
@@ -447,18 +455,18 @@
           "category": "Technology"
         },
         {
-          "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-          "url": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
-          "publishedAt": "2026-12-12T10:30:00.000Z",
-          "excerpt": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
-          "source": "WIRED",
-          "category": "Technology"
-        },
-        {
           "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
           "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
           "publishedAt": "2026-12-12T10:30:00.000Z",
           "excerpt": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+          "source": "WIRED",
+          "category": "Technology"
+        },
+        {
+          "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+          "url": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+          "publishedAt": "2026-12-12T10:30:00.000Z",
+          "excerpt": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
           "source": "WIRED",
           "category": "Technology"
         },
@@ -527,7 +535,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Ars Technica",
@@ -696,7 +704,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "MIT Technology Review",
@@ -865,7 +873,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "TechCrunch",
@@ -1034,7 +1042,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Next Web",
@@ -1133,7 +1141,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Slashdot",
@@ -1277,6 +1285,7 @@
           "sourceRole": "community"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
     },
     {
@@ -1285,6 +1294,39 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "Perimeter Compute, which builds GPU inference hubs in metro-area buildings for low-latency access to frontier models, raised a $41M seed led by Prelude Ventures (Ventureburn)",
+          "url": "https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/",
+          "publishedAt": "2026-12-14T04:55:00.000Z",
+          "excerpt": "Ventureburn : Perimeter Compute, which builds GPU inference hubs in metro-area buildings for low-latency access to frontier models, raised a $41M seed led by Prelude Ventures &nbsp; &mdash;&nbsp; Perimeter Compute Raises $41M Seed Funding&nbsp; &mdash;&nbsp; Perimeter Compute raises $41m in an overs",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261213/p31#a261213p31",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
+        {
+          "title": "Open-source AI model routing service LiteLLM raised $24.7M across seed and Series A led by Kleiner Perkins, and says it hit $25M in annual recurring revenue (Lucinda Shen/Axios)",
+          "url": "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing",
+          "publishedAt": "2026-12-14T04:35:00.000Z",
+          "excerpt": "Lucinda Shen / Axios : Open-source AI model routing service LiteLLM raised $24.7M across seed and Series A led by Kleiner Perkins, and says it hit $25M in annual recurring revenue &nbsp; &mdash;&nbsp; LiteLLM, which is developing an open-source routing service, raised $24.7 million in seed and Serie",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261213/p30#a261213p30",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
+        {
+          "title": "Dario Amodei says \"traditional technology\" people don't \"understand the nature\" of AI, and that he uses Claude for decisions but has no personal version of it (Joe Walsh/CBS News)",
+          "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+          "publishedAt": "2026-12-14T04:20:01.000Z",
+          "excerpt": "Joe Walsh / CBS News : Dario Amodei says &ldquo;traditional technology&rdquo; people don't &ldquo;understand the nature&rdquo; of AI, and that he uses Claude for decisions but has no personal version of it &nbsp; &mdash;&nbsp; Anthropic CEO Dario Amodei is one of the world's most influential voices ",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261213/p29#a261213p29",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
         {
           "title": "An interview with Dario Amodei on AI's existential risks, RSI speeding up model development by 20%+, Trump, staying ahead of China, biology progress, and more (Ross Douthat/CBS News)",
           "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
@@ -1416,42 +1458,9 @@
           "sourceUrl": "https://www.techmeme.com/261213/p17#a261213p17",
           "sourceRole": "curator",
           "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)",
-          "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
-          "publishedAt": "2026-12-13T17:30:01.000Z",
-          "excerpt": "Financial Times : Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules &nbsp; &mdash;&nbsp; Rules from Washington on access to chips and Nvidia scandal are complicating talks&nbsp; &mdash;&nbsp;",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261213/p16#a261213p16",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
-          "publishedAt": "2026-12-13T16:20:01.000Z",
-          "excerpt": "Mark Gurman / Bloomberg : A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more &nbsp; &mdash;&nbsp; Also: The company is working on a multitasking rethink for iOS 28. &hellip; Apple is planning it",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261213/p15#a261213p15",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer)",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-          "publishedAt": "2026-12-13T15:35:01.000Z",
-          "excerpt": "Bill Toulas / BleepingComputer : Researchers: planting &ldquo;game lures&rdquo; like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models &nbsp; &mdash;&nbsp; AI agents conducting security assessments of an AWS environment got sidetr",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261213/p14#a261213p14",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Engadget",
@@ -1640,7 +1649,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "TechRadar",
@@ -1694,19 +1703,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Serve up your perfect Christmas dinner on time every time with this beautiful app",
-          "url": "https://www.techradar.com/computing/websites-apps/serve-up-your-perfect-christmas-dinner-on-time-every-time-with-this-beautiful-app",
+          "title": "A subscription-free alternative to Samsung's TV art store is available for Apple TV 4K now",
+          "url": "https://www.techradar.com/televisions/streaming-devices/a-subscription-free-alternative-to-samsungs-the-frame-tv-art-store-is-available-for-any-tv-salon-is-an-apple-tv-4k-app-with-art-from-the-met-and-smithsonian-plus-nasa-imagery-and-more",
           "publishedAt": "2026-12-13T19:00:00.000Z",
-          "excerpt": "HomeScreen Heroes: Holiday Dinner Planner plans every element of a meal backward from the time you want to eat",
+          "excerpt": "The Salon app displays gorgeous paintings and photography on your Apple TV, with built-in burn-in protection for OLEDs.",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
         },
         {
-          "title": "A subscription-free alternative to Samsung's TV art store is available for Apple TV 4K now",
-          "url": "https://www.techradar.com/televisions/streaming-devices/a-subscription-free-alternative-to-samsungs-the-frame-tv-art-store-is-available-for-any-tv-salon-is-an-apple-tv-4k-app-with-art-from-the-met-and-smithsonian-plus-nasa-imagery-and-more",
+          "title": "Serve up your perfect Christmas dinner on time every time with this beautiful app",
+          "url": "https://www.techradar.com/computing/websites-apps/serve-up-your-perfect-christmas-dinner-on-time-every-time-with-this-beautiful-app",
           "publishedAt": "2026-12-13T19:00:00.000Z",
-          "excerpt": "The Salon app displays gorgeous paintings and photography on your Apple TV, with built-in burn-in protection for OLEDs.",
+          "excerpt": "HomeScreen Heroes: Holiday Dinner Planner plans every element of a meal backward from the time you want to eat",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
@@ -1739,19 +1748,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "‘It’s physics’ — inside the remarkable technology powering Disney World’s nighttime spectaculars",
-          "url": "https://www.techradar.com/science/engineering/its-physics-inside-the-remarkable-real-time-rendering-technology-disney-world-uses-to-bring-cinderella-castle-to-life",
+          "title": "TEAC has two new turntables with a 'knife-edge' tonearm — pick between direct drive or belt-driven",
+          "url": "https://www.techradar.com/audio/turntables/japanese-hi-fi-great-teac-has-two-new-turntables-with-a-knife-edge-tonearm-you-just-choose-if-you-want-direct-drive-or-belt-driven",
           "publishedAt": "2026-12-13T18:00:00.000Z",
-          "excerpt": "We went behind the scenes at Walt Disney World with Disney Live Entertainment’s John Blair and Ali Cutaio to explore how real-time rendering, game engine technology, and the physics of light and color help Disney’s artists bring Cinderella Castle to life — all without leaving their desks.",
+          "excerpt": "TEAC is launching two new turntables, the direct drive TN-4DX and the belt-driven TN-3BX. Both feature a specially designed \"knife-edge\" tonearm",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
         },
         {
-          "title": "TEAC has two new turntables with a 'knife-edge' tonearm — pick between direct drive or belt-driven",
-          "url": "https://www.techradar.com/audio/turntables/japanese-hi-fi-great-teac-has-two-new-turntables-with-a-knife-edge-tonearm-you-just-choose-if-you-want-direct-drive-or-belt-driven",
+          "title": "‘It’s physics’ — inside the remarkable technology powering Disney World’s nighttime spectaculars",
+          "url": "https://www.techradar.com/science/engineering/its-physics-inside-the-remarkable-real-time-rendering-technology-disney-world-uses-to-bring-cinderella-castle-to-life",
           "publishedAt": "2026-12-13T18:00:00.000Z",
-          "excerpt": "TEAC is launching two new turntables, the direct drive TN-4DX and the belt-driven TN-3BX. Both feature a specially designed \"knife-edge\" tonearm",
+          "excerpt": "We went behind the scenes at Walt Disney World with Disney Live Entertainment’s John Blair and Ali Cutaio to explore how real-time rendering, game engine technology, and the physics of light and color help Disney’s artists bring Cinderella Castle to life — all without leaving their desks.",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
@@ -1775,19 +1784,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Nuance Audio is using smart glasses as a certified medical device",
-          "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/we-see-the-growth-of-smart-glasses-as-a-positive-development-smart-glasses-maker-nuance-audios-global-head-on-how-innovation-in-the-space-is-a-good-thing-when-it-is-used-responsibly",
+          "title": "Aptera's solar-powered car finally enters production after 20-year wait",
+          "url": "https://www.techradar.com/transport/hybrid-electric-vehicles/apteras-solar-powered-car-finally-enters-production-after-20-year-wait-ultra-efficient-ev-gives-you-40-miles-of-free-motoring-a-day-from-sunlight-alone",
           "publishedAt": "2026-12-13T15:00:00.000Z",
-          "excerpt": "How Nuance Audio is using smart glasses as a certified medical device.",
+          "excerpt": "After two decades of development, Aptera's solar-powered car enters production and it can deliver 40-miles a day from the sun's rays alone",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
         },
         {
-          "title": "Aptera's solar-powered car finally enters production after 20-year wait",
-          "url": "https://www.techradar.com/transport/hybrid-electric-vehicles/apteras-solar-powered-car-finally-enters-production-after-20-year-wait-ultra-efficient-ev-gives-you-40-miles-of-free-motoring-a-day-from-sunlight-alone",
+          "title": "Nuance Audio is using smart glasses as a certified medical device",
+          "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/we-see-the-growth-of-smart-glasses-as-a-positive-development-smart-glasses-maker-nuance-audios-global-head-on-how-innovation-in-the-space-is-a-good-thing-when-it-is-used-responsibly",
           "publishedAt": "2026-12-13T15:00:00.000Z",
-          "excerpt": "After two decades of development, Aptera's solar-powered car enters production and it can deliver 40-miles a day from the sun's rays alone",
+          "excerpt": "How Nuance Audio is using smart glasses as a certified medical device.",
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
@@ -1829,7 +1838,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "9to5Mac",
@@ -2018,7 +2027,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Humanist Review",
@@ -2207,7 +2216,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "It’s Nice That",
@@ -2396,7 +2405,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Fast Company",
@@ -2540,7 +2549,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Creative Bloq",
@@ -2729,7 +2738,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Sidebar",
@@ -2938,7 +2947,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Creative Boom",
@@ -3107,7 +3116,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3276,7 +3285,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Creative Independent",
@@ -3365,7 +3374,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3534,7 +3543,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "A List Apart",
@@ -3703,7 +3712,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Them",
@@ -3892,7 +3901,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4045,6 +4054,15 @@
           "sourceRole": "publisher"
         },
         {
+          "title": "The Noho Sistine Chapel",
+          "url": "http://www.curbed.com/article/noho-loft-simone-bodmer-turner-ceiling.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+          "publishedAt": "2026-12-12T12:00:53.000Z",
+          "excerpt": "Even the ceiling in an art collector’s loft is a masterpiece.",
+          "source": "New York Magazine (Intelligencer)",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
           "title": "Cinematrix No. 991: December 12, 2026",
           "url": "http://www.vulture.com/article/daily-movie-grid-trivia-game-cinematrix-991.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
           "publishedAt": "2026-12-12T10:00:00.000Z",
@@ -4070,18 +4088,9 @@
           "source": "New York Magazine (Intelligencer)",
           "category": "Culture",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "The 9 Most-Read ‘Sex Diaries’ of 2026",
-          "url": "http://www.thecut.com/article/best-sex-diaries-of-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-          "publishedAt": "2026-12-12T00:00:47.000Z",
-          "excerpt": "A look back at some of this year’s wildest, strangest, hottest stories from anonymous strangers.",
-          "source": "New York Magazine (Intelligencer)",
-          "category": "Culture",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Atlantic",
@@ -4270,7 +4279,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The New Yorker",
@@ -4459,7 +4468,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Hyperallergic",
@@ -4694,7 +4703,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Vox",
@@ -4883,7 +4892,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5072,7 +5081,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Conversation",
@@ -5241,7 +5250,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Pew Research Center",
@@ -5410,7 +5419,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "404 Media",
@@ -5539,7 +5548,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Undark",
@@ -5638,7 +5647,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5827,7 +5836,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Noema",
@@ -6016,7 +6025,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "n+1",
@@ -6205,6 +6214,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
     },
     {
@@ -6310,7 +6320,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Quietus",
@@ -6479,7 +6489,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "BFI",
@@ -6648,7 +6658,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6817,7 +6827,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -6986,7 +6996,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Colossal",
@@ -7175,7 +7185,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Pudding",
@@ -7344,7 +7354,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7513,7 +7523,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7642,7 +7652,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Five Books",
@@ -7811,7 +7821,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Book Marks",
@@ -7980,7 +7990,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "London Review of Books",
@@ -8169,7 +8179,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Millions",
@@ -8338,7 +8348,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Literary Hub",
@@ -8507,7 +8517,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Rumpus",
@@ -8696,7 +8706,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8865,7 +8875,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Electric Literature",
@@ -9034,7 +9044,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Paris Review",
@@ -9123,7 +9133,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Offing",
@@ -9312,7 +9322,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Words Without Borders",
@@ -9501,7 +9511,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Mekong Review",
@@ -9690,7 +9700,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "The Marginalian",
@@ -9859,7 +9869,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Daily Nous",
@@ -10028,7 +10038,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Aeon",
@@ -10197,7 +10207,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Psyche",
@@ -10251,19 +10261,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Your daydreams are stranger than you think",
-          "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+          "title": "Someone else’s war",
+          "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
           "publishedAt": "2026-12-08T11:00:00.000Z",
-          "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
+          "excerpt": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
         },
         {
-          "title": "Someone else’s war",
-          "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
+          "title": "Your daydreams are stranger than you think",
+          "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
           "publishedAt": "2026-12-08T11:00:00.000Z",
-          "excerpt": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
+          "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
@@ -10359,19 +10369,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "What exile was like for the first people called ‘refugees’",
-          "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+          "title": "There and back",
+          "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
           "publishedAt": "2026-11-26T11:00:00.000Z",
-          "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
+          "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
         },
         {
-          "title": "There and back",
-          "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+          "title": "What exile was like for the first people called ‘refugees’",
+          "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
           "publishedAt": "2026-11-26T11:00:00.000Z",
-          "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
+          "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
@@ -10386,7 +10396,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Tricycle",
@@ -10555,7 +10565,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10700,7 +10710,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Kottke",
@@ -10909,7 +10919,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Longreads",
@@ -11118,7 +11128,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Waxy",
@@ -11347,7 +11357,7 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "MetaFilter",
@@ -11473,7 +11483,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11662,7 +11672,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Dense Discovery",
@@ -11871,7 +11881,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "香港01",
@@ -12050,6 +12060,62 @@
       "count": 20,
       "stories": [
         {
+          "title": "加拿大前總理馬丁逝世 享年88歲 曾推動成立G20",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534681/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%89%8D%E7%B8%BD%E7%90%86%E9%A6%AC%E4%B8%81%E9%80%9D%E4%B8%96-%E4%BA%AB%E5%B9%B488%E6%AD%B2-%E6%9B%BE%E6%8E%A8%E5%8B%95%E6%88%90%E7%AB%8Bg20",
+          "publishedAt": "2026-12-14T04:49:17.000Z",
+          "excerpt": "【有線新聞】推動成立二十國集團峰會的加拿大前總理馬丁逝世，終年88歲。 家人發聲明，馬丁周日在家人陪伴下安詳離",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "中廣核浙江三澳核電2號機組首次併網成功",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/534687/%E4%B8%AD%E5%BB%A3%E6%A0%B8%E6%B5%99%E6%B1%9F%E4%B8%89%E6%BE%B3%E6%A0%B8%E9%9B%BB2%E8%99%9F%E6%A9%9F%E7%B5%84%E9%A6%96%E6%AC%A1%E4%BD%B5%E7%B6%B2%E6%88%90%E5%8A%9F",
+          "publishedAt": "2026-12-14T04:49:14.000Z",
+          "excerpt": "【有線新聞】長三角首個「華龍一號」核電項目、中廣核浙江三澳核電2號機組首次併網成功，意味著機組已具備向電網輸電",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "周末新盤成交回落逾六成 二手成交全數向下",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/534639/%E5%91%A8%E6%9C%AB%E6%96%B0%E7%9B%A4%E6%88%90%E4%BA%A4%E5%9B%9E%E8%90%BD%E9%80%BE%E5%85%AD%E6%88%90-%E4%BA%8C%E6%89%8B%E6%88%90%E4%BA%A4%E5%85%A8%E6%95%B8%E5%90%91%E4%B8%8B",
+          "publishedAt": "2026-12-14T04:49:10.000Z",
+          "excerpt": "【有線新聞】加息後首個周末，樓市明顯靜局，一手市場過去兩日成交跌至約50宗，按周大減逾六成。二手市場方面，代理",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "錦綉花園失水｜業主質疑調查報告不準確 重申願集資 冀水務署跟進工程",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534674/%E9%8C%A6%E7%B6%89%E8%8A%B1%E5%9C%92%E5%A4%B1%E6%B0%B4-%E6%A5%AD%E4%B8%BB%E8%B3%AA%E7%96%91%E8%AA%BF%E6%9F%A5%E5%A0%B1%E5%91%8A%E4%B8%8D%E6%BA%96%E7%A2%BA-%E9%87%8D%E7%94%B3%E9%A1%98",
+          "publishedAt": "2026-12-14T04:42:50.000Z",
+          "excerpt": "【有線新聞】錦綉花園失水報告，錦綉花園小業主權益聯會認為水務署專家小組調查不準確。 聯會由1,000戶業主組成",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "Meta疑爆全球死機潮 WhatsApp、FB、IG、Muse AI服務異常",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534701/meta%E7%96%91%E5%85%A8%E7%90%83%E6%AD%BB%E6%A9%9F%E6%BD%AE-whatsapp-muse-ai%E6%9C%8D%E5%8B%99%E7%95%B0%E5%B8%B8",
+          "publishedAt": "2026-12-14T04:38:48.000Z",
+          "excerpt": "【有線新聞】社交媒體巨頭Meta旗下多個平台今日（14日）中午疑爆發全球性大規模服務異常，影響範圍涵蓋 Wha",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "英國政府據報考慮大幅提高中國車進口關稅",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/534672/%E8%8B%B1%E5%9C%8B%E6%94%BF%E5%BA%9C%E6%93%9A%E5%A0%B1%E8%80%83%E6%85%AE%E5%A4%A7%E5%B9%85%E6%8F%90%E9%AB%98%E4%B8%AD%E5%9C%8B%E8%BB%8A%E9%80%B2%E5%8F%A3%E9%97%9C%E7%A8%85",
+          "publishedAt": "2026-12-14T04:27:23.000Z",
+          "excerpt": "【有線新聞】英國政府據報考慮大幅提高中國車的進口關稅。 泰晤士報引述消息指，英國政府正在考慮大幅提高目前只有1",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "市場料日本加息0.25厘再創逾三十一年高位 分析：短期難扭轉日圓弱勢",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/534679/%E5%B8%82%E5%A0%B4%E6%96%99%E6%97%A5%E6%9C%AC%E5%8A%A0%E6%81%AF0-25%E5%8E%98%E5%86%8D%E5%89%B5%E9%80%BE%E4%B8%89%E5%8D%81%E4%B8%80%E5%B9%B4%E9%AB%98%E4%BD%8D-%E5%88%86%E6%9E%90",
+          "publishedAt": "2026-12-14T04:24:43.000Z",
+          "excerpt": "【有線新聞】日本央行本周議息，市場預期利率將升至1.5厘，再創逾三十一年高位。有分析認為日本加息短期難以扭轉日",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
           "title": "習近平抵美出席G20峰會 料周二將晤特朗普",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534670/%E7%BF%92%E8%BF%91%E5%B9%B3%E6%8A%B5%E7%BE%8E%E5%87%BA%E5%B8%ADg20%E5%B3%B0%E6%9C%83-%E6%96%99%E5%91%A8%E4%BA%8C%E5%B0%87%E6%99%A4%E7%89%B9%E6%9C%97%E6%99%AE",
           "publishedAt": "2026-12-14T04:17:02.000Z",
@@ -12098,10 +12164,10 @@
           "category": "Hong Kong"
         },
         {
-          "title": "甘肅會寧縣5.8級地震 增至39人遇難",
+          "title": "甘肅會寧縣5.8級地震 增至39人遇難 習近平：全力做好搜救",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534617/%E7%94%98%E8%82%85%E6%9C%83%E5%AF%A7%E7%B8%A35-8%E7%B4%9A%E5%9C%B0%E9%9C%87-%E5%A2%9E%E8%87%B339%E4%BA%BA%E9%81%87%E9%9B%A3",
           "publishedAt": "2026-12-14T02:35:27.000Z",
-          "excerpt": "【有線新聞】甘肅會寧縣5.8級地震，遇難人數增至39人。 內媒報道，截至今早（14日）10時，地震已造成甘肅3",
+          "excerpt": "【有線新聞】甘肅白銀市會寧縣發生5.8級地震，造成甘肅和寧夏至少39人死亡，另外有88人受傷。受暴雪影響部分道",
           "source": "有線新聞",
           "category": "Hong Kong"
         },
@@ -12152,65 +12218,9 @@
           "excerpt": "【有線新聞】鄰近英國利物浦市中心有一個「地下迷宮」，更可以玩「尋寶」遊戲。 這個「地下迷宮」距離地面約18米，",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "塞爾維亞炸藥廠爆炸｜增至14死 政府加強全國軍事、國防設施保安",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534583/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%82%B8%E8%97%A5%E5%BB%A0%E7%88%86%E7%82%B8-%E5%A2%9E%E8%87%B314%E6%AD%BB-%E6%94%BF%E5%BA%9C%E5%8A%A0%E5%BC%B7%E5%85%A8%E5%9C%8B%E8%BB%8D%E4%BA%8B",
-          "publishedAt": "2026-12-13T23:36:52.000Z",
-          "excerpt": "【有線新聞】塞爾維亞國防工業設施爆炸大火，增至14人死亡，政府加強全國所有軍事及國防設施保安。 首都貝爾格萊德",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "習近平抵美國邁阿密 將出席二十國集團峰會",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534580/%E7%BF%92%E8%BF%91%E5%B9%B3%E6%8A%B5%E7%BE%8E%E5%9C%8B%E9%82%81%E9%98%BF%E5%AF%86-%E5%B0%87%E5%87%BA%E5%B8%AD%E4%BA%8C%E5%8D%81%E5%9C%8B%E9%9B%86%E5%9C%98%E5%B3%B0%E6%9C%83",
-          "publishedAt": "2026-12-13T23:02:20.000Z",
-          "excerpt": "【有線新聞】國家主席習近平抵達美國邁阿密，準備出席一連兩天的二十國集團峰會。 習近平步出機艙艙門和美方官員握手",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "樓盤傳真 12/12/2026",
-          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/534101/%E6%A8%93%E7%9B%A4%E5%82%B3%E7%9C%9F-12-12-2026",
-          "publishedAt": "2026-12-13T22:00:37.000Z",
-          "excerpt": "《樓盤傳真》同大家傾下美國聯儲局再度加息0.25厘，而香港銀行今次才跟加0.125厘，對於即將來臨的2027年",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "講樓•港市｜本港息魔重臨 2027年樓市升定跌？",
-          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/534107/%E8%AC%9B%E6%A8%93%E6%B8%AF%E5%B8%82-%E6%9C%AC%E6%B8%AF%E6%81%AF%E9%AD%94%E9%87%8D%E8%87%A8-2027%E5%B9%B4%E6%A8%93%E5%B8%82%E5%8D%87%E5%AE%9A%E8%B7%8C",
-          "publishedAt": "2026-12-13T22:00:35.000Z",
-          "excerpt": "香港正式踏入加息周期，樓市正面對新一輪考驗，會如何影響每一位供樓人士？有經絡按揭轉介首席副總裁曹德明為大家想辦",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "世界羽聯巡迴賽總決賽 安東臣輕取法漢 男單封王",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534567/%E4%B8%96%E7%95%8C%E7%BE%BD%E8%81%AF%E5%B7%A1%E8%BF%B4%E8%B3%BD%E7%B8%BD%E6%B1%BA%E8%B3%BD-%E5%AE%89%E6%9D%B1%E8%87%A3%E8%BC%95%E5%8F%96%E6%B3%95%E6%BC%A2-%E7%94%B7%E5%96%AE%E5%B0%81",
-          "publishedAt": "2026-12-13T15:07:23.000Z",
-          "excerpt": "【有線新聞】世界羽聯巡迴賽總決賽，安東臣奪得男單冠軍。 這位淺色衫的丹麥球手面對印尼的法漢，這球贏得有點運氣，",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "港超｜東方3比3逼和傑志",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534552/%E6%B8%AF%E8%B6%85-%E6%9D%B1%E6%96%B93%E6%AF%943%E9%80%BC%E5%92%8C%E5%82%91%E5%BF%97",
-          "publishedAt": "2026-12-13T14:59:45.000Z",
-          "excerpt": "【有線新聞】港超，東方補時靠林衍廷建功，逼和傑志3比3。 艾華頓開角球，利亞拿頂入，白衫傑志18分鐘領先。傑志",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "資料外洩｜蘇黎世保險客戶資料疑放「暗網」兜售 專家：販賣近期趨普遍",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534560/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E8%98%87%E9%BB%8E%E4%B8%96%E4%BF%9D%E9%9A%AA%E5%AE%A2%E6%88%B6%E8%B3%87%E6%96%99%E7%96%91%E6%94%BE-%E6%9A%97%E7%B6%B2-%E5%85%9C%E5%94%AE",
-          "publishedAt": "2026-12-13T14:50:53.000Z",
-          "excerpt": "【有線新聞】再有金融機構的資料懷疑被人在「暗網」出售。 有電腦保安專家在「暗網」論壇發現，有人出售聲稱是蘇黎世",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Now 新聞",
@@ -12218,6 +12228,30 @@
       "kind": "nownews",
       "count": 20,
       "stories": [
+        {
+          "title": "首11個月逾5000萬人次旅客訪港超去年全年水平 按年增12%",
+          "url": "https://news.now.com/home/local/player?newsId=673192",
+          "publishedAt": "2026-12-14T04:51:30.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "李家超：不允許遇到難點就繞道退縮 更不允許把說了當成做了",
+          "url": "https://news.now.com/home/local/player?newsId=673189",
+          "publishedAt": "2026-12-14T04:37:27.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "謝春濤：國家與腐敗水火不容 絕不容忍搞團伙破壞黨的團結統一行為",
+          "url": "https://news.now.com/home/local/player?newsId=673188",
+          "publishedAt": "2026-12-14T04:35:27.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "科大校長葉玉如獲續任五年 至2032年10月",
           "url": "https://news.now.com/home/local/player?newsId=673178",
@@ -12353,33 +12387,9 @@
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "大鳴大放｜洪水橋產業園發展(二)",
-          "url": "https://news.now.com/home/local/player?newsId=673068",
-          "publishedAt": "2026-12-13T11:01:00.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "大鳴大放｜洪水橋產業園發展(一)",
-          "url": "https://news.now.com/home/local/player?newsId=673067",
-          "publishedAt": "2026-12-13T11:00:00.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "香港國際棍網球六人賽 港隊女子組摘亞 男子組奪季",
-          "url": "https://news.now.com/home/local/player?newsId=673115",
-          "publishedAt": "2026-12-13T10:25:31.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12548,7 +12558,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12556,6 +12566,30 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "中原地產認為加息對置業帶來心理壓力大過實質影響",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881444-20261214.htm",
+          "publishedAt": "2026-12-14T04:34:06.000Z",
+          "excerpt": "中原及美聯過去兩日10大二手屋苑各錄得3宗成交，較之前一個周末跌約70%。據市場消息，周末錄得逾50宗一手成交，較前一周減少近65%，深水埗醫局街一個現樓項目首輪推出88伙，暫時賣出大約一半。 中原地產亞太區副主席兼住宅部總裁陳永傑指出，從第3季開始，樓市交投逐漸回落，上星期本港主要銀行公布上調最優惠利率0.125厘，買家明顯更趨觀望。但他認為，加息主要帶來心理壓力，大過實質影響，待市場消化，加上內地客重投樓市，估計發展商在聖誕節過後會加快推盤。 他預計，在缺乏大型新盤下，本月一手交投將回落至不足1000宗，大約600至800宗，全年一手成交或較去年減少5%至8%，全年大約1.9萬宗。二手盤源",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "謝春濤：黨越是堅強有力、先進純潔 一國兩制越能行穩致遠",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881442-20261214.htm",
+          "publishedAt": "2026-12-14T04:27:05.000Z",
+          "excerpt": "特區政府舉辦中共二十屆五中全會精神宣講會，中央宣講團成員、中央黨校（國家行政學院）分管日常工作的副校長（副院長) 謝春濤表示，今次全會處理34名嚴重違紀違法的原中央委員、原候補中央委員，形容深受教育和震撼。他表示，黨越是堅強有力、先進純潔，一國兩制越能行穩致遠，港澳繁榮穩定就越有保障。 另一名中央宣講團成員、中國工程院黨組書記、院長張玉卓表示，香港是科技創新的重要陣地，中國工程院將全力支持香港建設國際創新科技中心。",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "恒指半日升38點 汽車股造好",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881441-20261214.htm",
+          "publishedAt": "2026-12-14T04:18:31.000Z",
+          "excerpt": "港股反覆靠穩，恒指升幅曾收窄至4點，最多升逾160點，中午收報22265點，升38點，升幅0.17%，成交額逾970億元。 科技指數報3611點，升1.43%。金融及公用分類指數都跌逾1%。 汽車股顯著造好，理想、比亞迪及吉利汽車升逾4%至近8%，長城汽車大升逾12%。 內需、內房股亦上升。 編輯：宋家樑",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "上月訪港旅客按年增11% 今年首11個月旅客超越去年全年",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1881440-20261214.htm",
@@ -12568,7 +12602,7 @@
           "title": "李家超：要以從嚴高標準自我完善 全面提升管治效能",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1881437-20261214.htm",
           "publishedAt": "2026-12-14T03:50:54.000Z",
-          "excerpt": "",
+          "excerpt": "行政長官李家超在中共二十屆五中全會精神宣講會總結發言表示，國家從嚴治黨，對香港特區的治理實踐，具重要啟發及指導作用。他說，「從嚴」精神為要全面提升管治隊伍的執行力，堵塞制度漏洞，切實破解阻礙香港發展、影響市民福祉的深層次矛盾，推動香港改革創新。 李家超指出，「從嚴」二字於香港特區的管治實踐，就是要大家走出「舒適圈」，不允許遇到難點就繞道、退縮，更不允許將「說了」當成「做了」、將「部署」當成「落了地」；要落實「愛國者治港」，最終檢驗標準是能否交出實質成績單。 他重申，要以「從嚴」的高標準自我完善，全面提升管治效能，讓一國兩制實踐於邁向回歸30周年的重要時刻，譜寫新篇章。 李家超提到，自上任以來，",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
         },
@@ -12691,33 +12725,9 @@
           "excerpt": "東區一名64歲有長期病患的女子，感染大鼠戊型肝炎。食環署表示高度關注，今日繼續在患者曾到訪的柴灣新翠商場內的食物業處所，採取防治鼠患措施及執法行動，並進一步擴大巡查範圍至商場內其他食物業處所，共巡查19間食物業處所，並就違規情況提出10宗檢控。 署方指，自上周五起已在柴灣區展開大規模排查及源頭治理行動，累計向食物業處所提出16宗檢控，發出5張「消除蟲鼠通知書」及1張「規定食物業處所改善清潔狀況及維修通知」。 署方又說，上周五起已先後3次在涉事4間餐廳及1間超級市場、樂翠台、新翠商場、環翠商場及康翠台的垃圾收集站，以及高威廣場地下公用部分，進行徹底清潔及消毒，向屋苑及商場的管理處或業主立案法團發",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "【重溫】2026年12月13日新聞天地",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881362-20261213.htm",
-          "publishedAt": "2026-12-13T11:25:23.000Z",
-          "excerpt": "詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "消防處稱抵長沙灣道工業意外地盤後未有發現有害氣體洩漏",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881365-20261213.htm",
-          "publishedAt": "2026-12-13T11:10:42.000Z",
-          "excerpt": "長沙灣道一個地盤早上發生的1死1傷工業意外，消防處表示，到場後曾使用氣體探測器檢測，未有發現有害氣體洩漏。 處方表示，行動中救出兩名男子，其中一人經現場治理後送院救治，另一人則當場證實不治。事故原因有待相關部門進一步調查。 勞工處表示，正就意外原因展開調查。 編輯：陳曉慶",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "食環署本月下旬將全面推展打擊網購包裹阻街執法計劃",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881364-20261213.htm",
-          "publishedAt": "2026-12-13T11:09:04.000Z",
-          "excerpt": "食環署表示，本月下旬將全面推展打擊網購包裹阻街執法計劃。而自今年11月中起，署方在九龍城區推行試驗執法計劃，截至剛過去的星期四，已就包裹阻礙公眾地方發出5張定額罰款通知書。 署方在社交專頁表示，在街上分拆及分發包裹，造成阻街問題，甚至阻礙行人通道及消防設施、影響交通安全，並帶來火警隱患。食環署高度重視有關問題，將積極採取行動，保障公眾地方暢通及市民安全。 署方指，九龍城區推行試驗執法計劃後，區內受關注地點的包裹阻街問題已解決。由本月下旬起，將陸續把試驗執法計劃推展至全港各區。署方會先加強宣傳教育，提醒物流營辦商及前線派遞人員立即改善作業方式，並在宣傳教育後果斷採取執法行動，打擊不當物流作業造成",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "South China Morning Post",
@@ -12725,6 +12735,22 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "HKUST reappoints Nancy Ip as president for second 5-year term",
+          "url": "https://www.scmp.com/news/hong-kong/education/article/3377952/hkust-reappoints-nancy-ip-president-second-5-year-term",
+          "publishedAt": "2026-12-14T04:45:38.000Z",
+          "excerpt": "The Hong Kong University of Science and Technology (HKUST) has reappointed neuroscientist Nancy Ip Yuk-yu as president for a second five-year term, with the governing council praising her role in helping the institution secure authorities’ approval to establish the city’s third medical school. Upon ",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "Take plenum’s spirit of ‘strict discipline’ to heart, John Lee tells officials",
+          "url": "https://www.scmp.com/news/hong-kong/politics/article/3377944/take-plenums-spirit-strict-discipline-heart-john-lee-tells-officials",
+          "publishedAt": "2026-12-14T04:26:38.000Z",
+          "excerpt": "Hong Kong’s governing team must uphold strict discipline and boost efficiency as the city implements its first five-year plan, the chief executive has said, calling these, along with a strong sense of responsibility, the qualities local governance needs the most. Speaking at a seminar on promoting t",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
         {
           "title": "Temperatures below 10 degrees Celsius expected in 6 Hong Kong districts early next week",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3377936/temperatures-below-10-degrees-celsius-expected-6-hong-kong-districts-early-next-week",
@@ -12868,25 +12894,9 @@
           "excerpt": "Hong Kong’s finance chief has pledged that the current administration’s final budget will fund initiatives under the city’s first five-year plan and back innovation to drive economic growth and improve livelihoods. Financial Secretary Paul Chan Mo-po made the remarks on Sunday as the government laun",
           "source": "South China Morning Post",
           "category": "Hong Kong"
-        },
-        {
-          "title": "Central Asian, African firms look to Hong Kong for modular building know-how",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3377873/central-asian-african-firms-look-hong-kong-modular-building-know-how",
-          "publishedAt": "2026-12-13T07:00:07.000Z",
-          "excerpt": "Overseas businesses, including from Central Asia and Africa, have visited Hong Kong to learn about a prefabricated building technique and explore investment opportunities, a trend that may help local builders tap into foreign markets, a government official has said. Joseph Lo Kwok-kuen, head of the ",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "MTR services back to normal after foreign object cleared from overhead lines",
-          "url": "https://www.scmp.com/news/hong-kong/transport/article/3377874/journeys-hong-kongs-tsuen-wan-line-delayed-after-object-caught-power-lines",
-          "publishedAt": "2026-12-13T05:57:52.000Z",
-          "excerpt": "Train services between Central and Tsuen Wan are returning to normal on Sunday afternoon, after a foreign object on the overhead lines caused delays of about an hour, Hong Kong’s rail operator has said. At around 12.50pm, the MTR Corporation said journeys between Central and Tsuen Wan were taking 15",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13055,10 +13065,19 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-14T04:17:24.457Z"
+      "lastSuccessfulAt": "2026-12-14T05:17:26.561Z"
     }
   ],
   "stories": [
+    {
+      "title": "MIT professors envision a new university to address engineer shortage",
+      "url": "https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57",
+      "publishedAt": "2026-12-14T03:58:33.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50884989"
+    },
     {
       "title": "Show HN: A robot that physically operate an iPhone",
       "url": "https://github.com/physiclaw/PhysiClaw",
@@ -13229,15 +13248,6 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=50876644"
-    },
-    {
-      "title": "Ask HN: Best podcasts of 2026?",
-      "url": "https://news.ycombinator.com/item?id=50876124",
-      "publishedAt": "2026-12-13T13:22:22.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50876124"
     },
     {
       "title": "Justice made more music for GTA VI than the rest of their albums combined",
@@ -13464,18 +13474,18 @@
       "category": "Technology"
     },
     {
-      "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-      "url": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
-      "publishedAt": "2026-12-12T10:30:00.000Z",
-      "excerpt": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
-      "source": "WIRED",
-      "category": "Technology"
-    },
-    {
       "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
       "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
       "publishedAt": "2026-12-12T10:30:00.000Z",
       "excerpt": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "source": "WIRED",
+      "category": "Technology"
+    },
+    {
+      "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+      "url": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+      "publishedAt": "2026-12-12T10:30:00.000Z",
+      "excerpt": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
       "source": "WIRED",
       "category": "Technology"
     },
@@ -14249,6 +14259,39 @@
       "sourceRole": "community"
     },
     {
+      "title": "Perimeter Compute, which builds GPU inference hubs in metro-area buildings for low-latency access to frontier models, raised a $41M seed led by Prelude Ventures (Ventureburn)",
+      "url": "https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/",
+      "publishedAt": "2026-12-14T04:55:00.000Z",
+      "excerpt": "Ventureburn : Perimeter Compute, which builds GPU inference hubs in metro-area buildings for low-latency access to frontier models, raised a $41M seed led by Prelude Ventures &nbsp; &mdash;&nbsp; Perimeter Compute Raises $41M Seed Funding&nbsp; &mdash;&nbsp; Perimeter Compute raises $41m in an overs",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261213/p31#a261213p31",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
+      "title": "Open-source AI model routing service LiteLLM raised $24.7M across seed and Series A led by Kleiner Perkins, and says it hit $25M in annual recurring revenue (Lucinda Shen/Axios)",
+      "url": "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing",
+      "publishedAt": "2026-12-14T04:35:00.000Z",
+      "excerpt": "Lucinda Shen / Axios : Open-source AI model routing service LiteLLM raised $24.7M across seed and Series A led by Kleiner Perkins, and says it hit $25M in annual recurring revenue &nbsp; &mdash;&nbsp; LiteLLM, which is developing an open-source routing service, raised $24.7 million in seed and Serie",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261213/p30#a261213p30",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
+      "title": "Dario Amodei says \"traditional technology\" people don't \"understand the nature\" of AI, and that he uses Claude for decisions but has no personal version of it (Joe Walsh/CBS News)",
+      "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+      "publishedAt": "2026-12-14T04:20:01.000Z",
+      "excerpt": "Joe Walsh / CBS News : Dario Amodei says &ldquo;traditional technology&rdquo; people don't &ldquo;understand the nature&rdquo; of AI, and that he uses Claude for decisions but has no personal version of it &nbsp; &mdash;&nbsp; Anthropic CEO Dario Amodei is one of the world's most influential voices ",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261213/p29#a261213p29",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
       "title": "An interview with Dario Amodei on AI's existential risks, RSI speeding up model development by 20%+, Trump, staying ahead of China, biology progress, and more (Ross Douthat/CBS News)",
       "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
       "publishedAt": "2026-12-14T04:10:00.000Z",
@@ -14377,39 +14420,6 @@
       "source": "Techmeme",
       "category": "Technology",
       "sourceUrl": "https://www.techmeme.com/261213/p17#a261213p17",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)",
-      "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
-      "publishedAt": "2026-12-13T17:30:01.000Z",
-      "excerpt": "Financial Times : Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules &nbsp; &mdash;&nbsp; Rules from Washington on access to chips and Nvidia scandal are complicating talks&nbsp; &mdash;&nbsp;",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261213/p16#a261213p16",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
-      "publishedAt": "2026-12-13T16:20:01.000Z",
-      "excerpt": "Mark Gurman / Bloomberg : A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more &nbsp; &mdash;&nbsp; Also: The company is working on a multitasking rethink for iOS 28. &hellip; Apple is planning it",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261213/p15#a261213p15",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer)",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "publishedAt": "2026-12-13T15:35:01.000Z",
-      "excerpt": "Bill Toulas / BleepingComputer : Researchers: planting &ldquo;game lures&rdquo; like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models &nbsp; &mdash;&nbsp; AI agents conducting security assessments of an AWS environment got sidetr",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261213/p14#a261213p14",
       "sourceRole": "curator",
       "discoveryChannel": "curator:Techmeme"
     },
@@ -14639,19 +14649,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Serve up your perfect Christmas dinner on time every time with this beautiful app",
-      "url": "https://www.techradar.com/computing/websites-apps/serve-up-your-perfect-christmas-dinner-on-time-every-time-with-this-beautiful-app",
+      "title": "A subscription-free alternative to Samsung's TV art store is available for Apple TV 4K now",
+      "url": "https://www.techradar.com/televisions/streaming-devices/a-subscription-free-alternative-to-samsungs-the-frame-tv-art-store-is-available-for-any-tv-salon-is-an-apple-tv-4k-app-with-art-from-the-met-and-smithsonian-plus-nasa-imagery-and-more",
       "publishedAt": "2026-12-13T19:00:00.000Z",
-      "excerpt": "HomeScreen Heroes: Holiday Dinner Planner plans every element of a meal backward from the time you want to eat",
+      "excerpt": "The Salon app displays gorgeous paintings and photography on your Apple TV, with built-in burn-in protection for OLEDs.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
     },
     {
-      "title": "A subscription-free alternative to Samsung's TV art store is available for Apple TV 4K now",
-      "url": "https://www.techradar.com/televisions/streaming-devices/a-subscription-free-alternative-to-samsungs-the-frame-tv-art-store-is-available-for-any-tv-salon-is-an-apple-tv-4k-app-with-art-from-the-met-and-smithsonian-plus-nasa-imagery-and-more",
+      "title": "Serve up your perfect Christmas dinner on time every time with this beautiful app",
+      "url": "https://www.techradar.com/computing/websites-apps/serve-up-your-perfect-christmas-dinner-on-time-every-time-with-this-beautiful-app",
       "publishedAt": "2026-12-13T19:00:00.000Z",
-      "excerpt": "The Salon app displays gorgeous paintings and photography on your Apple TV, with built-in burn-in protection for OLEDs.",
+      "excerpt": "HomeScreen Heroes: Holiday Dinner Planner plans every element of a meal backward from the time you want to eat",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14684,19 +14694,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "‘It’s physics’ — inside the remarkable technology powering Disney World’s nighttime spectaculars",
-      "url": "https://www.techradar.com/science/engineering/its-physics-inside-the-remarkable-real-time-rendering-technology-disney-world-uses-to-bring-cinderella-castle-to-life",
+      "title": "TEAC has two new turntables with a 'knife-edge' tonearm — pick between direct drive or belt-driven",
+      "url": "https://www.techradar.com/audio/turntables/japanese-hi-fi-great-teac-has-two-new-turntables-with-a-knife-edge-tonearm-you-just-choose-if-you-want-direct-drive-or-belt-driven",
       "publishedAt": "2026-12-13T18:00:00.000Z",
-      "excerpt": "We went behind the scenes at Walt Disney World with Disney Live Entertainment’s John Blair and Ali Cutaio to explore how real-time rendering, game engine technology, and the physics of light and color help Disney’s artists bring Cinderella Castle to life — all without leaving their desks.",
+      "excerpt": "TEAC is launching two new turntables, the direct drive TN-4DX and the belt-driven TN-3BX. Both feature a specially designed \"knife-edge\" tonearm",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
     },
     {
-      "title": "TEAC has two new turntables with a 'knife-edge' tonearm — pick between direct drive or belt-driven",
-      "url": "https://www.techradar.com/audio/turntables/japanese-hi-fi-great-teac-has-two-new-turntables-with-a-knife-edge-tonearm-you-just-choose-if-you-want-direct-drive-or-belt-driven",
+      "title": "‘It’s physics’ — inside the remarkable technology powering Disney World’s nighttime spectaculars",
+      "url": "https://www.techradar.com/science/engineering/its-physics-inside-the-remarkable-real-time-rendering-technology-disney-world-uses-to-bring-cinderella-castle-to-life",
       "publishedAt": "2026-12-13T18:00:00.000Z",
-      "excerpt": "TEAC is launching two new turntables, the direct drive TN-4DX and the belt-driven TN-3BX. Both feature a specially designed \"knife-edge\" tonearm",
+      "excerpt": "We went behind the scenes at Walt Disney World with Disney Live Entertainment’s John Blair and Ali Cutaio to explore how real-time rendering, game engine technology, and the physics of light and color help Disney’s artists bring Cinderella Castle to life — all without leaving their desks.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14720,19 +14730,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Nuance Audio is using smart glasses as a certified medical device",
-      "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/we-see-the-growth-of-smart-glasses-as-a-positive-development-smart-glasses-maker-nuance-audios-global-head-on-how-innovation-in-the-space-is-a-good-thing-when-it-is-used-responsibly",
+      "title": "Aptera's solar-powered car finally enters production after 20-year wait",
+      "url": "https://www.techradar.com/transport/hybrid-electric-vehicles/apteras-solar-powered-car-finally-enters-production-after-20-year-wait-ultra-efficient-ev-gives-you-40-miles-of-free-motoring-a-day-from-sunlight-alone",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "excerpt": "How Nuance Audio is using smart glasses as a certified medical device.",
+      "excerpt": "After two decades of development, Aptera's solar-powered car enters production and it can deliver 40-miles a day from the sun's rays alone",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
     },
     {
-      "title": "Aptera's solar-powered car finally enters production after 20-year wait",
-      "url": "https://www.techradar.com/transport/hybrid-electric-vehicles/apteras-solar-powered-car-finally-enters-production-after-20-year-wait-ultra-efficient-ev-gives-you-40-miles-of-free-motoring-a-day-from-sunlight-alone",
+      "title": "Nuance Audio is using smart glasses as a certified medical device",
+      "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/we-see-the-growth-of-smart-glasses-as-a-positive-development-smart-glasses-maker-nuance-audios-global-head-on-how-innovation-in-the-space-is-a-good-thing-when-it-is-used-responsibly",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "excerpt": "After two decades of development, Aptera's solar-powered car enters production and it can deliver 40-miles a day from the sun's rays alone",
+      "excerpt": "How Nuance Audio is using smart glasses as a certified medical device.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -16873,6 +16883,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "The Noho Sistine Chapel",
+      "url": "http://www.curbed.com/article/noho-loft-simone-bodmer-turner-ceiling.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+      "publishedAt": "2026-12-12T12:00:53.000Z",
+      "excerpt": "Even the ceiling in an art collector’s loft is a masterpiece.",
+      "source": "New York Magazine (Intelligencer)",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Cinematrix No. 991: December 12, 2026",
       "url": "http://www.vulture.com/article/daily-movie-grid-trivia-game-cinematrix-991.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
       "publishedAt": "2026-12-12T10:00:00.000Z",
@@ -16895,15 +16914,6 @@
       "url": "http://www.vulture.com/article/the-2027-oscar-supporting-actor-race-may-already-be-run.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
       "publishedAt": "2026-12-12T00:06:17.000Z",
       "excerpt": "The precursors seem to be rubber-stamping the same six actors who have been at the top of GoldDerby all season long.",
-      "source": "New York Magazine (Intelligencer)",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "The 9 Most-Read ‘Sex Diaries’ of 2026",
-      "url": "http://www.thecut.com/article/best-sex-diaries-of-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-      "publishedAt": "2026-12-12T00:00:47.000Z",
-      "excerpt": "A look back at some of this year’s wildest, strangest, hottest stories from anonymous strangers.",
       "source": "New York Magazine (Intelligencer)",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -22736,19 +22746,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Your daydreams are stranger than you think",
-      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+      "title": "Someone else’s war",
+      "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
       "publishedAt": "2026-12-08T11:00:00.000Z",
-      "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
+      "excerpt": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
     },
     {
-      "title": "Someone else’s war",
-      "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
+      "title": "Your daydreams are stranger than you think",
+      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
       "publishedAt": "2026-12-08T11:00:00.000Z",
-      "excerpt": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
+      "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -22844,19 +22854,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "What exile was like for the first people called ‘refugees’",
-      "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+      "title": "There and back",
+      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
       "publishedAt": "2026-11-26T11:00:00.000Z",
-      "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
+      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
     },
     {
-      "title": "There and back",
-      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+      "title": "What exile was like for the first people called ‘refugees’",
+      "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
       "publishedAt": "2026-11-26T11:00:00.000Z",
-      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
+      "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -24444,6 +24454,62 @@
       "category": "Hong Kong"
     },
     {
+      "title": "加拿大前總理馬丁逝世 享年88歲 曾推動成立G20",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534681/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%89%8D%E7%B8%BD%E7%90%86%E9%A6%AC%E4%B8%81%E9%80%9D%E4%B8%96-%E4%BA%AB%E5%B9%B488%E6%AD%B2-%E6%9B%BE%E6%8E%A8%E5%8B%95%E6%88%90%E7%AB%8Bg20",
+      "publishedAt": "2026-12-14T04:49:17.000Z",
+      "excerpt": "【有線新聞】推動成立二十國集團峰會的加拿大前總理馬丁逝世，終年88歲。 家人發聲明，馬丁周日在家人陪伴下安詳離",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "中廣核浙江三澳核電2號機組首次併網成功",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/534687/%E4%B8%AD%E5%BB%A3%E6%A0%B8%E6%B5%99%E6%B1%9F%E4%B8%89%E6%BE%B3%E6%A0%B8%E9%9B%BB2%E8%99%9F%E6%A9%9F%E7%B5%84%E9%A6%96%E6%AC%A1%E4%BD%B5%E7%B6%B2%E6%88%90%E5%8A%9F",
+      "publishedAt": "2026-12-14T04:49:14.000Z",
+      "excerpt": "【有線新聞】長三角首個「華龍一號」核電項目、中廣核浙江三澳核電2號機組首次併網成功，意味著機組已具備向電網輸電",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "周末新盤成交回落逾六成 二手成交全數向下",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/534639/%E5%91%A8%E6%9C%AB%E6%96%B0%E7%9B%A4%E6%88%90%E4%BA%A4%E5%9B%9E%E8%90%BD%E9%80%BE%E5%85%AD%E6%88%90-%E4%BA%8C%E6%89%8B%E6%88%90%E4%BA%A4%E5%85%A8%E6%95%B8%E5%90%91%E4%B8%8B",
+      "publishedAt": "2026-12-14T04:49:10.000Z",
+      "excerpt": "【有線新聞】加息後首個周末，樓市明顯靜局，一手市場過去兩日成交跌至約50宗，按周大減逾六成。二手市場方面，代理",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "錦綉花園失水｜業主質疑調查報告不準確 重申願集資 冀水務署跟進工程",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534674/%E9%8C%A6%E7%B6%89%E8%8A%B1%E5%9C%92%E5%A4%B1%E6%B0%B4-%E6%A5%AD%E4%B8%BB%E8%B3%AA%E7%96%91%E8%AA%BF%E6%9F%A5%E5%A0%B1%E5%91%8A%E4%B8%8D%E6%BA%96%E7%A2%BA-%E9%87%8D%E7%94%B3%E9%A1%98",
+      "publishedAt": "2026-12-14T04:42:50.000Z",
+      "excerpt": "【有線新聞】錦綉花園失水報告，錦綉花園小業主權益聯會認為水務署專家小組調查不準確。 聯會由1,000戶業主組成",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "Meta疑爆全球死機潮 WhatsApp、FB、IG、Muse AI服務異常",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534701/meta%E7%96%91%E5%85%A8%E7%90%83%E6%AD%BB%E6%A9%9F%E6%BD%AE-whatsapp-muse-ai%E6%9C%8D%E5%8B%99%E7%95%B0%E5%B8%B8",
+      "publishedAt": "2026-12-14T04:38:48.000Z",
+      "excerpt": "【有線新聞】社交媒體巨頭Meta旗下多個平台今日（14日）中午疑爆發全球性大規模服務異常，影響範圍涵蓋 Wha",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "英國政府據報考慮大幅提高中國車進口關稅",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/534672/%E8%8B%B1%E5%9C%8B%E6%94%BF%E5%BA%9C%E6%93%9A%E5%A0%B1%E8%80%83%E6%85%AE%E5%A4%A7%E5%B9%85%E6%8F%90%E9%AB%98%E4%B8%AD%E5%9C%8B%E8%BB%8A%E9%80%B2%E5%8F%A3%E9%97%9C%E7%A8%85",
+      "publishedAt": "2026-12-14T04:27:23.000Z",
+      "excerpt": "【有線新聞】英國政府據報考慮大幅提高中國車的進口關稅。 泰晤士報引述消息指，英國政府正在考慮大幅提高目前只有1",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "市場料日本加息0.25厘再創逾三十一年高位 分析：短期難扭轉日圓弱勢",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/534679/%E5%B8%82%E5%A0%B4%E6%96%99%E6%97%A5%E6%9C%AC%E5%8A%A0%E6%81%AF0-25%E5%8E%98%E5%86%8D%E5%89%B5%E9%80%BE%E4%B8%89%E5%8D%81%E4%B8%80%E5%B9%B4%E9%AB%98%E4%BD%8D-%E5%88%86%E6%9E%90",
+      "publishedAt": "2026-12-14T04:24:43.000Z",
+      "excerpt": "【有線新聞】日本央行本周議息，市場預期利率將升至1.5厘，再創逾三十一年高位。有分析認為日本加息短期難以扭轉日",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "習近平抵美出席G20峰會 料周二將晤特朗普",
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534670/%E7%BF%92%E8%BF%91%E5%B9%B3%E6%8A%B5%E7%BE%8E%E5%87%BA%E5%B8%ADg20%E5%B3%B0%E6%9C%83-%E6%96%99%E5%91%A8%E4%BA%8C%E5%B0%87%E6%99%A4%E7%89%B9%E6%9C%97%E6%99%AE",
       "publishedAt": "2026-12-14T04:17:02.000Z",
@@ -24492,10 +24558,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "甘肅會寧縣5.8級地震 增至39人遇難",
+      "title": "甘肅會寧縣5.8級地震 增至39人遇難 習近平：全力做好搜救",
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534617/%E7%94%98%E8%82%85%E6%9C%83%E5%AF%A7%E7%B8%A35-8%E7%B4%9A%E5%9C%B0%E9%9C%87-%E5%A2%9E%E8%87%B339%E4%BA%BA%E9%81%87%E9%9B%A3",
       "publishedAt": "2026-12-14T02:35:27.000Z",
-      "excerpt": "【有線新聞】甘肅會寧縣5.8級地震，遇難人數增至39人。 內媒報道，截至今早（14日）10時，地震已造成甘肅3",
+      "excerpt": "【有線新聞】甘肅白銀市會寧縣發生5.8級地震，造成甘肅和寧夏至少39人死亡，另外有88人受傷。受暴雪影響部分道",
       "source": "有線新聞",
       "category": "Hong Kong"
     },
@@ -24548,59 +24614,27 @@
       "category": "Hong Kong"
     },
     {
-      "title": "塞爾維亞炸藥廠爆炸｜增至14死 政府加強全國軍事、國防設施保安",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534583/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%82%B8%E8%97%A5%E5%BB%A0%E7%88%86%E7%82%B8-%E5%A2%9E%E8%87%B314%E6%AD%BB-%E6%94%BF%E5%BA%9C%E5%8A%A0%E5%BC%B7%E5%85%A8%E5%9C%8B%E8%BB%8D%E4%BA%8B",
-      "publishedAt": "2026-12-13T23:36:52.000Z",
-      "excerpt": "【有線新聞】塞爾維亞國防工業設施爆炸大火，增至14人死亡，政府加強全國所有軍事及國防設施保安。 首都貝爾格萊德",
-      "source": "有線新聞",
+      "title": "首11個月逾5000萬人次旅客訪港超去年全年水平 按年增12%",
+      "url": "https://news.now.com/home/local/player?newsId=673192",
+      "publishedAt": "2026-12-14T04:51:30.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
-      "title": "習近平抵美國邁阿密 將出席二十國集團峰會",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534580/%E7%BF%92%E8%BF%91%E5%B9%B3%E6%8A%B5%E7%BE%8E%E5%9C%8B%E9%82%81%E9%98%BF%E5%AF%86-%E5%B0%87%E5%87%BA%E5%B8%AD%E4%BA%8C%E5%8D%81%E5%9C%8B%E9%9B%86%E5%9C%98%E5%B3%B0%E6%9C%83",
-      "publishedAt": "2026-12-13T23:02:20.000Z",
-      "excerpt": "【有線新聞】國家主席習近平抵達美國邁阿密，準備出席一連兩天的二十國集團峰會。 習近平步出機艙艙門和美方官員握手",
-      "source": "有線新聞",
+      "title": "李家超：不允許遇到難點就繞道退縮 更不允許把說了當成做了",
+      "url": "https://news.now.com/home/local/player?newsId=673189",
+      "publishedAt": "2026-12-14T04:37:27.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
-      "title": "樓盤傳真 12/12/2026",
-      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/534101/%E6%A8%93%E7%9B%A4%E5%82%B3%E7%9C%9F-12-12-2026",
-      "publishedAt": "2026-12-13T22:00:37.000Z",
-      "excerpt": "《樓盤傳真》同大家傾下美國聯儲局再度加息0.25厘，而香港銀行今次才跟加0.125厘，對於即將來臨的2027年",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "講樓•港市｜本港息魔重臨 2027年樓市升定跌？",
-      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/534107/%E8%AC%9B%E6%A8%93%E6%B8%AF%E5%B8%82-%E6%9C%AC%E6%B8%AF%E6%81%AF%E9%AD%94%E9%87%8D%E8%87%A8-2027%E5%B9%B4%E6%A8%93%E5%B8%82%E5%8D%87%E5%AE%9A%E8%B7%8C",
-      "publishedAt": "2026-12-13T22:00:35.000Z",
-      "excerpt": "香港正式踏入加息周期，樓市正面對新一輪考驗，會如何影響每一位供樓人士？有經絡按揭轉介首席副總裁曹德明為大家想辦",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "世界羽聯巡迴賽總決賽 安東臣輕取法漢 男單封王",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534567/%E4%B8%96%E7%95%8C%E7%BE%BD%E8%81%AF%E5%B7%A1%E8%BF%B4%E8%B3%BD%E7%B8%BD%E6%B1%BA%E8%B3%BD-%E5%AE%89%E6%9D%B1%E8%87%A3%E8%BC%95%E5%8F%96%E6%B3%95%E6%BC%A2-%E7%94%B7%E5%96%AE%E5%B0%81",
-      "publishedAt": "2026-12-13T15:07:23.000Z",
-      "excerpt": "【有線新聞】世界羽聯巡迴賽總決賽，安東臣奪得男單冠軍。 這位淺色衫的丹麥球手面對印尼的法漢，這球贏得有點運氣，",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "港超｜東方3比3逼和傑志",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534552/%E6%B8%AF%E8%B6%85-%E6%9D%B1%E6%96%B93%E6%AF%943%E9%80%BC%E5%92%8C%E5%82%91%E5%BF%97",
-      "publishedAt": "2026-12-13T14:59:45.000Z",
-      "excerpt": "【有線新聞】港超，東方補時靠林衍廷建功，逼和傑志3比3。 艾華頓開角球，利亞拿頂入，白衫傑志18分鐘領先。傑志",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "資料外洩｜蘇黎世保險客戶資料疑放「暗網」兜售 專家：販賣近期趨普遍",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/534560/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E8%98%87%E9%BB%8E%E4%B8%96%E4%BF%9D%E9%9A%AA%E5%AE%A2%E6%88%B6%E8%B3%87%E6%96%99%E7%96%91%E6%94%BE-%E6%9A%97%E7%B6%B2-%E5%85%9C%E5%94%AE",
-      "publishedAt": "2026-12-13T14:50:53.000Z",
-      "excerpt": "【有線新聞】再有金融機構的資料懷疑被人在「暗網」出售。 有電腦保安專家在「暗網」論壇發現，有人出售聲稱是蘇黎世",
-      "source": "有線新聞",
+      "title": "謝春濤：國家與腐敗水火不容 絕不容忍搞團伙破壞黨的團結統一行為",
+      "url": "https://news.now.com/home/local/player?newsId=673188",
+      "publishedAt": "2026-12-14T04:35:27.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
@@ -24735,30 +24769,6 @@
       "title": "「嘉應高昇」勝出短途錦標賽 「浪漫勇士」離港退休前於沙田馬場與馬迷道別",
       "url": "https://news.now.com/home/local/player?newsId=673118",
       "publishedAt": "2026-12-13T11:17:31.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "大鳴大放｜洪水橋產業園發展(二)",
-      "url": "https://news.now.com/home/local/player?newsId=673068",
-      "publishedAt": "2026-12-13T11:01:00.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "大鳴大放｜洪水橋產業園發展(一)",
-      "url": "https://news.now.com/home/local/player?newsId=673067",
-      "publishedAt": "2026-12-13T11:00:00.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "香港國際棍網球六人賽 港隊女子組摘亞 男子組奪季",
-      "url": "https://news.now.com/home/local/player?newsId=673115",
-      "publishedAt": "2026-12-13T10:25:31.000Z",
       "excerpt": "",
       "source": "Now 新聞",
       "category": "Hong Kong"
@@ -24924,6 +24934,30 @@
       "category": "Hong Kong"
     },
     {
+      "title": "中原地產認為加息對置業帶來心理壓力大過實質影響",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881444-20261214.htm",
+      "publishedAt": "2026-12-14T04:34:06.000Z",
+      "excerpt": "中原及美聯過去兩日10大二手屋苑各錄得3宗成交，較之前一個周末跌約70%。據市場消息，周末錄得逾50宗一手成交，較前一周減少近65%，深水埗醫局街一個現樓項目首輪推出88伙，暫時賣出大約一半。 中原地產亞太區副主席兼住宅部總裁陳永傑指出，從第3季開始，樓市交投逐漸回落，上星期本港主要銀行公布上調最優惠利率0.125厘，買家明顯更趨觀望。但他認為，加息主要帶來心理壓力，大過實質影響，待市場消化，加上內地客重投樓市，估計發展商在聖誕節過後會加快推盤。 他預計，在缺乏大型新盤下，本月一手交投將回落至不足1000宗，大約600至800宗，全年一手成交或較去年減少5%至8%，全年大約1.9萬宗。二手盤源",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "謝春濤：黨越是堅強有力、先進純潔 一國兩制越能行穩致遠",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881442-20261214.htm",
+      "publishedAt": "2026-12-14T04:27:05.000Z",
+      "excerpt": "特區政府舉辦中共二十屆五中全會精神宣講會，中央宣講團成員、中央黨校（國家行政學院）分管日常工作的副校長（副院長) 謝春濤表示，今次全會處理34名嚴重違紀違法的原中央委員、原候補中央委員，形容深受教育和震撼。他表示，黨越是堅強有力、先進純潔，一國兩制越能行穩致遠，港澳繁榮穩定就越有保障。 另一名中央宣講團成員、中國工程院黨組書記、院長張玉卓表示，香港是科技創新的重要陣地，中國工程院將全力支持香港建設國際創新科技中心。",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "恒指半日升38點 汽車股造好",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881441-20261214.htm",
+      "publishedAt": "2026-12-14T04:18:31.000Z",
+      "excerpt": "港股反覆靠穩，恒指升幅曾收窄至4點，最多升逾160點，中午收報22265點，升38點，升幅0.17%，成交額逾970億元。 科技指數報3611點，升1.43%。金融及公用分類指數都跌逾1%。 汽車股顯著造好，理想、比亞迪及吉利汽車升逾4%至近8%，長城汽車大升逾12%。 內需、內房股亦上升。 編輯：宋家樑",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "上月訪港旅客按年增11% 今年首11個月旅客超越去年全年",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881440-20261214.htm",
       "publishedAt": "2026-12-14T04:02:56.000Z",
@@ -24935,7 +24969,7 @@
       "title": "李家超：要以從嚴高標準自我完善 全面提升管治效能",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881437-20261214.htm",
       "publishedAt": "2026-12-14T03:50:54.000Z",
-      "excerpt": "",
+      "excerpt": "行政長官李家超在中共二十屆五中全會精神宣講會總結發言表示，國家從嚴治黨，對香港特區的治理實踐，具重要啟發及指導作用。他說，「從嚴」精神為要全面提升管治隊伍的執行力，堵塞制度漏洞，切實破解阻礙香港發展、影響市民福祉的深層次矛盾，推動香港改革創新。 李家超指出，「從嚴」二字於香港特區的管治實踐，就是要大家走出「舒適圈」，不允許遇到難點就繞道、退縮，更不允許將「說了」當成「做了」、將「部署」當成「落了地」；要落實「愛國者治港」，最終檢驗標準是能否交出實質成績單。 他重申，要以「從嚴」的高標準自我完善，全面提升管治效能，讓一國兩制實踐於邁向回歸30周年的重要時刻，譜寫新篇章。 李家超提到，自上任以來，",
       "source": "香港電台中文本地新聞",
       "category": "Hong Kong"
     },
@@ -25060,27 +25094,19 @@
       "category": "Hong Kong"
     },
     {
-      "title": "【重溫】2026年12月13日新聞天地",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881362-20261213.htm",
-      "publishedAt": "2026-12-13T11:25:23.000Z",
-      "excerpt": "詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。",
-      "source": "香港電台中文本地新聞",
+      "title": "HKUST reappoints Nancy Ip as president for second 5-year term",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3377952/hkust-reappoints-nancy-ip-president-second-5-year-term",
+      "publishedAt": "2026-12-14T04:45:38.000Z",
+      "excerpt": "The Hong Kong University of Science and Technology (HKUST) has reappointed neuroscientist Nancy Ip Yuk-yu as president for a second five-year term, with the governing council praising her role in helping the institution secure authorities’ approval to establish the city’s third medical school. Upon ",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
-      "title": "消防處稱抵長沙灣道工業意外地盤後未有發現有害氣體洩漏",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881365-20261213.htm",
-      "publishedAt": "2026-12-13T11:10:42.000Z",
-      "excerpt": "長沙灣道一個地盤早上發生的1死1傷工業意外，消防處表示，到場後曾使用氣體探測器檢測，未有發現有害氣體洩漏。 處方表示，行動中救出兩名男子，其中一人經現場治理後送院救治，另一人則當場證實不治。事故原因有待相關部門進一步調查。 勞工處表示，正就意外原因展開調查。 編輯：陳曉慶",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "食環署本月下旬將全面推展打擊網購包裹阻街執法計劃",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881364-20261213.htm",
-      "publishedAt": "2026-12-13T11:09:04.000Z",
-      "excerpt": "食環署表示，本月下旬將全面推展打擊網購包裹阻街執法計劃。而自今年11月中起，署方在九龍城區推行試驗執法計劃，截至剛過去的星期四，已就包裹阻礙公眾地方發出5張定額罰款通知書。 署方在社交專頁表示，在街上分拆及分發包裹，造成阻街問題，甚至阻礙行人通道及消防設施、影響交通安全，並帶來火警隱患。食環署高度重視有關問題，將積極採取行動，保障公眾地方暢通及市民安全。 署方指，九龍城區推行試驗執法計劃後，區內受關注地點的包裹阻街問題已解決。由本月下旬起，將陸續把試驗執法計劃推展至全港各區。署方會先加強宣傳教育，提醒物流營辦商及前線派遞人員立即改善作業方式，並在宣傳教育後果斷採取執法行動，打擊不當物流作業造成",
-      "source": "香港電台中文本地新聞",
+      "title": "Take plenum’s spirit of ‘strict discipline’ to heart, John Lee tells officials",
+      "url": "https://www.scmp.com/news/hong-kong/politics/article/3377944/take-plenums-spirit-strict-discipline-heart-john-lee-tells-officials",
+      "publishedAt": "2026-12-14T04:26:38.000Z",
+      "excerpt": "Hong Kong’s governing team must uphold strict discipline and boost efficiency as the city implements its first five-year plan, the chief executive has said, calling these, along with a strong sense of responsibility, the qualities local governance needs the most. Speaking at a seminar on promoting t",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
@@ -25224,22 +25250,6 @@
       "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377879/paul-chan-vows-budget-funding-5-year-plan-consultation-opens",
       "publishedAt": "2026-12-13T07:04:37.000Z",
       "excerpt": "Hong Kong’s finance chief has pledged that the current administration’s final budget will fund initiatives under the city’s first five-year plan and back innovation to drive economic growth and improve livelihoods. Financial Secretary Paul Chan Mo-po made the remarks on Sunday as the government laun",
-      "source": "South China Morning Post",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "Central Asian, African firms look to Hong Kong for modular building know-how",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377873/central-asian-african-firms-look-hong-kong-modular-building-know-how",
-      "publishedAt": "2026-12-13T07:00:07.000Z",
-      "excerpt": "Overseas businesses, including from Central Asia and Africa, have visited Hong Kong to learn about a prefabricated building technique and explore investment opportunities, a trend that may help local builders tap into foreign markets, a government official has said. Joseph Lo Kwok-kuen, head of the ",
-      "source": "South China Morning Post",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "MTR services back to normal after foreign object cleared from overhead lines",
-      "url": "https://www.scmp.com/news/hong-kong/transport/article/3377874/journeys-hong-kongs-tsuen-wan-line-delayed-after-object-caught-power-lines",
-      "publishedAt": "2026-12-13T05:57:52.000Z",
-      "excerpt": "Train services between Central and Tsuen Wan are returning to normal on Sunday afternoon, after a foreign object on the overhead lines caused delays of about an hour, Hong Kong’s rail operator has said. At around 12.50pm, the MTR Corporation said journeys between Central and Tsuen Wan were taking 15",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },

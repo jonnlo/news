@@ -2,15 +2,31 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T07:17:25.532Z",
-  "collectedAt": "2026-12-15T07:17:25.532Z",
+  "generatedAt": "2026-12-15T08:17:33.090Z",
+  "collectedAt": "2026-12-15T08:17:33.090Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 75,
+  "sourcesUpdated": 71,
   "sourceErrors": [
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Asian Review of Books",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Mekong Review",
+      "error": "HTTP 403"
+    },
+    {
+      "source": "Dense Discovery",
+      "error": "Source returned no recognizable stories"
     },
     {
       "source": "香港01",
@@ -24,6 +40,24 @@
       "kind": "hackernews",
       "count": 20,
       "stories": [
+        {
+          "title": "Open 486",
+          "url": "https://open486.com/",
+          "publishedAt": "2026-12-15T07:16:05.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50901877"
+        },
+        {
+          "title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
+          "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+          "publishedAt": "2026-12-15T06:54:54.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50901760"
+        },
         {
           "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
           "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
@@ -178,15 +212,6 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50893491"
         },
         {
-          "title": "Show HN: Grad – open-source post-training stack for developers",
-          "url": "https://github.com/gradiated/grad",
-          "publishedAt": "2026-12-14T17:25:06.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50893397"
-        },
-        {
           "title": "Gemini Agent",
           "url": "https://gemini.google/overview/agent/",
           "publishedAt": "2026-12-14T17:12:31.000Z",
@@ -194,18 +219,9 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50893169"
-        },
-        {
-          "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-          "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-          "publishedAt": "2026-12-14T16:41:25.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50892557"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Verge",
@@ -374,7 +390,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "WIRED",
@@ -543,7 +559,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Ars Technica",
@@ -712,7 +728,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "MIT Technology Review",
@@ -881,7 +897,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "TechCrunch",
@@ -1050,7 +1066,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Next Web",
@@ -1058,6 +1074,15 @@
       "kind": "rss",
       "count": 10,
       "stories": [
+        {
+          "title": "360Learning buys Paris training management startup Simbel",
+          "url": "https://thenextweb.com/news/360learning-acquires-simbel-training-management",
+          "publishedAt": "2026-12-15T07:00:47.000Z",
+          "excerpt": "360Learning, which sells a learning management system (LMS) to large companies, has bought Simbel, a Paris startup whose software handles the administration behind in-person corporate training, without disclosing the price. Loïc Jourdain and Charles Gras founded Simbel in 2021. It now works with mor",
+          "source": "The Next Web",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Apple delays Watch AI features that listen to conversations indefinitely",
           "url": "https://thenextweb.com/news/apple-delays-siri-recap-live-rewind-watch-ai",
@@ -1131,15 +1156,6 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
-          "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
-          "publishedAt": "2026-12-14T20:13:39.000Z",
-          "excerpt": "The UK’s Competition and Markets Authority has ordered Meta to let rival AI agents operate on WhatsApp on the terms in place before it opened its investigation on 9 December. The order landed as Meta began removing personal AI assistants such as Instinct from WhatsApp in most countries. Meta says th",
-          "source": "The Next Web",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
           "title": "AI-powered hackers hit NASA and dozens of US agencies, Reuters reports",
           "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis",
           "publishedAt": "2026-12-14T12:52:18.000Z",
@@ -1149,7 +1165,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Slashdot",
@@ -1293,7 +1309,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Techmeme",
@@ -1301,6 +1317,17 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO (Newley Purnell/Bloomberg)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+          "publishedAt": "2026-12-15T07:30:02.000Z",
+          "excerpt": "Newley Purnell / Bloomberg : OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO &nbsp; &mdash;&nbsp; OpenAI has begun tapping Chinese advertising firms in an effort to boost revenue ahead of a c",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261215/p7#a261215p7",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
         {
           "title": "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs (Gabrielle Ng/Bloomberg)",
           "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on",
@@ -1454,20 +1481,9 @@
           "sourceUrl": "https://www.techmeme.com/261214/p49#a261214p49",
           "sourceRole": "curator",
           "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business (David Zimmermann/Washington Examiner)",
-          "url": "https://www.washingtonexaminer.com/news/business/4833595/jensen-huang-excluded-mar-a-lago-g20-dinner-guest-list/",
-          "publishedAt": "2026-12-14T21:15:01.000Z",
-          "excerpt": "David Zimmermann / Washington Examiner : Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business &nbsp; &mdash;&nbsp; Nvidia CEO and President Jensen Huang is noticeably absent from the guest list for President Donald Trump'",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261214/p48#a261214p48",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Engadget",
@@ -1656,7 +1672,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "TechRadar",
@@ -1845,7 +1861,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "9to5Mac",
@@ -2034,7 +2050,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Humanist Review",
@@ -2223,7 +2239,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "It’s Nice That",
@@ -2412,7 +2428,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Fast Company",
@@ -2556,7 +2572,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Creative Bloq",
@@ -2564,6 +2580,24 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Huion's new Kamvas 12 (Gen 3) brings pro-level pen tech to a beginner drawing tablet",
+          "url": "https://www.creativebloq.com/news/huions-new-kamvas-12-gen-3-brings-pro-level-pen-tech-to-a-beginner-drawing-tablet",
+          "publishedAt": "2026-12-15T08:00:00.000Z",
+          "excerpt": "Huion's latest compact pen display gets 16,384 pressure levels, colour-accurate glass and physical dials, making it an interesting first step into digital art.",
+          "source": "Creative Bloq",
+          "category": "Design",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Historic music festival's viral anti-AI logo sparks fierce debate",
+          "url": "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate",
+          "publishedAt": "2026-12-15T08:00:00.000Z",
+          "excerpt": "Critics mock, but the design's already made its point.",
+          "source": "Creative Bloq",
+          "category": "Design",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Could Miss Minutes be in Avengers Doomsday? - We created an animated countdown using Adobe After Effects",
           "url": "https://www.creativebloq.com/how-to/could-miss-minutes-be-in-avengers-doomsday-we-created-an-animated-countdown-using-adobe-after-effects",
@@ -2700,19 +2734,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Why was 2026 such a disappointing year for rebrands?",
-          "url": "https://www.creativebloq.com/news/why-was-2026-such-a-disappointing-year-for-rebrands",
+          "title": "2027 might be the year most of us need to change careers (and I'm not exaggerating)",
+          "url": "https://www.creativebloq.com/news/2027-might-be-the-year-most-of-us-need-to-change-careers-and-im-not-exaggerating",
           "publishedAt": "2026-12-12T09:00:00.000Z",
-          "excerpt": "Instagram, KFC and Apple Music gave us the goods – but this was a strangely quiet year for brand design.",
+          "excerpt": "AI is now moving fast enough to make that a real possibility.",
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
         },
         {
-          "title": "2027 might be the year most of us need to change careers (and I'm not exaggerating)",
-          "url": "https://www.creativebloq.com/news/2027-might-be-the-year-most-of-us-need-to-change-careers-and-im-not-exaggerating",
+          "title": "Why was 2026 such a disappointing year for rebrands?",
+          "url": "https://www.creativebloq.com/news/why-was-2026-such-a-disappointing-year-for-rebrands",
           "publishedAt": "2026-12-12T09:00:00.000Z",
-          "excerpt": "AI is now moving fast enough to make that a real possibility.",
+          "excerpt": "Instagram, KFC and Apple Music gave us the goods – but this was a strangely quiet year for brand design.",
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
@@ -2725,27 +2759,9 @@
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Apple's delightful handcrafted Christmas village features details from 30 films and series",
-          "url": "https://www.creativebloq.com/news/apples-delightful-handcrafted-christmas-village-features-details-from-30-films-and-series",
-          "publishedAt": "2026-12-12T06:00:00.000Z",
-          "excerpt": "From Severance to Ted Lasso, can you spot all the references?",
-          "source": "Creative Bloq",
-          "category": "Design",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "What an artist really wants for Christmas",
-          "url": "https://www.creativebloq.com/deals/what-an-artist-really-wants-for-christmas",
-          "publishedAt": "2026-12-11T19:39:14.000Z",
-          "excerpt": "15 gift ideas for artists chosen by artists, from inspiration to supplies for the year ahead.",
-          "source": "Creative Bloq",
-          "category": "Design",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Sidebar",
@@ -2954,7 +2970,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Creative Boom",
@@ -2962,6 +2978,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Made Identity brings the bend of the Rhine into Basel’s beautiful new city brand",
+          "url": "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/",
+          "publishedAt": "2026-12-15T07:15:00.000Z",
+          "excerpt": "Zurich agency Made Identity gives the Swiss city the unified branding it deserves. I’ve never been to Basel, Switzerland’s third-largest city, but I hear it’s lovely. Home to some 177,600 residents, i...",
+          "source": "Creative Boom",
+          "category": "Design"
+        },
         {
           "title": "‘Think like a kid and draw like one’: Jesley Lau makes art for anyone who’s still figuring things out",
           "url": "https://www.creativeboom.com/inspiration/think-like-a-kid-and-draw-like-one-jesley-lau-makes-art-for-anyone-whos-still-figuring-things-out/",
@@ -3113,17 +3137,9 @@
           "excerpt": "From Michael Rosen and Bloomsbury to a self-written book published in France and the Netherlands, the illustrator is finding his voice one spread at a time. Benjamin Phillips shares his Hastings studi...",
           "source": "Creative Boom",
           "category": "Design"
-        },
-        {
-          "title": "Aardman’s Christmas idents are the highlight of the BBC’s festive schedule",
-          "url": "https://www.creativeboom.com/news/aardmans-christmas-idents-are-the-highlight-of-the-bbcs-festive-schedule/",
-          "publishedAt": "2026-12-07T06:45:00.000Z",
-          "excerpt": "Commissioned to mark 50 years since Aardman hit the screen, the festive idents reference the BBC’s most popular shows. As we enter December, it can only mean one thing: Christmas is coming. And while...",
-          "source": "Creative Boom",
-          "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3292,7 +3308,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Creative Independent",
@@ -3381,7 +3397,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3550,7 +3566,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "A List Apart",
@@ -3719,7 +3735,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Them",
@@ -3908,7 +3924,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4097,7 +4113,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Atlantic",
@@ -4286,7 +4302,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The New Yorker",
@@ -4475,7 +4491,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Hyperallergic",
@@ -4710,7 +4726,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Vox",
@@ -4899,7 +4915,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5088,7 +5104,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Conversation",
@@ -5257,7 +5273,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Pew Research Center",
@@ -5426,7 +5442,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "404 Media",
@@ -5555,7 +5571,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Undark",
@@ -5654,7 +5670,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5843,7 +5859,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Noema",
@@ -6032,7 +6048,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "n+1",
@@ -6221,6 +6237,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
     },
     {
@@ -6326,7 +6343,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Quietus",
@@ -6334,6 +6351,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "New Weird Britain: 2026 in Review by Noel Gardner",
+          "url": "https://thequietus.com/tq-charts/columns-of-the-year/new-weird-britain-best-albums-2026-review/",
+          "publishedAt": "2026-12-15T08:00:00.000Z",
+          "excerpt": "Noel Gardner considers New Weird Britain in opposition to GB News’ new radio station, and presents both 10 returning favourites from the column and 10 that he missed until now Pat Thomas & XT. Photo by Xaver Ruegg The mid-October day when Britain’s leading fascist broadcasting network GB Media annou",
+          "source": "The Quietus",
+          "category": "Arts"
+        },
         {
           "title": "Pharaoh Overlord – 7",
           "url": "https://thequietus.com/quietus-reviews/pharaoh-overlord-7-review/",
@@ -6485,17 +6510,9 @@
           "excerpt": "La Tène Melnetta / Tardive Six-headed experimental folk beast La Tène return with two trance-inducing longform tracks, proving there's value in revisiting old material, says Bernie Brooks Melnetta / Tardive by La Tène I’m pretty Swiss. The thing is, where I’m from, nobody much cares if your family’s",
           "source": "The Quietus",
           "category": "Arts"
-        },
-        {
-          "title": "Circumscribing a New Universe: Jean-Michel Jarre’s Oxygene at 50",
-          "url": "https://thequietus.com/opinion-and-essays/anniversary/jean-michel-jarre-oxygene-review/",
-          "publishedAt": "2026-12-06T15:11:15.000Z",
-          "excerpt": "Derek Walmsley looks beyond broadcast ubiquity, massive concerts and millions of units shifted, to reacquaint himself with wild, untameable electronic sounds A kitchen in an apartment is crammed with analogue synthesizers. A primitive drum machine ticks, clicks and pops away, its preset buttons tape",
-          "source": "The Quietus",
-          "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "BFI",
@@ -6664,7 +6681,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6672,6 +6689,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "A Ringmaster, a Psychiatrist & a Referee: Robert Aldrich at the Viennale",
+          "url": "https://mubi.com/en/notebook/posts/a-ringmaster-a-psychiatrist-a-referee-robert-aldrich-at-the-viennale",
+          "publishedAt": "2026-12-15T08:00:00.000Z",
+          "excerpt": "Burt Reynolds (left) and Robert Aldrich (right) on the set of The Longest Yard (1974). Courtesy of the Austrian Film Museum. “Sometimes you can’t tell the Christians from the lions,” remarks Phil Gaines (Burt Reynolds) in Robert Aldrich’s Hustle (1975). The Los Angeles detective spits this out after",
+          "source": "MUBI Notebook",
+          "category": "Arts"
+        },
         {
           "title": "Pop Goes Weird: 2026 in Movie Soundtracks",
           "url": "https://mubi.com/en/notebook/posts/pop-goes-weird-2026-in-movie-soundtracks",
@@ -6823,17 +6848,9 @@
           "excerpt": "Get in touch to send in cinephile news and discoveries. To keep up with our latest features, sign up for the Weekly Edit newsletter and follow us @mubinotebook on X and Instagram . NEWS Tenet (Christopher Nolan, 2020). Robert Pattinson has been cast as the latest James Bond . He marks the eighth act",
           "source": "MUBI Notebook",
           "category": "Arts"
-        },
-        {
-          "title": "The 2026 Cinephile Gift Guide",
-          "url": "https://mubi.com/en/notebook/posts/the-2026-cinephile-gift-guide",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
-          "excerpt": "Notebook readers are well known for their intelligence and charm, but above all for their generosity. As you make up your lists for the upcoming holiday saga, we’re here once again to aid in your quest for the perfect gift. (You might start with a MUBI subscription and a Notebook magazine subscripti",
-          "source": "MUBI Notebook",
-          "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -7002,7 +7019,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Colossal",
@@ -7191,7 +7208,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Pudding",
@@ -7360,7 +7377,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7529,7 +7546,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7658,6 +7675,7 @@
           "category": "Books"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
     },
     {
@@ -7827,7 +7845,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Book Marks",
@@ -7996,7 +8014,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "London Review of Books",
@@ -8185,7 +8203,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Millions",
@@ -8354,7 +8372,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Literary Hub",
@@ -8523,7 +8541,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Rumpus",
@@ -8712,7 +8730,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8881,7 +8899,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Electric Literature",
@@ -9050,7 +9068,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Paris Review",
@@ -9139,7 +9157,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "The Offing",
@@ -9328,7 +9346,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Words Without Borders",
@@ -9517,7 +9535,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Mekong Review",
@@ -9706,6 +9724,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
     },
     {
@@ -9875,7 +9894,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Daily Nous",
@@ -10044,7 +10063,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Aeon",
@@ -10213,7 +10232,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Psyche",
@@ -10402,7 +10421,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Tricycle",
@@ -10571,7 +10590,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10716,7 +10735,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Kottke",
@@ -10925,7 +10944,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Longreads",
@@ -11134,7 +11153,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Waxy",
@@ -11363,7 +11382,7 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "MetaFilter",
@@ -11371,6 +11390,15 @@
       "kind": "rss",
       "count": 16,
       "stories": [
+        {
+          "title": "Researchers use beer-brewing technique to create fish-free omega-3",
+          "url": "https://www.metafilter.com/215525/Researchers-use-beer-brewing-technique-to-create-fish-free-omega-3",
+          "publishedAt": "2026-12-15T08:01:09.000Z",
+          "excerpt": "Researchers use beer-brewing technique to create fish-free omega-3. Researchers have 18 months to prove a precision-fermentation process can halve the cost of omega-3 supplements. Professor Erler said omega-3 fatty acids were produced by small microorganisms that live in the ocean, which are in turn",
+          "source": "MetaFilter",
+          "category": "Discover",
+          "sourceRole": "community"
+        },
         {
           "title": "The Forest is our mother",
           "url": "https://www.metafilter.com/215524/The-Forest-is-our-mother",
@@ -11505,18 +11533,9 @@
           "source": "MetaFilter",
           "category": "Discover",
           "sourceRole": "community"
-        },
-        {
-          "title": "The earliest sunset ... it's your Free Thread",
-          "url": "https://www.metafilter.com/215509/The-earliest-sunset-its-your-Free-Thread",
-          "publishedAt": "2026-12-14T08:08:04.000Z",
-          "excerpt": "For those in many northern latitudes, this time of year marks the earliest sunset ( which is different to the winter solstice or latest sunrise); some countries celebrate Saint Lucia Day on the 13th. What do you do when the sunsets are very early, or how does it affect your life? Perhaps make some h",
-          "source": "MetaFilter",
-          "category": "Discover",
-          "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11705,7 +11724,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Dense Discovery",
@@ -11914,6 +11933,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
     },
     {
@@ -12093,6 +12113,14 @@
       "count": 20,
       "stories": [
         {
+          "title": "一線搜查｜舊樓天台僭建變「城寨」 屋宇署稱天台業權已「送」小業主 法團批硬食清拆費",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535057/%E4%B8%80%E7%B7%9A%E6%90%9C%E6%9F%A5-%E8%88%8A%E6%A8%93%E5%A4%A9%E5%8F%B0%E5%83%AD%E5%BB%BA%E8%AE%8A-%E5%9F%8E%E5%AF%A8-%E5%B1%8B%E5%AE%87%E7%BD%B2%E7%A8%B1%E5%A4%A9",
+          "publishedAt": "2026-12-15T07:19:32.000Z",
+          "excerpt": "【有線新聞】深水埗一幢樓齡逾60年的舊樓，天台出現嚴重僭建問題，原本九層高的大廈加建至11層，部分結構僅以「土",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
           "title": "卡塔爾盃｜艾薩德2比0艾雷恩 成功衛冕",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535209/%E5%8D%A1%E5%A1%94%E7%88%BE%E7%9B%83-%E8%89%BE%E8%96%A9%E5%BE%B72%E6%AF%940%E8%89%BE%E9%9B%B7%E6%81%A9-%E6%88%90%E5%8A%9F%E8%A1%9B%E5%86%95",
           "publishedAt": "2026-12-15T06:08:46.000Z",
@@ -12133,8 +12161,8 @@
           "category": "Hong Kong"
         },
         {
-          "title": "梁傑財遇害案｜17歲男被告否認謀殺 檢方公開更多CCTV片指證帶頭施襲 辯方稱梁倒地或滑倒",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535194/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88-17%E6%AD%B2%E7%94%B7%E8%A2%AB%E5%91%8A%E5%90%A6%E8%AA%8D%E8%AC%80%E6%AE%BA-%E6%AA%A2%E6%96%B9%E5%85%AC%E9%96%8B%E6%9B%B4%E5%A4%9A",
+          "title": "梁傑財遇害案｜檢方公開更多CCTV片證17歲被告帶頭施襲 官形容慘不忍睹 辯方稱梁倒地或滑倒",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535194/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88-%E6%AA%A2%E6%96%B9%E5%85%AC%E9%96%8B%E6%9B%B4%E5%A4%9Acctv%E7%89%87%E8%AD%8917%E6%AD%B2%E8%A2%AB%E5%91%8A%E5%B8%B6%E9%A0%AD",
           "publishedAt": "2026-12-15T05:46:37.000Z",
           "excerpt": "【有線新聞】美國華裔廚師梁傑財案，17歲男被告否認謀殺，檢察官公開更多閉路電視片段，指他是主要加害者帶頭施襲，",
           "source": "有線新聞",
@@ -12197,7 +12225,7 @@
           "category": "Hong Kong"
         },
         {
-          "title": "G20峰會｜普京視像會議否認入侵烏克蘭 遭歐洲領袖抨擊促盡快停火 特朗普：澤連斯基亦須配合",
+          "title": "俄烏戰爭｜普京否認入侵烏克蘭 遭歐洲領袖抨擊促盡快停火 特朗普：澤連斯基亦須配合",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535161/g20%E5%B3%B0%E6%9C%83-%E6%99%AE%E4%BA%AC%E8%A6%96%E5%83%8F%E6%9C%83%E8%AD%B0%E5%90%A6%E8%AA%8D%E5%85%A5%E4%BE%B5%E7%83%8F%E5%85%8B%E8%98%AD-%E9%81%AD%E6%AD%90%E6%B4%B2%E9%A0%98",
           "publishedAt": "2026-12-15T05:08:54.000Z",
           "excerpt": "【有線新聞】俄羅斯總統普京視像出席二十國集團峰會，否認入侵烏克蘭，被與會歐洲領袖抨擊，促請俄羅斯盡快停火。美國",
@@ -12243,17 +12271,9 @@
           "excerpt": "【有線新聞】國家主席習近平又會見法國總統馬克龍。 習近平指出，中方歷來重視法國重要地位，願秉持獨立自主的中法精",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "G20峰會｜習近平晤貝安德籲兩國加強戰略溝通",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535134/g20%E5%B3%B0%E6%9C%83-%E7%BF%92%E8%BF%91%E5%B9%B3%E6%99%A4%E8%B2%9D%E5%AE%89%E5%BE%B7%E7%B1%B2%E5%85%A9%E5%9C%8B%E5%8A%A0%E5%BC%B7%E6%88%B0%E7%95%A5%E6%BA%9D%E9%80%9A",
-          "publishedAt": "2026-12-15T04:39:41.000Z",
-          "excerpt": "【有線新聞】國家主席習近平在G20峰會期間，跟英國首相貝安德會晤，是貝安德7月上任後兩人首度見面。 習近平說，",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Now 新聞",
@@ -12261,6 +12281,30 @@
       "kind": "nownews",
       "count": 20,
       "stories": [
+        {
+          "title": "蔡天鳳碎屍案｜鄺球不服定罪上訴 判詞披露鄺家有兩間無實際資本廣州公司（梁柏晞報道）",
+          "url": "https://news.now.com/home/local/player?newsId=673355",
+          "publishedAt": "2026-12-15T08:13:32.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "紅十字會指血庫存量處於極低水平 籲市民假期外遊前捐血(李馨萍報道)",
+          "url": "https://news.now.com/home/local/player?newsId=673353",
+          "publishedAt": "2026-12-15T07:57:33.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "eClass全日暫停雲端服務 強烈建議學校暫時將系統下線",
+          "url": "https://news.now.com/home/local/player?newsId=673352",
+          "publishedAt": "2026-12-15T07:15:24.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "杜素諾夫當選港超聯每月最佳球員",
           "url": "https://news.now.com/home/local/player?newsId=673346",
@@ -12382,7 +12426,7 @@
           "category": "Hong Kong"
         },
         {
-          "title": "eCLASS全日暫停雲端服務 強烈建議學校暫時將系統下線",
+          "title": "eClass全日暫停雲端服務 強烈建議學校暫時將系統下線",
           "url": "https://news.now.com/home/local/player?newsId=673322",
           "publishedAt": "2026-12-15T04:19:32.000Z",
           "excerpt": "",
@@ -12396,33 +12440,9 @@
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "蔡天鳳碎屍案 鄺球謀殺罪成提出上訴",
-          "url": "https://news.now.com/home/local/player?newsId=673320",
-          "publishedAt": "2026-12-15T04:13:32.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "懲教署舉行心理服務五十周年專業會議",
-          "url": "https://news.now.com/home/local/player?newsId=673316",
-          "publishedAt": "2026-12-15T03:51:33.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "首11月訪港客破五千萬 學者促推優惠及辦香港特色活動吸客",
-          "url": "https://news.now.com/home/local/player?newsId=673312",
-          "publishedAt": "2026-12-15T03:09:32.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12430,6 +12450,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Earthquake kills 62, injures almost 150 in China’s freezing northwest",
+          "url": "https://hongkongfp.com/2026/12/15/earthquake-kills-62-injures-almost-150-in-chinas-freezing-northwest/",
+          "publishedAt": "2026-12-15T07:56:13.000Z",
+          "excerpt": "Rescuers scoured collapsed buildings in freezing conditions in northwestern China after an earthquake struck a rugged area on Monday, killing at least 62 people and injuring almost 150. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather in rural areas of Gansu",
+          "source": "Hong Kong Free Press",
+          "category": "Hong Kong"
+        },
         {
           "title": "Personal data of 6,700 people involved in hack of electronics donation portal run by gov’t contractor",
           "url": "https://hongkongfp.com/2026/12/15/personal-data-of-6700-people-involved-in-hack-of-electronics-donation-portal-run-by-govt-contractor/",
@@ -12581,17 +12609,9 @@
           "excerpt": "The Hong Kong government has received around 500 applications for free AI-powered security scans after the city suffered a wave of cyberattacks over the past month. Sun Dong, secretary for innovation, technology and industry, told the press on Thursday that Hong Kong had seen a “fierce” wave of cybe",
           "source": "Hong Kong Free Press",
           "category": "Hong Kong"
-        },
-        {
-          "title": "Hong Kong police arrest eight over HK$2 million credit card fraud and money laundering syndicate",
-          "url": "https://hongkongfp.com/2026/12/10/hong-kong-police-arrest-eight-over-hk2-million-credit-card-fraud-and-money-laundering-syndicate/",
-          "publishedAt": "2026-12-10T10:46:17.000Z",
-          "excerpt": "Hong Kong police have arrested eight people over an alleged credit card fraud and money laundering syndicate accused of scamming victims out of more than HK$2 million. Police said the group of six men and two women, aged 22 to 44, allegedly laundered more than HK$18 million in proceeds of crime betw",
-          "source": "Hong Kong Free Press",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12599,6 +12619,30 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "金管局與國際商會簽署協議 深化貿易融資合作",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881612-20261215.htm",
+          "publishedAt": "2026-12-15T08:02:26.000Z",
+          "excerpt": "金管局與國際商會簽署雙邊協議，深化在貿易融資方面合作，鞏固香港塑造全球貿易未來發展角色。 金管局總裁余偉文表示，協議對香港作為國際金融中心、領先的貿易融資及數字貿易中心，以及在創新及科技能力的有力印證。他在簽署儀式上致辭時說，據亞洲開發銀行估算，全球貿易融資缺口達2.5萬億美元，促進貿易融資將有助釋放相關經濟機遇，亦是貿易與金融往來頻繁的香港關注的議題。 他說，與國際商會合作將進一步深化金管局現有項目，包括「商業數據通」（CDI）及 CargoX 項目，協助銀行在審批融資時更有效運用貿易及貨運數據。金管局亦正研究利用代幣化及數碼貨幣等新興科技，推動貿易融資創新。 國際商會秘書長John W.H",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "港金所擬荃灣設立500噸黃金倉庫 建議在北都發展黃金產業園",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881608-20261215.htm",
+          "publishedAt": "2026-12-15T07:44:06.000Z",
+          "excerpt": "香港黃金交易所提出，透過擴大會籍制度、完善黃金倉儲設施及深化國際合作，提升香港黃金市場競爭力，並計劃在荃灣設立容量達到500噸的黃金倉庫。 主席張德熙認為，目前本港黃金產業設施比較分散，建議政府在北部都會區發展黃金產業園區，整合倉儲、精煉、物流及檢測等服務，降低業界成本，並促進香港與內地黃金產業鏈協同發展，吸納內地和香港不同規模的黃金精煉企業。 張德熙說，目前港金所會員合計持有約30個精煉廠牌照，但香港地價高、工資成本高昂，認為本地中小型精煉廠可加強與內地大型廠商合作，正研究如何以最短時間、最低成本，將香港的黃金運往內地精煉和提純，然後運回香港出售。他相信，在北都設立產業園區，有助內地黃金精煉",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "卓永興：要求受網絡事故影響機構及承辦商參加攻防演練",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881607-20261215.htm",
+          "publishedAt": "2026-12-15T07:35:07.000Z",
+          "excerpt": "政府早前推出18項強化措施，強化網絡安全和加強維護市民個人資料。立法會多個委員會下午舉行聯席會議討論，政務司副司長卓永興表示，18項措施中，包括數字辦由本月起運用人工智能AI為政府高風險系統進行保安掃描和滲透測試，並透過香港網絡安全事故協調中心，為中小企和非政府機構的高風險系統，提供免費AI保安掃描。截至昨日，中心已收到超過650宗申請，初步估計可以在三個月內，為大概3000間中小企和非政府機構，提供掃描服務。 卓永興表示，為配合今次推出的網絡安全支援措施，政府亦已提前推出數碼轉型支援先導計劃2.0，優先支援完成掃描的中小企採用現成的網絡安全方案。數碼港會在下個月邀請企業提交申請。 他說政府亦",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "蔡天鳳案三被告獲批法援 法庭稱為確保被告獲公平審訊",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1881605-20261215.htm",
@@ -12611,15 +12655,15 @@
           "title": "林定國於馬德里出席交流午宴 稱香港是亞太區首選仲裁地",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1881601-20261215.htm",
           "publishedAt": "2026-12-15T06:32:06.000Z",
-          "excerpt": "律政司司長林定國轉抵西班牙馬德里繼續歐洲訪問行程，出席律政司舉辦的香港法律及爭議解決服務交流午宴，並與當地仲裁機構和法律專業團體代表會面。林定國今日會轉往奧地利維也納訪問。 林定國在交流午宴表示，香港是亞太區首選仲裁地，擁有現代化而且與國際接軌的仲裁制度。受惠於香港特區與內地之間的特別安排，兩地的仲裁裁決得以有效相互執行及申請保全措施。國際調解院總部落戶香港並投入運作，進一步鞏固香港作為全球調解之都的地位，配合國家「十五五」規劃，深化香港法律及解決爭議服務中心的地位。 林家國日前與中國駐西班牙王國兼駐安道爾公國特命全權大使姚敬會面，介紹律政司在深化香港國際法律及解決爭議服務中心地位的工作進展，",
+          "excerpt": "律政司司長林定國轉抵西班牙馬德里繼續歐洲訪問行程，出席律政司舉辦的香港法律及爭議解決服務交流午宴，並與當地仲裁機構和法律專業團體代表會面。林定國今日會轉往奧地利維也納訪問。 林定國在交流午宴表示，香港是亞太區首選仲裁地，擁有現代化而且與國際接軌的仲裁制度。受惠於香港特區與內地之間的特別安排，兩地的仲裁裁決得以有效相互執行及申請保全措施。國際調解院總部落戶香港並投入運作，進一步鞏固香港作為全球調解之都的地位，配合國家「十五五」規劃，深化香港法律及解決爭議服務中心的地位。 林定國日前與中國駐西班牙王國兼駐安道爾公國特命全權大使姚敬會面，介紹律政司在深化香港國際法律及解決爭議服務中心地位的工作進展，",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
         },
         {
-          "title": "本港血庫儲存量約6至7天 紅十字會呼籲市民捐血",
+          "title": "本港血庫儲存量約4至6天 紅十字會呼籲市民捐血",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1881600-20261215.htm",
           "publishedAt": "2026-12-15T06:28:57.000Z",
-          "excerpt": "現時本港血庫儲存量約有6至7天，仍未到大約10至11天存量的理想水平，暫時以O型血及A型血存量較低。紅十字會呼籲市民捐血，應付需求。 香港紅十字會輸血服務中心行政及醫務總監李卓廣表示，近日天氣時冷時熱，亦有下雨，病人數目增加，對輸血的需求有增加，加上長假期臨近，多市民外遊，亦影響到捐血量。 他表示，不同血液成份有不同儲存期，例如血小板一般只可存放5至7天，紅血球可儲存最長6星期，血漿則可放一年，因此需要經常有市民捐血，以保持供應穩定性。 他又說，跟全球趨勢一樣，年輕人參與捐血的比率下降，因此紅十字會有不同活動以及跟大學合作，鼓勵學生捐血。 編輯：譚佩貞",
+          "excerpt": "現時本港血庫儲存量約有4至6天，仍未到大約10至11天存量的理想水平，暫時以O型血及A型血存量較低。紅十字會呼籲市民捐血，應付需求。 香港紅十字會輸血服務中心行政及醫務總監李卓廣表示，近日天氣時冷時熱，亦有下雨，病人數目增加，對輸血的需求有增加，加上長假期臨近，多市民外遊，亦影響到捐血量。 他表示，不同血液成份有不同儲存期，例如血小板一般只可存放5至7天，紅血球可儲存最長6星期，血漿則可放一年，因此需要經常有市民捐血，以保持供應穩定性。 他又說，跟全球趨勢一樣，年輕人參與捐血的比率下降，因此紅十字會有不同活動以及跟大學合作，鼓勵學生捐血。 編輯：譚佩貞",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
         },
@@ -12734,33 +12778,9 @@
           "excerpt": "食環署打擊網購包裹阻街問題，上月中起，在九龍城區推行試驗執法計劃，截至本月10日，已就包裹阻礙公眾地方發出5張定額罰款通知書。有當區區議員表示，區內經常出現有網購包裹阻街情況，支持署方在該區推行試驗計劃，亦見到在一些經常有人擺貨的地方，署方已放置大型告示嚴禁阻街，認為當局有正視問題。 九龍城區議員林博在本台節目《千禧年代》表示，區內多個地點曾經出現網購包裹阻街問題，例如土瓜灣街市附近、九龍城道及落山道一帶等。他相信，網購公司選擇這些地點，因為貨車較容易落貨，及速遞人員較容易用手推車取貨和派發。他又說，有些包裹甚至會「擺過夜」，沒有人看管，造成阻街及衛生問題。 林博建議署方如發現有網購包裹阻街，",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "【重溫】2026年12月15日《社評摘要》",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881557-20261215.htm",
-          "publishedAt": "2026-12-15T01:39:01.000Z",
-          "excerpt": "匯集各大報章社論及評論精華，多角度呈現各方觀點。",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "【重溫】2026年12月15日《報章摘要》",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881556-20261215.htm",
-          "publishedAt": "2026-12-15T01:38:59.000Z",
-          "excerpt": "每日搜羅本港主要報章要聞，緊貼社會動態。",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "私家車疑大埔公路越線與輕型貨車相撞 私家車乘客死亡司機被扣查",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881558-20261215.htm",
-          "publishedAt": "2026-12-15T01:29:30.000Z",
-          "excerpt": "大埔公路昨晚發生致命車禍，一名20歲私家車男乘客死亡，警方拘捕20歲私家車男司機，涉嫌危險駕駛引致他人身體受嚴重傷害，正被扣查。 警方昨晚約10時10分接報，一名男子駕駛一輛私家車沿大埔公路沙田嶺段南行，當駛至近九龍水塘對開時，懷疑越過對面線，並與一輛沿相反方向行駛的輕型貨車相撞。兩輛汽車之後起火，消防員到場將火撲熄。 私家車的20歲男乘客被困車內，現場證實死亡；20歲私家車男司機則盤骨受傷，送院治理；66歲輕型貨車男司機沒有受傷，毋須送院。 西九龍總區交通部特別調查隊跟進調查，任何人如目睹意外發生或有任何資料提供，請與警方聯絡。 編輯：譚佩貞",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "South China Morning Post",
@@ -12768,6 +12788,30 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Hong Kong families urged to agree screen-time limits, bar preteens from social media",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378147/hong-kong-families-urged-agree-screen-time-limits-bar-preteens-social-media",
+          "publishedAt": "2026-12-15T08:05:30.000Z",
+          "excerpt": "Hong Kong parents should set up family agreements on screen time and not allow their preschool and primary schoolchildren to use social media, advisers to the Hong Kong government have said. The Department of Health on Tuesday released the report of the Advisory Group on Health Effects of Screen and",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "Kwong Kau, mastermind behind Abby Choi’s murder, files appeal",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378144/kwong-kau-mastermind-behind-abby-chois-murder-files-appeal",
+          "publishedAt": "2026-12-15T07:58:40.000Z",
+          "excerpt": "The mastermind behind the murder of Hong Kong socialite Abby Choi Tin-fung has lodged an appeal against his conviction. On Monday, former police sergeant Kwong Kau, Choi’s former father-in-law, became the first of three convicted murderers to seek to overturn his conviction and life sentence for the",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "Music teacher gets 30 months’ jail for molesting, trying to have sex with student",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378140/music-teacher-gets-30-months-jail-molesting-trying-have-sex-student",
+          "publishedAt": "2026-12-15T07:45:52.000Z",
+          "excerpt": "A Hong Kong music teacher has been sentenced to 30 months in prison for molesting his student and attempting to have unlawful sex with her inside a classroom three years ago. The District Court on Tuesday heard the defendant, a 39-year-old married teacher identified by his initials TMY, was a reside",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
         {
           "title": "Target firms, not couriers, in crackdown on parcels in streets, representatives say",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3378116/target-firms-not-couriers-crackdown-parcels-streets-representatives-say",
@@ -12903,33 +12947,9 @@
           "excerpt": "Meta’s services, including WhatsApp, Facebook and its new AI app Muse, gradually returned to normal on Monday afternoon after a three-hour global outage that left users across Hong Kong unable to load feeds, log in or send media messages. At 3.11pm, the US tech giant’s status dashboard listed issues",
           "source": "South China Morning Post",
           "category": "Hong Kong"
-        },
-        {
-          "title": "Hong Kong records more than 50m arrivals in first 11 months, topping 2025 total",
-          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377962/hong-kong-records-over-50-million-arrivals-first-11-months-topping-2025-total",
-          "publishedAt": "2026-12-14T06:12:44.000Z",
-          "excerpt": "Hong Kong has recorded more than 50 million visitor arrivals in the first 11 months of this year, a 12 per cent year-on-year increase that surpassed the total for all of 2025, after a strong November driven by major concerts and events. The Hong Kong Tourism Board said on Monday that provisional vis",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "Hong Kong man loses HK$15 million in cryptocurrency romance scam",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377960/hong-kong-man-loses-hk15-million-ethereum-romance-scam",
-          "publishedAt": "2026-12-14T05:44:00.000Z",
-          "excerpt": "A Hong Kong man lost more than HK$15 million (US$1.9 million) in cryptocurrency to an online romance scam after someone posing as an investment expert allegedly lured him into a fake scheme promising guaranteed returns. His case was one of more than 30 online romance scams reported to police over th",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "HKUST reappoints Nancy Ip as president for second 5-year term",
-          "url": "https://www.scmp.com/news/hong-kong/education/article/3377952/hkust-reappoints-nancy-ip-president-second-5-year-term",
-          "publishedAt": "2026-12-14T04:45:38.000Z",
-          "excerpt": "The Hong Kong University of Science and Technology (HKUST) has reappointed neuroscientist Nancy Ip Yuk-yu as president for a second five-year term, with the governing council praising her role in helping the institution secure government approval to establish the city’s third medical school. Upon se",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -12937,6 +12957,46 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "香港工商業獎表揚74間傑出企業（附圖）",
+          "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500461.htm",
+          "publishedAt": "2026-12-15T08:15:00.000Z",
+          "excerpt": "​2025-26香港工商業獎頒獎典禮今日（十二月十五日）在香港會議展覽中心舉行，表揚74間表現優秀的本地企業。 行政長官李家超在頒獎典禮致辭時恭賀各得獎者憑藉敏銳精準的市場觸覺、靈活應變的創新思維，以善拼敢贏的香港精神，在各自領域脫穎而出，表現優秀。 李家超說，面對全球貿易秩序和供應鏈重組、新一輪科技革命和產業變革，政府一直全力擔當「促成者」和「推廣者」的角色，促進香港企業生態蓬勃發展，同時全力引進更多高質量外資企業，促進本地和海內外企業發揮聯同效應，推動香港經濟更多元化發展。李家超在典禮上公布，在二○二六年，母公司在內地及海外的駐港公司達到11 810間，較去年增加740間，按年上升近7%，",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "衞生署更新有關兒童及青少年使用電子屏幕及社交媒體的健康建議",
+          "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500454.htm",
+          "publishedAt": "2026-12-15T08:15:00.000Z",
+          "excerpt": "衞生署今日（十二月十五日）公布「使用電子屏幕及社交媒體對兒童及青少年健康的影響諮詢小組」（諮詢小組）就兒童及青少年使用電子屏幕和社交媒體提出的報告，以及更新健康建議，涵蓋使用電子屏幕和社交媒體、護眼和正確姿勢及健康警號。 &nbsp; 因應社會就兒童及青少年使用電子屏幕及社交媒體對健康影響的關注，《行政長官2025年施政報告》宣布，衞生署將更新相關指引，減少社交媒體對兒童及青少年健康的影響。跨專業、跨部門的諮詢小組於二○二五年十月成立，由衞生署、教育局、社會福利署、數字政策辦公室、基層醫療署、香港醫學專科學院和非政府機構的代表組成，審視衞生署於二○一八年對使用互聯網及電子屏幕產品發出的健康建議",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "​香港海關偵破非B類註冊貴金屬及寶石交易商進行指明現金交易的案件",
+          "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500459.htm",
+          "publishedAt": "2026-12-15T08:05:00.000Z",
+          "excerpt": "香港海關昨日（十二月十四日）偵破一宗案件，涉及一間在貴金屬及寶石交易商監管制度下並非B類註冊人的本地公司，進行了十二萬以上港元含貴金屬及寶石的鐘錶的現金交易。案件仍在調查中。 根據《打擊洗錢及恐怖分子資金籌集條例》（第615章），除獲豁免人士外，任何人如有意在香港從事貴金屬及寶石業務並進行十二萬或以上港元的交易（不論是支付或收取款項），均須向海關註冊。 除B類註冊人以外，任何人均不得在經營貴金屬及寶石業務過程中，進行總額為十二萬或以上港元的現金交易。任何並非B類註冊人的交易商，若聲稱為B類註冊人、聲稱獲授權進行；或進行任何總額為十二萬或以上港元的現金交易，均屬違法，一經定罪，最高可被判處罰款港",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "港匯指數",
+          "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500191.htm",
+          "publishedAt": "2026-12-15T07:45:00.000Z",
+          "excerpt": "二○二六年十二月十五日（星期二）的港幣匯率指數為一百零一點三（和昨日指數比較上升零點三）。",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "日本進口水產的檢測情況",
+          "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500444.htm",
+          "publishedAt": "2026-12-15T07:35:00.000Z",
+          "excerpt": "因應日本政府單方面決定把福島核電站核污水排放大海，食物環境衞生署署長已發出《食物安全命令》，禁止源自日本10（都）縣的水產、海鹽和海藻食品進口本港，受禁（都）縣包括東京、福島、茨城、宮城、千葉、群馬、栃木、新潟、長野和埼玉。 &nbsp; 至於其他未有被禁止輸入香港的日本水產、海鹽和海藻，為確保食物安全，食物環境衞生署轄下食物安全中心（食安中心）正全面進行輻射水平測試；在確認相關產品沒有超出輻射水平的情況下，才放行於市場供應。 &nbsp; 由十二月十四日中午截至今日（十二月十五日）中午，食安中心已對254個日本進口「水產及其製品、海藻及海鹽」的食物樣本作輻射水平檢測，未有發現輻射水平超出安全",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
         {
           "title": "政務司副司長出席立法會資訊科技及廣播事務委員會和保安事務委員會聯席會議開場發言（只有中文）",
           "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500321.htm",
@@ -13056,52 +13116,30 @@
           "excerpt": "應香港特別行政區政府（特區政府）請求，經中央批准，中央港澳工作辦公室、國務院港澳事務辦公室邀請中央宣講團成員、中央黨校（國家行政學院）分管日常工作的副校長（副院長）謝春濤和中央宣講團成員、中國工程院黨組書記、院長張玉卓來港宣講中共二十屆五中全會精神。特區政府今日（十二月十四日）在政府總部主會場及上環文娛中心分會場舉辦中共二十屆五中全會精神宣講會。 行政長官李家超，中央港澳工作辦公室副主任、國務院港澳事務辦公室副主任、中央政府駐港聯絡辦公室主任周霽分別在宣講會上致辭。謝春濤、張玉卓分別作宣講，深入闡釋了中共二十屆五中全會精神以及《中共中央關於持之以恆推進全面從嚴治黨若干重大問題的決定》﹙《決定》",
           "source": "香港政府新聞公報",
           "category": "Hong Kong"
-        },
-        {
-          "title": "駐倫敦經貿辦在哥本哈根展示香港電影（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121200038.htm",
-          "publishedAt": "2026-12-14T13:13:00.000Z",
-          "excerpt": "香港駐倫敦經濟貿易辦事處（駐倫敦經貿辦）支持丹麥亞洲文化協會舉辦哥本哈根香港電影節。活動於十二月十二日至十三日（哥本哈根時間）在丹麥哥本哈根舉行。 電影節於十二月十二日舉行開幕酒會，並於酒會後放映開幕電影《善男信女》，為一連兩日的電影節揭開序幕。中華人民共和國駐丹麥王國大使館文化參贊梁斌，以及超過四十位來自當地文化及商界嘉賓出席酒會。 駐倫敦經貿辦處長周雪梅以視像方式為電影節致開幕辭。她祝賀丹麥亞洲文化協會連續第三年舉辦哥本哈根香港電影節，向當地觀眾呈獻香港電影，讓他們透過電影感受香港的文化與生活。 周雪梅表示：「開幕電影《善男信女》從香港市民平凡的日常生活中發掘幽默與溫情，透過片中人物的故事",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "衞生防護中心錄得一宗兒童感染流感嚴重個案",
-          "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400628.htm",
-          "publishedAt": "2026-12-14T12:06:16.000Z",
-          "excerpt": "衞生署衞生防護中心（中心）今日（十二月十四日）錄得一宗兒童感染流感嚴重個案。中心呼籲市民不要輕視流感，應盡快接種季節性流感疫苗，以預防季節性流感重症及其併發症，保障自己和其他人的健康。此外，節日假期臨近，流感病毒活躍程度在北半球大部分地區持續上升，而本港整體流感活躍程度亦仍高於基線水平，市民不論外遊或留港亦應時刻保持良好的個人和環境衞生，以預防流感及其他呼吸道疾病。 &nbsp; 個案涉及一名過往健康良好的十一個月大女嬰。她於十二月十一日出現發燒和咳嗽，翌日（十二月十二日）出現氣促，被帶到私家醫院求診，其後被轉送到威爾斯親王醫院兒童深切治療部留醫。她的呼吸道樣本經化驗後，證實對甲型流感病毒呈陽",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "財務委員會及其轄下兩個小組委員會年結記者會談話內容",
-          "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400613.htm",
-          "publishedAt": "2026-12-14T12:00:00.000Z",
-          "excerpt": "下稿代立法會秘書處發出： 以下是立法會財務委員會（財委會）主席吳永嘉、人事編制小組委員會主席周浩鼎及工務小組委員會主席陳紹雄今日（十二月十四日）舉行年結記者會的談話內容： &nbsp; 財委會主席： 各位傳媒朋友，歡迎大家出席財務委員會與兩個小組委員會聯合舉行的年結記者會。我會首先匯報財委會的工作，然後兩個小組委員會的主席會分別報告小組委員會的工作。 &nbsp; 今個會期是第八屆立法會的首個會期，財委會運作暢順，委員嚴謹認真、理性務實地審批政府的撥款建議，做好把關，確保公帑用得其所。截至上星期五（十二月十一日），即財委會今個會期最後一次會議，財委會共批准五十一個項目，合共涉及承擔額約為1,6",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "衞生防護中心調查一宗外地輸入和一宗本地猴痘確診個案",
-          "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400626.htm",
-          "publishedAt": "2026-12-14T11:45:41.000Z",
-          "excerpt": "衞生署衞生防護中心（中心）今日（十二月十四日）表示，正調查兩宗猴痘確診個案，其中一宗由外地輸入。中心再次強烈建議高風險目標群組人士接種猴痘疫苗，並提醒市民提高警覺，避免與懷疑感染猴痘的人士作密切身體接觸。 個案資料 &mdash;&mdash;&mdash;&mdash; 本地個案涉及一名39歲男子，他於十二月八日起身體多處出現皮疹（包括生殖器官及附近皮膚、軀幹和手），並出現淋巴結腫大、疲倦及肌肉痛。他於十二月十二日到仁濟醫院求診，獲安排留院接受隔離治療。根據病人提供的資料，他於潛伏期內曾於本地與兩名陌生男子有高風險性接觸。 外地輸入個案涉及一名40歲男子，他於十二月六日起出現發燒、肌肉痛、肛",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "樓宇大型維修專家小組舉行首次會議（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400612.htm",
-          "publishedAt": "2026-12-14T11:40:00.000Z",
-          "excerpt": "​政府公開就大埔宏福苑火災成立的獨立委員會報告後，發展局隨即宣布會牽頭成立樓宇大型維修專家小組，就樓宇大型維修的宏觀標準、原則及指引提出建議。今日（十二月十四日）專家小組舉行首次會議。 專家小組由發展局常任秘書長（規劃及地政）擔任主席，成員包括來自建造、消防及物業管理等界別的學者、專家和業界人士，以及相關政府部門的代表。專家小組初步任期一年，由二○二六年十二月一日至二○二七年十一月三十日。 會議上，專家小組成員參考了獨立委員會報告當中有關起火、火勢迅速蔓延和造成嚴重傷亡成因的分析，並同意專家小組首階段工作重點應聚焦於以下六點事項： （a）制度化和規範化大型維修的工地管理，包括要求制定管理措施嚴",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-15T07:17:25.532Z"
+      "lastSuccessfulAt": "2026-12-15T08:17:33.090Z"
     }
   ],
   "stories": [
+    {
+      "title": "Open 486",
+      "url": "https://open486.com/",
+      "publishedAt": "2026-12-15T07:16:05.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50901877"
+    },
+    {
+      "title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "publishedAt": "2026-12-15T06:54:54.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50901760"
+    },
     {
       "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
       "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
@@ -13256,15 +13294,6 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50893491"
     },
     {
-      "title": "Show HN: Grad – open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "publishedAt": "2026-12-14T17:25:06.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50893397"
-    },
-    {
       "title": "Gemini Agent",
       "url": "https://gemini.google/overview/agent/",
       "publishedAt": "2026-12-14T17:12:31.000Z",
@@ -13272,15 +13301,6 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=50893169"
-    },
-    {
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "publishedAt": "2026-12-14T16:41:25.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50892557"
     },
     {
       "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
@@ -14083,6 +14103,15 @@
       "category": "Technology"
     },
     {
+      "title": "360Learning buys Paris training management startup Simbel",
+      "url": "https://thenextweb.com/news/360learning-acquires-simbel-training-management",
+      "publishedAt": "2026-12-15T07:00:47.000Z",
+      "excerpt": "360Learning, which sells a learning management system (LMS) to large companies, has bought Simbel, a Paris startup whose software handles the administration behind in-person corporate training, without disclosing the price. Loïc Jourdain and Charles Gras founded Simbel in 2021. It now works with mor",
+      "source": "The Next Web",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Apple delays Watch AI features that listen to conversations indefinitely",
       "url": "https://thenextweb.com/news/apple-delays-siri-recap-live-rewind-watch-ai",
       "publishedAt": "2026-12-14T22:56:21.000Z",
@@ -14150,15 +14179,6 @@
       "url": "https://thenextweb.com/news/bytedance-seed3d-3-0-3d-model-parts-robot-simulation",
       "publishedAt": "2026-12-14T20:48:14.000Z",
       "excerpt": "ByteDance’s Seed team has released Seed3D 3.0, which turns up to six pictures of an object into a 3D model and can split it into separate parts. In a demo, an AI agent turned its outputs into simulation assets that a two-armed robot opened and used. ByteDance says reviewers preferred it to five riva",
-      "source": "The Next Web",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
-      "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
-      "publishedAt": "2026-12-14T20:13:39.000Z",
-      "excerpt": "The UK’s Competition and Markets Authority has ordered Meta to let rival AI agents operate on WhatsApp on the terms in place before it opened its investigation on 9 December. The order landed as Meta began removing personal AI assistants such as Instinct from WhatsApp in most countries. Meta says th",
       "source": "The Next Web",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14306,6 +14326,17 @@
       "source": "Slashdot",
       "category": "Technology",
       "sourceRole": "community"
+    },
+    {
+      "title": "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO (Newley Purnell/Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+      "publishedAt": "2026-12-15T07:30:02.000Z",
+      "excerpt": "Newley Purnell / Bloomberg : OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO &nbsp; &mdash;&nbsp; OpenAI has begun tapping Chinese advertising firms in an effort to boost revenue ahead of a c",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261215/p7#a261215p7",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
     },
     {
       "title": "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs (Gabrielle Ng/Bloomberg)",
@@ -14458,17 +14489,6 @@
       "source": "Techmeme",
       "category": "Technology",
       "sourceUrl": "https://www.techmeme.com/261214/p49#a261214p49",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business (David Zimmermann/Washington Examiner)",
-      "url": "https://www.washingtonexaminer.com/news/business/4833595/jensen-huang-excluded-mar-a-lago-g20-dinner-guest-list/",
-      "publishedAt": "2026-12-14T21:15:01.000Z",
-      "excerpt": "David Zimmermann / Washington Examiner : Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business &nbsp; &mdash;&nbsp; Nvidia CEO and President Jensen Huang is noticeably absent from the guest list for President Donald Trump'",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261214/p48#a261214p48",
       "sourceRole": "curator",
       "discoveryChannel": "curator:Techmeme"
     },
@@ -15508,6 +15528,24 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Huion's new Kamvas 12 (Gen 3) brings pro-level pen tech to a beginner drawing tablet",
+      "url": "https://www.creativebloq.com/news/huions-new-kamvas-12-gen-3-brings-pro-level-pen-tech-to-a-beginner-drawing-tablet",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "Huion's latest compact pen display gets 16,384 pressure levels, colour-accurate glass and physical dials, making it an interesting first step into digital art.",
+      "source": "Creative Bloq",
+      "category": "Design",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Historic music festival's viral anti-AI logo sparks fierce debate",
+      "url": "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "Critics mock, but the design's already made its point.",
+      "source": "Creative Bloq",
+      "category": "Design",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Could Miss Minutes be in Avengers Doomsday? - We created an animated countdown using Adobe After Effects",
       "url": "https://www.creativebloq.com/how-to/could-miss-minutes-be-in-avengers-doomsday-we-created-an-animated-countdown-using-adobe-after-effects",
       "publishedAt": "2026-12-14T16:00:00.000Z",
@@ -15643,15 +15681,6 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Why was 2026 such a disappointing year for rebrands?",
-      "url": "https://www.creativebloq.com/news/why-was-2026-such-a-disappointing-year-for-rebrands",
-      "publishedAt": "2026-12-12T09:00:00.000Z",
-      "excerpt": "Instagram, KFC and Apple Music gave us the goods – but this was a strangely quiet year for brand design.",
-      "source": "Creative Bloq",
-      "category": "Design",
-      "sourceRole": "publisher"
-    },
-    {
       "title": "2027 might be the year most of us need to change careers (and I'm not exaggerating)",
       "url": "https://www.creativebloq.com/news/2027-might-be-the-year-most-of-us-need-to-change-careers-and-im-not-exaggerating",
       "publishedAt": "2026-12-12T09:00:00.000Z",
@@ -15661,28 +15690,19 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Why was 2026 such a disappointing year for rebrands?",
+      "url": "https://www.creativebloq.com/news/why-was-2026-such-a-disappointing-year-for-rebrands",
+      "publishedAt": "2026-12-12T09:00:00.000Z",
+      "excerpt": "Instagram, KFC and Apple Music gave us the goods – but this was a strangely quiet year for brand design.",
+      "source": "Creative Bloq",
+      "category": "Design",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Why did the McDonald's logo used to have a line through it?",
       "url": "https://www.creativebloq.com/inspiration/why-did-the-mcdonalds-logo-used-to-have-a-line-through-it",
       "publishedAt": "2026-12-12T07:00:00.000Z",
       "excerpt": "Turns out there was a fascinating design-led reason.",
-      "source": "Creative Bloq",
-      "category": "Design",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Apple's delightful handcrafted Christmas village features details from 30 films and series",
-      "url": "https://www.creativebloq.com/news/apples-delightful-handcrafted-christmas-village-features-details-from-30-films-and-series",
-      "publishedAt": "2026-12-12T06:00:00.000Z",
-      "excerpt": "From Severance to Ted Lasso, can you spot all the references?",
-      "source": "Creative Bloq",
-      "category": "Design",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "What an artist really wants for Christmas",
-      "url": "https://www.creativebloq.com/deals/what-an-artist-really-wants-for-christmas",
-      "publishedAt": "2026-12-11T19:39:14.000Z",
-      "excerpt": "15 gift ideas for artists chosen by artists, from inspiration to supplies for the year ahead.",
       "source": "Creative Bloq",
       "category": "Design",
       "sourceRole": "publisher"
@@ -15888,6 +15908,14 @@
       "discoveryChannel": "curator:Sidebar"
     },
     {
+      "title": "Made Identity brings the bend of the Rhine into Basel’s beautiful new city brand",
+      "url": "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/",
+      "publishedAt": "2026-12-15T07:15:00.000Z",
+      "excerpt": "Zurich agency Made Identity gives the Swiss city the unified branding it deserves. I’ve never been to Basel, Switzerland’s third-largest city, but I hear it’s lovely. Home to some 177,600 residents, i...",
+      "source": "Creative Boom",
+      "category": "Design"
+    },
+    {
       "title": "‘Think like a kid and draw like one’: Jesley Lau makes art for anyone who’s still figuring things out",
       "url": "https://www.creativeboom.com/inspiration/think-like-a-kid-and-draw-like-one-jesley-lau-makes-art-for-anyone-whos-still-figuring-things-out/",
       "publishedAt": "2026-12-15T07:00:00.000Z",
@@ -16036,14 +16064,6 @@
       "url": "https://www.creativeboom.com/inspiration/meet-benjamin-phillips-the-illustrator-behind-a-carnegie-shortlisted-graphic-novel-and-a-man-with-very-long-legs/",
       "publishedAt": "2026-12-07T07:00:00.000Z",
       "excerpt": "From Michael Rosen and Bloomsbury to a self-written book published in France and the Netherlands, the illustrator is finding his voice one spread at a time. Benjamin Phillips shares his Hastings studi...",
-      "source": "Creative Boom",
-      "category": "Design"
-    },
-    {
-      "title": "Aardman’s Christmas idents are the highlight of the BBC’s festive schedule",
-      "url": "https://www.creativeboom.com/news/aardmans-christmas-idents-are-the-highlight-of-the-bbcs-festive-schedule/",
-      "publishedAt": "2026-12-07T06:45:00.000Z",
-      "excerpt": "Commissioned to mark 50 years since Aardman hit the screen, the festive idents reference the BBC’s most popular shows. As we enter December, it can only mean one thing: Christmas is coming. And while...",
       "source": "Creative Boom",
       "category": "Design"
     },
@@ -19070,6 +19090,14 @@
       "category": "Society"
     },
     {
+      "title": "New Weird Britain: 2026 in Review by Noel Gardner",
+      "url": "https://thequietus.com/tq-charts/columns-of-the-year/new-weird-britain-best-albums-2026-review/",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "Noel Gardner considers New Weird Britain in opposition to GB News’ new radio station, and presents both 10 returning favourites from the column and 10 that he missed until now Pat Thomas & XT. Photo by Xaver Ruegg The mid-October day when Britain’s leading fascist broadcasting network GB Media annou",
+      "source": "The Quietus",
+      "category": "Arts"
+    },
+    {
       "title": "Pharaoh Overlord – 7",
       "url": "https://thequietus.com/quietus-reviews/pharaoh-overlord-7-review/",
       "publishedAt": "2026-12-15T06:00:00.000Z",
@@ -19218,14 +19246,6 @@
       "url": "https://thequietus.com/quietus-reviews/la-tene-melnetta-tardive/",
       "publishedAt": "2026-12-07T06:00:00.000Z",
       "excerpt": "La Tène Melnetta / Tardive Six-headed experimental folk beast La Tène return with two trance-inducing longform tracks, proving there's value in revisiting old material, says Bernie Brooks Melnetta / Tardive by La Tène I’m pretty Swiss. The thing is, where I’m from, nobody much cares if your family’s",
-      "source": "The Quietus",
-      "category": "Arts"
-    },
-    {
-      "title": "Circumscribing a New Universe: Jean-Michel Jarre’s Oxygene at 50",
-      "url": "https://thequietus.com/opinion-and-essays/anniversary/jean-michel-jarre-oxygene-review/",
-      "publishedAt": "2026-12-06T15:11:15.000Z",
-      "excerpt": "Derek Walmsley looks beyond broadcast ubiquity, massive concerts and millions of units shifted, to reacquaint himself with wild, untameable electronic sounds A kitchen in an apartment is crammed with analogue synthesizers. A primitive drum machine ticks, clicks and pops away, its preset buttons tape",
       "source": "The Quietus",
       "category": "Arts"
     },
@@ -19390,6 +19410,14 @@
       "category": "Arts"
     },
     {
+      "title": "A Ringmaster, a Psychiatrist & a Referee: Robert Aldrich at the Viennale",
+      "url": "https://mubi.com/en/notebook/posts/a-ringmaster-a-psychiatrist-a-referee-robert-aldrich-at-the-viennale",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "Burt Reynolds (left) and Robert Aldrich (right) on the set of The Longest Yard (1974). Courtesy of the Austrian Film Museum. “Sometimes you can’t tell the Christians from the lions,” remarks Phil Gaines (Burt Reynolds) in Robert Aldrich’s Hustle (1975). The Los Angeles detective spits this out after",
+      "source": "MUBI Notebook",
+      "category": "Arts"
+    },
+    {
       "title": "Pop Goes Weird: 2026 in Movie Soundtracks",
       "url": "https://mubi.com/en/notebook/posts/pop-goes-weird-2026-in-movie-soundtracks",
       "publishedAt": "2026-12-14T08:00:00.000Z",
@@ -19538,14 +19566,6 @@
       "url": "https://mubi.com/en/notebook/posts/rushes-pattinson-plays-bond-brand-enters-prison-zoomers-revive-cinemagoing",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "excerpt": "Get in touch to send in cinephile news and discoveries. To keep up with our latest features, sign up for the Weekly Edit newsletter and follow us @mubinotebook on X and Instagram . NEWS Tenet (Christopher Nolan, 2020). Robert Pattinson has been cast as the latest James Bond . He marks the eighth act",
-      "source": "MUBI Notebook",
-      "category": "Arts"
-    },
-    {
-      "title": "The 2026 Cinephile Gift Guide",
-      "url": "https://mubi.com/en/notebook/posts/the-2026-cinephile-gift-guide",
-      "publishedAt": "2026-11-17T08:00:00.000Z",
-      "excerpt": "Notebook readers are well known for their intelligence and charm, but above all for their generosity. As you make up your lists for the upcoming holiday saga, we’re here once again to aid in your quest for the perfect gift. (You might start with a MUBI subscription and a Notebook magazine subscripti",
       "source": "MUBI Notebook",
       "category": "Arts"
     },
@@ -23846,6 +23866,15 @@
       "discoveryChannel": "curator:Waxy"
     },
     {
+      "title": "Researchers use beer-brewing technique to create fish-free omega-3",
+      "url": "https://www.metafilter.com/215525/Researchers-use-beer-brewing-technique-to-create-fish-free-omega-3",
+      "publishedAt": "2026-12-15T08:01:09.000Z",
+      "excerpt": "Researchers use beer-brewing technique to create fish-free omega-3. Researchers have 18 months to prove a precision-fermentation process can halve the cost of omega-3 supplements. Professor Erler said omega-3 fatty acids were produced by small microorganisms that live in the ocean, which are in turn",
+      "source": "MetaFilter",
+      "category": "Discover",
+      "sourceRole": "community"
+    },
+    {
       "title": "The Forest is our mother",
       "url": "https://www.metafilter.com/215524/The-Forest-is-our-mother",
       "publishedAt": "2026-12-14T22:43:19.000Z",
@@ -23976,15 +24005,6 @@
       "url": "https://www.metafilter.com/215510/One-gift-I-can-give-my-kids-is-to-keep-my-mouth-shut-about-it",
       "publishedAt": "2026-12-14T10:20:26.000Z",
       "excerpt": "The Gift is a Slate essay by poet Kristin Kovacic about getting back with her kids for Christmas.",
-      "source": "MetaFilter",
-      "category": "Discover",
-      "sourceRole": "community"
-    },
-    {
-      "title": "The earliest sunset ... it's your Free Thread",
-      "url": "https://www.metafilter.com/215509/The-earliest-sunset-its-your-Free-Thread",
-      "publishedAt": "2026-12-14T08:08:04.000Z",
-      "excerpt": "For those in many northern latitudes, this time of year marks the earliest sunset ( which is different to the winter solstice or latest sunrise); some countries celebrate Saint Lucia Day on the 13th. What do you do when the sunsets are very early, or how does it affect your life? Perhaps make some h",
       "source": "MetaFilter",
       "category": "Discover",
       "sourceRole": "community"
@@ -24530,6 +24550,14 @@
       "category": "Hong Kong"
     },
     {
+      "title": "一線搜查｜舊樓天台僭建變「城寨」 屋宇署稱天台業權已「送」小業主 法團批硬食清拆費",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535057/%E4%B8%80%E7%B7%9A%E6%90%9C%E6%9F%A5-%E8%88%8A%E6%A8%93%E5%A4%A9%E5%8F%B0%E5%83%AD%E5%BB%BA%E8%AE%8A-%E5%9F%8E%E5%AF%A8-%E5%B1%8B%E5%AE%87%E7%BD%B2%E7%A8%B1%E5%A4%A9",
+      "publishedAt": "2026-12-15T07:19:32.000Z",
+      "excerpt": "【有線新聞】深水埗一幢樓齡逾60年的舊樓，天台出現嚴重僭建問題，原本九層高的大廈加建至11層，部分結構僅以「土",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "卡塔爾盃｜艾薩德2比0艾雷恩 成功衛冕",
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535209/%E5%8D%A1%E5%A1%94%E7%88%BE%E7%9B%83-%E8%89%BE%E8%96%A9%E5%BE%B72%E6%AF%940%E8%89%BE%E9%9B%B7%E6%81%A9-%E6%88%90%E5%8A%9F%E8%A1%9B%E5%86%95",
       "publishedAt": "2026-12-15T06:08:46.000Z",
@@ -24570,8 +24598,8 @@
       "category": "Hong Kong"
     },
     {
-      "title": "梁傑財遇害案｜17歲男被告否認謀殺 檢方公開更多CCTV片指證帶頭施襲 辯方稱梁倒地或滑倒",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535194/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88-17%E6%AD%B2%E7%94%B7%E8%A2%AB%E5%91%8A%E5%90%A6%E8%AA%8D%E8%AC%80%E6%AE%BA-%E6%AA%A2%E6%96%B9%E5%85%AC%E9%96%8B%E6%9B%B4%E5%A4%9A",
+      "title": "梁傑財遇害案｜檢方公開更多CCTV片證17歲被告帶頭施襲 官形容慘不忍睹 辯方稱梁倒地或滑倒",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535194/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88-%E6%AA%A2%E6%96%B9%E5%85%AC%E9%96%8B%E6%9B%B4%E5%A4%9Acctv%E7%89%87%E8%AD%8917%E6%AD%B2%E8%A2%AB%E5%91%8A%E5%B8%B6%E9%A0%AD",
       "publishedAt": "2026-12-15T05:46:37.000Z",
       "excerpt": "【有線新聞】美國華裔廚師梁傑財案，17歲男被告否認謀殺，檢察官公開更多閉路電視片段，指他是主要加害者帶頭施襲，",
       "source": "有線新聞",
@@ -24634,7 +24662,7 @@
       "category": "Hong Kong"
     },
     {
-      "title": "G20峰會｜普京視像會議否認入侵烏克蘭 遭歐洲領袖抨擊促盡快停火 特朗普：澤連斯基亦須配合",
+      "title": "俄烏戰爭｜普京否認入侵烏克蘭 遭歐洲領袖抨擊促盡快停火 特朗普：澤連斯基亦須配合",
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535161/g20%E5%B3%B0%E6%9C%83-%E6%99%AE%E4%BA%AC%E8%A6%96%E5%83%8F%E6%9C%83%E8%AD%B0%E5%90%A6%E8%AA%8D%E5%85%A5%E4%BE%B5%E7%83%8F%E5%85%8B%E8%98%AD-%E9%81%AD%E6%AD%90%E6%B4%B2%E9%A0%98",
       "publishedAt": "2026-12-15T05:08:54.000Z",
       "excerpt": "【有線新聞】俄羅斯總統普京視像出席二十國集團峰會，否認入侵烏克蘭，被與會歐洲領袖抨擊，促請俄羅斯盡快停火。美國",
@@ -24682,11 +24710,27 @@
       "category": "Hong Kong"
     },
     {
-      "title": "G20峰會｜習近平晤貝安德籲兩國加強戰略溝通",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535134/g20%E5%B3%B0%E6%9C%83-%E7%BF%92%E8%BF%91%E5%B9%B3%E6%99%A4%E8%B2%9D%E5%AE%89%E5%BE%B7%E7%B1%B2%E5%85%A9%E5%9C%8B%E5%8A%A0%E5%BC%B7%E6%88%B0%E7%95%A5%E6%BA%9D%E9%80%9A",
-      "publishedAt": "2026-12-15T04:39:41.000Z",
-      "excerpt": "【有線新聞】國家主席習近平在G20峰會期間，跟英國首相貝安德會晤，是貝安德7月上任後兩人首度見面。 習近平說，",
-      "source": "有線新聞",
+      "title": "蔡天鳳碎屍案｜鄺球不服定罪上訴 判詞披露鄺家有兩間無實際資本廣州公司（梁柏晞報道）",
+      "url": "https://news.now.com/home/local/player?newsId=673355",
+      "publishedAt": "2026-12-15T08:13:32.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "紅十字會指血庫存量處於極低水平 籲市民假期外遊前捐血(李馨萍報道)",
+      "url": "https://news.now.com/home/local/player?newsId=673353",
+      "publishedAt": "2026-12-15T07:57:33.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "eClass全日暫停雲端服務 強烈建議學校暫時將系統下線",
+      "url": "https://news.now.com/home/local/player?newsId=673352",
+      "publishedAt": "2026-12-15T07:15:24.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
@@ -24810,7 +24854,7 @@
       "category": "Hong Kong"
     },
     {
-      "title": "eCLASS全日暫停雲端服務 強烈建議學校暫時將系統下線",
+      "title": "eClass全日暫停雲端服務 強烈建議學校暫時將系統下線",
       "url": "https://news.now.com/home/local/player?newsId=673322",
       "publishedAt": "2026-12-15T04:19:32.000Z",
       "excerpt": "",
@@ -24826,27 +24870,11 @@
       "category": "Hong Kong"
     },
     {
-      "title": "蔡天鳳碎屍案 鄺球謀殺罪成提出上訴",
-      "url": "https://news.now.com/home/local/player?newsId=673320",
-      "publishedAt": "2026-12-15T04:13:32.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "懲教署舉行心理服務五十周年專業會議",
-      "url": "https://news.now.com/home/local/player?newsId=673316",
-      "publishedAt": "2026-12-15T03:51:33.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "首11月訪港客破五千萬 學者促推優惠及辦香港特色活動吸客",
-      "url": "https://news.now.com/home/local/player?newsId=673312",
-      "publishedAt": "2026-12-15T03:09:32.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
+      "title": "Earthquake kills 62, injures almost 150 in China’s freezing northwest",
+      "url": "https://hongkongfp.com/2026/12/15/earthquake-kills-62-injures-almost-150-in-chinas-freezing-northwest/",
+      "publishedAt": "2026-12-15T07:56:13.000Z",
+      "excerpt": "Rescuers scoured collapsed buildings in freezing conditions in northwestern China after an earthquake struck a rugged area on Monday, killing at least 62 people and injuring almost 150. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather in rural areas of Gansu",
+      "source": "Hong Kong Free Press",
       "category": "Hong Kong"
     },
     {
@@ -25002,11 +25030,27 @@
       "category": "Hong Kong"
     },
     {
-      "title": "Hong Kong police arrest eight over HK$2 million credit card fraud and money laundering syndicate",
-      "url": "https://hongkongfp.com/2026/12/10/hong-kong-police-arrest-eight-over-hk2-million-credit-card-fraud-and-money-laundering-syndicate/",
-      "publishedAt": "2026-12-10T10:46:17.000Z",
-      "excerpt": "Hong Kong police have arrested eight people over an alleged credit card fraud and money laundering syndicate accused of scamming victims out of more than HK$2 million. Police said the group of six men and two women, aged 22 to 44, allegedly laundered more than HK$18 million in proceeds of crime betw",
-      "source": "Hong Kong Free Press",
+      "title": "金管局與國際商會簽署協議 深化貿易融資合作",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881612-20261215.htm",
+      "publishedAt": "2026-12-15T08:02:26.000Z",
+      "excerpt": "金管局與國際商會簽署雙邊協議，深化在貿易融資方面合作，鞏固香港塑造全球貿易未來發展角色。 金管局總裁余偉文表示，協議對香港作為國際金融中心、領先的貿易融資及數字貿易中心，以及在創新及科技能力的有力印證。他在簽署儀式上致辭時說，據亞洲開發銀行估算，全球貿易融資缺口達2.5萬億美元，促進貿易融資將有助釋放相關經濟機遇，亦是貿易與金融往來頻繁的香港關注的議題。 他說，與國際商會合作將進一步深化金管局現有項目，包括「商業數據通」（CDI）及 CargoX 項目，協助銀行在審批融資時更有效運用貿易及貨運數據。金管局亦正研究利用代幣化及數碼貨幣等新興科技，推動貿易融資創新。 國際商會秘書長John W.H",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "港金所擬荃灣設立500噸黃金倉庫 建議在北都發展黃金產業園",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881608-20261215.htm",
+      "publishedAt": "2026-12-15T07:44:06.000Z",
+      "excerpt": "香港黃金交易所提出，透過擴大會籍制度、完善黃金倉儲設施及深化國際合作，提升香港黃金市場競爭力，並計劃在荃灣設立容量達到500噸的黃金倉庫。 主席張德熙認為，目前本港黃金產業設施比較分散，建議政府在北部都會區發展黃金產業園區，整合倉儲、精煉、物流及檢測等服務，降低業界成本，並促進香港與內地黃金產業鏈協同發展，吸納內地和香港不同規模的黃金精煉企業。 張德熙說，目前港金所會員合計持有約30個精煉廠牌照，但香港地價高、工資成本高昂，認為本地中小型精煉廠可加強與內地大型廠商合作，正研究如何以最短時間、最低成本，將香港的黃金運往內地精煉和提純，然後運回香港出售。他相信，在北都設立產業園區，有助內地黃金精煉",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "卓永興：要求受網絡事故影響機構及承辦商參加攻防演練",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881607-20261215.htm",
+      "publishedAt": "2026-12-15T07:35:07.000Z",
+      "excerpt": "政府早前推出18項強化措施，強化網絡安全和加強維護市民個人資料。立法會多個委員會下午舉行聯席會議討論，政務司副司長卓永興表示，18項措施中，包括數字辦由本月起運用人工智能AI為政府高風險系統進行保安掃描和滲透測試，並透過香港網絡安全事故協調中心，為中小企和非政府機構的高風險系統，提供免費AI保安掃描。截至昨日，中心已收到超過650宗申請，初步估計可以在三個月內，為大概3000間中小企和非政府機構，提供掃描服務。 卓永興表示，為配合今次推出的網絡安全支援措施，政府亦已提前推出數碼轉型支援先導計劃2.0，優先支援完成掃描的中小企採用現成的網絡安全方案。數碼港會在下個月邀請企業提交申請。 他說政府亦",
+      "source": "香港電台中文本地新聞",
       "category": "Hong Kong"
     },
     {
@@ -25021,15 +25065,15 @@
       "title": "林定國於馬德里出席交流午宴 稱香港是亞太區首選仲裁地",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881601-20261215.htm",
       "publishedAt": "2026-12-15T06:32:06.000Z",
-      "excerpt": "律政司司長林定國轉抵西班牙馬德里繼續歐洲訪問行程，出席律政司舉辦的香港法律及爭議解決服務交流午宴，並與當地仲裁機構和法律專業團體代表會面。林定國今日會轉往奧地利維也納訪問。 林定國在交流午宴表示，香港是亞太區首選仲裁地，擁有現代化而且與國際接軌的仲裁制度。受惠於香港特區與內地之間的特別安排，兩地的仲裁裁決得以有效相互執行及申請保全措施。國際調解院總部落戶香港並投入運作，進一步鞏固香港作為全球調解之都的地位，配合國家「十五五」規劃，深化香港法律及解決爭議服務中心的地位。 林家國日前與中國駐西班牙王國兼駐安道爾公國特命全權大使姚敬會面，介紹律政司在深化香港國際法律及解決爭議服務中心地位的工作進展，",
+      "excerpt": "律政司司長林定國轉抵西班牙馬德里繼續歐洲訪問行程，出席律政司舉辦的香港法律及爭議解決服務交流午宴，並與當地仲裁機構和法律專業團體代表會面。林定國今日會轉往奧地利維也納訪問。 林定國在交流午宴表示，香港是亞太區首選仲裁地，擁有現代化而且與國際接軌的仲裁制度。受惠於香港特區與內地之間的特別安排，兩地的仲裁裁決得以有效相互執行及申請保全措施。國際調解院總部落戶香港並投入運作，進一步鞏固香港作為全球調解之都的地位，配合國家「十五五」規劃，深化香港法律及解決爭議服務中心的地位。 林定國日前與中國駐西班牙王國兼駐安道爾公國特命全權大使姚敬會面，介紹律政司在深化香港國際法律及解決爭議服務中心地位的工作進展，",
       "source": "香港電台中文本地新聞",
       "category": "Hong Kong"
     },
     {
-      "title": "本港血庫儲存量約6至7天 紅十字會呼籲市民捐血",
+      "title": "本港血庫儲存量約4至6天 紅十字會呼籲市民捐血",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881600-20261215.htm",
       "publishedAt": "2026-12-15T06:28:57.000Z",
-      "excerpt": "現時本港血庫儲存量約有6至7天，仍未到大約10至11天存量的理想水平，暫時以O型血及A型血存量較低。紅十字會呼籲市民捐血，應付需求。 香港紅十字會輸血服務中心行政及醫務總監李卓廣表示，近日天氣時冷時熱，亦有下雨，病人數目增加，對輸血的需求有增加，加上長假期臨近，多市民外遊，亦影響到捐血量。 他表示，不同血液成份有不同儲存期，例如血小板一般只可存放5至7天，紅血球可儲存最長6星期，血漿則可放一年，因此需要經常有市民捐血，以保持供應穩定性。 他又說，跟全球趨勢一樣，年輕人參與捐血的比率下降，因此紅十字會有不同活動以及跟大學合作，鼓勵學生捐血。 編輯：譚佩貞",
+      "excerpt": "現時本港血庫儲存量約有4至6天，仍未到大約10至11天存量的理想水平，暫時以O型血及A型血存量較低。紅十字會呼籲市民捐血，應付需求。 香港紅十字會輸血服務中心行政及醫務總監李卓廣表示，近日天氣時冷時熱，亦有下雨，病人數目增加，對輸血的需求有增加，加上長假期臨近，多市民外遊，亦影響到捐血量。 他表示，不同血液成份有不同儲存期，例如血小板一般只可存放5至7天，紅血球可儲存最長6星期，血漿則可放一年，因此需要經常有市民捐血，以保持供應穩定性。 他又說，跟全球趨勢一樣，年輕人參與捐血的比率下降，因此紅十字會有不同活動以及跟大學合作，鼓勵學生捐血。 編輯：譚佩貞",
       "source": "香港電台中文本地新聞",
       "category": "Hong Kong"
     },
@@ -25146,27 +25190,27 @@
       "category": "Hong Kong"
     },
     {
-      "title": "【重溫】2026年12月15日《社評摘要》",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881557-20261215.htm",
-      "publishedAt": "2026-12-15T01:39:01.000Z",
-      "excerpt": "匯集各大報章社論及評論精華，多角度呈現各方觀點。",
-      "source": "香港電台中文本地新聞",
+      "title": "Hong Kong families urged to agree screen-time limits, bar preteens from social media",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378147/hong-kong-families-urged-agree-screen-time-limits-bar-preteens-social-media",
+      "publishedAt": "2026-12-15T08:05:30.000Z",
+      "excerpt": "Hong Kong parents should set up family agreements on screen time and not allow their preschool and primary schoolchildren to use social media, advisers to the Hong Kong government have said. The Department of Health on Tuesday released the report of the Advisory Group on Health Effects of Screen and",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
-      "title": "【重溫】2026年12月15日《報章摘要》",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881556-20261215.htm",
-      "publishedAt": "2026-12-15T01:38:59.000Z",
-      "excerpt": "每日搜羅本港主要報章要聞，緊貼社會動態。",
-      "source": "香港電台中文本地新聞",
+      "title": "Kwong Kau, mastermind behind Abby Choi’s murder, files appeal",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378144/kwong-kau-mastermind-behind-abby-chois-murder-files-appeal",
+      "publishedAt": "2026-12-15T07:58:40.000Z",
+      "excerpt": "The mastermind behind the murder of Hong Kong socialite Abby Choi Tin-fung has lodged an appeal against his conviction. On Monday, former police sergeant Kwong Kau, Choi’s former father-in-law, became the first of three convicted murderers to seek to overturn his conviction and life sentence for the",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
-      "title": "私家車疑大埔公路越線與輕型貨車相撞 私家車乘客死亡司機被扣查",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881558-20261215.htm",
-      "publishedAt": "2026-12-15T01:29:30.000Z",
-      "excerpt": "大埔公路昨晚發生致命車禍，一名20歲私家車男乘客死亡，警方拘捕20歲私家車男司機，涉嫌危險駕駛引致他人身體受嚴重傷害，正被扣查。 警方昨晚約10時10分接報，一名男子駕駛一輛私家車沿大埔公路沙田嶺段南行，當駛至近九龍水塘對開時，懷疑越過對面線，並與一輛沿相反方向行駛的輕型貨車相撞。兩輛汽車之後起火，消防員到場將火撲熄。 私家車的20歲男乘客被困車內，現場證實死亡；20歲私家車男司機則盤骨受傷，送院治理；66歲輕型貨車男司機沒有受傷，毋須送院。 西九龍總區交通部特別調查隊跟進調查，任何人如目睹意外發生或有任何資料提供，請與警方聯絡。 編輯：譚佩貞",
-      "source": "香港電台中文本地新聞",
+      "title": "Music teacher gets 30 months’ jail for molesting, trying to have sex with student",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378140/music-teacher-gets-30-months-jail-molesting-trying-have-sex-student",
+      "publishedAt": "2026-12-15T07:45:52.000Z",
+      "excerpt": "A Hong Kong music teacher has been sentenced to 30 months in prison for molesting his student and attempting to have unlawful sex with her inside a classroom three years ago. The District Court on Tuesday heard the defendant, a 39-year-old married teacher identified by his initials TMY, was a reside",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
@@ -25306,27 +25350,43 @@
       "category": "Hong Kong"
     },
     {
-      "title": "Hong Kong records more than 50m arrivals in first 11 months, topping 2025 total",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377962/hong-kong-records-over-50-million-arrivals-first-11-months-topping-2025-total",
-      "publishedAt": "2026-12-14T06:12:44.000Z",
-      "excerpt": "Hong Kong has recorded more than 50 million visitor arrivals in the first 11 months of this year, a 12 per cent year-on-year increase that surpassed the total for all of 2025, after a strong November driven by major concerts and events. The Hong Kong Tourism Board said on Monday that provisional vis",
-      "source": "South China Morning Post",
+      "title": "香港工商業獎表揚74間傑出企業（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500461.htm",
+      "publishedAt": "2026-12-15T08:15:00.000Z",
+      "excerpt": "​2025-26香港工商業獎頒獎典禮今日（十二月十五日）在香港會議展覽中心舉行，表揚74間表現優秀的本地企業。 行政長官李家超在頒獎典禮致辭時恭賀各得獎者憑藉敏銳精準的市場觸覺、靈活應變的創新思維，以善拼敢贏的香港精神，在各自領域脫穎而出，表現優秀。 李家超說，面對全球貿易秩序和供應鏈重組、新一輪科技革命和產業變革，政府一直全力擔當「促成者」和「推廣者」的角色，促進香港企業生態蓬勃發展，同時全力引進更多高質量外資企業，促進本地和海內外企業發揮聯同效應，推動香港經濟更多元化發展。李家超在典禮上公布，在二○二六年，母公司在內地及海外的駐港公司達到11 810間，較去年增加740間，按年上升近7%，",
+      "source": "香港政府新聞公報",
       "category": "Hong Kong"
     },
     {
-      "title": "Hong Kong man loses HK$15 million in cryptocurrency romance scam",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377960/hong-kong-man-loses-hk15-million-ethereum-romance-scam",
-      "publishedAt": "2026-12-14T05:44:00.000Z",
-      "excerpt": "A Hong Kong man lost more than HK$15 million (US$1.9 million) in cryptocurrency to an online romance scam after someone posing as an investment expert allegedly lured him into a fake scheme promising guaranteed returns. His case was one of more than 30 online romance scams reported to police over th",
-      "source": "South China Morning Post",
+      "title": "衞生署更新有關兒童及青少年使用電子屏幕及社交媒體的健康建議",
+      "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500454.htm",
+      "publishedAt": "2026-12-15T08:15:00.000Z",
+      "excerpt": "衞生署今日（十二月十五日）公布「使用電子屏幕及社交媒體對兒童及青少年健康的影響諮詢小組」（諮詢小組）就兒童及青少年使用電子屏幕和社交媒體提出的報告，以及更新健康建議，涵蓋使用電子屏幕和社交媒體、護眼和正確姿勢及健康警號。 &nbsp; 因應社會就兒童及青少年使用電子屏幕及社交媒體對健康影響的關注，《行政長官2025年施政報告》宣布，衞生署將更新相關指引，減少社交媒體對兒童及青少年健康的影響。跨專業、跨部門的諮詢小組於二○二五年十月成立，由衞生署、教育局、社會福利署、數字政策辦公室、基層醫療署、香港醫學專科學院和非政府機構的代表組成，審視衞生署於二○一八年對使用互聯網及電子屏幕產品發出的健康建議",
+      "source": "香港政府新聞公報",
       "category": "Hong Kong"
     },
     {
-      "title": "HKUST reappoints Nancy Ip as president for second 5-year term",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3377952/hkust-reappoints-nancy-ip-president-second-5-year-term",
-      "publishedAt": "2026-12-14T04:45:38.000Z",
-      "excerpt": "The Hong Kong University of Science and Technology (HKUST) has reappointed neuroscientist Nancy Ip Yuk-yu as president for a second five-year term, with the governing council praising her role in helping the institution secure government approval to establish the city’s third medical school. Upon se",
-      "source": "South China Morning Post",
+      "title": "​香港海關偵破非B類註冊貴金屬及寶石交易商進行指明現金交易的案件",
+      "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500459.htm",
+      "publishedAt": "2026-12-15T08:05:00.000Z",
+      "excerpt": "香港海關昨日（十二月十四日）偵破一宗案件，涉及一間在貴金屬及寶石交易商監管制度下並非B類註冊人的本地公司，進行了十二萬以上港元含貴金屬及寶石的鐘錶的現金交易。案件仍在調查中。 根據《打擊洗錢及恐怖分子資金籌集條例》（第615章），除獲豁免人士外，任何人如有意在香港從事貴金屬及寶石業務並進行十二萬或以上港元的交易（不論是支付或收取款項），均須向海關註冊。 除B類註冊人以外，任何人均不得在經營貴金屬及寶石業務過程中，進行總額為十二萬或以上港元的現金交易。任何並非B類註冊人的交易商，若聲稱為B類註冊人、聲稱獲授權進行；或進行任何總額為十二萬或以上港元的現金交易，均屬違法，一經定罪，最高可被判處罰款港",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "港匯指數",
+      "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500191.htm",
+      "publishedAt": "2026-12-15T07:45:00.000Z",
+      "excerpt": "二○二六年十二月十五日（星期二）的港幣匯率指數為一百零一點三（和昨日指數比較上升零點三）。",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "日本進口水產的檢測情況",
+      "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500444.htm",
+      "publishedAt": "2026-12-15T07:35:00.000Z",
+      "excerpt": "因應日本政府單方面決定把福島核電站核污水排放大海，食物環境衞生署署長已發出《食物安全命令》，禁止源自日本10（都）縣的水產、海鹽和海藻食品進口本港，受禁（都）縣包括東京、福島、茨城、宮城、千葉、群馬、栃木、新潟、長野和埼玉。 &nbsp; 至於其他未有被禁止輸入香港的日本水產、海鹽和海藻，為確保食物安全，食物環境衞生署轄下食物安全中心（食安中心）正全面進行輻射水平測試；在確認相關產品沒有超出輻射水平的情況下，才放行於市場供應。 &nbsp; 由十二月十四日中午截至今日（十二月十五日）中午，食安中心已對254個日本進口「水產及其製品、海藻及海鹽」的食物樣本作輻射水平檢測，未有發現輻射水平超出安全",
+      "source": "香港政府新聞公報",
       "category": "Hong Kong"
     },
     {
@@ -25446,46 +25506,6 @@
       "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400718.htm",
       "publishedAt": "2026-12-14T15:45:00.000Z",
       "excerpt": "應香港特別行政區政府（特區政府）請求，經中央批准，中央港澳工作辦公室、國務院港澳事務辦公室邀請中央宣講團成員、中央黨校（國家行政學院）分管日常工作的副校長（副院長）謝春濤和中央宣講團成員、中國工程院黨組書記、院長張玉卓來港宣講中共二十屆五中全會精神。特區政府今日（十二月十四日）在政府總部主會場及上環文娛中心分會場舉辦中共二十屆五中全會精神宣講會。 行政長官李家超，中央港澳工作辦公室副主任、國務院港澳事務辦公室副主任、中央政府駐港聯絡辦公室主任周霽分別在宣講會上致辭。謝春濤、張玉卓分別作宣講，深入闡釋了中共二十屆五中全會精神以及《中共中央關於持之以恆推進全面從嚴治黨若干重大問題的決定》﹙《決定》",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "駐倫敦經貿辦在哥本哈根展示香港電影（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121200038.htm",
-      "publishedAt": "2026-12-14T13:13:00.000Z",
-      "excerpt": "香港駐倫敦經濟貿易辦事處（駐倫敦經貿辦）支持丹麥亞洲文化協會舉辦哥本哈根香港電影節。活動於十二月十二日至十三日（哥本哈根時間）在丹麥哥本哈根舉行。 電影節於十二月十二日舉行開幕酒會，並於酒會後放映開幕電影《善男信女》，為一連兩日的電影節揭開序幕。中華人民共和國駐丹麥王國大使館文化參贊梁斌，以及超過四十位來自當地文化及商界嘉賓出席酒會。 駐倫敦經貿辦處長周雪梅以視像方式為電影節致開幕辭。她祝賀丹麥亞洲文化協會連續第三年舉辦哥本哈根香港電影節，向當地觀眾呈獻香港電影，讓他們透過電影感受香港的文化與生活。 周雪梅表示：「開幕電影《善男信女》從香港市民平凡的日常生活中發掘幽默與溫情，透過片中人物的故事",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "衞生防護中心錄得一宗兒童感染流感嚴重個案",
-      "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400628.htm",
-      "publishedAt": "2026-12-14T12:06:16.000Z",
-      "excerpt": "衞生署衞生防護中心（中心）今日（十二月十四日）錄得一宗兒童感染流感嚴重個案。中心呼籲市民不要輕視流感，應盡快接種季節性流感疫苗，以預防季節性流感重症及其併發症，保障自己和其他人的健康。此外，節日假期臨近，流感病毒活躍程度在北半球大部分地區持續上升，而本港整體流感活躍程度亦仍高於基線水平，市民不論外遊或留港亦應時刻保持良好的個人和環境衞生，以預防流感及其他呼吸道疾病。 &nbsp; 個案涉及一名過往健康良好的十一個月大女嬰。她於十二月十一日出現發燒和咳嗽，翌日（十二月十二日）出現氣促，被帶到私家醫院求診，其後被轉送到威爾斯親王醫院兒童深切治療部留醫。她的呼吸道樣本經化驗後，證實對甲型流感病毒呈陽",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "財務委員會及其轄下兩個小組委員會年結記者會談話內容",
-      "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400613.htm",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "excerpt": "下稿代立法會秘書處發出： 以下是立法會財務委員會（財委會）主席吳永嘉、人事編制小組委員會主席周浩鼎及工務小組委員會主席陳紹雄今日（十二月十四日）舉行年結記者會的談話內容： &nbsp; 財委會主席： 各位傳媒朋友，歡迎大家出席財務委員會與兩個小組委員會聯合舉行的年結記者會。我會首先匯報財委會的工作，然後兩個小組委員會的主席會分別報告小組委員會的工作。 &nbsp; 今個會期是第八屆立法會的首個會期，財委會運作暢順，委員嚴謹認真、理性務實地審批政府的撥款建議，做好把關，確保公帑用得其所。截至上星期五（十二月十一日），即財委會今個會期最後一次會議，財委會共批准五十一個項目，合共涉及承擔額約為1,6",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "衞生防護中心調查一宗外地輸入和一宗本地猴痘確診個案",
-      "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400626.htm",
-      "publishedAt": "2026-12-14T11:45:41.000Z",
-      "excerpt": "衞生署衞生防護中心（中心）今日（十二月十四日）表示，正調查兩宗猴痘確診個案，其中一宗由外地輸入。中心再次強烈建議高風險目標群組人士接種猴痘疫苗，並提醒市民提高警覺，避免與懷疑感染猴痘的人士作密切身體接觸。 個案資料 &mdash;&mdash;&mdash;&mdash; 本地個案涉及一名39歲男子，他於十二月八日起身體多處出現皮疹（包括生殖器官及附近皮膚、軀幹和手），並出現淋巴結腫大、疲倦及肌肉痛。他於十二月十二日到仁濟醫院求診，獲安排留院接受隔離治療。根據病人提供的資料，他於潛伏期內曾於本地與兩名陌生男子有高風險性接觸。 外地輸入個案涉及一名40歲男子，他於十二月六日起出現發燒、肌肉痛、肛",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "樓宇大型維修專家小組舉行首次會議（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400612.htm",
-      "publishedAt": "2026-12-14T11:40:00.000Z",
-      "excerpt": "​政府公開就大埔宏福苑火災成立的獨立委員會報告後，發展局隨即宣布會牽頭成立樓宇大型維修專家小組，就樓宇大型維修的宏觀標準、原則及指引提出建議。今日（十二月十四日）專家小組舉行首次會議。 專家小組由發展局常任秘書長（規劃及地政）擔任主席，成員包括來自建造、消防及物業管理等界別的學者、專家和業界人士，以及相關政府部門的代表。專家小組初步任期一年，由二○二六年十二月一日至二○二七年十一月三十日。 會議上，專家小組成員參考了獨立委員會報告當中有關起火、火勢迅速蔓延和造成嚴重傷亡成因的分析，並同意專家小組首階段工作重點應聚焦於以下六點事項： （a）制度化和規範化大型維修的工地管理，包括要求制定管理措施嚴",
       "source": "香港政府新聞公報",
       "category": "Hong Kong"
     }

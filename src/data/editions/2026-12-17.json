@@ -2,15 +2,19 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T00:11:33.746Z",
-  "collectedAt": "2026-12-17T00:11:33.746Z",
+  "generatedAt": "2026-12-17T00:17:27.014Z",
+  "collectedAt": "2026-12-17T00:17:27.014Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 75,
+  "sourcesUpdated": 74,
   "sourceErrors": [
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
     },
     {
       "source": "香港01",
@@ -205,7 +209,7 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50921498"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Verge",
@@ -374,7 +378,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "WIRED",
@@ -543,7 +547,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Ars Technica",
@@ -712,7 +716,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "MIT Technology Review",
@@ -881,7 +885,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "TechCrunch",
@@ -1050,7 +1054,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Next Web",
@@ -1149,7 +1153,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Slashdot",
@@ -1293,7 +1297,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Techmeme",
@@ -1301,6 +1305,17 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
+          "url": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/",
+          "publishedAt": "2026-12-17T00:15:00.000Z",
+          "excerpt": "Dietrich Knauth / Reuters : A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M &nbsp; &mdash;&nbsp; A US bankruptcy judge on Wednesday allowed Character.AI to sell its app and chatbot busines",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261216/p69#a261216p69",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
         {
           "title": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
           "url": "https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs",
@@ -1454,20 +1469,9 @@
           "sourceUrl": "https://www.techmeme.com/261216/p55#a261216p55",
           "sourceRole": "curator",
           "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others (Washington Post)",
-          "url": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/",
-          "publishedAt": "2026-12-16T17:10:16.000Z",
-          "excerpt": "Washington Post : How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others &nbsp; &mdash;&nbsp; Commerce Secretary Howard Lutnick had a tight grip over export controls as his agency handled Nvidia'",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261216/p54#a261216p54",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Engadget",
@@ -1475,6 +1479,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Muse can now create and edit longer videos",
+          "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+          "publishedAt": "2026-12-17T00:09:42.000Z",
+          "excerpt": "The AI agent's image generation tools have also gotten an upgrade.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
           "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
@@ -1645,18 +1658,9 @@
           "source": "Engadget",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "You can now edit your Bluesky posts",
-          "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
-          "publishedAt": "2026-12-15T21:26:22.000Z",
-          "excerpt": "Images and videos can't be added to or removed from posts, but alt text can be edited.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "TechRadar",
@@ -1845,7 +1849,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "9to5Mac",
@@ -2034,7 +2038,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Humanist Review",
@@ -2223,7 +2227,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "It’s Nice That",
@@ -2412,7 +2416,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Fast Company",
@@ -2556,7 +2560,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Creative Bloq",
@@ -2745,7 +2749,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Sidebar",
@@ -2954,7 +2958,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Creative Boom",
@@ -3123,7 +3127,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3292,7 +3296,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Creative Independent",
@@ -3381,7 +3385,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3550,7 +3554,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "A List Apart",
@@ -3719,7 +3723,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Them",
@@ -3908,7 +3912,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -3916,6 +3920,24 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Shiloh Jolie Does Not Want to Be a ‘Public Person’",
+          "url": "http://www.vulture.com/article/shiloh-jolie-first-public-statement.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+          "publishedAt": "2026-12-16T23:59:01.000Z",
+          "excerpt": "In her first (and last?) Instagram post, she asked to be left alone.",
+          "source": "New York Magazine (Intelligencer)",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Crichton Estate Doubles Down on ER Lawsuits",
+          "url": "http://www.vulture.com/article/crichton-estate-warner-bros-second-lawsuit.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+          "publishedAt": "2026-12-16T23:20:50.000Z",
+          "excerpt": "Warner Television is still trying to get the estate’s first lawsuit dismissed.",
+          "source": "New York Magazine (Intelligencer)",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Harry Potter Won’t Be Coming Down the Chimney Every Christmas",
           "url": "http://www.vulture.com/article/harry-potter-hbo-christmas-filming-schedule.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
@@ -4077,27 +4099,9 @@
           "source": "New York Magazine (Intelligencer)",
           "category": "Culture",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Preppy Murder Wants Justice for Jennifer Levin",
-          "url": "http://www.vulture.com/article/preppy-murder-trailer-jennifer-levin.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-          "publishedAt": "2026-12-16T15:00:55.000Z",
-          "excerpt": "Levin’s closest friends hope to bring a different perspective to her trial in a new Hulu documentary.",
-          "source": "New York Magazine (Intelligencer)",
-          "category": "Culture",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Jensen Huang Was Sleeping With Even More Foreign Women",
-          "url": "http://www.thecut.com/article/jensen-huang-affairs-more-foreign-women.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-          "publishedAt": "2026-12-16T14:59:33.000Z",
-          "excerpt": "The embattled Nvidia CEO reportedly acknowledged two more affairs to the House Intelligence Committee.",
-          "source": "New York Magazine (Intelligencer)",
-          "category": "Culture",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Atlantic",
@@ -4286,7 +4290,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The New Yorker",
@@ -4475,7 +4479,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Hyperallergic",
@@ -4710,7 +4714,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Vox",
@@ -4899,7 +4903,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5088,7 +5092,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Conversation",
@@ -5257,7 +5261,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Pew Research Center",
@@ -5426,7 +5430,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "404 Media",
@@ -5555,7 +5559,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Undark",
@@ -5654,7 +5658,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5843,7 +5847,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Noema",
@@ -6032,7 +6036,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "n+1",
@@ -6221,6 +6225,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
     },
     {
@@ -6326,7 +6331,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Quietus",
@@ -6495,7 +6500,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "BFI",
@@ -6664,7 +6669,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6833,7 +6838,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -7002,7 +7007,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Colossal",
@@ -7191,7 +7196,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Pudding",
@@ -7360,7 +7365,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7529,7 +7534,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7658,7 +7663,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Five Books",
@@ -7827,7 +7832,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Book Marks",
@@ -7996,7 +8001,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "London Review of Books",
@@ -8185,7 +8190,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Millions",
@@ -8354,7 +8359,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Literary Hub",
@@ -8523,7 +8528,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Rumpus",
@@ -8712,7 +8717,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8881,7 +8886,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Electric Literature",
@@ -9050,7 +9055,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Paris Review",
@@ -9139,7 +9144,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Offing",
@@ -9328,7 +9333,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Words Without Borders",
@@ -9517,7 +9522,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Mekong Review",
@@ -9706,7 +9711,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "The Marginalian",
@@ -9875,7 +9880,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Daily Nous",
@@ -10044,7 +10049,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Aeon",
@@ -10213,7 +10218,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Psyche",
@@ -10402,7 +10407,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Tricycle",
@@ -10571,7 +10576,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10724,7 +10729,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Kottke",
@@ -10933,7 +10938,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Longreads",
@@ -11142,7 +11147,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Waxy",
@@ -11371,7 +11376,7 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "MetaFilter",
@@ -11551,7 +11556,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11740,7 +11745,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Dense Discovery",
@@ -11949,7 +11954,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "香港01",
@@ -12128,6 +12133,22 @@
       "count": 20,
       "stories": [
         {
+          "title": "美股反彈 道指結束連續五日跌勢",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/535951/%E7%BE%8E%E8%82%A1%E5%8F%8D%E5%BD%88-%E9%81%93%E6%8C%87%E7%B5%90%E6%9D%9F%E9%80%A3%E7%BA%8C%E4%BA%94%E6%97%A5%E8%B7%8C%E5%8B%A2",
+          "publishedAt": "2026-12-17T00:01:16.000Z",
+          "excerpt": "【有線新聞】美股反彈，道指收巿升逾200點，結束連續五日跌勢。納指升1.5%，晶片股帶領大巿向上，蘋果宣布與美",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "國際油價上升",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/535953/%E5%9C%8B%E9%9A%9B%E6%B2%B9%E5%83%B9%E4%B8%8A%E5%8D%87",
+          "publishedAt": "2026-12-17T00:01:13.000Z",
+          "excerpt": "【有線新聞】油價上升，美國原油庫存出乎巿場預期下跌，加上再有4艘運油輪在霍爾木茲海峽爆炸起火，布蘭特期油升2.",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
           "title": "G20峰會｜國家主席習近平結束出席峰會 離開邁阿密返回北京",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535934/g20%E5%B3%B0%E6%9C%83-%E5%9C%8B%E5%AE%B6%E4%B8%BB%E5%B8%AD%E7%BF%92%E8%BF%91%E5%B9%B3%E7%B5%90%E6%9D%9F%E5%87%BA%E5%B8%AD%E5%B3%B0%E6%9C%83-%E9%9B%A2%E9%96%8B%E9%82%81%E9%98%BF",
           "publishedAt": "2026-12-16T16:13:04.000Z",
@@ -12270,25 +12291,9 @@
           "excerpt": "【有線新聞】啟德智慧綠色集體運輸系統項目由綠色智軌公司以33億元中標，預計於2031年啟用，預計票價為6元，政",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "私隱條例｜商會指通報準則模糊 中小企難長期監察 邱達根倡「按量定罰」",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535859/%E7%A7%81%E9%9A%B1%E6%A2%9D%E4%BE%8B-%E5%95%86%E6%9C%83%E6%8C%87%E9%80%9A%E5%A0%B1%E6%BA%96%E5%89%87%E6%A8%A1%E7%B3%8A-%E4%B8%AD%E5%B0%8F%E4%BC%81%E9%9B%A3%E9%95%B7%E6%9C%9F%E7%9B%A3",
-          "publishedAt": "2026-12-16T11:19:25.000Z",
-          "excerpt": "【有線新聞】有商會認為通報準則模糊，中小企資源有限難以長期監察。立法會議員表示通報時間和事故定義等有待審議條例",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "歐洲男子籃球聯賽 拜仁慕尼黑1分險勝皇家馬德里",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535869/%E6%AD%90%E6%B4%B2%E7%94%B7%E5%AD%90%E7%B1%83%E7%90%83%E8%81%AF%E8%B3%BD-%E6%8B%9C%E4%BB%81%E6%85%95%E5%B0%BC%E9%BB%911%E5%88%86%E9%9A%AA%E5%8B%9D%E7%9A%87%E5%AE%B6%E9%A6%AC%E5%BE%B7%E9%87%8C",
-          "publishedAt": "2026-12-16T11:10:42.000Z",
-          "excerpt": "【有線新聞】歐洲男子籃球聯賽，拜仁慕尼黑作客1分險勝皇家馬德里。 走甩鍾斯，被他單手鋤樽，紅衫的拜仁籃底失守。",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Now 新聞",
@@ -12457,7 +12462,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12626,7 +12631,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12795,7 +12800,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "South China Morning Post",
@@ -12964,7 +12969,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13133,7 +13138,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T00:11:33.746Z"
+      "lastSuccessfulAt": "2026-12-17T00:17:27.014Z"
     }
   ],
   "stories": [
@@ -14343,6 +14348,17 @@
       "sourceRole": "community"
     },
     {
+      "title": "A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
+      "url": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/",
+      "publishedAt": "2026-12-17T00:15:00.000Z",
+      "excerpt": "Dietrich Knauth / Reuters : A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M &nbsp; &mdash;&nbsp; A US bankruptcy judge on Wednesday allowed Character.AI to sell its app and chatbot busines",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261216/p69#a261216p69",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
       "title": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
       "url": "https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs",
       "publishedAt": "2026-12-16T23:05:01.000Z",
@@ -14497,15 +14513,13 @@
       "discoveryChannel": "curator:Techmeme"
     },
     {
-      "title": "How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others (Washington Post)",
-      "url": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/",
-      "publishedAt": "2026-12-16T17:10:16.000Z",
-      "excerpt": "Washington Post : How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others &nbsp; &mdash;&nbsp; Commerce Secretary Howard Lutnick had a tight grip over export controls as his agency handled Nvidia'",
-      "source": "Techmeme",
+      "title": "Muse can now create and edit longer videos",
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+      "publishedAt": "2026-12-17T00:09:42.000Z",
+      "excerpt": "The AI agent's image generation tools have also gotten an upgrade.",
+      "source": "Engadget",
       "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261216/p54#a261216p54",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
+      "sourceRole": "publisher"
     },
     {
       "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
@@ -14674,15 +14688,6 @@
       "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
       "publishedAt": "2026-12-15T22:36:34.000Z",
       "excerpt": "It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "You can now edit your Bluesky posts",
-      "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
-      "publishedAt": "2026-12-15T21:26:22.000Z",
-      "excerpt": "Images and videos can't be added to or removed from posts, but alt text can be edited.",
       "source": "Engadget",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -16823,6 +16828,24 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Shiloh Jolie Does Not Want to Be a ‘Public Person’",
+      "url": "http://www.vulture.com/article/shiloh-jolie-first-public-statement.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+      "publishedAt": "2026-12-16T23:59:01.000Z",
+      "excerpt": "In her first (and last?) Instagram post, she asked to be left alone.",
+      "source": "New York Magazine (Intelligencer)",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Crichton Estate Doubles Down on ER Lawsuits",
+      "url": "http://www.vulture.com/article/crichton-estate-warner-bros-second-lawsuit.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+      "publishedAt": "2026-12-16T23:20:50.000Z",
+      "excerpt": "Warner Television is still trying to get the estate’s first lawsuit dismissed.",
+      "source": "New York Magazine (Intelligencer)",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Harry Potter Won’t Be Coming Down the Chimney Every Christmas",
       "url": "http://www.vulture.com/article/harry-potter-hbo-christmas-filming-schedule.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
       "publishedAt": "2026-12-16T22:16:03.000Z",
@@ -16980,24 +17003,6 @@
       "url": "http://www.vulture.com/article/castmaster-movie-game-updates-and-announcements.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
       "publishedAt": "2026-12-16T15:30:00.000Z",
       "excerpt": "Tired of superhero movies? Can’t get enough? Either way, there’s a new filter for you.",
-      "source": "New York Magazine (Intelligencer)",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Preppy Murder Wants Justice for Jennifer Levin",
-      "url": "http://www.vulture.com/article/preppy-murder-trailer-jennifer-levin.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-      "publishedAt": "2026-12-16T15:00:55.000Z",
-      "excerpt": "Levin’s closest friends hope to bring a different perspective to her trial in a new Hulu documentary.",
-      "source": "New York Magazine (Intelligencer)",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Jensen Huang Was Sleeping With Even More Foreign Women",
-      "url": "http://www.thecut.com/article/jensen-huang-affairs-more-foreign-women.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-      "publishedAt": "2026-12-16T14:59:33.000Z",
-      "excerpt": "The embattled Nvidia CEO reportedly acknowledged two more affairs to the House Intelligence Committee.",
       "source": "New York Magazine (Intelligencer)",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -24600,6 +24605,22 @@
       "category": "Hong Kong"
     },
     {
+      "title": "美股反彈 道指結束連續五日跌勢",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/535951/%E7%BE%8E%E8%82%A1%E5%8F%8D%E5%BD%88-%E9%81%93%E6%8C%87%E7%B5%90%E6%9D%9F%E9%80%A3%E7%BA%8C%E4%BA%94%E6%97%A5%E8%B7%8C%E5%8B%A2",
+      "publishedAt": "2026-12-17T00:01:16.000Z",
+      "excerpt": "【有線新聞】美股反彈，道指收巿升逾200點，結束連續五日跌勢。納指升1.5%，晶片股帶領大巿向上，蘋果宣布與美",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "國際油價上升",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/535953/%E5%9C%8B%E9%9A%9B%E6%B2%B9%E5%83%B9%E4%B8%8A%E5%8D%87",
+      "publishedAt": "2026-12-17T00:01:13.000Z",
+      "excerpt": "【有線新聞】油價上升，美國原油庫存出乎巿場預期下跌，加上再有4艘運油輪在霍爾木茲海峽爆炸起火，布蘭特期油升2.",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "G20峰會｜國家主席習近平結束出席峰會 離開邁阿密返回北京",
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535934/g20%E5%B3%B0%E6%9C%83-%E5%9C%8B%E5%AE%B6%E4%B8%BB%E5%B8%AD%E7%BF%92%E8%BF%91%E5%B9%B3%E7%B5%90%E6%9D%9F%E5%87%BA%E5%B8%AD%E5%B3%B0%E6%9C%83-%E9%9B%A2%E9%96%8B%E9%82%81%E9%98%BF",
       "publishedAt": "2026-12-16T16:13:04.000Z",
@@ -24740,22 +24761,6 @@
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535873/%E5%95%9F%E5%BE%B7%E7%B6%A0%E8%89%B2%E9%9B%86%E9%81%8B-%E9%A0%90%E8%A8%88%E7%A5%A8%E5%83%B96%E5%85%83-%E4%B8%89%E8%BB%8A%E5%8D%A1%E8%A8%AD%E8%A8%88%E5%8F%AF%E8%BC%8960%E8%87%B370",
       "publishedAt": "2026-12-16T11:21:27.000Z",
       "excerpt": "【有線新聞】啟德智慧綠色集體運輸系統項目由綠色智軌公司以33億元中標，預計於2031年啟用，預計票價為6元，政",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "私隱條例｜商會指通報準則模糊 中小企難長期監察 邱達根倡「按量定罰」",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535859/%E7%A7%81%E9%9A%B1%E6%A2%9D%E4%BE%8B-%E5%95%86%E6%9C%83%E6%8C%87%E9%80%9A%E5%A0%B1%E6%BA%96%E5%89%87%E6%A8%A1%E7%B3%8A-%E4%B8%AD%E5%B0%8F%E4%BC%81%E9%9B%A3%E9%95%B7%E6%9C%9F%E7%9B%A3",
-      "publishedAt": "2026-12-16T11:19:25.000Z",
-      "excerpt": "【有線新聞】有商會認為通報準則模糊，中小企資源有限難以長期監察。立法會議員表示通報時間和事故定義等有待審議條例",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "歐洲男子籃球聯賽 拜仁慕尼黑1分險勝皇家馬德里",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535869/%E6%AD%90%E6%B4%B2%E7%94%B7%E5%AD%90%E7%B1%83%E7%90%83%E8%81%AF%E8%B3%BD-%E6%8B%9C%E4%BB%81%E6%85%95%E5%B0%BC%E9%BB%911%E5%88%86%E9%9A%AA%E5%8B%9D%E7%9A%87%E5%AE%B6%E9%A6%AC%E5%BE%B7%E9%87%8C",
-      "publishedAt": "2026-12-16T11:10:42.000Z",
-      "excerpt": "【有線新聞】歐洲男子籃球聯賽，拜仁慕尼黑作客1分險勝皇家馬德里。 走甩鍾斯，被他單手鋤樽，紅衫的拜仁籃底失守。",
       "source": "有線新聞",
       "category": "Hong Kong"
     },

@@ -2,15 +2,31 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T05:58:28.788Z",
-  "collectedAt": "2026-12-17T05:58:28.788Z",
+  "generatedAt": "2026-12-17T06:17:31.633Z",
+  "collectedAt": "2026-12-17T06:17:31.633Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 75,
+  "sourcesUpdated": 71,
   "sourceErrors": [
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Asian Review of Books",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Mekong Review",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Dense Discovery",
+      "error": "Source returned no recognizable stories"
     },
     {
       "source": "香港01",
@@ -205,7 +221,7 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50921804"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Verge",
@@ -374,7 +390,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "WIRED",
@@ -543,7 +559,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Ars Technica",
@@ -712,7 +728,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "MIT Technology Review",
@@ -881,7 +897,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "TechCrunch",
@@ -1050,7 +1066,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Next Web",
@@ -1149,7 +1165,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Slashdot",
@@ -1293,7 +1309,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Techmeme",
@@ -1301,6 +1317,17 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "Nasdaq-listed Yatra Online agrees to sell up to 62.66% stake in Yatra India to Indian travel platform ixigo for ~$117.27M; ixigo will acquire 55.59% initially (Rodrigo Ramirez/Reuters)",
+          "url": "https://www.reuters.com/world/india/travel-agency-yatra-sell-controlling-stake-india-unit-ixigo-2026-12-14/",
+          "publishedAt": "2026-12-17T06:15:01.000Z",
+          "excerpt": "Rodrigo Ramirez / Reuters : Nasdaq-listed Yatra Online agrees to sell up to 62.66% stake in Yatra India to Indian travel platform ixigo for ~$117.27M; ixigo will acquire 55.59% initially &nbsp; &mdash;&nbsp; Travel agency Yatra Online (YTRA.O) said on Monday it has agreed to sell up to 62.66% stake ",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261217/p3#a261217p3",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
         {
           "title": "PJM proposes canceling its May 2027 capacity auction and holding more frequent auctions as the largest US power grid struggles to meet data center demand (Naureen S Malik/Bloomberg)",
           "url": "https://www.bloomberg.com/news/articles/2026-12-16/pjm-grid-proposes-canceling-may-2027-capacity-auction",
@@ -1454,20 +1481,9 @@
           "sourceUrl": "https://www.techmeme.com/261216/p68#a261216p68",
           "sourceRole": "curator",
           "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)",
-          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-          "publishedAt": "2026-12-16T22:50:02.000Z",
-          "excerpt": "Meta Newsroom : Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API &nbsp; &mdash;&nbsp; Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2, our mo",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261216/p67#a261216p67",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Engadget",
@@ -1656,7 +1672,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "TechRadar",
@@ -1845,7 +1861,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "9to5Mac",
@@ -2034,7 +2050,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Humanist Review",
@@ -2223,7 +2239,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "It’s Nice That",
@@ -2412,7 +2428,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Fast Company",
@@ -2556,7 +2572,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Creative Bloq",
@@ -2745,7 +2761,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Sidebar",
@@ -2954,7 +2970,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Creative Boom",
@@ -3123,7 +3139,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3292,7 +3308,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Creative Independent",
@@ -3381,7 +3397,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3550,7 +3566,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "A List Apart",
@@ -3719,7 +3735,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Them",
@@ -3908,7 +3924,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4097,7 +4113,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Atlantic",
@@ -4286,7 +4302,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The New Yorker",
@@ -4475,7 +4491,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Hyperallergic",
@@ -4710,7 +4726,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Vox",
@@ -4718,6 +4734,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Reining in the tech gods? Elizabeth Warren has a plan for that.",
+          "url": "https://www.vox.com/podcasts/514426/elizabeth-warren-nvidia-scandal-jensen-huang-ai-regulation",
+          "publishedAt": "2026-12-16T21:50:00.000Z",
+          "excerpt": "Democrats are still weeks away from taking control of Congress, but the party is already hitting the ground running on one of the biggest issues of the 2026 midterms: oversight of the AI industry and its passel of Trump-aligned billionaires. At the forefront is Sen. Elizabeth Warren (D-MA), the rank",
+          "source": "Vox",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Coyotes mate for life. Researchers created a disturbing study to see how they grieve.",
           "url": "https://www.vox.com/future-perfect/514478/coyote-grief-widow-utah-state-experiments",
@@ -4888,18 +4913,9 @@
           "source": "Vox",
           "category": "Culture",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Even Trump is getting nervous about Jensen Huang",
-          "url": "https://www.vox.com/the-logoff-newsletter-trump/513210/jensen-huang-hearing-trump-nvidia-questions",
-          "publishedAt": "2026-12-03T22:50:00.000Z",
-          "excerpt": "This story appeared in The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life. Subscribe here. Welcome to The Logoff: Nvidia CEO Jensen Huang had a pretty bad Thursday — and so did President Donald Trump. What hap",
-          "source": "Vox",
-          "category": "Culture",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5088,7 +5104,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Conversation",
@@ -5257,7 +5273,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Pew Research Center",
@@ -5426,7 +5442,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "404 Media",
@@ -5555,7 +5571,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Undark",
@@ -5654,7 +5670,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5843,7 +5859,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Noema",
@@ -6032,7 +6048,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "n+1",
@@ -6221,6 +6237,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
     },
     {
@@ -6326,7 +6343,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Quietus",
@@ -6334,6 +6351,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Mayo Thompson – Quiet Days in Cliché",
+          "url": "https://thequietus.com/quietus-reviews/mayo-thompson-quiet-days-in-cliche-review/",
+          "publishedAt": "2026-12-17T06:00:00.000Z",
+          "excerpt": "Mayo Thompson Quiet Days in Cliché The Red Krayola frontman's new solo album may seem slight, even throwaway, but it's the informality of it that makes it thrilling somehow Quiet Days in Cliché by Mayo Thompson Would anyone give Quiet Days in Cliché a second listen if it weren’t Mayo Thompson? The r",
+          "source": "The Quietus",
+          "category": "Arts"
+        },
         {
           "title": "What’s ‘Mellow’? Gerry Roslie, Singer of The Sonics, Remembered",
           "url": "https://thequietus.com/news/remember-them/gerry-roslie-sonics-obituary/",
@@ -6485,17 +6510,9 @@
           "excerpt": "Abstract Concrete Guilty Buildings Whether lurking in the hedgerows or wandering the streets with Iain Sinclair, Charles Hayward and co. are making strange and often beautiful music Guilty Buildings by Abstract Concrete Abstract Concrete’s Guilty Buildings is a curious beast. It’s prog, although you",
           "source": "The Quietus",
           "category": "Arts"
-        },
-        {
-          "title": "Mohammad Syfkhan – I Love You Ireland",
-          "url": "https://thequietus.com/quietus-reviews/mohammad-syfkhan-i-love-you-ireland-review/",
-          "publishedAt": "2026-12-08T10:23:56.000Z",
-          "excerpt": "Mohammad Syfkhan I Love You Ireland Kurdish bouzouki player, now an Irish citizen, this is Mohammad Syfkhan's tribute to his new home and it's an ecstatic, tender thing I Love You Ireland by Mohammad Syfkhan Catch Mohammad Syfkhan live, often in the sort of DIY room where a stage is mere suggestion,",
-          "source": "The Quietus",
-          "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "BFI",
@@ -6664,7 +6681,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6833,7 +6850,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -7002,7 +7019,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Colossal",
@@ -7191,7 +7208,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Pudding",
@@ -7360,7 +7377,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7529,7 +7546,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7658,6 +7675,7 @@
           "category": "Books"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
     },
     {
@@ -7827,7 +7845,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Book Marks",
@@ -7996,7 +8014,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "London Review of Books",
@@ -8185,7 +8203,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Millions",
@@ -8354,7 +8372,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Literary Hub",
@@ -8523,7 +8541,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Rumpus",
@@ -8712,7 +8730,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8720,6 +8738,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Out of Water by Marie Ponsot",
+          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/56251/out-of-water",
+          "publishedAt": "2026-12-17T06:00:00.000Z",
+          "excerpt": "A new embroidery of flowers, canary color, dots the grass already dotty with aster-white and clover. I warn, “They won’t last, out of water.” The children pick some anyway. In or out of water children don’t last either. I watch them as they pick. Still free of what’s next and what was yesterday they",
+          "source": "Poetry Foundation",
+          "category": "Literature"
+        },
         {
           "title": "Two Evening Moons by Federico García Lorca",
           "url": "https://www.poetryfoundation.org/poetrymagazine/poems/89727/two-evening-moons",
@@ -8871,17 +8897,9 @@
           "excerpt": "Niha hastsoí, nihidzanii ‘álastsii’ &nbsp;&nbsp;nihich’į’ dah deidiijaa’ bílák’ee naazhjaa’go nihich’į’ &nbsp;&nbsp;dah deidiijaa’. Our elderly men, our elderly women seeds &nbsp;&nbsp;to us &nbsp;&nbsp;they offered in their palms &nbsp;in pieces &nbsp;they were placed toward us &nbsp;the pieces the",
           "source": "Poetry Foundation",
           "category": "Literature"
-        },
-        {
-          "title": "Ekphrasis on Nude Selfie as Portrait of Saint Sebastian by torrin a. greathouse",
-          "url": "https://www.poetryfoundation.org/poetrymagazine/poems/158814/ekphrasis-on-nude-selfie-as-portrait-of-saint-sebastian",
-          "publishedAt": "2026-11-27T06:00:00.000Z",
-          "excerpt": "Suppose they made martyrs out of bodies like ours. Found faith in all our petty miracles. You woke this morning, drew breath like a blade from a sheath. As a child, I learned to never draw a knife without intending to draw blood, when my grandfather made me draw my own. My love, I can’t think of you",
-          "source": "Poetry Foundation",
-          "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Electric Literature",
@@ -9050,7 +9068,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Paris Review",
@@ -9139,7 +9157,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "The Offing",
@@ -9147,6 +9165,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Q&A with Karen Parkman, author of The Jills",
+          "url": "https://theoffingmag.com/interviews/qa-with-karen-parkman-author-of-the-jills/",
+          "publishedAt": "2026-12-17T06:00:41.000Z",
+          "excerpt": "Karen Parkman holds an MFA from the Iowa Writers’ Workshop. Her work has been supported by MacDowell, Yaddo, the Sozopol Fiction Seminars, Virginia Center for the Creative Arts, and the Vermont Studio Center. Karen’s stories have appeared in Michigan Quarterly Review, Joyland, and elsewhere. She has",
+          "source": "The Offing",
+          "category": "Literature",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Four Poems",
           "url": "https://theoffingmag.com/translation/four-poems-greta-rosso-michael-chang/",
@@ -9317,18 +9344,9 @@
           "source": "The Offing",
           "category": "Literature",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "How Things Go",
-          "url": "https://theoffingmag.com/wit-tea/how-things-go/",
-          "publishedAt": "2026-10-28T10:00:07.000Z",
-          "excerpt": "The post How Things Go appeared first on The Offing .",
-          "source": "The Offing",
-          "category": "Literature",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Words Without Borders",
@@ -9517,7 +9535,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Mekong Review",
@@ -9706,6 +9724,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
     },
     {
@@ -9875,7 +9894,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Daily Nous",
@@ -10044,7 +10063,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Aeon",
@@ -10213,7 +10232,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Psyche",
@@ -10402,7 +10421,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Tricycle",
@@ -10571,7 +10590,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10724,7 +10743,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Kottke",
@@ -10933,7 +10952,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Longreads",
@@ -11142,7 +11161,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Waxy",
@@ -11371,7 +11390,7 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "MetaFilter",
@@ -11515,7 +11534,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11704,7 +11723,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Dense Discovery",
@@ -11913,6 +11932,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
     },
     {
@@ -12092,6 +12112,22 @@
       "count": 20,
       "stories": [
         {
+          "title": "腦退化症老父盼趁有記憶見失散35年子女 紅十字會75來處理逾3.3萬尋親個案",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536143/%E8%85%A6%E9%80%80%E5%8C%96%E7%97%87%E8%80%81%E7%88%B6%E7%9B%BC%E8%B6%81%E6%9C%89%E8%A8%98%E6%86%B6%E8%A6%8B%E5%A4%B1%E6%95%A335%E5%B9%B4%E5%AD%90%E5%A5%B3-%E7%B4%85%E5%8D%81%E5%AD%97%E6%9C%83",
+          "publishedAt": "2026-12-17T06:00:07.000Z",
+          "excerpt": "【有線新聞】紅十字會75年來處理逾3.3萬宗與親人團聚個案，有家庭相隔逾半世紀後破鏡重圓，亦有人與子女失聯30",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "德勤：料明年港新股集資額回落至約3300億元 籲開通更多互聯互通設施吸新股",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/536130/%E5%BE%B7%E5%8B%A4-%E6%96%99%E6%98%8E%E5%B9%B4%E6%B8%AF%E6%96%B0%E8%82%A1%E9%9B%86%E8%B3%87%E9%A1%8D%E5%9B%9E%E8%90%BD%E8%87%B3%E7%B4%843300%E5%84%84%E5%85%83-%E7%B1%B2%E9%96%8B",
+          "publishedAt": "2026-12-17T05:59:44.000Z",
+          "excerpt": "【有線新聞】有會計師事務所預期，明年本港新股集資額將由今年逾4,000億元回落至約3,300億元，認為本港需要",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
           "title": "美國四州聯手申禁制令 禁9間AI科企發布欠監管模型 Google同意支付10億和解、容許關閉AI功能",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536139/%E7%BE%8E%E5%9C%8B%E5%9B%9B%E5%B7%9E%E8%81%AF%E6%89%8B%E7%94%B3%E7%A6%81%E5%88%B6%E4%BB%A4-%E7%A6%819%E9%96%93ai%E7%A7%91%E4%BC%81%E7%99%BC%E5%B8%83%E6%AC%A0%E7%9B%A3%E7%AE%A1%E6%A8%A1",
           "publishedAt": "2026-12-17T05:46:47.000Z",
@@ -12234,25 +12270,9 @@
           "excerpt": "【有線新聞】啟德智慧綠色集體運輸系統由綠色智軌中標，土拓署稱是考慮到與承辦商合作的中國中車經驗雄厚，技術方案亦",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "哈爾濱冰雪大世界開園 規模創歷屆之最",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/536064/%E5%93%88%E7%88%BE%E6%BF%B1%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E9%96%8B%E5%9C%92-%E8%A6%8F%E6%A8%A1%E5%89%B5%E6%AD%B7%E5%B1%86%E4%B9%8B%E6%9C%80",
-          "publishedAt": "2026-12-17T03:58:22.000Z",
-          "excerpt": "【有線新聞】哈爾濱冰雪大世界正式開園，園區面積和總用冰用雪量均創歷屆之最，冰雪匠人僅用20多天建成，高峰時有萬",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "首批追蹤港交所科技100指數槓桿及反向產品上市 港交所：增投資者選項",
-          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/536056/%E9%A6%96%E6%89%B9%E8%BF%BD%E8%B9%A4%E6%B8%AF%E4%BA%A4%E6%89%80%E7%A7%91%E6%8A%80100%E6%8C%87%E6%95%B8%E6%A7%93%E6%A1%BF%E5%8F%8A%E5%8F%8D%E5%90%91%E7%94%A2%E5%93%81%E4%B8%8A%E5%B8%82",
-          "publishedAt": "2026-12-17T03:51:49.000Z",
-          "excerpt": "【有線新聞】首批追蹤港交所科技100指數的槓桿及反向產品掛牌，港交所表示，新產品有助為投資者提供更多投資選項。",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Now 新聞",
@@ -12421,7 +12441,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12590,7 +12610,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12598,6 +12618,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "聖保羅男女中學資料外洩影響2800人 或包括學生照片電郵內容",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881881-20261217.htm",
+          "publishedAt": "2026-12-17T05:59:32.000Z",
+          "excerpt": "個人資料私隱專員公署表示，本月16日接獲聖保羅男女中學的資料外洩事故通報。初步資料顯示，事故影響約2800名人士，包括學生、家長和教職員的個人資料，當中可能包括姓名、電話號碼、電郵地址、電郵內容及學生照片。 公署表示，涉事學校在本月15日接獲第三方供應商的通知，指其營運的eClass平台遭受網絡攻擊。學校已要求eClass緊急提供事故鑑證及資料影響評估報告，並啟動後備通訊機制，以維持學校運作及避免使用受影響系統。 校園綜合網上平台 eClass遭受網絡攻擊，事故涉及約50間本港的學校。平台暫定本周五恢復服務。 編輯：鍾慧儀",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "恒指下午初段偏軟",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1881876-20261217.htm",
@@ -12749,17 +12777,9 @@
           "excerpt": "一名27歲日本籍男子因走私14隻瀕危龜隻及25隻瀕危蜥蜴到香港，違反《保護瀕危動植物物種條例》及《防止殘酷對待動物條例》，在區域法院被裁定罪名成立，判監20個月。 被告今年3月從南非經迪拜飛抵香港國際機場。海關人員在他的寄艙行李內的兩件衣物及三個膠樽內，發現該批龜隻及蜥蜴。漁護署人員奉召到場檢驗，發現該批動物被包裹於狹小空間，無法自由活動，並承受壓力及面臨窒息風險。該行李箱內亦沒有任何食物或食水。 經檢查後，該批龜隻及蜥蜴分別為14隻鷹嘴珍龜及25隻犰狳環尾蜥，均屬瀕危物種，在本港受《保護瀕危動植物物種條例》所管制。 編輯：李俊傑",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "本港新增一宗猴痘確診個案 患者情況穩定",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881796-20261216.htm",
-          "publishedAt": "2026-12-16T13:17:36.000Z",
-          "excerpt": "本港新增一宗猴痘確診個案，患者是一名40歲男子，現正在伊利沙伯醫院接受隔離治療，目前情況穩定。 衞生防護中心表示，患者於本月8日起生殖器官出現皮疹，其後出現發燒、疲倦及淋巴結腫大。他於周一及周二曾先後到衞生署轄下的社會衞生科診所及私家診所求診，並於昨日被轉介至伊利沙伯醫院跟進。 他的臨床樣本經中心公共衞生化驗服務處化驗後，證實對猴痘病毒呈陽性反應。根據病人提供資料，他在潛伏期內曾於本港和外地與多名陌生男子有高風險性接觸。 中心正繼續就個案進行流行病學調查，亦會將個案通報世衞組織。 編輯：李俊傑",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "South China Morning Post",
@@ -12928,7 +12948,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13097,7 +13117,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T05:58:28.788Z"
+      "lastSuccessfulAt": "2026-12-17T06:17:31.633Z"
     }
   ],
   "stories": [
@@ -14307,6 +14327,17 @@
       "sourceRole": "community"
     },
     {
+      "title": "Nasdaq-listed Yatra Online agrees to sell up to 62.66% stake in Yatra India to Indian travel platform ixigo for ~$117.27M; ixigo will acquire 55.59% initially (Rodrigo Ramirez/Reuters)",
+      "url": "https://www.reuters.com/world/india/travel-agency-yatra-sell-controlling-stake-india-unit-ixigo-2026-12-14/",
+      "publishedAt": "2026-12-17T06:15:01.000Z",
+      "excerpt": "Rodrigo Ramirez / Reuters : Nasdaq-listed Yatra Online agrees to sell up to 62.66% stake in Yatra India to Indian travel platform ixigo for ~$117.27M; ixigo will acquire 55.59% initially &nbsp; &mdash;&nbsp; Travel agency Yatra Online (YTRA.O) said on Monday it has agreed to sell up to 62.66% stake ",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261217/p3#a261217p3",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
       "title": "PJM proposes canceling its May 2027 capacity auction and holding more frequent auctions as the largest US power grid struggles to meet data center demand (Naureen S Malik/Bloomberg)",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/pjm-grid-proposes-canceling-may-2027-capacity-auction",
       "publishedAt": "2026-12-17T05:45:02.000Z",
@@ -14457,17 +14488,6 @@
       "source": "Techmeme",
       "category": "Technology",
       "sourceUrl": "https://www.techmeme.com/261216/p68#a261216p68",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)",
-      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-      "publishedAt": "2026-12-16T22:50:02.000Z",
-      "excerpt": "Meta Newsroom : Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API &nbsp; &mdash;&nbsp; Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2, our mo",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261216/p67#a261216p67",
       "sourceRole": "curator",
       "discoveryChannel": "curator:Techmeme"
     },
@@ -17543,6 +17563,15 @@
       "category": "Culture"
     },
     {
+      "title": "Reining in the tech gods? Elizabeth Warren has a plan for that.",
+      "url": "https://www.vox.com/podcasts/514426/elizabeth-warren-nvidia-scandal-jensen-huang-ai-regulation",
+      "publishedAt": "2026-12-16T21:50:00.000Z",
+      "excerpt": "Democrats are still weeks away from taking control of Congress, but the party is already hitting the ground running on one of the biggest issues of the 2026 midterms: oversight of the AI industry and its passel of Trump-aligned billionaires. At the forefront is Sen. Elizabeth Warren (D-MA), the rank",
+      "source": "Vox",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Coyotes mate for life. Researchers created a disturbing study to see how they grieve.",
       "url": "https://www.vox.com/future-perfect/514478/coyote-grief-widow-utah-state-experiments",
       "publishedAt": "2026-12-16T12:00:00.000Z",
@@ -17709,15 +17738,6 @@
       "url": "https://www.vox.com/advice/512873/reconnect-loved-one-after-estrangement",
       "publishedAt": "2026-12-04T16:55:00.000Z",
       "excerpt": "Maybe you’re not speaking to your grandma. Perhaps you haven’t seen your sibling in nearly a decade. Or it could be your partner’s wish to keep your kids at arm’s length from their grandparents. Every individual, every family has their reasons — and history — but what many people have in common is t",
-      "source": "Vox",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Even Trump is getting nervous about Jensen Huang",
-      "url": "https://www.vox.com/the-logoff-newsletter-trump/513210/jensen-huang-hearing-trump-nvidia-questions",
-      "publishedAt": "2026-12-03T22:50:00.000Z",
-      "excerpt": "This story appeared in The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life. Subscribe here. Welcome to The Logoff: Nvidia CEO Jensen Huang had a pretty bad Thursday — and so did President Donald Trump. What hap",
       "source": "Vox",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -19069,6 +19089,14 @@
       "category": "Society"
     },
     {
+      "title": "Mayo Thompson – Quiet Days in Cliché",
+      "url": "https://thequietus.com/quietus-reviews/mayo-thompson-quiet-days-in-cliche-review/",
+      "publishedAt": "2026-12-17T06:00:00.000Z",
+      "excerpt": "Mayo Thompson Quiet Days in Cliché The Red Krayola frontman's new solo album may seem slight, even throwaway, but it's the informality of it that makes it thrilling somehow Quiet Days in Cliché by Mayo Thompson Would anyone give Quiet Days in Cliché a second listen if it weren’t Mayo Thompson? The r",
+      "source": "The Quietus",
+      "category": "Arts"
+    },
+    {
       "title": "What’s ‘Mellow’? Gerry Roslie, Singer of The Sonics, Remembered",
       "url": "https://thequietus.com/news/remember-them/gerry-roslie-sonics-obituary/",
       "publishedAt": "2026-12-16T09:00:00.000Z",
@@ -19217,14 +19245,6 @@
       "url": "https://thequietus.com/quietus-reviews/abstract-concrete-guilty-buildings-review/",
       "publishedAt": "2026-12-09T06:00:00.000Z",
       "excerpt": "Abstract Concrete Guilty Buildings Whether lurking in the hedgerows or wandering the streets with Iain Sinclair, Charles Hayward and co. are making strange and often beautiful music Guilty Buildings by Abstract Concrete Abstract Concrete’s Guilty Buildings is a curious beast. It’s prog, although you",
-      "source": "The Quietus",
-      "category": "Arts"
-    },
-    {
-      "title": "Mohammad Syfkhan – I Love You Ireland",
-      "url": "https://thequietus.com/quietus-reviews/mohammad-syfkhan-i-love-you-ireland-review/",
-      "publishedAt": "2026-12-08T10:23:56.000Z",
-      "excerpt": "Mohammad Syfkhan I Love You Ireland Kurdish bouzouki player, now an Irish citizen, this is Mohammad Syfkhan's tribute to his new home and it's an ecstatic, tender thing I Love You Ireland by Mohammad Syfkhan Catch Mohammad Syfkhan live, often in the sort of DIY room where a stage is mere suggestion,",
       "source": "The Quietus",
       "category": "Arts"
     },
@@ -21329,6 +21349,14 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Out of Water by Marie Ponsot",
+      "url": "https://www.poetryfoundation.org/poetrymagazine/poems/56251/out-of-water",
+      "publishedAt": "2026-12-17T06:00:00.000Z",
+      "excerpt": "A new embroidery of flowers, canary color, dots the grass already dotty with aster-white and clover. I warn, “They won’t last, out of water.” The children pick some anyway. In or out of water children don’t last either. I watch them as they pick. Still free of what’s next and what was yesterday they",
+      "source": "Poetry Foundation",
+      "category": "Literature"
+    },
+    {
       "title": "Two Evening Moons by Federico García Lorca",
       "url": "https://www.poetryfoundation.org/poetrymagazine/poems/89727/two-evening-moons",
       "publishedAt": "2026-12-16T06:00:00.000Z",
@@ -21477,14 +21505,6 @@
       "url": "https://www.poetryfoundation.org/poetrymagazine/poems/1651217/alastsii-dah-deidiijaa",
       "publishedAt": "2026-11-28T06:00:00.000Z",
       "excerpt": "Niha hastsoí, nihidzanii ‘álastsii’ &nbsp;&nbsp;nihich’į’ dah deidiijaa’ bílák’ee naazhjaa’go nihich’į’ &nbsp;&nbsp;dah deidiijaa’. Our elderly men, our elderly women seeds &nbsp;&nbsp;to us &nbsp;&nbsp;they offered in their palms &nbsp;in pieces &nbsp;they were placed toward us &nbsp;the pieces the",
-      "source": "Poetry Foundation",
-      "category": "Literature"
-    },
-    {
-      "title": "Ekphrasis on Nude Selfie as Portrait of Saint Sebastian by torrin a. greathouse",
-      "url": "https://www.poetryfoundation.org/poetrymagazine/poems/158814/ekphrasis-on-nude-selfie-as-portrait-of-saint-sebastian",
-      "publishedAt": "2026-11-27T06:00:00.000Z",
-      "excerpt": "Suppose they made martyrs out of bodies like ours. Found faith in all our petty miracles. You woke this morning, drew breath like a blade from a sheath. As a child, I learned to never draw a knife without intending to draw blood, when my grandfather made me draw my own. My love, I can’t think of you",
       "source": "Poetry Foundation",
       "category": "Literature"
     },
@@ -21729,6 +21749,15 @@
       "category": "Literature"
     },
     {
+      "title": "Q&A with Karen Parkman, author of The Jills",
+      "url": "https://theoffingmag.com/interviews/qa-with-karen-parkman-author-of-the-jills/",
+      "publishedAt": "2026-12-17T06:00:41.000Z",
+      "excerpt": "Karen Parkman holds an MFA from the Iowa Writers’ Workshop. Her work has been supported by MacDowell, Yaddo, the Sozopol Fiction Seminars, Virginia Center for the Creative Arts, and the Vermont Studio Center. Karen’s stories have appeared in Michigan Quarterly Review, Joyland, and elsewhere. She has",
+      "source": "The Offing",
+      "category": "Literature",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Four Poems",
       "url": "https://theoffingmag.com/translation/four-poems-greta-rosso-michael-chang/",
       "publishedAt": "2026-12-15T14:32:25.000Z",
@@ -21895,15 +21924,6 @@
       "url": "https://theoffingmag.com/translation/18395/",
       "publishedAt": "2026-10-29T10:15:52.000Z",
       "excerpt": "Leyla I know it’s hypocritical, at this point, to write you a poem I know your hands will no longer tremble holding this page that your gaze will not crystalize nor refract daylight you will not tend to your garden thinking of my words nor will your heart sip a taste of tenderness I will […] The pos",
-      "source": "The Offing",
-      "category": "Literature",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How Things Go",
-      "url": "https://theoffingmag.com/wit-tea/how-things-go/",
-      "publishedAt": "2026-10-28T10:00:07.000Z",
-      "excerpt": "The post How Things Go appeared first on The Offing .",
       "source": "The Offing",
       "category": "Literature",
       "sourceRole": "publisher"
@@ -24528,6 +24548,22 @@
       "category": "Hong Kong"
     },
     {
+      "title": "腦退化症老父盼趁有記憶見失散35年子女 紅十字會75來處理逾3.3萬尋親個案",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536143/%E8%85%A6%E9%80%80%E5%8C%96%E7%97%87%E8%80%81%E7%88%B6%E7%9B%BC%E8%B6%81%E6%9C%89%E8%A8%98%E6%86%B6%E8%A6%8B%E5%A4%B1%E6%95%A335%E5%B9%B4%E5%AD%90%E5%A5%B3-%E7%B4%85%E5%8D%81%E5%AD%97%E6%9C%83",
+      "publishedAt": "2026-12-17T06:00:07.000Z",
+      "excerpt": "【有線新聞】紅十字會75年來處理逾3.3萬宗與親人團聚個案，有家庭相隔逾半世紀後破鏡重圓，亦有人與子女失聯30",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "德勤：料明年港新股集資額回落至約3300億元 籲開通更多互聯互通設施吸新股",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/536130/%E5%BE%B7%E5%8B%A4-%E6%96%99%E6%98%8E%E5%B9%B4%E6%B8%AF%E6%96%B0%E8%82%A1%E9%9B%86%E8%B3%87%E9%A1%8D%E5%9B%9E%E8%90%BD%E8%87%B3%E7%B4%843300%E5%84%84%E5%85%83-%E7%B1%B2%E9%96%8B",
+      "publishedAt": "2026-12-17T05:59:44.000Z",
+      "excerpt": "【有線新聞】有會計師事務所預期，明年本港新股集資額將由今年逾4,000億元回落至約3,300億元，認為本港需要",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "美國四州聯手申禁制令 禁9間AI科企發布欠監管模型 Google同意支付10億和解、容許關閉AI功能",
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536139/%E7%BE%8E%E5%9C%8B%E5%9B%9B%E5%B7%9E%E8%81%AF%E6%89%8B%E7%94%B3%E7%A6%81%E5%88%B6%E4%BB%A4-%E7%A6%819%E9%96%93ai%E7%A7%91%E4%BC%81%E7%99%BC%E5%B8%83%E6%AC%A0%E7%9B%A3%E7%AE%A1%E6%A8%A1",
       "publishedAt": "2026-12-17T05:46:47.000Z",
@@ -24668,22 +24704,6 @@
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536059/%E5%95%9F%E5%BE%B7%E7%B6%A0%E8%89%B2%E9%9B%86%E9%81%8B-%E6%8E%A1%E4%B8%AD%E5%9C%8B%E4%B8%AD%E8%BB%8A%E6%8A%80%E8%A1%93-%E5%9C%9F%E6%8B%93%E7%BD%B2-%E5%96%84%E7%94%A8%E9%A0%90",
       "publishedAt": "2026-12-17T04:01:10.000Z",
       "excerpt": "【有線新聞】啟德智慧綠色集體運輸系統由綠色智軌中標，土拓署稱是考慮到與承辦商合作的中國中車經驗雄厚，技術方案亦",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "哈爾濱冰雪大世界開園 規模創歷屆之最",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/536064/%E5%93%88%E7%88%BE%E6%BF%B1%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E9%96%8B%E5%9C%92-%E8%A6%8F%E6%A8%A1%E5%89%B5%E6%AD%B7%E5%B1%86%E4%B9%8B%E6%9C%80",
-      "publishedAt": "2026-12-17T03:58:22.000Z",
-      "excerpt": "【有線新聞】哈爾濱冰雪大世界正式開園，園區面積和總用冰用雪量均創歷屆之最，冰雪匠人僅用20多天建成，高峰時有萬",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "首批追蹤港交所科技100指數槓桿及反向產品上市 港交所：增投資者選項",
-      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/536056/%E9%A6%96%E6%89%B9%E8%BF%BD%E8%B9%A4%E6%B8%AF%E4%BA%A4%E6%89%80%E7%A7%91%E6%8A%80100%E6%8C%87%E6%95%B8%E6%A7%93%E6%A1%BF%E5%8F%8A%E5%8F%8D%E5%90%91%E7%94%A2%E5%93%81%E4%B8%8A%E5%B8%82",
-      "publishedAt": "2026-12-17T03:51:49.000Z",
-      "excerpt": "【有線新聞】首批追蹤港交所科技100指數的槓桿及反向產品掛牌，港交所表示，新產品有助為投資者提供更多投資選項。",
       "source": "有線新聞",
       "category": "Hong Kong"
     },
@@ -25008,6 +25028,14 @@
       "category": "Hong Kong"
     },
     {
+      "title": "聖保羅男女中學資料外洩影響2800人 或包括學生照片電郵內容",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881881-20261217.htm",
+      "publishedAt": "2026-12-17T05:59:32.000Z",
+      "excerpt": "個人資料私隱專員公署表示，本月16日接獲聖保羅男女中學的資料外洩事故通報。初步資料顯示，事故影響約2800名人士，包括學生、家長和教職員的個人資料，當中可能包括姓名、電話號碼、電郵地址、電郵內容及學生照片。 公署表示，涉事學校在本月15日接獲第三方供應商的通知，指其營運的eClass平台遭受網絡攻擊。學校已要求eClass緊急提供事故鑑證及資料影響評估報告，並啟動後備通訊機制，以維持學校運作及避免使用受影響系統。 校園綜合網上平台 eClass遭受網絡攻擊，事故涉及約50間本港的學校。平台暫定本周五恢復服務。 編輯：鍾慧儀",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "恒指下午初段偏軟",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881876-20261217.htm",
       "publishedAt": "2026-12-17T05:07:23.000Z",
@@ -25156,14 +25184,6 @@
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881797-20261216.htm",
       "publishedAt": "2026-12-16T13:18:25.000Z",
       "excerpt": "一名27歲日本籍男子因走私14隻瀕危龜隻及25隻瀕危蜥蜴到香港，違反《保護瀕危動植物物種條例》及《防止殘酷對待動物條例》，在區域法院被裁定罪名成立，判監20個月。 被告今年3月從南非經迪拜飛抵香港國際機場。海關人員在他的寄艙行李內的兩件衣物及三個膠樽內，發現該批龜隻及蜥蜴。漁護署人員奉召到場檢驗，發現該批動物被包裹於狹小空間，無法自由活動，並承受壓力及面臨窒息風險。該行李箱內亦沒有任何食物或食水。 經檢查後，該批龜隻及蜥蜴分別為14隻鷹嘴珍龜及25隻犰狳環尾蜥，均屬瀕危物種，在本港受《保護瀕危動植物物種條例》所管制。 編輯：李俊傑",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "本港新增一宗猴痘確診個案 患者情況穩定",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881796-20261216.htm",
-      "publishedAt": "2026-12-16T13:17:36.000Z",
-      "excerpt": "本港新增一宗猴痘確診個案，患者是一名40歲男子，現正在伊利沙伯醫院接受隔離治療，目前情況穩定。 衞生防護中心表示，患者於本月8日起生殖器官出現皮疹，其後出現發燒、疲倦及淋巴結腫大。他於周一及周二曾先後到衞生署轄下的社會衞生科診所及私家診所求診，並於昨日被轉介至伊利沙伯醫院跟進。 他的臨床樣本經中心公共衞生化驗服務處化驗後，證實對猴痘病毒呈陽性反應。根據病人提供資料，他在潛伏期內曾於本港和外地與多名陌生男子有高風險性接觸。 中心正繼續就個案進行流行病學調查，亦會將個案通報世衞組織。 編輯：李俊傑",
       "source": "香港電台中文本地新聞",
       "category": "Hong Kong"
     },

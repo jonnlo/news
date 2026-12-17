@@ -2,15 +2,31 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T03:17:28.694Z",
-  "collectedAt": "2026-12-17T03:17:28.694Z",
+  "generatedAt": "2026-12-17T04:17:31.890Z",
+  "collectedAt": "2026-12-17T04:17:31.890Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 75,
+  "sourcesUpdated": 71,
   "sourceErrors": [
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Asian Review of Books",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Mekong Review",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Dense Discovery",
+      "error": "Source returned no recognizable stories"
     },
     {
       "source": "香港01",
@@ -24,6 +40,15 @@
       "kind": "hackernews",
       "count": 20,
       "stories": [
+        {
+          "title": "A woman buried in France 23k years ago carried Siberian DNA",
+          "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+          "publishedAt": "2026-12-17T01:49:38.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50929378"
+        },
         {
           "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
           "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
@@ -194,18 +219,9 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50921804"
-        },
-        {
-          "title": "Allstate has been attacked almost continuously by AI tools",
-          "url": "https://www.allstate.com/serviceupdate",
-          "publishedAt": "2026-12-16T16:22:03.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50921788"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Verge",
@@ -374,7 +390,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "WIRED",
@@ -543,7 +559,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Ars Technica",
@@ -712,7 +728,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "MIT Technology Review",
@@ -881,7 +897,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "TechCrunch",
@@ -1050,7 +1066,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Next Web",
@@ -1149,7 +1165,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Slashdot",
@@ -1157,6 +1173,15 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "Cutting Power To Data Centers May Be Only Way To Prevent Rolling Outages In Summer",
+          "url": "https://hardware.slashdot.org/story/26/12/16/2339231/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+          "publishedAt": "2026-12-17T03:30:00.000Z",
+          "excerpt": "An anonymous reader quotes a report from the Associated Press: The largest electric grid operator in the U.S. said Wednesday that it may have to cut power to data centers to avoid imposing rolling outages across the Washington, D.C., metropolitan area during the hottest days next summer. PJM, which ",
+          "source": "Slashdot",
+          "category": "Technology",
+          "sourceRole": "community"
+        },
         {
           "title": "Apple Scales Back Vision Pro Availability as Employees Say It 'Feels Like a Dead Product'",
           "url": "https://hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product?utm_source=rss1.0mainlinkanon&utm_medium=feed",
@@ -1282,18 +1307,9 @@
           "source": "Slashdot",
           "category": "Technology",
           "sourceRole": "community"
-        },
-        {
-          "title": "Stellantis to Pause All North American Production in Early 2027",
-          "url": "https://tech.slashdot.org/story/26/12/15/2111201/stellantis-to-pause-all-north-american-production-in-early-2027?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "publishedAt": "2026-12-15T22:00:00.000Z",
-          "excerpt": "Stellantis will temporarily idle all nine of its North American assembly plants during the first week of 2027, with five remaining closed for at least a month. \"We are taking deliberate steps to align North American production with market conditions and reduce inventories, which will help improve ef",
-          "source": "Slashdot",
-          "category": "Technology",
-          "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Techmeme",
@@ -1301,6 +1317,39 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "Filing: Allstate says it believes AI-driven cyberattacks beginning November 18 forced it to take applications offline after detecting suspicious activity (Sarah Perez/TechCrunch)",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "publishedAt": "2026-12-17T04:15:01.000Z",
+          "excerpt": "Sarah Perez / TechCrunch : Filing: Allstate says it believes AI-driven cyberattacks beginning November 18 forced it to take applications offline after detecting suspicious activity &nbsp; &mdash;&nbsp; After telling employees its massive systems outage was &ldquo;necessary,&rdquo; Allstate on Tuesda",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261216/p77#a261216p77",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
+        {
+          "title": "Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership (Richard Nieva/Forbes)",
+          "url": "https://www.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic/",
+          "publishedAt": "2026-12-17T04:00:13.000Z",
+          "excerpt": "Richard Nieva / Forbes : Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership &nbsp; &mdash;&nbsp; After a cyberattack hit Mercor late last month, Google paused its work with the startup as well,",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261216/p76#a261216p76",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
+        {
+          "title": "The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite evidence of accuracy (Gilad Edelman/The Atlantic)",
+          "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?gift=Afjo8ZWiYsxozi9wkwT7E17ChZGkAE9VDiikrwkNp9g&utm_source=copy-link&utm_medium=social&utm_campaign=share",
+          "publishedAt": "2026-12-17T03:40:01.000Z",
+          "excerpt": "Gilad Edelman / The Atlantic : The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite evidence of accuracy &nbsp; &mdash;&nbsp; People who claim that AI detectors don't work are the best friends a chatbot author could ",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261216/p75#a261216p75",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
         {
           "title": "Chicago-based Coinflow, which lets merchants accept traditional payments and settle them via stablecoins, raised $42M led by HSG in July at a $500M+ valuation (Camila Grigera Naón/Fortune)",
           "url": "https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/",
@@ -1432,42 +1481,9 @@
           "sourceUrl": "https://www.techmeme.com/261216/p63#a261216p63",
           "sourceRole": "curator",
           "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-          "publishedAt": "2026-12-16T20:35:02.000Z",
-          "excerpt": "Google : Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live &nbsp; &mdash;&nbsp; Today, we're announcing Gemini Live 1 and Gemini Live Duplex 1.&nbsp; Built on a shared foundation of low-latency a",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261216/p62#a261216p62",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year (Anna Tong/Forbes)",
-          "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
-          "publishedAt": "2026-12-16T19:45:01.000Z",
-          "excerpt": "Anna Tong / Forbes : Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year &nbsp; &mdash;&nbsp; Its financing comes amid a robotics investment surge, as it unveils a new AI &lsquo;robot brain&rsquo; that c",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261216/p61#a261216p61",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it (Claude)",
-          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
-          "publishedAt": "2026-12-16T19:35:00.000Z",
-          "excerpt": "Claude : Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it &nbsp; &mdash;&nbsp; ShareCopy link&nbsp; &mdash;&nbsp; Starting today, users can sign up or sign in to supported plugins with their C",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261216/p60#a261216p60",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Engadget",
@@ -1475,6 +1491,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "US Senate approves ban on cars made by Chinese automakers",
+          "url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+          "publishedAt": "2026-12-17T03:41:54.000Z",
+          "excerpt": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "The Justice Department was targeted in an AI-powered cyberattack",
           "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
@@ -1645,18 +1670,9 @@
           "source": "Engadget",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
-          "url": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
-          "publishedAt": "2026-12-15T23:00:00.000Z",
-          "excerpt": "Movies look the way they do for a reason, with a lot of it boiling down to the fact that they run at 24 fps. Motion smoothing ruins that; here's why.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "TechRadar",
@@ -1845,7 +1861,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "9to5Mac",
@@ -1853,6 +1869,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Gemini agent is widely rolling out in 4 countries for free",
+          "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+          "publishedAt": "2026-12-17T03:34:28.000Z",
+          "excerpt": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
+          "source": "9to5Mac",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
           "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
@@ -2023,18 +2048,9 @@
           "source": "9to5Mac",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "tvOS 27.4 reveals that beta for Apple HomeView is coming soon",
-          "url": "https://9to5mac.com/2026/12/16/tvos-27-4-reveals-that-beta-for-apple-homeview-is-coming-soon/",
-          "publishedAt": "2026-12-16T15:19:02.000Z",
-          "excerpt": "The HomeView is currently Apple’s only major product that doesn’t offer a beta software program. But according to code discovered in the tvOS 27.4 beta, that’s about to change. more…",
-          "source": "9to5Mac",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Humanist Review",
@@ -2223,7 +2239,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "It’s Nice That",
@@ -2412,7 +2428,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Fast Company",
@@ -2556,7 +2572,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Creative Bloq",
@@ -2745,7 +2761,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Sidebar",
@@ -2954,7 +2970,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Creative Boom",
@@ -3123,7 +3139,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3292,7 +3308,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Creative Independent",
@@ -3381,7 +3397,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3550,7 +3566,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "A List Apart",
@@ -3719,7 +3735,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Them",
@@ -3908,7 +3924,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4097,7 +4113,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Atlantic",
@@ -4286,7 +4302,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The New Yorker",
@@ -4475,7 +4491,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Hyperallergic",
@@ -4710,7 +4726,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Vox",
@@ -4899,7 +4915,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5088,7 +5104,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Conversation",
@@ -5257,7 +5273,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Pew Research Center",
@@ -5426,7 +5442,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "404 Media",
@@ -5555,7 +5571,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Undark",
@@ -5654,7 +5670,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5843,7 +5859,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Noema",
@@ -6032,7 +6048,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "n+1",
@@ -6221,6 +6237,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
     },
     {
@@ -6326,7 +6343,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Quietus",
@@ -6495,7 +6512,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "BFI",
@@ -6664,7 +6681,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6833,7 +6850,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -7002,7 +7019,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Colossal",
@@ -7191,7 +7208,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Pudding",
@@ -7360,7 +7377,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7529,7 +7546,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7658,6 +7675,7 @@
           "category": "Books"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
     },
     {
@@ -7827,7 +7845,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Book Marks",
@@ -7996,7 +8014,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "London Review of Books",
@@ -8185,7 +8203,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Millions",
@@ -8354,7 +8372,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Literary Hub",
@@ -8523,7 +8541,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Rumpus",
@@ -8712,7 +8730,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8881,7 +8899,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Electric Literature",
@@ -9050,7 +9068,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Paris Review",
@@ -9139,7 +9157,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "The Offing",
@@ -9328,7 +9346,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Words Without Borders",
@@ -9517,7 +9535,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Mekong Review",
@@ -9706,6 +9724,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
     },
     {
@@ -9875,7 +9894,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Daily Nous",
@@ -10044,7 +10063,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Aeon",
@@ -10213,7 +10232,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Psyche",
@@ -10222,19 +10241,19 @@
       "count": 20,
       "stories": [
         {
-          "title": "Why catharsis isn’t the answer to anger",
-          "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+          "title": "How to become dirtbag rich",
+          "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
           "publishedAt": "2026-12-16T11:00:00.000Z",
-          "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
+          "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
         },
         {
-          "title": "How to become dirtbag rich",
-          "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+          "title": "Why catharsis isn’t the answer to anger",
+          "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
           "publishedAt": "2026-12-16T11:00:00.000Z",
-          "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
+          "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
@@ -10402,7 +10421,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Tricycle",
@@ -10571,7 +10590,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10724,7 +10743,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Kottke",
@@ -10933,7 +10952,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Longreads",
@@ -11142,7 +11161,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Waxy",
@@ -11371,14 +11390,23 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "MetaFilter",
       "category": "Discover",
       "kind": "rss",
-      "count": 17,
+      "count": 18,
       "stories": [
+        {
+          "title": "The bell tolls one.",
+          "url": "https://www.metafilter.com/215555/The-bell-tolls-one",
+          "publishedAt": "2026-12-17T03:53:02.000Z",
+          "excerpt": "'A Christmas Carol' . Lego stop motion. [Slyt: 21:56] \"From the creator of CLONE WARS MEMOIR, based onthe novel by Charles Dickens and 3 years in the making.\"",
+          "source": "MetaFilter",
+          "category": "Discover",
+          "sourceRole": "community"
+        },
         {
           "title": "I know well thy business and solicited thee for it",
           "url": "https://www.metafilter.com/215554/I-know-well-thy-business-and-solicited-thee-for-it",
@@ -11533,7 +11561,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11722,7 +11750,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Dense Discovery",
@@ -11931,6 +11959,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
     },
     {
@@ -12110,10 +12139,90 @@
       "count": 20,
       "stories": [
         {
-          "title": "樹仁大學系統逾7,700帳戶資料外洩 涉姓名、電話、地址等",
+          "title": "中消協指部分除甲醛商戶偽造檢測 誇大產品效果",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/536080/%E4%B8%AD%E6%B6%88%E5%8D%94%E6%8C%87%E9%83%A8%E5%88%86%E9%99%A4%E7%94%B2%E9%86%9B%E5%95%86%E6%88%B6%E5%81%BD%E9%80%A0%E6%AA%A2%E6%B8%AC-%E8%AA%87%E5%A4%A7%E7%94%A2%E5%93%81%E6%95%88%E6%9E%9C",
+          "publishedAt": "2026-12-17T04:16:32.000Z",
+          "excerpt": "【有線新聞】內地有商家聲稱提供上門除甲醛服務，但有消費者使用服務後，發現室內甲醛依然超標。中國消費者協會指，事",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "洲際盃決賽 巴黎聖日耳門成功衛冕 兩球挫馬姆洛迪辛當斯",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536069/%E6%B4%B2%E9%9A%9B%E7%9B%83%E6%B1%BA%E8%B3%BD-%E5%B7%B4%E9%BB%8E%E8%81%96%E6%97%A5%E8%80%B3%E9%96%80%E6%88%90%E5%8A%9F%E8%A1%9B%E5%86%95-%E5%85%A9%E7%90%83%E6%8C%AB%E9%A6%AC%E5%A7%86",
+          "publishedAt": "2026-12-17T04:05:46.000Z",
+          "excerpt": "【有線新聞】洲際盃決賽，巴黎聖日耳門2比0擊敗馬姆洛迪辛當斯，成功衛冕。 藍衫聖日耳門紐奴文迪斯及馬約魯精彩配",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "啟德綠色集運｜採中國中車技術 土拓署：善用預製件、組裝法減少影響 料建造後試運6至9個月",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536059/%E5%95%9F%E5%BE%B7%E7%B6%A0%E8%89%B2%E9%9B%86%E9%81%8B-%E6%8E%A1%E4%B8%AD%E5%9C%8B%E4%B8%AD%E8%BB%8A%E6%8A%80%E8%A1%93-%E5%9C%9F%E6%8B%93%E7%BD%B2-%E5%96%84%E7%94%A8%E9%A0%90",
+          "publishedAt": "2026-12-17T04:01:10.000Z",
+          "excerpt": "【有線新聞】啟德智慧綠色集體運輸系統由綠色智軌中標，土拓署稱是考慮到與承辦商合作的中國中車經驗雄厚，技術方案亦",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "哈爾濱冰雪大世界開園 規模創歷屆之最",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/536064/%E5%93%88%E7%88%BE%E6%BF%B1%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E9%96%8B%E5%9C%92-%E8%A6%8F%E6%A8%A1%E5%89%B5%E6%AD%B7%E5%B1%86%E4%B9%8B%E6%9C%80",
+          "publishedAt": "2026-12-17T03:58:22.000Z",
+          "excerpt": "【有線新聞】哈爾濱冰雪大世界正式開園，園區面積和總用冰用雪量均創歷屆之最，冰雪匠人僅用20多天建成，高峰時有萬",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "首批追蹤港交所科技100指數槓桿及反向產品上市 港交所：增投資者選項",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/536056/%E9%A6%96%E6%89%B9%E8%BF%BD%E8%B9%A4%E6%B8%AF%E4%BA%A4%E6%89%80%E7%A7%91%E6%8A%80100%E6%8C%87%E6%95%B8%E6%A7%93%E6%A1%BF%E5%8F%8A%E5%8F%8D%E5%90%91%E7%94%A2%E5%93%81%E4%B8%8A%E5%B8%82",
+          "publishedAt": "2026-12-17T03:51:49.000Z",
+          "excerpt": "【有線新聞】首批追蹤港交所科技100指數的槓桿及反向產品掛牌，港交所表示，新產品有助為投資者提供更多投資選項。",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "消委會｜三年接近500宗網上預訂旅遊活動投訴 門票「即日使用」實為購票後2小時生效",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536040/%E6%B6%88%E5%A7%94%E6%9C%83-%E4%B8%89%E5%B9%B4%E6%8E%A5%E8%BF%91500%E5%AE%97%E7%B6%B2%E4%B8%8A%E9%A0%90%E8%A8%82%E6%97%85%E9%81%8A%E6%B4%BB%E5%8B%95%E6%8A%95%E8%A8%B4-%E9%96%80",
+          "publishedAt": "2026-12-17T03:40:47.000Z",
+          "excerpt": "【有線新聞】消委會過去三年接獲近500宗網上預訂旅遊活動投訴。 投訴包括有人預訂標示可「即日使用」的門票，但實",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "美國參議院一致通過禁止銷售中國汽車法案",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/536052/%E7%BE%8E%E5%9C%8B%E5%8F%83%E8%AD%B0%E9%99%A2%E4%B8%80%E8%87%B4%E9%80%9A%E9%81%8E%E7%A6%81%E6%AD%A2%E9%8A%B7%E5%94%AE%E4%B8%AD%E5%9C%8B%E6%B1%BD%E8%BB%8A%E6%B3%95%E6%A1%88",
+          "publishedAt": "2026-12-17T03:39:27.000Z",
+          "excerpt": "【有線新聞】美國參議院通過禁止銷售中國汽車法案。 參議院以一致同意方式通過法案，至少到2042年前禁止中國汽車",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "新世界及華潤置地元朗南二期項目動工 料建1,100伙",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/536049/%E6%96%B0%E4%B8%96%E7%95%8C%E5%8F%8A%E8%8F%AF%E6%BD%A4%E7%BD%AE%E5%9C%B0%E5%85%83%E6%9C%97%E5%8D%97%E4%BA%8C%E6%9C%9F%E9%A0%85%E7%9B%AE%E5%8B%95%E5%B7%A5-%E6%96%99%E5%BB%BA1100%E4%BC%99",
+          "publishedAt": "2026-12-17T03:35:45.000Z",
+          "excerpt": "【有線新聞】新世界與華潤置地位於元朗南二期住宅項目動工，預計提供約1,100伙。 項目可建樓面面積約44萬平方",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "一線搜查｜深水埗福安大廈天台僭建風波 頂層長年滲水、石屎剝落 住戶無奈搭帳篷接水",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536001/%E4%B8%80%E7%B7%9A%E6%90%9C%E6%9F%A5-%E6%B7%B1%E6%B0%B4%E5%9F%97%E7%A6%8F%E5%AE%89%E5%A4%A7%E5%BB%88%E5%A4%A9%E5%8F%B0%E5%83%AD%E5%BB%BA%E9%A2%A8%E6%B3%A2-%E9%A0%82%E5%B1%A4%E9%95%B7",
+          "publishedAt": "2026-12-17T03:30:28.000Z",
+          "excerpt": "樓齡逾60年的深水埗福安大廈，近日被揭發天台僭建兩層「土炮」建築物，雖已遭屋宇署下令清拆，但清拆責任至今未明，",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "資料外洩｜孫東：社區AI保安掃描計劃已收逾700申請",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536036/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E5%AD%AB%E6%9D%B1-%E7%A4%BE%E5%8D%80ai%E4%BF%9D%E5%AE%89%E6%8E%83%E6%8F%8F%E8%A8%88%E5%8A%83%E5%B7%B2%E6%94%B6%E9%80%BE700%E7%94%B3%E8%AB%8B",
+          "publishedAt": "2026-12-17T03:26:44.000Z",
+          "excerpt": "【有線新聞】因應近期多間機構發生資料外洩事故，政府早前推出「社區AI保安掃描計劃」，為合資格機構系統提供一次保",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "資料外洩｜樹仁大學系統逾7,700帳戶中招 洩姓名、電話、地址等",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536033/%E6%A8%B9%E4%BB%81%E5%A4%A7%E5%AD%B8%E7%B3%BB%E7%B5%B1%E9%80%BE7700%E5%B8%B3%E6%88%B6%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E6%B6%89%E5%A7%93%E5%90%8D-%E9%9B%BB%E8%A9%B1",
           "publishedAt": "2026-12-17T03:15:37.000Z",
-          "excerpt": "【有線新聞】樹仁大學系統逾7,700帳戶資料外洩 涉姓名、電話、地址等",
+          "excerpt": "【有線新聞】樹仁大學網上表格系統發生網絡安全事故，逾7,700個帳戶的個人資料外洩。 包括職員、學生、家長、入",
           "source": "有線新聞",
           "category": "Hong Kong"
         },
@@ -12188,89 +12297,9 @@
           "excerpt": "【有線新聞】美國網紅IShowSpeed將再到訪香港。 旅發局表示，知悉國際知名網絡內容創作者 IShowSp",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "日職｜鹿島鹿角1比0擊敗町田澤維亞",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535972/%E6%97%A5%E8%81%B7-%E9%B9%BF%E5%B3%B6%E9%B9%BF%E8%A7%921%E6%AF%940%E6%93%8A%E6%95%97%E7%94%BA%E7%94%B0%E6%BE%A4%E7%B6%AD%E4%BA%9E",
-          "publishedAt": "2026-12-17T00:36:38.000Z",
-          "excerpt": "【有線新聞】日職，衛冕的鹿島鹿角主場以1比0擊敗町田澤維亞。 主場門柱成為紅黑衫鹿角的守護神，上半場擋出西村拓",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "以軍炮火誤擊敘利亞聯合國維和部隊 致4死12傷",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535955/%E4%BB%A5%E8%BB%8D%E7%82%AE%E7%81%AB%E8%AA%A4%E6%93%8A%E6%95%98%E5%88%A9%E4%BA%9E%E8%81%AF%E5%90%88%E5%9C%8B%E7%B6%AD%E5%92%8C%E9%83%A8%E9%9A%8A-%E8%87%B44%E6%AD%BB12%E5%82%B7",
-          "publishedAt": "2026-12-17T00:20:44.000Z",
-          "excerpt": "【有線新聞】以色列軍隊的炮火擊中部署在敘利亞南部戈蘭高地的聯合國維和部隊，4名成員死亡。 受傷的維和部隊成員送",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "特朗普：與習近平談及AI護欄機制、黃仁勳事件",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535959/%E7%89%B9%E6%9C%97%E6%99%AE-%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E8%AB%87%E5%8F%8Aai%E8%AD%B7%E6%AC%84%E6%A9%9F%E5%88%B6-%E9%BB%83%E4%BB%81%E5%8B%B3%E4%BA%8B%E4%BB%B6",
-          "publishedAt": "2026-12-17T00:16:25.000Z",
-          "excerpt": "【有線新聞】美國總統特朗普透露，和國家主席習近平在晚宴談及人工智能「護欄」機制和英偉達行政總裁黃仁勳。 特朗普",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "美股反彈 道指結束連續五日跌勢",
-          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/535951/%E7%BE%8E%E8%82%A1%E5%8F%8D%E5%BD%88-%E9%81%93%E6%8C%87%E7%B5%90%E6%9D%9F%E9%80%A3%E7%BA%8C%E4%BA%94%E6%97%A5%E8%B7%8C%E5%8B%A2",
-          "publishedAt": "2026-12-17T00:01:16.000Z",
-          "excerpt": "【有線新聞】美股反彈，道指收巿升逾200點，結束連續五日跌勢。納指升1.5%，晶片股帶領大巿向上，蘋果宣布與美",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "國際油價上升",
-          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/535953/%E5%9C%8B%E9%9A%9B%E6%B2%B9%E5%83%B9%E4%B8%8A%E5%8D%87",
-          "publishedAt": "2026-12-17T00:01:13.000Z",
-          "excerpt": "【有線新聞】油價上升，美國原油庫存出乎巿場預期下跌，加上再有4艘運油輪在霍爾木茲海峽爆炸起火，布蘭特期油升2.",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "G20峰會｜國家主席習近平結束出席峰會 離開邁阿密返回北京",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535934/g20%E5%B3%B0%E6%9C%83-%E5%9C%8B%E5%AE%B6%E4%B8%BB%E5%B8%AD%E7%BF%92%E8%BF%91%E5%B9%B3%E7%B5%90%E6%9D%9F%E5%87%BA%E5%B8%AD%E5%B3%B0%E6%9C%83-%E9%9B%A2%E9%96%8B%E9%82%81%E9%98%BF",
-          "publishedAt": "2026-12-16T16:13:04.000Z",
-          "excerpt": "【有線新聞】國家主席習近平結束出席峰會 離開邁阿密返回北京",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "超級工商盃 永倫81比72反勝南華",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535939/%E8%B6%85%E7%B4%9A%E5%B7%A5%E5%95%86%E7%9B%83-%E6%B0%B8%E5%80%AB81%E6%AF%9472%E5%8F%8D%E5%8B%9D%E5%8D%97%E8%8F%AF",
-          "publishedAt": "2026-12-16T16:12:26.000Z",
-          "excerpt": "【有線新聞】超級工商盃國際籃球邀請賽，C組的永倫以9分擊敗南華。 兩支本地球隊交手，紅衫南華的迪雲樸頻頻失機，",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "直播疑忘記國歌歌詞 普京：有份參與創作",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535941/%E7%9B%B4%E6%92%AD%E7%96%91%E5%BF%98%E8%A8%98%E5%9C%8B%E6%AD%8C%E6%AD%8C%E8%A9%9E-%E6%99%AE%E4%BA%AC-%E6%9C%89%E4%BB%BD%E5%8F%83%E8%88%87%E5%89%B5%E4%BD%9C",
-          "publishedAt": "2026-12-16T16:11:46.000Z",
-          "excerpt": "【有線新聞】俄羅斯總統普京表示，自己曾參與創作俄羅斯國歌歌詞。 普京在向運動員頒獎的儀式上提到，在詩人米哈爾科",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "盧寵茂視察瑪麗醫院新臨床大樓",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535929/%E7%9B%A7%E5%AF%B5%E8%8C%82%E8%A6%96%E5%AF%9F%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2%E6%96%B0%E8%87%A8%E5%BA%8A%E5%A4%A7%E6%A8%93",
-          "publishedAt": "2026-12-16T16:11:02.000Z",
-          "excerpt": "【有線新聞】醫務衞生局局長盧寵茂視察瑪麗醫院新臨床大樓設施。 盧寵茂到新大樓與前線醫護人員交流，並視察多項新設",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "俄烏戰爭｜雙方各自釋放502名戰俘 美國特使在場見證",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535937/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E9%9B%99%E6%96%B9%E5%90%84%E8%87%AA%E9%87%8B%E6%94%BE502%E5%90%8D%E6%88%B0%E4%BF%98-%E7%BE%8E%E5%9C%8B%E7%89%B9%E4%BD%BF%E5%9C%A8%E5%A0%B4",
-          "publishedAt": "2026-12-16T16:10:19.000Z",
-          "excerpt": "【有線新聞】俄羅斯及烏克蘭各自釋放502名戰俘，美國特使威特科夫及庫什納在場見證。 戰俘交換行動連續第二日在白",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Now 新聞",
@@ -12278,6 +12307,30 @@
       "kind": "nownews",
       "count": 20,
       "stories": [
+        {
+          "title": "樹仁大學網上表格系統資料外洩 涉約7700個帳戶",
+          "url": "https://news.now.com/home/local/player?newsId=673601",
+          "publishedAt": "2026-12-17T04:07:35.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "消委會3年錄468宗網購境外旅遊活動投訴 最高涉7600元(羅泳思報道)",
+          "url": "https://news.now.com/home/local/player?newsId=673600",
+          "publishedAt": "2026-12-17T04:06:35.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "有圖未必有真相！網傳麥美娟獨自用餐AI相 局長發文打假籲市民提高警覺",
+          "url": "https://news.now.com/home/local/player?newsId=673597",
+          "publishedAt": "2026-12-17T03:33:33.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "消委會今年累計接逾2300宗電訊服務投訴 有長者突獲確認貴價新合約欲取消不果",
           "url": "https://news.now.com/home/local/player?newsId=673593",
@@ -12303,7 +12356,7 @@
           "category": "Hong Kong"
         },
         {
-          "title": "啟德綠色運輸採用中車系統 土拓署：有營運經驗和技術亮點(梁柏晞報道)",
+          "title": "啟德綠色運輸採用中車系統 土拓署：有營運經驗和技術亮點",
           "url": "https://news.now.com/home/local/player?newsId=673590",
           "publishedAt": "2026-12-17T03:08:36.000Z",
           "excerpt": "",
@@ -12413,33 +12466,9 @@
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "港大上海張江校園有課程未獲教育部認證 港大稱與當局密切溝通協調",
-          "url": "https://news.now.com/home/local/player?newsId=673528",
-          "publishedAt": "2026-12-16T12:12:44.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "兩宗打邊爐一氧化碳中毒個案 疑因空氣不流通所致",
-          "url": "https://news.now.com/home/local/player?newsId=673522",
-          "publishedAt": "2026-12-16T11:11:24.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "強制外洩通報｜林偉全冀通報時間增加至72小時 中小企聯合會促設分級制懲罰",
-          "url": "https://news.now.com/home/local/player?newsId=673521",
-          "publishedAt": "2026-12-16T11:10:24.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12447,6 +12476,22 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "341 journalists imprisoned worldwide for their work in 2026 – press rights group",
+          "url": "https://hongkongfp.com/2026/12/17/341-journalists-imprisoned-worldwide-for-their-work-in-2026-press-rights-group/",
+          "publishedAt": "2026-12-17T04:10:25.000Z",
+          "excerpt": "A total of 341 journalists were behind bars worldwide for their work as of December 2026, more than half of them on charges related to state security, the Committee to Protect Journalists said Wednesday. “From war zones to authoritarian crackdowns, governments are increasingly using prison cells to ",
+          "source": "Hong Kong Free Press",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "Hong Kong watchdog charges 75-year-old taxi driver for allegedly sharing call to boycott ‘patriots only’ legislative race",
+          "url": "https://hongkongfp.com/2026/12/17/hong-kong-watchdog-charges-75-year-old-taxi-driver-for-allegedly-sharing-call-to-boycott-patriots-only-legislative-race/",
+          "publishedAt": "2026-12-17T03:59:06.000Z",
+          "excerpt": "Hong Kong’s anti-graft watchdog has charged another man over allegedly sharing a social media post inciting a boycott of an election for the city’s “patriots only” legislature, more than a year after the polls were held. Sar Siu-hung, a 75-year-old taxi driver, was charged with one count of “engagin",
+          "source": "Hong Kong Free Press",
+          "category": "Hong Kong"
+        },
         {
           "title": "Over 100 evacuated from MTR train following suspected power bank fire",
           "url": "https://hongkongfp.com/2026/12/17/over-100-evacuated-from-mtr-train-following-suspected-power-bank-fire/",
@@ -12590,25 +12635,9 @@
           "excerpt": "A 58-year-old worker has died after falling unconscious working inside a water tank, with labour groups questioning safety standards on the worksite. The worker, surnamed Wang, was installing an insulation foam layer in a water tank on Sunday morning when he collapsed. Firefighters found no toxic ga",
           "source": "Hong Kong Free Press",
           "category": "Hong Kong"
-        },
-        {
-          "title": "At least 61 dead, 121 injured as earthquake strikes China’s northwest",
-          "url": "https://hongkongfp.com/2026/12/14/at-least-61-dead-121-injured-as-earthquake-strikes-chinas-northwest/",
-          "publishedAt": "2026-12-14T07:19:00.000Z",
-          "excerpt": "An earthquake struck a mountainous area of northwestern China on Monday, killing at least 61 people and injuring 121, and triggering a rescue operation in snowy, subzero conditions. Footage from state broadcaster CCTV showed dozens of rescue workers battling frigid weather as they searched collapsed",
-          "source": "Hong Kong Free Press",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "Hong Kong cleaner failed to report ‘irregularity’ over man found dead in toilet cubicle 3 days later, gov’t says",
-          "url": "https://hongkongfp.com/2026/12/14/hong-kong-cleaner-failed-to-report-irregularity-over-man-found-dead-in-toilet-cubicle-3-days-later-govt-says/",
-          "publishedAt": "2026-12-14T05:34:55.000Z",
-          "excerpt": "A contract cleaner has been blamed over an incident in which a man was found dead inside a locked toilet cubicle at a sports ground in Sham Shui Po three days after entering. The Leisure and Cultural Services Department (LCSD) said on Sunday that it had asked the contractor to replace the worker aft",
-          "source": "Hong Kong Free Press",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12616,6 +12645,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "港珠澳大橋香港口岸將推出「智通行」先導計劃 郭俊峯視察測試情",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881867-20261217.htm",
+          "publishedAt": "2026-12-17T03:40:37.000Z",
+          "excerpt": "入境處即將在港珠澳大橋香港口岸推出嶄新的「智通行」(AUTOS) 先導計劃，進一步提升乘坐私家車過關旅客的通關體驗。這套全新系統結合人工智能與容貌識別技術，合資格的跨境私家車旅客毋須出示證件便能過關。 入境處處長郭俊峯聯同副處長蔡志遠，日前實地視察「智通行」系統及最新測試情況。兩人就系統運作流程給予指示及意見，務求令新服務正式投入運作時達到最佳狀態。 入境處正全力作推出系統前最後準備，啟用日期有待公布。 編輯：鍾慧儀",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "消委會今年頭11個月接獲120宗涉網上預訂境外旅遊活動投訴",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1881863-20261217.htm",
@@ -12767,17 +12804,9 @@
           "excerpt": "廣華醫院新生嬰兒深切治療部自本月1日起，共有3名男嬰經檢測後確診帶有耐藥性金黃葡萄球菌。其中1名男嬰因自身疾病情況嚴重，另外2名男嬰情況穩定，所有病人均已按既定指引安排隔離。 涉事男嬰介乎20日至69日大，醫院表示，已根據既定指引展開接觸追蹤調查，並加強執行感染控制措施，包括加強病人及環境篩查、徹底清潔及消毒相關病房等，以防止耐藥性金黃葡萄球菌散播。 廣華醫院表示，會繼續緊密監察有關病房的情況，並已將有關個案呈報醫管局總辦事處及衞生署衞生防護中心跟進。 編輯：李俊傑",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "【重溫】2026年12月16日新聞天地",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881787-20261216.htm",
-          "publishedAt": "2026-12-16T11:36:30.000Z",
-          "excerpt": "詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "South China Morning Post",
@@ -12858,7 +12887,7 @@
           "category": "Hong Kong"
         },
         {
-          "title": "Sun Hung Kai-led consortium outbids MTR Corp for HK$3.3b Kai Tak transit system",
+          "title": "SHKP-led consortium outbids MTR Corp for HK$3.3b Kai Tak transit system",
           "url": "https://www.scmp.com/news/hong-kong/transport/article/3378328/sun-hung-kai-led-consortium-wins-bid-hk33-billion-kai-tak-monorail",
           "publishedAt": "2026-12-16T09:56:39.000Z",
           "excerpt": "A consortium led by developer Sun Hung Kai Properties has beaten rail giant the MTR Corporation to win a tender to build and operate Hong Kong’s first elevated smart mass transit system, which will link the cruise terminal in Kai Tak and key district hubs with the existing underground railway system",
@@ -12946,7 +12975,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -12954,6 +12983,22 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "2026年非物質文化遺產資助計劃接受申請",
+          "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700237.htm",
+          "publishedAt": "2026-12-17T04:00:00.000Z",
+          "excerpt": "康樂及文化事務署轄下非物質文化遺產（非遺）辦事處今日（十二月十七日）起接受新一輪的非遺資助計劃申請。 是次非遺資助計劃包括「2026年社區主導項目」和「2026年伙伴合作項目」，邀請擁有相關資歷的本地團體和人士提交申請。非遺資助計劃旨在加強保護、研究、教育、推廣、傳承本地非遺項目；推動社區參與保護本地非遺的工作；以及提升公眾對本地非遺的認識、了解及重視。 「2026年社區主導項目」的資助範圍涵蓋與「香港非物質文化遺產代表作名錄」和「香港非物質文化遺產清單」項目有關的計劃，而資助對象包括香港非遺項目的傳承人或傳承群體，以及本地非遺工作者或團體。「2026年伙伴合作項目」共四個項目接受申請，包括「",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "「廣東院舍照顧服務計劃」新增七家安老院",
+          "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700219.htm",
+          "publishedAt": "2026-12-17T04:00:00.000Z",
+          "excerpt": "社會福利署（社署）今日（十二月十七日）宣布，「廣東院舍照顧服務計劃」（計劃）由十二月二十八日起，將新增七家安老院為認可服務機構。相關院舍位於廣州、佛山、深圳、肇慶、惠州和江門，將為參與計劃的長者提供資助安老宿位。 連同現有二十九家安老院，參加計劃的安老院總數將增至三十六家，為有意於粵港澳大灣區（大灣區）養老的香港長者提供更多選擇。正在中央輪候冊上輪候資助院舍照顧服務並有意參加計劃的長者可向跟進其服務的負責工作人員提出申請。 相關安老院的資料如下： &nbsp; 名稱 地點 廣州市 1. 廣州樂谷養老產業有限公司 （由北京安老院有限公司與內地機構合作營運） 廣州市黃埔區開創大道2090號 2. ",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
         {
           "title": "創新科技及工業局局長出席網絡安全技術論壇及高峰會2026致辭（只有中文）",
           "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700231.htm",
@@ -13097,28 +13142,21 @@
           "excerpt": "​政務司司長陳國基今日（十二月十六日）早上，於延安革命紀念館出席設立第二個港澳青少年愛國主義教育基地儀式，並與參與儀式的香港學生一同參觀館內展品並互動交流。政制及內地事務局局長謝小華及教育局局長蔡若蓮博士亦有出席。 陳國基在儀式上致辭時感謝中央政府一直以來對香港特區政府推動愛國主義教育的支持，並把延安革命紀念館列為第二個港澳青少年愛國主義教育基地。他指出，弘揚意志堅定、不屈不撓、實事求是，以及與人民群眾緊密相連的長征精神，有助社會凝聚攻堅克難，迎難而上的共識。未來，香港特區將主動且全面對接國家「十五五」規劃，把握國家發展機遇；同時持續深化愛國主義教育、國民教育、國家安全教育及價值觀教育，致力培",
           "source": "香港政府新聞公報",
           "category": "Hong Kong"
-        },
-        {
-          "title": "港匯指數",
-          "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600189.htm",
-          "publishedAt": "2026-12-16T08:00:00.000Z",
-          "excerpt": "二○二六年十二月十六日（星期三）的港幣匯率指數為一百零一點四（和昨日指數比較上升零點一）。",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "日本進口水產的檢測情況",
-          "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600413.htm",
-          "publishedAt": "2026-12-16T07:26:00.000Z",
-          "excerpt": "因應日本政府單方面決定把福島核電站核污水排放大海，食物環境衞生署署長已發出《食物安全命令》，禁止源自日本10（都）縣的水產、海鹽和海藻食品進口本港，受禁（都）縣包括東京、福島、茨城、宮城、千葉、群馬、栃木、新潟、長野和埼玉。 &nbsp; 至於其他未有被禁止輸入香港的日本水產、海鹽和海藻，為確保食物安全，食物環境衞生署轄下食物安全中心（食安中心）正全面進行輻射水平測試；在確認相關產品沒有超出輻射水平的情況下，才放行於市場供應。 &nbsp; 由十二月十五日中午截至今日（十二月十六日）中午，食安中心已對243個日本進口「水產及其製品、海藻及海鹽」的食物樣本作輻射水平檢測，未有發現輻射水平超出安全",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-17T03:17:28.694Z"
+      "lastSuccessfulAt": "2026-12-17T04:17:31.890Z"
     }
   ],
   "stories": [
+    {
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "publishedAt": "2026-12-17T01:49:38.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50929378"
+    },
     {
       "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
       "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
@@ -13289,15 +13327,6 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=50921804"
-    },
-    {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "publishedAt": "2026-12-16T16:22:03.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50921788"
     },
     {
       "title": "This compact 45W power bank with two built-in cables is down to $30",
@@ -14190,6 +14219,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Cutting Power To Data Centers May Be Only Way To Prevent Rolling Outages In Summer",
+      "url": "https://hardware.slashdot.org/story/26/12/16/2339231/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "publishedAt": "2026-12-17T03:30:00.000Z",
+      "excerpt": "An anonymous reader quotes a report from the Associated Press: The largest electric grid operator in the U.S. said Wednesday that it may have to cut power to data centers to avoid imposing rolling outages across the Washington, D.C., metropolitan area during the hottest days next summer. PJM, which ",
+      "source": "Slashdot",
+      "category": "Technology",
+      "sourceRole": "community"
+    },
+    {
       "title": "Apple Scales Back Vision Pro Availability as Employees Say It 'Feels Like a Dead Product'",
       "url": "https://hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "publishedAt": "2026-12-17T00:00:00.000Z",
@@ -14316,13 +14354,37 @@
       "sourceRole": "community"
     },
     {
-      "title": "Stellantis to Pause All North American Production in Early 2027",
-      "url": "https://tech.slashdot.org/story/26/12/15/2111201/stellantis-to-pause-all-north-american-production-in-early-2027?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "publishedAt": "2026-12-15T22:00:00.000Z",
-      "excerpt": "Stellantis will temporarily idle all nine of its North American assembly plants during the first week of 2027, with five remaining closed for at least a month. \"We are taking deliberate steps to align North American production with market conditions and reduce inventories, which will help improve ef",
-      "source": "Slashdot",
+      "title": "Filing: Allstate says it believes AI-driven cyberattacks beginning November 18 forced it to take applications offline after detecting suspicious activity (Sarah Perez/TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "publishedAt": "2026-12-17T04:15:01.000Z",
+      "excerpt": "Sarah Perez / TechCrunch : Filing: Allstate says it believes AI-driven cyberattacks beginning November 18 forced it to take applications offline after detecting suspicious activity &nbsp; &mdash;&nbsp; After telling employees its massive systems outage was &ldquo;necessary,&rdquo; Allstate on Tuesda",
+      "source": "Techmeme",
       "category": "Technology",
-      "sourceRole": "community"
+      "sourceUrl": "https://www.techmeme.com/261216/p77#a261216p77",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
+      "title": "Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership (Richard Nieva/Forbes)",
+      "url": "https://www.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic/",
+      "publishedAt": "2026-12-17T04:00:13.000Z",
+      "excerpt": "Richard Nieva / Forbes : Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership &nbsp; &mdash;&nbsp; After a cyberattack hit Mercor late last month, Google paused its work with the startup as well,",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261216/p76#a261216p76",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
+      "title": "The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite evidence of accuracy (Gilad Edelman/The Atlantic)",
+      "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?gift=Afjo8ZWiYsxozi9wkwT7E17ChZGkAE9VDiikrwkNp9g&utm_source=copy-link&utm_medium=social&utm_campaign=share",
+      "publishedAt": "2026-12-17T03:40:01.000Z",
+      "excerpt": "Gilad Edelman / The Atlantic : The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite evidence of accuracy &nbsp; &mdash;&nbsp; People who claim that AI detectors don't work are the best friends a chatbot author could ",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261216/p75#a261216p75",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
     },
     {
       "title": "Chicago-based Coinflow, which lets merchants accept traditional payments and settle them via stablecoins, raised $42M led by HSG in July at a $500M+ valuation (Camila Grigera Naón/Fortune)",
@@ -14457,37 +14519,13 @@
       "discoveryChannel": "curator:Techmeme"
     },
     {
-      "title": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "publishedAt": "2026-12-16T20:35:02.000Z",
-      "excerpt": "Google : Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live &nbsp; &mdash;&nbsp; Today, we're announcing Gemini Live 1 and Gemini Live Duplex 1.&nbsp; Built on a shared foundation of low-latency a",
-      "source": "Techmeme",
+      "title": "US Senate approves ban on cars made by Chinese automakers",
+      "url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+      "publishedAt": "2026-12-17T03:41:54.000Z",
+      "excerpt": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
+      "source": "Engadget",
       "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261216/p62#a261216p62",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year (Anna Tong/Forbes)",
-      "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
-      "publishedAt": "2026-12-16T19:45:01.000Z",
-      "excerpt": "Anna Tong / Forbes : Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year &nbsp; &mdash;&nbsp; Its financing comes amid a robotics investment surge, as it unveils a new AI &lsquo;robot brain&rsquo; that c",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261216/p61#a261216p61",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it (Claude)",
-      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
-      "publishedAt": "2026-12-16T19:35:00.000Z",
-      "excerpt": "Claude : Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it &nbsp; &mdash;&nbsp; ShareCopy link&nbsp; &mdash;&nbsp; Starting today, users can sign up or sign in to supported plugins with their C",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261216/p60#a261216p60",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
+      "sourceRole": "publisher"
     },
     {
       "title": "The Justice Department was targeted in an AI-powered cyberattack",
@@ -14656,15 +14694,6 @@
       "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
       "publishedAt": "2026-12-16T01:00:00.000Z",
       "excerpt": "This year, the company will showcase peak color performance in a 116-inch display.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
-      "url": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
-      "publishedAt": "2026-12-15T23:00:00.000Z",
-      "excerpt": "Movies look the way they do for a reason, with a lot of it boiling down to the fact that they run at 24 fps. Motion smoothing ruins that; here's why.",
       "source": "Engadget",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14850,6 +14879,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Gemini agent is widely rolling out in 4 countries for free",
+      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+      "publishedAt": "2026-12-17T03:34:28.000Z",
+      "excerpt": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
+      "source": "9to5Mac",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
       "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
       "publishedAt": "2026-12-17T00:09:01.000Z",
@@ -15016,15 +15054,6 @@
       "url": "https://9to5mac.com/2026/12/16/this-clever-rotating-power-brick-is-a-great-travel-option-for-apple-devices/",
       "publishedAt": "2026-12-16T15:20:01.000Z",
       "excerpt": "Power bricks may not be the most exciting tech in the world, but the emergence of affordable gallium nitride (GaN) chargers has been one of the best developments in recent years when it comes to travel. They dramatically reduce the size of chargers capable of delivering enough power for multiple App",
-      "source": "9to5Mac",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "tvOS 27.4 reveals that beta for Apple HomeView is coming soon",
-      "url": "https://9to5mac.com/2026/12/16/tvos-27-4-reveals-that-beta-for-apple-homeview-is-coming-soon/",
-      "publishedAt": "2026-12-16T15:19:02.000Z",
-      "excerpt": "The HomeView is currently Apple’s only major product that doesn’t offer a beta software program. But according to code discovered in the tvOS 27.4 beta, that’s about to change. more…",
       "source": "9to5Mac",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -22767,19 +22796,19 @@
       "category": "Philosophy"
     },
     {
-      "title": "Why catharsis isn’t the answer to anger",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "title": "How to become dirtbag rich",
+      "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
       "publishedAt": "2026-12-16T11:00:00.000Z",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
+      "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
     },
     {
-      "title": "How to become dirtbag rich",
-      "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+      "title": "Why catharsis isn’t the answer to anger",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
       "publishedAt": "2026-12-16T11:00:00.000Z",
-      "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -23871,6 +23900,15 @@
       "discoveryChannel": "curator:Waxy"
     },
     {
+      "title": "The bell tolls one.",
+      "url": "https://www.metafilter.com/215555/The-bell-tolls-one",
+      "publishedAt": "2026-12-17T03:53:02.000Z",
+      "excerpt": "'A Christmas Carol' . Lego stop motion. [Slyt: 21:56] \"From the creator of CLONE WARS MEMOIR, based onthe novel by Charles Dickens and 3 years in the making.\"",
+      "source": "MetaFilter",
+      "category": "Discover",
+      "sourceRole": "community"
+    },
+    {
       "title": "I know well thy business and solicited thee for it",
       "url": "https://www.metafilter.com/215554/I-know-well-thy-business-and-solicited-thee-for-it",
       "publishedAt": "2026-12-16T22:56:44.000Z",
@@ -24564,10 +24602,90 @@
       "category": "Hong Kong"
     },
     {
-      "title": "樹仁大學系統逾7,700帳戶資料外洩 涉姓名、電話、地址等",
+      "title": "中消協指部分除甲醛商戶偽造檢測 誇大產品效果",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/536080/%E4%B8%AD%E6%B6%88%E5%8D%94%E6%8C%87%E9%83%A8%E5%88%86%E9%99%A4%E7%94%B2%E9%86%9B%E5%95%86%E6%88%B6%E5%81%BD%E9%80%A0%E6%AA%A2%E6%B8%AC-%E8%AA%87%E5%A4%A7%E7%94%A2%E5%93%81%E6%95%88%E6%9E%9C",
+      "publishedAt": "2026-12-17T04:16:32.000Z",
+      "excerpt": "【有線新聞】內地有商家聲稱提供上門除甲醛服務，但有消費者使用服務後，發現室內甲醛依然超標。中國消費者協會指，事",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "洲際盃決賽 巴黎聖日耳門成功衛冕 兩球挫馬姆洛迪辛當斯",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536069/%E6%B4%B2%E9%9A%9B%E7%9B%83%E6%B1%BA%E8%B3%BD-%E5%B7%B4%E9%BB%8E%E8%81%96%E6%97%A5%E8%80%B3%E9%96%80%E6%88%90%E5%8A%9F%E8%A1%9B%E5%86%95-%E5%85%A9%E7%90%83%E6%8C%AB%E9%A6%AC%E5%A7%86",
+      "publishedAt": "2026-12-17T04:05:46.000Z",
+      "excerpt": "【有線新聞】洲際盃決賽，巴黎聖日耳門2比0擊敗馬姆洛迪辛當斯，成功衛冕。 藍衫聖日耳門紐奴文迪斯及馬約魯精彩配",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "啟德綠色集運｜採中國中車技術 土拓署：善用預製件、組裝法減少影響 料建造後試運6至9個月",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536059/%E5%95%9F%E5%BE%B7%E7%B6%A0%E8%89%B2%E9%9B%86%E9%81%8B-%E6%8E%A1%E4%B8%AD%E5%9C%8B%E4%B8%AD%E8%BB%8A%E6%8A%80%E8%A1%93-%E5%9C%9F%E6%8B%93%E7%BD%B2-%E5%96%84%E7%94%A8%E9%A0%90",
+      "publishedAt": "2026-12-17T04:01:10.000Z",
+      "excerpt": "【有線新聞】啟德智慧綠色集體運輸系統由綠色智軌中標，土拓署稱是考慮到與承辦商合作的中國中車經驗雄厚，技術方案亦",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "哈爾濱冰雪大世界開園 規模創歷屆之最",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/536064/%E5%93%88%E7%88%BE%E6%BF%B1%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E9%96%8B%E5%9C%92-%E8%A6%8F%E6%A8%A1%E5%89%B5%E6%AD%B7%E5%B1%86%E4%B9%8B%E6%9C%80",
+      "publishedAt": "2026-12-17T03:58:22.000Z",
+      "excerpt": "【有線新聞】哈爾濱冰雪大世界正式開園，園區面積和總用冰用雪量均創歷屆之最，冰雪匠人僅用20多天建成，高峰時有萬",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "首批追蹤港交所科技100指數槓桿及反向產品上市 港交所：增投資者選項",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/536056/%E9%A6%96%E6%89%B9%E8%BF%BD%E8%B9%A4%E6%B8%AF%E4%BA%A4%E6%89%80%E7%A7%91%E6%8A%80100%E6%8C%87%E6%95%B8%E6%A7%93%E6%A1%BF%E5%8F%8A%E5%8F%8D%E5%90%91%E7%94%A2%E5%93%81%E4%B8%8A%E5%B8%82",
+      "publishedAt": "2026-12-17T03:51:49.000Z",
+      "excerpt": "【有線新聞】首批追蹤港交所科技100指數的槓桿及反向產品掛牌，港交所表示，新產品有助為投資者提供更多投資選項。",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "消委會｜三年接近500宗網上預訂旅遊活動投訴 門票「即日使用」實為購票後2小時生效",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536040/%E6%B6%88%E5%A7%94%E6%9C%83-%E4%B8%89%E5%B9%B4%E6%8E%A5%E8%BF%91500%E5%AE%97%E7%B6%B2%E4%B8%8A%E9%A0%90%E8%A8%82%E6%97%85%E9%81%8A%E6%B4%BB%E5%8B%95%E6%8A%95%E8%A8%B4-%E9%96%80",
+      "publishedAt": "2026-12-17T03:40:47.000Z",
+      "excerpt": "【有線新聞】消委會過去三年接獲近500宗網上預訂旅遊活動投訴。 投訴包括有人預訂標示可「即日使用」的門票，但實",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "美國參議院一致通過禁止銷售中國汽車法案",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/536052/%E7%BE%8E%E5%9C%8B%E5%8F%83%E8%AD%B0%E9%99%A2%E4%B8%80%E8%87%B4%E9%80%9A%E9%81%8E%E7%A6%81%E6%AD%A2%E9%8A%B7%E5%94%AE%E4%B8%AD%E5%9C%8B%E6%B1%BD%E8%BB%8A%E6%B3%95%E6%A1%88",
+      "publishedAt": "2026-12-17T03:39:27.000Z",
+      "excerpt": "【有線新聞】美國參議院通過禁止銷售中國汽車法案。 參議院以一致同意方式通過法案，至少到2042年前禁止中國汽車",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "新世界及華潤置地元朗南二期項目動工 料建1,100伙",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/536049/%E6%96%B0%E4%B8%96%E7%95%8C%E5%8F%8A%E8%8F%AF%E6%BD%A4%E7%BD%AE%E5%9C%B0%E5%85%83%E6%9C%97%E5%8D%97%E4%BA%8C%E6%9C%9F%E9%A0%85%E7%9B%AE%E5%8B%95%E5%B7%A5-%E6%96%99%E5%BB%BA1100%E4%BC%99",
+      "publishedAt": "2026-12-17T03:35:45.000Z",
+      "excerpt": "【有線新聞】新世界與華潤置地位於元朗南二期住宅項目動工，預計提供約1,100伙。 項目可建樓面面積約44萬平方",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "一線搜查｜深水埗福安大廈天台僭建風波 頂層長年滲水、石屎剝落 住戶無奈搭帳篷接水",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536001/%E4%B8%80%E7%B7%9A%E6%90%9C%E6%9F%A5-%E6%B7%B1%E6%B0%B4%E5%9F%97%E7%A6%8F%E5%AE%89%E5%A4%A7%E5%BB%88%E5%A4%A9%E5%8F%B0%E5%83%AD%E5%BB%BA%E9%A2%A8%E6%B3%A2-%E9%A0%82%E5%B1%A4%E9%95%B7",
+      "publishedAt": "2026-12-17T03:30:28.000Z",
+      "excerpt": "樓齡逾60年的深水埗福安大廈，近日被揭發天台僭建兩層「土炮」建築物，雖已遭屋宇署下令清拆，但清拆責任至今未明，",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "資料外洩｜孫東：社區AI保安掃描計劃已收逾700申請",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536036/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E5%AD%AB%E6%9D%B1-%E7%A4%BE%E5%8D%80ai%E4%BF%9D%E5%AE%89%E6%8E%83%E6%8F%8F%E8%A8%88%E5%8A%83%E5%B7%B2%E6%94%B6%E9%80%BE700%E7%94%B3%E8%AB%8B",
+      "publishedAt": "2026-12-17T03:26:44.000Z",
+      "excerpt": "【有線新聞】因應近期多間機構發生資料外洩事故，政府早前推出「社區AI保安掃描計劃」，為合資格機構系統提供一次保",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "資料外洩｜樹仁大學系統逾7,700帳戶中招 洩姓名、電話、地址等",
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/536033/%E6%A8%B9%E4%BB%81%E5%A4%A7%E5%AD%B8%E7%B3%BB%E7%B5%B1%E9%80%BE7700%E5%B8%B3%E6%88%B6%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E6%B6%89%E5%A7%93%E5%90%8D-%E9%9B%BB%E8%A9%B1",
       "publishedAt": "2026-12-17T03:15:37.000Z",
-      "excerpt": "【有線新聞】樹仁大學系統逾7,700帳戶資料外洩 涉姓名、電話、地址等",
+      "excerpt": "【有線新聞】樹仁大學網上表格系統發生網絡安全事故，逾7,700個帳戶的個人資料外洩。 包括職員、學生、家長、入",
       "source": "有線新聞",
       "category": "Hong Kong"
     },
@@ -24644,83 +24762,27 @@
       "category": "Hong Kong"
     },
     {
-      "title": "日職｜鹿島鹿角1比0擊敗町田澤維亞",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535972/%E6%97%A5%E8%81%B7-%E9%B9%BF%E5%B3%B6%E9%B9%BF%E8%A7%921%E6%AF%940%E6%93%8A%E6%95%97%E7%94%BA%E7%94%B0%E6%BE%A4%E7%B6%AD%E4%BA%9E",
-      "publishedAt": "2026-12-17T00:36:38.000Z",
-      "excerpt": "【有線新聞】日職，衛冕的鹿島鹿角主場以1比0擊敗町田澤維亞。 主場門柱成為紅黑衫鹿角的守護神，上半場擋出西村拓",
-      "source": "有線新聞",
+      "title": "樹仁大學網上表格系統資料外洩 涉約7700個帳戶",
+      "url": "https://news.now.com/home/local/player?newsId=673601",
+      "publishedAt": "2026-12-17T04:07:35.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
-      "title": "以軍炮火誤擊敘利亞聯合國維和部隊 致4死12傷",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535955/%E4%BB%A5%E8%BB%8D%E7%82%AE%E7%81%AB%E8%AA%A4%E6%93%8A%E6%95%98%E5%88%A9%E4%BA%9E%E8%81%AF%E5%90%88%E5%9C%8B%E7%B6%AD%E5%92%8C%E9%83%A8%E9%9A%8A-%E8%87%B44%E6%AD%BB12%E5%82%B7",
-      "publishedAt": "2026-12-17T00:20:44.000Z",
-      "excerpt": "【有線新聞】以色列軍隊的炮火擊中部署在敘利亞南部戈蘭高地的聯合國維和部隊，4名成員死亡。 受傷的維和部隊成員送",
-      "source": "有線新聞",
+      "title": "消委會3年錄468宗網購境外旅遊活動投訴 最高涉7600元(羅泳思報道)",
+      "url": "https://news.now.com/home/local/player?newsId=673600",
+      "publishedAt": "2026-12-17T04:06:35.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
-      "title": "特朗普：與習近平談及AI護欄機制、黃仁勳事件",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535959/%E7%89%B9%E6%9C%97%E6%99%AE-%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E8%AB%87%E5%8F%8Aai%E8%AD%B7%E6%AC%84%E6%A9%9F%E5%88%B6-%E9%BB%83%E4%BB%81%E5%8B%B3%E4%BA%8B%E4%BB%B6",
-      "publishedAt": "2026-12-17T00:16:25.000Z",
-      "excerpt": "【有線新聞】美國總統特朗普透露，和國家主席習近平在晚宴談及人工智能「護欄」機制和英偉達行政總裁黃仁勳。 特朗普",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "美股反彈 道指結束連續五日跌勢",
-      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/535951/%E7%BE%8E%E8%82%A1%E5%8F%8D%E5%BD%88-%E9%81%93%E6%8C%87%E7%B5%90%E6%9D%9F%E9%80%A3%E7%BA%8C%E4%BA%94%E6%97%A5%E8%B7%8C%E5%8B%A2",
-      "publishedAt": "2026-12-17T00:01:16.000Z",
-      "excerpt": "【有線新聞】美股反彈，道指收巿升逾200點，結束連續五日跌勢。納指升1.5%，晶片股帶領大巿向上，蘋果宣布與美",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "國際油價上升",
-      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/535953/%E5%9C%8B%E9%9A%9B%E6%B2%B9%E5%83%B9%E4%B8%8A%E5%8D%87",
-      "publishedAt": "2026-12-17T00:01:13.000Z",
-      "excerpt": "【有線新聞】油價上升，美國原油庫存出乎巿場預期下跌，加上再有4艘運油輪在霍爾木茲海峽爆炸起火，布蘭特期油升2.",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "G20峰會｜國家主席習近平結束出席峰會 離開邁阿密返回北京",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535934/g20%E5%B3%B0%E6%9C%83-%E5%9C%8B%E5%AE%B6%E4%B8%BB%E5%B8%AD%E7%BF%92%E8%BF%91%E5%B9%B3%E7%B5%90%E6%9D%9F%E5%87%BA%E5%B8%AD%E5%B3%B0%E6%9C%83-%E9%9B%A2%E9%96%8B%E9%82%81%E9%98%BF",
-      "publishedAt": "2026-12-16T16:13:04.000Z",
-      "excerpt": "【有線新聞】國家主席習近平結束出席峰會 離開邁阿密返回北京",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "超級工商盃 永倫81比72反勝南華",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535939/%E8%B6%85%E7%B4%9A%E5%B7%A5%E5%95%86%E7%9B%83-%E6%B0%B8%E5%80%AB81%E6%AF%9472%E5%8F%8D%E5%8B%9D%E5%8D%97%E8%8F%AF",
-      "publishedAt": "2026-12-16T16:12:26.000Z",
-      "excerpt": "【有線新聞】超級工商盃國際籃球邀請賽，C組的永倫以9分擊敗南華。 兩支本地球隊交手，紅衫南華的迪雲樸頻頻失機，",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "直播疑忘記國歌歌詞 普京：有份參與創作",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535941/%E7%9B%B4%E6%92%AD%E7%96%91%E5%BF%98%E8%A8%98%E5%9C%8B%E6%AD%8C%E6%AD%8C%E8%A9%9E-%E6%99%AE%E4%BA%AC-%E6%9C%89%E4%BB%BD%E5%8F%83%E8%88%87%E5%89%B5%E4%BD%9C",
-      "publishedAt": "2026-12-16T16:11:46.000Z",
-      "excerpt": "【有線新聞】俄羅斯總統普京表示，自己曾參與創作俄羅斯國歌歌詞。 普京在向運動員頒獎的儀式上提到，在詩人米哈爾科",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "盧寵茂視察瑪麗醫院新臨床大樓",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535929/%E7%9B%A7%E5%AF%B5%E8%8C%82%E8%A6%96%E5%AF%9F%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2%E6%96%B0%E8%87%A8%E5%BA%8A%E5%A4%A7%E6%A8%93",
-      "publishedAt": "2026-12-16T16:11:02.000Z",
-      "excerpt": "【有線新聞】醫務衞生局局長盧寵茂視察瑪麗醫院新臨床大樓設施。 盧寵茂到新大樓與前線醫護人員交流，並視察多項新設",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "俄烏戰爭｜雙方各自釋放502名戰俘 美國特使在場見證",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/535937/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E9%9B%99%E6%96%B9%E5%90%84%E8%87%AA%E9%87%8B%E6%94%BE502%E5%90%8D%E6%88%B0%E4%BF%98-%E7%BE%8E%E5%9C%8B%E7%89%B9%E4%BD%BF%E5%9C%A8%E5%A0%B4",
-      "publishedAt": "2026-12-16T16:10:19.000Z",
-      "excerpt": "【有線新聞】俄羅斯及烏克蘭各自釋放502名戰俘，美國特使威特科夫及庫什納在場見證。 戰俘交換行動連續第二日在白",
-      "source": "有線新聞",
+      "title": "有圖未必有真相！網傳麥美娟獨自用餐AI相 局長發文打假籲市民提高警覺",
+      "url": "https://news.now.com/home/local/player?newsId=673597",
+      "publishedAt": "2026-12-17T03:33:33.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
@@ -24748,7 +24810,7 @@
       "category": "Hong Kong"
     },
     {
-      "title": "啟德綠色運輸採用中車系統 土拓署：有營運經驗和技術亮點(梁柏晞報道)",
+      "title": "啟德綠色運輸採用中車系統 土拓署：有營運經驗和技術亮點",
       "url": "https://news.now.com/home/local/player?newsId=673590",
       "publishedAt": "2026-12-17T03:08:36.000Z",
       "excerpt": "",
@@ -24860,27 +24922,19 @@
       "category": "Hong Kong"
     },
     {
-      "title": "港大上海張江校園有課程未獲教育部認證 港大稱與當局密切溝通協調",
-      "url": "https://news.now.com/home/local/player?newsId=673528",
-      "publishedAt": "2026-12-16T12:12:44.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
+      "title": "341 journalists imprisoned worldwide for their work in 2026 – press rights group",
+      "url": "https://hongkongfp.com/2026/12/17/341-journalists-imprisoned-worldwide-for-their-work-in-2026-press-rights-group/",
+      "publishedAt": "2026-12-17T04:10:25.000Z",
+      "excerpt": "A total of 341 journalists were behind bars worldwide for their work as of December 2026, more than half of them on charges related to state security, the Committee to Protect Journalists said Wednesday. “From war zones to authoritarian crackdowns, governments are increasingly using prison cells to ",
+      "source": "Hong Kong Free Press",
       "category": "Hong Kong"
     },
     {
-      "title": "兩宗打邊爐一氧化碳中毒個案 疑因空氣不流通所致",
-      "url": "https://news.now.com/home/local/player?newsId=673522",
-      "publishedAt": "2026-12-16T11:11:24.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "強制外洩通報｜林偉全冀通報時間增加至72小時 中小企聯合會促設分級制懲罰",
-      "url": "https://news.now.com/home/local/player?newsId=673521",
-      "publishedAt": "2026-12-16T11:10:24.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
+      "title": "Hong Kong watchdog charges 75-year-old taxi driver for allegedly sharing call to boycott ‘patriots only’ legislative race",
+      "url": "https://hongkongfp.com/2026/12/17/hong-kong-watchdog-charges-75-year-old-taxi-driver-for-allegedly-sharing-call-to-boycott-patriots-only-legislative-race/",
+      "publishedAt": "2026-12-17T03:59:06.000Z",
+      "excerpt": "Hong Kong’s anti-graft watchdog has charged another man over allegedly sharing a social media post inciting a boycott of an election for the city’s “patriots only” legislature, more than a year after the polls were held. Sar Siu-hung, a 75-year-old taxi driver, was charged with one count of “engagin",
+      "source": "Hong Kong Free Press",
       "category": "Hong Kong"
     },
     {
@@ -25028,19 +25082,11 @@
       "category": "Hong Kong"
     },
     {
-      "title": "At least 61 dead, 121 injured as earthquake strikes China’s northwest",
-      "url": "https://hongkongfp.com/2026/12/14/at-least-61-dead-121-injured-as-earthquake-strikes-chinas-northwest/",
-      "publishedAt": "2026-12-14T07:19:00.000Z",
-      "excerpt": "An earthquake struck a mountainous area of northwestern China on Monday, killing at least 61 people and injuring 121, and triggering a rescue operation in snowy, subzero conditions. Footage from state broadcaster CCTV showed dozens of rescue workers battling frigid weather as they searched collapsed",
-      "source": "Hong Kong Free Press",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "Hong Kong cleaner failed to report ‘irregularity’ over man found dead in toilet cubicle 3 days later, gov’t says",
-      "url": "https://hongkongfp.com/2026/12/14/hong-kong-cleaner-failed-to-report-irregularity-over-man-found-dead-in-toilet-cubicle-3-days-later-govt-says/",
-      "publishedAt": "2026-12-14T05:34:55.000Z",
-      "excerpt": "A contract cleaner has been blamed over an incident in which a man was found dead inside a locked toilet cubicle at a sports ground in Sham Shui Po three days after entering. The Leisure and Cultural Services Department (LCSD) said on Sunday that it had asked the contractor to replace the worker aft",
-      "source": "Hong Kong Free Press",
+      "title": "港珠澳大橋香港口岸將推出「智通行」先導計劃 郭俊峯視察測試情",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881867-20261217.htm",
+      "publishedAt": "2026-12-17T03:40:37.000Z",
+      "excerpt": "入境處即將在港珠澳大橋香港口岸推出嶄新的「智通行」(AUTOS) 先導計劃，進一步提升乘坐私家車過關旅客的通關體驗。這套全新系統結合人工智能與容貌識別技術，合資格的跨境私家車旅客毋須出示證件便能過關。 入境處處長郭俊峯聯同副處長蔡志遠，日前實地視察「智通行」系統及最新測試情況。兩人就系統運作流程給予指示及意見，務求令新服務正式投入運作時達到最佳狀態。 入境處正全力作推出系統前最後準備，啟用日期有待公布。 編輯：鍾慧儀",
+      "source": "香港電台中文本地新聞",
       "category": "Hong Kong"
     },
     {
@@ -25196,14 +25242,6 @@
       "category": "Hong Kong"
     },
     {
-      "title": "【重溫】2026年12月16日新聞天地",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881787-20261216.htm",
-      "publishedAt": "2026-12-16T11:36:30.000Z",
-      "excerpt": "詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
       "title": "Can Hong Kong firms flag data breaches within 48 hours and avoid HK$8m penalties?",
       "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378371/can-hong-kong-firms-flag-data-breaches-within-48-hours-and-avoid-hk8m-penalties",
       "publishedAt": "2026-12-17T00:30:08.000Z",
@@ -25276,7 +25314,7 @@
       "category": "Hong Kong"
     },
     {
-      "title": "Sun Hung Kai-led consortium outbids MTR Corp for HK$3.3b Kai Tak transit system",
+      "title": "SHKP-led consortium outbids MTR Corp for HK$3.3b Kai Tak transit system",
       "url": "https://www.scmp.com/news/hong-kong/transport/article/3378328/sun-hung-kai-led-consortium-wins-bid-hk33-billion-kai-tak-monorail",
       "publishedAt": "2026-12-16T09:56:39.000Z",
       "excerpt": "A consortium led by developer Sun Hung Kai Properties has beaten rail giant the MTR Corporation to win a tender to build and operate Hong Kong’s first elevated smart mass transit system, which will link the cruise terminal in Kai Tak and key district hubs with the existing underground railway system",
@@ -25361,6 +25399,22 @@
       "publishedAt": "2026-12-15T13:30:10.000Z",
       "excerpt": "A Hong Kong court has sentenced a marine policeman to six months in prison on 12 assault charges for repeatedly attacking his family’s domestic helper, who secretly filmed the violence and escaped to seek help from a cleaner. Lai Hok-ning, 44, was sentenced on Tuesday at Kwun Tong Court after admitt",
       "source": "South China Morning Post",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "2026年非物質文化遺產資助計劃接受申請",
+      "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700237.htm",
+      "publishedAt": "2026-12-17T04:00:00.000Z",
+      "excerpt": "康樂及文化事務署轄下非物質文化遺產（非遺）辦事處今日（十二月十七日）起接受新一輪的非遺資助計劃申請。 是次非遺資助計劃包括「2026年社區主導項目」和「2026年伙伴合作項目」，邀請擁有相關資歷的本地團體和人士提交申請。非遺資助計劃旨在加強保護、研究、教育、推廣、傳承本地非遺項目；推動社區參與保護本地非遺的工作；以及提升公眾對本地非遺的認識、了解及重視。 「2026年社區主導項目」的資助範圍涵蓋與「香港非物質文化遺產代表作名錄」和「香港非物質文化遺產清單」項目有關的計劃，而資助對象包括香港非遺項目的傳承人或傳承群體，以及本地非遺工作者或團體。「2026年伙伴合作項目」共四個項目接受申請，包括「",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "「廣東院舍照顧服務計劃」新增七家安老院",
+      "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700219.htm",
+      "publishedAt": "2026-12-17T04:00:00.000Z",
+      "excerpt": "社會福利署（社署）今日（十二月十七日）宣布，「廣東院舍照顧服務計劃」（計劃）由十二月二十八日起，將新增七家安老院為認可服務機構。相關院舍位於廣州、佛山、深圳、肇慶、惠州和江門，將為參與計劃的長者提供資助安老宿位。 連同現有二十九家安老院，參加計劃的安老院總數將增至三十六家，為有意於粵港澳大灣區（大灣區）養老的香港長者提供更多選擇。正在中央輪候冊上輪候資助院舍照顧服務並有意參加計劃的長者可向跟進其服務的負責工作人員提出申請。 相關安老院的資料如下： &nbsp; 名稱 地點 廣州市 1. 廣州樂谷養老產業有限公司 （由北京安老院有限公司與內地機構合作營運） 廣州市黃埔區開創大道2090號 2. ",
+      "source": "香港政府新聞公報",
       "category": "Hong Kong"
     },
     {
@@ -25504,22 +25558,6 @@
       "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600388.htm",
       "publishedAt": "2026-12-16T08:03:00.000Z",
       "excerpt": "​政務司司長陳國基今日（十二月十六日）早上，於延安革命紀念館出席設立第二個港澳青少年愛國主義教育基地儀式，並與參與儀式的香港學生一同參觀館內展品並互動交流。政制及內地事務局局長謝小華及教育局局長蔡若蓮博士亦有出席。 陳國基在儀式上致辭時感謝中央政府一直以來對香港特區政府推動愛國主義教育的支持，並把延安革命紀念館列為第二個港澳青少年愛國主義教育基地。他指出，弘揚意志堅定、不屈不撓、實事求是，以及與人民群眾緊密相連的長征精神，有助社會凝聚攻堅克難，迎難而上的共識。未來，香港特區將主動且全面對接國家「十五五」規劃，把握國家發展機遇；同時持續深化愛國主義教育、國民教育、國家安全教育及價值觀教育，致力培",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "港匯指數",
-      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600189.htm",
-      "publishedAt": "2026-12-16T08:00:00.000Z",
-      "excerpt": "二○二六年十二月十六日（星期三）的港幣匯率指數為一百零一點四（和昨日指數比較上升零點一）。",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "日本進口水產的檢測情況",
-      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600413.htm",
-      "publishedAt": "2026-12-16T07:26:00.000Z",
-      "excerpt": "因應日本政府單方面決定把福島核電站核污水排放大海，食物環境衞生署署長已發出《食物安全命令》，禁止源自日本10（都）縣的水產、海鹽和海藻食品進口本港，受禁（都）縣包括東京、福島、茨城、宮城、千葉、群馬、栃木、新潟、長野和埼玉。 &nbsp; 至於其他未有被禁止輸入香港的日本水產、海鹽和海藻，為確保食物安全，食物環境衞生署轄下食物安全中心（食安中心）正全面進行輻射水平測試；在確認相關產品沒有超出輻射水平的情況下，才放行於市場供應。 &nbsp; 由十二月十五日中午截至今日（十二月十六日）中午，食安中心已對243個日本進口「水產及其製品、海藻及海鹽」的食物樣本作輻射水平檢測，未有發現輻射水平超出安全",
       "source": "香港政府新聞公報",
       "category": "Hong Kong"
     }

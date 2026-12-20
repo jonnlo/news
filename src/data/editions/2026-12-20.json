@@ -2,15 +2,31 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T13:17:38.550Z",
-  "collectedAt": "2026-12-20T13:17:38.550Z",
+  "generatedAt": "2026-12-20T13:26:19.958Z",
+  "collectedAt": "2026-12-20T13:26:19.958Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 75,
+  "sourcesUpdated": 71,
   "sourceErrors": [
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Asian Review of Books",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Mekong Review",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Dense Discovery",
+      "error": "Source returned no recognizable stories"
     },
     {
       "source": "香港01",
@@ -205,7 +221,7 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50965083"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Verge",
@@ -374,7 +390,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "WIRED",
@@ -535,15 +551,15 @@
           "category": "Technology"
         },
         {
-          "title": "The Best Internet and Cell Phone Bundles (2026)",
-          "url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
+          "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
+          "url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
           "publishedAt": "2026-12-18T11:30:00.000Z",
-          "excerpt": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
+          "excerpt": "Sand and water have more in common than you may think.",
           "source": "WIRED",
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Ars Technica",
@@ -712,7 +728,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "MIT Technology Review",
@@ -881,7 +897,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "TechCrunch",
@@ -1050,7 +1066,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Next Web",
@@ -1149,7 +1165,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Slashdot",
@@ -1293,7 +1309,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Techmeme",
@@ -1467,7 +1483,7 @@
           "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Engadget",
@@ -1475,6 +1491,24 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "What is the meaning of a blue dot next to an Android text message?",
+          "url": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means/",
+          "publishedAt": "2026-12-20T13:15:00.000Z",
+          "excerpt": "Spotted a blue dot next to a contact in Google Messages? Here's what that icon means for your Android texts, read receipts and encryption.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Why are long-lasting electronics rarely sold these days?",
+          "url": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/",
+          "publishedAt": "2026-12-20T13:15:00.000Z",
+          "excerpt": "Planned obsolescence is often the first reason given for short-lived electronics, but there's more to this issue.",
+          "source": "Engadget",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "What do the different lines mean on Google Maps?",
           "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
@@ -1636,27 +1670,9 @@
           "source": "Engadget",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
-          "url": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/",
-          "publishedAt": "2026-12-19T18:30:00.000Z",
-          "excerpt": "Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "How your phone's photos reveal your location through metadata",
-          "url": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
-          "publishedAt": "2026-12-19T18:15:00.000Z",
-          "excerpt": "Your coordinates are embedded into your photos, but you can wipe them clean.",
-          "source": "Engadget",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "TechRadar",
@@ -1845,7 +1861,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "9to5Mac",
@@ -2034,7 +2050,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Humanist Review",
@@ -2223,7 +2239,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "It’s Nice That",
@@ -2412,7 +2428,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Fast Company",
@@ -2556,7 +2572,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Creative Bloq",
@@ -2745,7 +2761,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Sidebar",
@@ -2954,7 +2970,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Creative Boom",
@@ -3123,7 +3139,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3292,7 +3308,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Creative Independent",
@@ -3381,7 +3397,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3550,7 +3566,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "A List Apart",
@@ -3719,7 +3735,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Them",
@@ -3908,7 +3924,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4097,7 +4113,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Atlantic",
@@ -4286,7 +4302,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The New Yorker",
@@ -4475,7 +4491,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Hyperallergic",
@@ -4710,7 +4726,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Vox",
@@ -4732,15 +4748,6 @@
           "url": "https://www.vox.com/explain-it-to-me/514772/ai-passwords-encryption-post-quantum",
           "publishedAt": "2026-12-20T12:00:00.000Z",
           "excerpt": "Just about every tech headline lately makes it sound like the end is nigh. Two months ago, we had “Black October”; in recent months, we’ve seen outages everywhere, part of something called the “vulnepocalypse”; the major AI companies have become so ingrained in the US economy that a CEO’s marital af",
-          "source": "Vox",
-          "category": "Culture",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "A surprisingly simple way to stop the AI race",
-          "url": "https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia",
-          "publishedAt": "2026-12-19T12:40:00.000Z",
-          "excerpt": "With the dangers of AI becoming more and more glaring, polling suggests a majority of American voters now support a pause on the development of the technology. But when AI researchers or everyday people advocate for a global moratorium, they’re often met with objections: China would never agree to t",
           "source": "Vox",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -4897,9 +4904,18 @@
           "source": "Vox",
           "category": "Culture",
           "sourceRole": "publisher"
+        },
+        {
+          "title": "TikTok settled with the feds — to fund Trump’s projects",
+          "url": "https://www.vox.com/politics/513531/trump-tiktok-ballroom-arch-dc-construction",
+          "publishedAt": "2026-12-07T22:15:00.000Z",
+          "excerpt": "This story appeared in The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life. Subscribe here. Welcome to the Logoff: I’m Andrew Prokop; Cameron Peters is off today. President Donald Trump has found a creative — a",
+          "source": "Vox",
+          "category": "Culture",
+          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5088,7 +5104,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Conversation",
@@ -5257,7 +5273,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Pew Research Center",
@@ -5426,7 +5442,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "404 Media",
@@ -5555,7 +5571,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Undark",
@@ -5654,7 +5670,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5843,7 +5859,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Noema",
@@ -6032,7 +6048,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "n+1",
@@ -6221,6 +6237,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
     },
     {
@@ -6326,7 +6343,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Quietus",
@@ -6495,7 +6512,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "BFI",
@@ -6664,7 +6681,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6833,7 +6850,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -7002,7 +7019,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Colossal",
@@ -7191,7 +7208,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Pudding",
@@ -7360,7 +7377,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7529,7 +7546,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7658,6 +7675,7 @@
           "category": "Books"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
     },
     {
@@ -7827,7 +7845,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Book Marks",
@@ -7996,7 +8014,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "London Review of Books",
@@ -8185,7 +8203,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Millions",
@@ -8354,7 +8372,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Literary Hub",
@@ -8523,7 +8541,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Rumpus",
@@ -8712,7 +8730,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8881,7 +8899,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Electric Literature",
@@ -9050,7 +9068,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Paris Review",
@@ -9139,7 +9157,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "The Offing",
@@ -9328,7 +9346,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Words Without Borders",
@@ -9517,7 +9535,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Mekong Review",
@@ -9706,6 +9724,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
     },
     {
@@ -9875,7 +9894,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Daily Nous",
@@ -10044,7 +10063,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Aeon",
@@ -10213,7 +10232,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Psyche",
@@ -10402,7 +10421,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Tricycle",
@@ -10571,7 +10590,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10724,7 +10743,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Kottke",
@@ -10933,7 +10952,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Longreads",
@@ -11142,7 +11161,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Waxy",
@@ -11371,7 +11390,7 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "MetaFilter",
@@ -11452,7 +11471,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11641,7 +11660,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Dense Discovery",
@@ -11850,6 +11869,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
     },
     {
@@ -12189,7 +12209,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Now 新聞",
@@ -12358,7 +12378,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12527,7 +12547,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12696,7 +12716,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "South China Morning Post",
@@ -12704,6 +12724,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Unvaccinated girl, 6, critical with flu as Hong Kong warns of winter surge",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge",
+          "publishedAt": "2026-12-20T13:23:52.000Z",
+          "excerpt": "An unvaccinated six-year-old girl is in critical condition with influenza, as Hong Kong authorities warn of a spike in flu activity during cold weather that could prolong the season’s impact. The Department of Health’s Centre for Health Protection said on Sunday evening that the girl, who had previo",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
         {
           "title": "‘I no longer feel safe’: tighter security urged after unauthorised ATM withdrawals",
           "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378758/i-no-longer-feel-safe-tighter-security-urged-after-unauthorised-atm-withdrawals",
@@ -12855,17 +12883,9 @@
           "excerpt": "A financial return of HK$3.3 billion (US$421.3 million) was one of the key reasons the Hong Kong government favoured a Sun Hung Kai Properties-led consortium’s bid over that of rail giant the MTR Corporation for the city’s first elevated smart mass transit system, an official has said. Michael Leung",
           "source": "South China Morning Post",
           "category": "Hong Kong"
-        },
-        {
-          "title": "Hong Kong issues strong monsoon signal ahead of winter solstice",
-          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378698/hongkongers-mark-winter-solstice-early-observatory-issues-cold-weather-warning",
-          "publishedAt": "2026-12-19T06:07:08.000Z",
-          "excerpt": "Temperatures in Hong Kong’s urban areas are forecast to fall from Saturday night, reaching as low as 10 degrees Celsius (50 Fahrenheit) on Monday, with even lower readings in the New Territories. The Hong Kong Observatory said an intense winter monsoon would bring cold weather to the city, with wind",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13034,7 +13054,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T13:17:38.550Z"
+      "lastSuccessfulAt": "2026-12-20T13:26:19.958Z"
     }
   ],
   "stories": [
@@ -13531,10 +13551,10 @@
       "category": "Technology"
     },
     {
-      "title": "The Best Internet and Cell Phone Bundles (2026)",
-      "url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
+      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
+      "url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
       "publishedAt": "2026-12-18T11:30:00.000Z",
-      "excerpt": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
+      "excerpt": "Sand and water have more in common than you may think.",
       "source": "WIRED",
       "category": "Technology"
     },
@@ -14409,6 +14429,24 @@
       "discoveryChannel": "curator:Techmeme"
     },
     {
+      "title": "What is the meaning of a blue dot next to an Android text message?",
+      "url": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means/",
+      "publishedAt": "2026-12-20T13:15:00.000Z",
+      "excerpt": "Spotted a blue dot next to a contact in Google Messages? Here's what that icon means for your Android texts, read receipts and encryption.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Why are long-lasting electronics rarely sold these days?",
+      "url": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/",
+      "publishedAt": "2026-12-20T13:15:00.000Z",
+      "excerpt": "Planned obsolescence is often the first reason given for short-lived electronics, but there's more to this issue.",
+      "source": "Engadget",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "What do the different lines mean on Google Maps?",
       "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
       "publishedAt": "2026-12-20T01:30:00.000Z",
@@ -14566,24 +14604,6 @@
       "url": "https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/",
       "publishedAt": "2026-12-19T18:45:00.000Z",
       "excerpt": "Drifted off mid-video and woke up to a dead battery? See how Android apps like SleepGuard and StillAsleep pause playback when you fall asleep.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
-      "url": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/",
-      "publishedAt": "2026-12-19T18:30:00.000Z",
-      "excerpt": "Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch.",
-      "source": "Engadget",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How your phone's photos reveal your location through metadata",
-      "url": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
-      "publishedAt": "2026-12-19T18:15:00.000Z",
-      "excerpt": "Your coordinates are embedded into your photos, but you can wipe them clean.",
       "source": "Engadget",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -17498,15 +17518,6 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "A surprisingly simple way to stop the AI race",
-      "url": "https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia",
-      "publishedAt": "2026-12-19T12:40:00.000Z",
-      "excerpt": "With the dangers of AI becoming more and more glaring, polling suggests a majority of American voters now support a pause on the development of the technology. But when AI researchers or everyday people advocate for a global moratorium, they’re often met with objections: China would never agree to t",
-      "source": "Vox",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
       "title": "Why are people smuggling eels?",
       "url": "https://www.vox.com/podcasts/515004/eel-smuggling-endangered-japanese-european-freshwater",
       "publishedAt": "2026-12-19T12:30:00.000Z",
@@ -17655,6 +17666,15 @@
       "url": "https://www.vox.com/podcasts/513611/baseball-lockout-salary-cap-private-equity",
       "publishedAt": "2026-12-09T18:45:27.000Z",
       "excerpt": "Pro baseball has come to a halt — not its normal offseason pause, but the first labor lockout in more than 30 years. The collective bargaining agreement between Major League Baseball and the Major League Baseball Players Association (MLBPA) expired on December 1. In response, MLB owners implemented ",
+      "source": "Vox",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "TikTok settled with the feds — to fund Trump’s projects",
+      "url": "https://www.vox.com/politics/513531/trump-tiktok-ballroom-arch-dc-construction",
+      "publishedAt": "2026-12-07T22:15:00.000Z",
+      "excerpt": "This story appeared in The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life. Subscribe here. Welcome to the Logoff: I’m Andrew Prokop; Cameron Peters is off today. President Donald Trump has found a creative — a",
       "source": "Vox",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -25042,6 +25062,14 @@
       "category": "Hong Kong"
     },
     {
+      "title": "Unvaccinated girl, 6, critical with flu as Hong Kong warns of winter surge",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge",
+      "publishedAt": "2026-12-20T13:23:52.000Z",
+      "excerpt": "An unvaccinated six-year-old girl is in critical condition with influenza, as Hong Kong authorities warn of a spike in flu activity during cold weather that could prolong the season’s impact. The Department of Health’s Centre for Health Protection said on Sunday evening that the girl, who had previo",
+      "source": "South China Morning Post",
+      "category": "Hong Kong"
+    },
+    {
       "title": "‘I no longer feel safe’: tighter security urged after unauthorised ATM withdrawals",
       "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378758/i-no-longer-feel-safe-tighter-security-urged-after-unauthorised-atm-withdrawals",
       "publishedAt": "2026-12-20T10:44:50.000Z",
@@ -25190,14 +25218,6 @@
       "url": "https://www.scmp.com/news/hong-kong/transport/article/3378702/hk33-billion-return-partly-why-shkp-led-team-won-transit-system-deal-official",
       "publishedAt": "2026-12-19T07:34:07.000Z",
       "excerpt": "A financial return of HK$3.3 billion (US$421.3 million) was one of the key reasons the Hong Kong government favoured a Sun Hung Kai Properties-led consortium’s bid over that of rail giant the MTR Corporation for the city’s first elevated smart mass transit system, an official has said. Michael Leung",
-      "source": "South China Morning Post",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "Hong Kong issues strong monsoon signal ahead of winter solstice",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378698/hongkongers-mark-winter-solstice-early-observatory-issues-cold-weather-warning",
-      "publishedAt": "2026-12-19T06:07:08.000Z",
-      "excerpt": "Temperatures in Hong Kong’s urban areas are forecast to fall from Saturday night, reaching as low as 10 degrees Celsius (50 Fahrenheit) on Monday, with even lower readings in the New Territories. The Hong Kong Observatory said an intense winter monsoon would bring cold weather to the city, with wind",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },

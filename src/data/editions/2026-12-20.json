@@ -2,15 +2,35 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T08:17:30.546Z",
-  "collectedAt": "2026-12-20T08:17:30.546Z",
+  "generatedAt": "2026-12-20T09:17:42.781Z",
+  "collectedAt": "2026-12-20T09:17:42.781Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 75,
+  "sourcesUpdated": 70,
   "sourceErrors": [
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Asian Review of Books",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Mekong Review",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Tricycle",
+      "error": "HTTP 403"
+    },
+    {
+      "source": "Dense Discovery",
+      "error": "Source returned no recognizable stories"
     },
     {
       "source": "香港01",
@@ -24,6 +44,15 @@
       "kind": "hackernews",
       "count": 20,
       "stories": [
+        {
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "url": "https://colinhacks.com/essays/typescript-content-mappers",
+          "publishedAt": "2026-12-20T07:48:49.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50974454"
+        },
         {
           "title": "AMD's Venice SoC: Navigating the Data Canals",
           "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
@@ -86,15 +115,6 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=50970919"
-        },
-        {
-          "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-          "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-          "publishedAt": "2026-12-19T20:49:45.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50969998"
         },
         {
           "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
@@ -196,16 +216,16 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=50958100"
         },
         {
-          "title": "What Were the Squinkies?",
-          "url": "https://bckomix.substack.com/p/what-were-the-squinkies",
-          "publishedAt": "2026-12-18T18:52:37.000Z",
+          "title": "City Wikis could make the internet kinda fun again",
+          "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+          "publishedAt": "2026-12-18T18:47:10.000Z",
           "excerpt": "",
           "source": "Hacker News",
           "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50955693"
+          "discussionUrl": "https://news.ycombinator.com/item?id=50955613"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Verge",
@@ -374,7 +394,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "WIRED",
@@ -519,18 +539,18 @@
           "category": "Technology"
         },
         {
-          "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-          "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-          "publishedAt": "2026-12-18T11:00:00.000Z",
-          "excerpt": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-          "source": "WIRED",
-          "category": "Technology"
-        },
-        {
           "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
           "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
           "publishedAt": "2026-12-18T11:00:00.000Z",
           "excerpt": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
+          "source": "WIRED",
+          "category": "Technology"
+        },
+        {
+          "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+          "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+          "publishedAt": "2026-12-18T11:00:00.000Z",
+          "excerpt": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
           "source": "WIRED",
           "category": "Technology"
         },
@@ -543,7 +563,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Ars Technica",
@@ -712,7 +732,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "MIT Technology Review",
@@ -881,7 +901,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "TechCrunch",
@@ -1050,7 +1070,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Next Web",
@@ -1149,7 +1169,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Slashdot",
@@ -1293,7 +1313,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Techmeme",
@@ -1467,7 +1487,7 @@
           "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Engadget",
@@ -1656,7 +1676,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "TechRadar",
@@ -1664,6 +1684,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Don’t just chase discounts: how to compare solar, battery and heat pump deals according to an expert",
+          "url": "https://www.techradar.com/energy/renewable-energy/the-5-essential-checks-to-make-before-buying-solar-panels-a-home-battery-or-a-heat-pump-in-the-new-year-dont-be-rushed-by-january-sale-deadlines",
+          "publishedAt": "2026-12-20T09:00:00.000Z",
+          "excerpt": "Make sure you get a complete quote, check your installer is certified, and check long-term costs before signing.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "The Division 2: Echoes of Central Park composer thinks music is ‘an often-overlooked pillar of game design,’ and he played with the ‘audience’s perception’ with the DLC — ‘I think composers should consider themselves designers first’",
           "url": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-thinks-music-is-an-often-overlooked-pillar-of-game-design-and-he-played-with-the-audiences-perception-with-the-dlc-i-think-composers-should-consider-themselves-designers-first",
@@ -1834,18 +1863,9 @@
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Save $200 on the Asus ProArt P14 laptop with Nvidia RTX Spark silicon, 24GB of unified memory, and OLED touchscreen",
-          "url": "https://www.techradar.com/pro/im-a-huge-admirer-of-this-asus-proart-p14-laptop-with-nvidia-rtx-spark-n1x-silicon-and-a-stunning-3k-oled-touchscreen-and-its-just-got-a-major-discount",
-          "publishedAt": "2026-12-19T15:00:00.000Z",
-          "excerpt": "Save $200 on the Asus ProArt P14 laptop with an 18-core Nvidia Grace CPU and 5,120-core Blackwell RTX GPU.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "9to5Mac",
@@ -2034,7 +2054,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Humanist Review",
@@ -2223,7 +2243,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "It’s Nice That",
@@ -2412,7 +2432,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Fast Company",
@@ -2556,7 +2576,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Creative Bloq",
@@ -2745,7 +2765,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Sidebar",
@@ -2954,7 +2974,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Creative Boom",
@@ -3123,7 +3143,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3292,7 +3312,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Creative Independent",
@@ -3381,7 +3401,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3550,7 +3570,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "A List Apart",
@@ -3719,7 +3739,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Them",
@@ -3908,7 +3928,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4097,7 +4117,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Atlantic",
@@ -4286,7 +4306,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The New Yorker",
@@ -4475,7 +4495,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Hyperallergic",
@@ -4710,7 +4730,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Vox",
@@ -4899,7 +4919,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5088,7 +5108,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Conversation",
@@ -5257,7 +5277,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Pew Research Center",
@@ -5426,7 +5446,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "404 Media",
@@ -5555,7 +5575,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Undark",
@@ -5654,7 +5674,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5843,7 +5863,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Noema",
@@ -6032,7 +6052,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "n+1",
@@ -6221,6 +6241,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
     },
     {
@@ -6326,7 +6347,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Quietus",
@@ -6495,7 +6516,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "BFI",
@@ -6664,7 +6685,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6833,7 +6854,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -7002,7 +7023,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Colossal",
@@ -7191,7 +7212,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Pudding",
@@ -7360,7 +7381,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7529,7 +7550,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7658,6 +7679,7 @@
           "category": "Books"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
     },
     {
@@ -7827,7 +7849,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Book Marks",
@@ -7996,7 +8018,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "London Review of Books",
@@ -8185,7 +8207,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Millions",
@@ -8354,7 +8376,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Literary Hub",
@@ -8523,7 +8545,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Rumpus",
@@ -8712,7 +8734,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8881,7 +8903,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Electric Literature",
@@ -9050,7 +9072,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Paris Review",
@@ -9139,7 +9161,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "The Offing",
@@ -9328,7 +9350,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Words Without Borders",
@@ -9517,7 +9539,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Mekong Review",
@@ -9706,6 +9728,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
     },
     {
@@ -9875,7 +9898,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Daily Nous",
@@ -10044,7 +10067,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Aeon",
@@ -10213,7 +10236,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Psyche",
@@ -10402,7 +10425,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Tricycle",
@@ -10571,6 +10594,7 @@
           "category": "Philosophy"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
     },
     {
@@ -10724,7 +10748,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Kottke",
@@ -10933,7 +10957,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Longreads",
@@ -11142,7 +11166,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Waxy",
@@ -11371,13 +11395,13 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "MetaFilter",
       "category": "Discover",
       "kind": "rss",
-      "count": 8,
+      "count": 7,
       "stories": [
         {
           "title": "Should Adobe be worried?",
@@ -11441,18 +11465,9 @@
           "source": "MetaFilter",
           "category": "Discover",
           "sourceRole": "community"
-        },
-        {
-          "title": "Ice Out of Our Skies National Day of Action Monday, December 21st",
-          "url": "https://www.metafilter.com/215582/Ice-Out-of-Our-Skies-National-Day-of-Action-Monday-December-21st",
-          "publishedAt": "2026-12-19T08:45:50.000Z",
-          "excerpt": "Buying a plane ticket should never put a family at risk of separation. Our demands : End ICE operations at airports. Stop the Transportation Security Administration (TSA) and airlines from sharing passenger information with ICE for immigration enforcement. End deportation flights. Pass the Travel Wi",
-          "source": "MetaFilter",
-          "category": "Discover",
-          "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11641,7 +11656,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Dense Discovery",
@@ -11850,6 +11865,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
     },
     {
@@ -12029,6 +12045,46 @@
       "count": 20,
       "stories": [
         {
+          "title": "香港公開跳水錦標賽 饒洛賓、王子依雙人3米板摘銀",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537199/%E9%A6%99%E6%B8%AF%E5%85%AC%E9%96%8B%E8%B7%B3%E6%B0%B4%E9%8C%A6%E6%A8%99%E8%B3%BD-%E9%A5%92%E6%B4%9B%E8%B3%93-%E7%8E%8B%E5%AD%90%E4%BE%9D%E9%9B%99%E4%BA%BA3%E7%B1%B3%E6%9D%BF%E6%91%98",
+          "publishedAt": "2026-12-20T09:05:15.000Z",
+          "excerpt": "【有線新聞】香港公開跳水錦標賽，主場的港隊連續3天靠男女子混合項目贏獎牌。 雙人3米板，饒洛賓、王子依奪得銀牌",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "日本DONKI母公司電子錢包系統遭入侵 逾74萬會員資料外洩",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537194/%E6%97%A5%E6%9C%ACdonki%E6%AF%8D%E5%85%AC%E5%8F%B8%E9%9B%BB%E5%AD%90%E9%8C%A2%E5%8C%85%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E9%80%BE74%E8%90%AC%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99",
+          "publishedAt": "2026-12-20T09:03:12.000Z",
+          "excerpt": "【有線新聞】DON DON DONKI的日本母公司公布旗下電子錢包系統被入侵，超過74萬筆會員資料外洩。 日本",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "霜凍警告生效 天文台下調預測、料市區明最低溫9度 新界部分地區嚴寒",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537136/%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%8B%E8%AA%BF%E9%A0%90%E6%B8%AC-%E6%96%99%E6%98%8E%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E%E6%BA%AB9%E5%BA%A6",
+          "publishedAt": "2026-12-20T08:45:59.000Z",
+          "excerpt": "【有線新聞】天文台今午（20日）4時30分發出霜凍警告，提醒今晚及明早在新界內陸或高地可能出現地面霜。 天文台",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "運輸署：汀九橋智慧公路啟用兩年運作暢順 AI識別意外快近九成",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537187/%E9%81%8B%E8%BC%B8%E7%BD%B2-%E6%B1%80%E4%B9%9D%E6%A9%8B%E6%99%BA%E6%85%A7%E5%85%AC%E8%B7%AF%E5%95%9F%E7%94%A8%E5%85%A9%E5%B9%B4%E9%81%8B%E4%BD%9C%E6%9A%A2%E9%A0%86-ai%E8%AD%98%E5%88%A5",
+          "publishedAt": "2026-12-20T08:29:20.000Z",
+          "excerpt": "【有線新聞】運輸署表示汀九橋「智慧公路」結合AI技術，識別事故的時間大幅縮減近九成。 運輸署透過汀九橋一宗交通",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "李家超抵京 料最快周一向習近平述職",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537189/%E6%9D%8E%E5%AE%B6%E8%B6%85%E6%8A%B5%E4%BA%AC-%E6%96%99%E6%9C%80%E5%BF%AB%E5%91%A8%E4%B8%80%E5%90%91%E7%BF%92%E8%BF%91%E5%B9%B3%E8%BF%B0%E8%81%B7",
+          "publishedAt": "2026-12-20T08:24:16.000Z",
+          "excerpt": "【有線新聞】行政長官李家超抵達北京，展開為期三日的述職行程，預料他最快周一會向國家主席習近平述職。 行政長官李",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
           "title": "陳國基：政府重視體育發展 開支5年增逾兩成",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537182/%E9%99%B3%E5%9C%8B%E5%9F%BA-%E6%94%BF%E5%BA%9C%E9%87%8D%E8%A6%96%E9%AB%94%E8%82%B2%E7%99%BC%E5%B1%95-%E9%96%8B%E6%94%AF5%E5%B9%B4%E5%A2%9E%E9%80%BE%E5%85%A9%E6%88%90",
           "publishedAt": "2026-12-20T07:27:53.000Z",
@@ -12147,49 +12203,9 @@
           "excerpt": "【有線新聞】蘇格蘭桌球公開賽，「一哥」吳宜澤打入決賽。 吳宜澤率先發威，局數領先過4比0，之後就到希堅斯連贏4",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "天文台下調預測 料明日市區最低溫9度 新界部分地區嚴寒",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537136/%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%8B%E8%AA%BF%E9%A0%90%E6%B8%AC-%E6%96%99%E6%98%8E%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E%E6%BA%AB9%E5%BA%A6",
-          "publishedAt": "2026-12-20T03:55:59.000Z",
-          "excerpt": "【有線新聞】天文台發出特別天氣提示，指受強烈冬季季候風影響，本港風勢頗大。今晚及明早天氣寒冷，市區最低氣溫在9",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "調查指僅兩成企業具外判安全管理準則 黎少斌促檢討過度收集資料",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537130/%E8%AA%BF%E6%9F%A5%E6%8C%87%E5%83%85%E5%85%A9%E6%88%90%E4%BC%81%E6%A5%AD%E5%85%B7%E5%A4%96%E5%88%A4%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E6%BA%96%E5%89%87-%E9%BB%8E%E5%B0%91%E6%96%8C%E4%BF%83",
-          "publishedAt": "2026-12-20T03:49:15.000Z",
-          "excerpt": "【有線新聞】生產力促進局表示網絡安全事故越來越頻密，今個月又再遠超上個月，總裁黎少斌稱早前調查發現很多公司都缺",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "澳門回歸27周年｜升旗禮首採中式步操 岑浩輝：維護國安放首位 深化澳琴一體化",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537133/%E6%BE%B3%E9%96%80%E5%9B%9E%E6%AD%B827%E5%91%A8%E5%B9%B4-%E5%8D%87%E6%97%97%E7%A6%AE%E9%A6%96%E6%8E%A1%E4%B8%AD%E5%BC%8F%E6%AD%A5%E6%93%8D-%E5%B2%91%E6%B5%A9%E8%BC%9D-%E7%B6%AD",
-          "publishedAt": "2026-12-20T03:45:41.000Z",
-          "excerpt": "【有線新聞】澳門慶祝回歸27周年。 金蓮花廣場有升旗儀式，澳門行政長官岑浩輝、澳門中聯辦主任鄭新聰以及主要官員",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "走過2026｜黃仁勳戲劇性重返英偉達 全球AI循環融資規模或破1萬億美元",
-          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/537102/%E8%B5%B0%E9%81%8E2026-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%88%B2%E5%8A%87%E6%80%A7%E9%87%8D%E8%BF%94%E8%8B%B1%E5%81%89%E9%81%94-%E5%85%A8%E7%90%83ai%E5%BE%AA%E7%92%B0%E8%9E%8D%E8%B3%87",
-          "publishedAt": "2026-12-20T03:00:01.000Z",
-          "excerpt": "【有線新聞】「黃仁勳一直是我心目中的英雄，英雄也有缺點。」OpenAI行政總裁阿爾特曼口中這位英雄，為2026",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "德甲｜多蒙特9人應戰 0比2不敵萊比錫",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537124/%E5%BE%B7%E7%94%B2-%E5%A4%9A%E8%92%99%E7%89%B90%E6%AF%942%E4%B8%8D%E6%95%B5%E8%90%8A%E6%AF%94%E9%8C%AB-%E8%8F%AF%E8%BF%AA%E9%A6%AC%E5%AE%89%E9%A0%93%E9%96%8B%E8%82%98%E6%89%93%E4%BA%BA",
-          "publishedAt": "2026-12-20T02:58:53.000Z",
-          "excerpt": "【有線新聞】德甲，多蒙特踢少兩個下，作客0比2不敵萊比錫。 黃衫的多蒙特走甩尼干古，被他射個「掛網波」，10分",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Now 新聞",
@@ -12246,16 +12262,16 @@
           "category": "Hong Kong"
         },
         {
-          "title": "天氣｜大帽山一度降至1度 市民上山感受嚴寒遺憾未見結霜 天文台︰周一最低溫9度",
-          "url": "https://news.now.com/home/local/player?newsId=673931",
+          "title": "政府接850宗AI保安掃描申請 生產力局︰不少公司無人負責網絡安全籲由基本做起",
+          "url": "https://news.now.com/home/local/player?newsId=673932",
           "publishedAt": "2026-12-20T04:07:41.000Z",
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
         },
         {
-          "title": "政府接850宗AI保安掃描申請 生產力局︰不少公司無人負責網絡安全籲由基本做起",
-          "url": "https://news.now.com/home/local/player?newsId=673932",
+          "title": "天氣｜大帽山一度降至1度 市民上山感受嚴寒遺憾未見結霜 天文台︰周一最低溫9度",
+          "url": "https://news.now.com/home/local/player?newsId=673931",
           "publishedAt": "2026-12-20T04:07:41.000Z",
           "excerpt": "",
           "source": "Now 新聞",
@@ -12358,7 +12374,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12527,7 +12543,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12535,6 +12551,22 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "今晚及明早寒冷市區最低9度 內陸或高地有機會結霜",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882223-20261220.htm",
+          "publishedAt": "2026-12-20T08:35:53.000Z",
+          "excerpt": "天文台說，受強烈冬季季候風影響，今晚及明早天氣寒冷，市區最低氣溫在9度左右，新界部分地區及高地嚴寒。由於天朗氣清，晚間輻射冷卻頗為顯著，新界內陸地區及高地有機會出現結霜現象。 天文台呼籲市民注意保暖，並多關顧長者及慢性病患者，而進行戶外活動的人士，亦請留意空曠地方初時風寒效應較大。 編輯：方潤南",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "長沙灣致命工業意外 許澤森稱黏貼化學物有毒損害人體",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882222-20261220.htm",
+          "publishedAt": "2026-12-20T08:33:18.000Z",
+          "excerpt": "長沙灣早前發生致命工業意外，一名工人在深約5米的深坑內鋪設物料時懷疑暈倒，最終不治。勞工處處長許澤森表示，初步調查發現，工人事發時進行黏貼工序，採用的化學物二氯甲烷有毒，揮發後對人體有害，當時工人沒有做足保護措施。他呼籲承建商檢查清楚工人使用的物品或用料，若含有有毒物質，要準備足夠防護措施予工人。 許澤森在一個電視節目表示，今年至今，整體工業意外數字較去年改善，但當中有24宗致命意外，數字偏高，值得關注。他說，今年部分致命意外完全可以避免，包括有工人未有配戴安全帶從高處墮下，提醒要做足基本安全措施。他又指出，計劃調整高危工序，例如搭棚等工人的續牌要求。 另外，許澤森表示，地盤全面禁煙7月生效至",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "梁榮武說風寒效應吹大風 加速人體熱力散發份外覺凍",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1882220-20261220.htm",
@@ -12678,25 +12710,9 @@
           "excerpt": "行政長官李家超今日至星期二前往北京述職，向國家領導人匯報香港各方面最新情況，特首辦主任葉文娟將會隨行。李家超離港期間，由政務司司長陳國基署理行政長官職務。 今次是李家超上任後第五次述職，上次是在去年12月16日，當時國家主席習近平在中南海，聽取李家超對香港形勢和特區政府工作情況的匯報，國務院總理李強等領導人亦有參與會面。 澳門特區政府亦公布，行政長官岑浩輝同樣在今日至星期二到北京述職，向國家領導人匯報過去一年的施政工作和明年施政重點。 編輯：許敬軒",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "強烈季候風信號生效 長洲錄得最高陣風為每小時97公里",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882176-20261220.htm",
-          "publishedAt": "2026-12-19T18:18:06.000Z",
-          "excerpt": "強烈季候風信號生效，預料本港吹偏北強風，平均風速每小時超過40公里，陣風間中達烈風程度。 天文台表示，在凌晨1時30分的過去一小時，長洲錄得的最高持續風速為每小時59公里，最高陣風為每小時97公里。 編輯：許敬軒",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "寒冷天氣警告生效 天文台下調今日最低氣溫至10度",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882170-20261220.htm",
-          "publishedAt": "2026-12-19T16:12:16.000Z",
-          "excerpt": "寒冷天氣警告和強烈季候風信號生效，天文台下調今日的最低氣溫到10度。 天文台表示，受強烈冬季季候風影響，本港風勢頗大，今早有幾陣雨，今日及星期一早晚寒冷，市區最低氣溫10度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台又說，由於高地及空曠地方風寒效應明顯，市民特別是進行戶外活動人士，請留意天氣變化，注意安全及天氣警告和提示信息。 編輯：許敬軒",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "South China Morning Post",
@@ -12704,6 +12720,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "How many more data breaches before companies in Hong Kong act?",
+          "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378500/how-many-more-data-breaches-companies-hong-kong-act",
+          "publishedAt": "2026-12-20T08:30:07.000Z",
+          "excerpt": "A Hong Kong business owner recently told us what happened when ransomware attackers broke into his company and stole confidential client records. The word he used was not “anger”. It was “shame”. He had not reported the breach to the authorities or spoken publicly. As far as Hong Kong’s official sta",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
         {
           "title": "Hiker, 68, rescued in Hong Kong after 10-hour search amid plunge in temperatures",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3378747/hiker-68-rescued-hong-kong-after-10-hour-search-amid-plunge-temperatures",
@@ -12716,7 +12740,7 @@
           "title": "Jog, snack and play: 1km West Kowloon waterfront walkway to open next week",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3378746/jog-snack-and-play-1km-west-kowloon-waterfront-walkway-open-next-week",
           "publishedAt": "2026-12-20T07:10:08.000Z",
-          "excerpt": "A new 1km pedestrian walkway along West Kowloon’s waterfront will open to the public next week, Hong Kong’s finance chief has announced, as the city’s HK$6.5 billion (US$829.5 million) project to build promenades along both banks of Victoria Harbour continues to make good progress. Financial Secreta",
+          "excerpt": "A new 1km pedestrian walkway along West Kowloon’s waterfront will open to the public next week, Hong Kong’s finance chief has announced, as a HK$6.5 billion (US$829.5 million) project to build promenades along both sides of Victoria Harbour continues to make good progress. Financial Secretary Paul C",
           "source": "South China Morning Post",
           "category": "Hong Kong"
         },
@@ -12855,17 +12879,9 @@
           "excerpt": "University College London would rather participate in Hong Kong’s university town by deepening partnerships with local institutions than by opening a branch campus, its president has said. In an exclusive interview with the South China Morning Post, UCL president and provost Dr Michael Spence said t",
           "source": "South China Morning Post",
           "category": "Hong Kong"
-        },
-        {
-          "title": "John Lee to travel to Beijing for final duty visit before 2027 election",
-          "url": "https://www.scmp.com/news/hong-kong/politics/article/3378691/john-lee-enroute-beijing-last-duty-visit-next-chief-executive-election",
-          "publishedAt": "2026-12-19T03:56:21.000Z",
-          "excerpt": "Hong Kong leader John Lee Ka-chiu will travel to Beijing on Sunday for his annual trip to report on city affairs, in what will be his last duty visit to the national capital before the next chief executive election in 2027. The Chief Executive’s Office announced on Saturday that Lee would make a thr",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13034,10 +13050,19 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-20T08:17:30.546Z"
+      "lastSuccessfulAt": "2026-12-20T09:17:42.781Z"
     }
   ],
   "stories": [
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "publishedAt": "2026-12-20T07:48:49.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50974454"
+    },
     {
       "title": "AMD's Venice SoC: Navigating the Data Canals",
       "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
@@ -13100,15 +13125,6 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=50970919"
-    },
-    {
-      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-      "publishedAt": "2026-12-19T20:49:45.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50969998"
     },
     {
       "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
@@ -13210,13 +13226,13 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50958100"
     },
     {
-      "title": "What Were the Squinkies?",
-      "url": "https://bckomix.substack.com/p/what-were-the-squinkies",
-      "publishedAt": "2026-12-18T18:52:37.000Z",
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "publishedAt": "2026-12-18T18:47:10.000Z",
       "excerpt": "",
       "source": "Hacker News",
       "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50955693"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50955613"
     },
     {
       "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
@@ -13515,18 +13531,18 @@
       "category": "Technology"
     },
     {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "publishedAt": "2026-12-18T11:00:00.000Z",
-      "excerpt": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-      "source": "WIRED",
-      "category": "Technology"
-    },
-    {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
       "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
       "publishedAt": "2026-12-18T11:00:00.000Z",
       "excerpt": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
+      "source": "WIRED",
+      "category": "Technology"
+    },
+    {
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "excerpt": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
       "source": "WIRED",
       "category": "Technology"
     },
@@ -14589,6 +14605,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Don’t just chase discounts: how to compare solar, battery and heat pump deals according to an expert",
+      "url": "https://www.techradar.com/energy/renewable-energy/the-5-essential-checks-to-make-before-buying-solar-panels-a-home-battery-or-a-heat-pump-in-the-new-year-dont-be-rushed-by-january-sale-deadlines",
+      "publishedAt": "2026-12-20T09:00:00.000Z",
+      "excerpt": "Make sure you get a complete quote, check your installer is certified, and check long-term costs before signing.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "The Division 2: Echoes of Central Park composer thinks music is ‘an often-overlooked pillar of game design,’ and he played with the ‘audience’s perception’ with the DLC — ‘I think composers should consider themselves designers first’",
       "url": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-thinks-music-is-an-often-overlooked-pillar-of-game-design-and-he-played-with-the-audiences-perception-with-the-dlc-i-think-composers-should-consider-themselves-designers-first",
       "publishedAt": "2026-12-20T08:00:00.000Z",
@@ -14755,15 +14780,6 @@
       "url": "https://www.techradar.com/audio/dab-radios/roberts-revere-300-review",
       "publishedAt": "2026-12-19T15:00:00.000Z",
       "excerpt": "It's a rock-chic DAB radio with an ace up its sleeve — but is it worth its Roberts-level price-tag?",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Save $200 on the Asus ProArt P14 laptop with Nvidia RTX Spark silicon, 24GB of unified memory, and OLED touchscreen",
-      "url": "https://www.techradar.com/pro/im-a-huge-admirer-of-this-asus-proart-p14-laptop-with-nvidia-rtx-spark-n1x-silicon-and-a-stunning-3k-oled-touchscreen-and-its-just-got-a-major-discount",
-      "publishedAt": "2026-12-19T15:00:00.000Z",
-      "excerpt": "Save $200 on the Asus ProArt P14 laptop with an 18-core Nvidia Grace CPU and 5,120-core Blackwell RTX GPU.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -23853,15 +23869,6 @@
       "sourceRole": "community"
     },
     {
-      "title": "Ice Out of Our Skies National Day of Action Monday, December 21st",
-      "url": "https://www.metafilter.com/215582/Ice-Out-of-Our-Skies-National-Day-of-Action-Monday-December-21st",
-      "publishedAt": "2026-12-19T08:45:50.000Z",
-      "excerpt": "Buying a plane ticket should never put a family at risk of separation. Our demands : End ICE operations at airports. Stop the Transportation Security Administration (TSA) and airlines from sharing passenger information with ICE for immigration enforcement. End deportation flights. Pass the Travel Wi",
-      "source": "MetaFilter",
-      "category": "Discover",
-      "sourceRole": "community"
-    },
-    {
       "title": "Why Does Nature Rhyme?",
       "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
       "publishedAt": "2026-12-18T14:37:27.000Z",
@@ -24402,6 +24409,46 @@
       "category": "Hong Kong"
     },
     {
+      "title": "香港公開跳水錦標賽 饒洛賓、王子依雙人3米板摘銀",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537199/%E9%A6%99%E6%B8%AF%E5%85%AC%E9%96%8B%E8%B7%B3%E6%B0%B4%E9%8C%A6%E6%A8%99%E8%B3%BD-%E9%A5%92%E6%B4%9B%E8%B3%93-%E7%8E%8B%E5%AD%90%E4%BE%9D%E9%9B%99%E4%BA%BA3%E7%B1%B3%E6%9D%BF%E6%91%98",
+      "publishedAt": "2026-12-20T09:05:15.000Z",
+      "excerpt": "【有線新聞】香港公開跳水錦標賽，主場的港隊連續3天靠男女子混合項目贏獎牌。 雙人3米板，饒洛賓、王子依奪得銀牌",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "日本DONKI母公司電子錢包系統遭入侵 逾74萬會員資料外洩",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537194/%E6%97%A5%E6%9C%ACdonki%E6%AF%8D%E5%85%AC%E5%8F%B8%E9%9B%BB%E5%AD%90%E9%8C%A2%E5%8C%85%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E9%80%BE74%E8%90%AC%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99",
+      "publishedAt": "2026-12-20T09:03:12.000Z",
+      "excerpt": "【有線新聞】DON DON DONKI的日本母公司公布旗下電子錢包系統被入侵，超過74萬筆會員資料外洩。 日本",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "霜凍警告生效 天文台下調預測、料市區明最低溫9度 新界部分地區嚴寒",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537136/%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%8B%E8%AA%BF%E9%A0%90%E6%B8%AC-%E6%96%99%E6%98%8E%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E%E6%BA%AB9%E5%BA%A6",
+      "publishedAt": "2026-12-20T08:45:59.000Z",
+      "excerpt": "【有線新聞】天文台今午（20日）4時30分發出霜凍警告，提醒今晚及明早在新界內陸或高地可能出現地面霜。 天文台",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "運輸署：汀九橋智慧公路啟用兩年運作暢順 AI識別意外快近九成",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537187/%E9%81%8B%E8%BC%B8%E7%BD%B2-%E6%B1%80%E4%B9%9D%E6%A9%8B%E6%99%BA%E6%85%A7%E5%85%AC%E8%B7%AF%E5%95%9F%E7%94%A8%E5%85%A9%E5%B9%B4%E9%81%8B%E4%BD%9C%E6%9A%A2%E9%A0%86-ai%E8%AD%98%E5%88%A5",
+      "publishedAt": "2026-12-20T08:29:20.000Z",
+      "excerpt": "【有線新聞】運輸署表示汀九橋「智慧公路」結合AI技術，識別事故的時間大幅縮減近九成。 運輸署透過汀九橋一宗交通",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "李家超抵京 料最快周一向習近平述職",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537189/%E6%9D%8E%E5%AE%B6%E8%B6%85%E6%8A%B5%E4%BA%AC-%E6%96%99%E6%9C%80%E5%BF%AB%E5%91%A8%E4%B8%80%E5%90%91%E7%BF%92%E8%BF%91%E5%B9%B3%E8%BF%B0%E8%81%B7",
+      "publishedAt": "2026-12-20T08:24:16.000Z",
+      "excerpt": "【有線新聞】行政長官李家超抵達北京，展開為期三日的述職行程，預料他最快周一會向國家主席習近平述職。 行政長官李",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "陳國基：政府重視體育發展 開支5年增逾兩成",
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537182/%E9%99%B3%E5%9C%8B%E5%9F%BA-%E6%94%BF%E5%BA%9C%E9%87%8D%E8%A6%96%E9%AB%94%E8%82%B2%E7%99%BC%E5%B1%95-%E9%96%8B%E6%94%AF5%E5%B9%B4%E5%A2%9E%E9%80%BE%E5%85%A9%E6%88%90",
       "publishedAt": "2026-12-20T07:27:53.000Z",
@@ -24522,46 +24569,6 @@
       "category": "Hong Kong"
     },
     {
-      "title": "天文台下調預測 料明日市區最低溫9度 新界部分地區嚴寒",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537136/%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%8B%E8%AA%BF%E9%A0%90%E6%B8%AC-%E6%96%99%E6%98%8E%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E%E6%BA%AB9%E5%BA%A6",
-      "publishedAt": "2026-12-20T03:55:59.000Z",
-      "excerpt": "【有線新聞】天文台發出特別天氣提示，指受強烈冬季季候風影響，本港風勢頗大。今晚及明早天氣寒冷，市區最低氣溫在9",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "調查指僅兩成企業具外判安全管理準則 黎少斌促檢討過度收集資料",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537130/%E8%AA%BF%E6%9F%A5%E6%8C%87%E5%83%85%E5%85%A9%E6%88%90%E4%BC%81%E6%A5%AD%E5%85%B7%E5%A4%96%E5%88%A4%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E6%BA%96%E5%89%87-%E9%BB%8E%E5%B0%91%E6%96%8C%E4%BF%83",
-      "publishedAt": "2026-12-20T03:49:15.000Z",
-      "excerpt": "【有線新聞】生產力促進局表示網絡安全事故越來越頻密，今個月又再遠超上個月，總裁黎少斌稱早前調查發現很多公司都缺",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "澳門回歸27周年｜升旗禮首採中式步操 岑浩輝：維護國安放首位 深化澳琴一體化",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537133/%E6%BE%B3%E9%96%80%E5%9B%9E%E6%AD%B827%E5%91%A8%E5%B9%B4-%E5%8D%87%E6%97%97%E7%A6%AE%E9%A6%96%E6%8E%A1%E4%B8%AD%E5%BC%8F%E6%AD%A5%E6%93%8D-%E5%B2%91%E6%B5%A9%E8%BC%9D-%E7%B6%AD",
-      "publishedAt": "2026-12-20T03:45:41.000Z",
-      "excerpt": "【有線新聞】澳門慶祝回歸27周年。 金蓮花廣場有升旗儀式，澳門行政長官岑浩輝、澳門中聯辦主任鄭新聰以及主要官員",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "走過2026｜黃仁勳戲劇性重返英偉達 全球AI循環融資規模或破1萬億美元",
-      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/537102/%E8%B5%B0%E9%81%8E2026-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%88%B2%E5%8A%87%E6%80%A7%E9%87%8D%E8%BF%94%E8%8B%B1%E5%81%89%E9%81%94-%E5%85%A8%E7%90%83ai%E5%BE%AA%E7%92%B0%E8%9E%8D%E8%B3%87",
-      "publishedAt": "2026-12-20T03:00:01.000Z",
-      "excerpt": "【有線新聞】「黃仁勳一直是我心目中的英雄，英雄也有缺點。」OpenAI行政總裁阿爾特曼口中這位英雄，為2026",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "德甲｜多蒙特9人應戰 0比2不敵萊比錫",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537124/%E5%BE%B7%E7%94%B2-%E5%A4%9A%E8%92%99%E7%89%B90%E6%AF%942%E4%B8%8D%E6%95%B5%E8%90%8A%E6%AF%94%E9%8C%AB-%E8%8F%AF%E8%BF%AA%E9%A6%AC%E5%AE%89%E9%A0%93%E9%96%8B%E8%82%98%E6%89%93%E4%BA%BA",
-      "publishedAt": "2026-12-20T02:58:53.000Z",
-      "excerpt": "【有線新聞】德甲，多蒙特踢少兩個下，作客0比2不敵萊比錫。 黃衫的多蒙特走甩尼干古，被他射個「掛網波」，10分",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
       "title": "馬會賽馬日表揚亞運運動員 共頒3750萬元獎金",
       "url": "https://news.now.com/home/local/player?newsId=673945",
       "publishedAt": "2026-12-20T07:13:34.000Z",
@@ -24610,16 +24617,16 @@
       "category": "Hong Kong"
     },
     {
-      "title": "天氣｜大帽山一度降至1度 市民上山感受嚴寒遺憾未見結霜 天文台︰周一最低溫9度",
-      "url": "https://news.now.com/home/local/player?newsId=673931",
+      "title": "政府接850宗AI保安掃描申請 生產力局︰不少公司無人負責網絡安全籲由基本做起",
+      "url": "https://news.now.com/home/local/player?newsId=673932",
       "publishedAt": "2026-12-20T04:07:41.000Z",
       "excerpt": "",
       "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
-      "title": "政府接850宗AI保安掃描申請 生產力局︰不少公司無人負責網絡安全籲由基本做起",
-      "url": "https://news.now.com/home/local/player?newsId=673932",
+      "title": "天氣｜大帽山一度降至1度 市民上山感受嚴寒遺憾未見結霜 天文台︰周一最低溫9度",
+      "url": "https://news.now.com/home/local/player?newsId=673931",
       "publishedAt": "2026-12-20T04:07:41.000Z",
       "excerpt": "",
       "source": "Now 新聞",
@@ -24882,6 +24889,22 @@
       "category": "Hong Kong"
     },
     {
+      "title": "今晚及明早寒冷市區最低9度 內陸或高地有機會結霜",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882223-20261220.htm",
+      "publishedAt": "2026-12-20T08:35:53.000Z",
+      "excerpt": "天文台說，受強烈冬季季候風影響，今晚及明早天氣寒冷，市區最低氣溫在9度左右，新界部分地區及高地嚴寒。由於天朗氣清，晚間輻射冷卻頗為顯著，新界內陸地區及高地有機會出現結霜現象。 天文台呼籲市民注意保暖，並多關顧長者及慢性病患者，而進行戶外活動的人士，亦請留意空曠地方初時風寒效應較大。 編輯：方潤南",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "長沙灣致命工業意外 許澤森稱黏貼化學物有毒損害人體",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882222-20261220.htm",
+      "publishedAt": "2026-12-20T08:33:18.000Z",
+      "excerpt": "長沙灣早前發生致命工業意外，一名工人在深約5米的深坑內鋪設物料時懷疑暈倒，最終不治。勞工處處長許澤森表示，初步調查發現，工人事發時進行黏貼工序，採用的化學物二氯甲烷有毒，揮發後對人體有害，當時工人沒有做足保護措施。他呼籲承建商檢查清楚工人使用的物品或用料，若含有有毒物質，要準備足夠防護措施予工人。 許澤森在一個電視節目表示，今年至今，整體工業意外數字較去年改善，但當中有24宗致命意外，數字偏高，值得關注。他說，今年部分致命意外完全可以避免，包括有工人未有配戴安全帶從高處墮下，提醒要做足基本安全措施。他又指出，計劃調整高危工序，例如搭棚等工人的續牌要求。 另外，許澤森表示，地盤全面禁煙7月生效至",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "梁榮武說風寒效應吹大風 加速人體熱力散發份外覺凍",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882220-20261220.htm",
       "publishedAt": "2026-12-20T07:31:43.000Z",
@@ -25026,19 +25049,11 @@
       "category": "Hong Kong"
     },
     {
-      "title": "強烈季候風信號生效 長洲錄得最高陣風為每小時97公里",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882176-20261220.htm",
-      "publishedAt": "2026-12-19T18:18:06.000Z",
-      "excerpt": "強烈季候風信號生效，預料本港吹偏北強風，平均風速每小時超過40公里，陣風間中達烈風程度。 天文台表示，在凌晨1時30分的過去一小時，長洲錄得的最高持續風速為每小時59公里，最高陣風為每小時97公里。 編輯：許敬軒",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "寒冷天氣警告生效 天文台下調今日最低氣溫至10度",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882170-20261220.htm",
-      "publishedAt": "2026-12-19T16:12:16.000Z",
-      "excerpt": "寒冷天氣警告和強烈季候風信號生效，天文台下調今日的最低氣溫到10度。 天文台表示，受強烈冬季季候風影響，本港風勢頗大，今早有幾陣雨，今日及星期一早晚寒冷，市區最低氣溫10度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台又說，由於高地及空曠地方風寒效應明顯，市民特別是進行戶外活動人士，請留意天氣變化，注意安全及天氣警告和提示信息。 編輯：許敬軒",
-      "source": "香港電台中文本地新聞",
+      "title": "How many more data breaches before companies in Hong Kong act?",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378500/how-many-more-data-breaches-companies-hong-kong-act",
+      "publishedAt": "2026-12-20T08:30:07.000Z",
+      "excerpt": "A Hong Kong business owner recently told us what happened when ransomware attackers broke into his company and stole confidential client records. The word he used was not “anger”. It was “shame”. He had not reported the breach to the authorities or spoken publicly. As far as Hong Kong’s official sta",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
@@ -25053,7 +25068,7 @@
       "title": "Jog, snack and play: 1km West Kowloon waterfront walkway to open next week",
       "url": "https://www.scmp.com/news/hong-kong/society/article/3378746/jog-snack-and-play-1km-west-kowloon-waterfront-walkway-open-next-week",
       "publishedAt": "2026-12-20T07:10:08.000Z",
-      "excerpt": "A new 1km pedestrian walkway along West Kowloon’s waterfront will open to the public next week, Hong Kong’s finance chief has announced, as the city’s HK$6.5 billion (US$829.5 million) project to build promenades along both banks of Victoria Harbour continues to make good progress. Financial Secreta",
+      "excerpt": "A new 1km pedestrian walkway along West Kowloon’s waterfront will open to the public next week, Hong Kong’s finance chief has announced, as a HK$6.5 billion (US$829.5 million) project to build promenades along both sides of Victoria Harbour continues to make good progress. Financial Secretary Paul C",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },
@@ -25190,14 +25205,6 @@
       "url": "https://www.scmp.com/news/hong-kong/education/article/3378693/ucl-rules-out-hong-kong-campus-eyes-northern-metropolis-partnerships",
       "publishedAt": "2026-12-19T04:18:57.000Z",
       "excerpt": "University College London would rather participate in Hong Kong’s university town by deepening partnerships with local institutions than by opening a branch campus, its president has said. In an exclusive interview with the South China Morning Post, UCL president and provost Dr Michael Spence said t",
-      "source": "South China Morning Post",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "John Lee to travel to Beijing for final duty visit before 2027 election",
-      "url": "https://www.scmp.com/news/hong-kong/politics/article/3378691/john-lee-enroute-beijing-last-duty-visit-next-chief-executive-election",
-      "publishedAt": "2026-12-19T03:56:21.000Z",
-      "excerpt": "Hong Kong leader John Lee Ka-chiu will travel to Beijing on Sunday for his annual trip to report on city affairs, in what will be his last duty visit to the national capital before the next chief executive election in 2027. The Chief Executive’s Office announced on Saturday that Lee would make a thr",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },

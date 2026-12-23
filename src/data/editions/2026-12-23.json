@@ -2,15 +2,31 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T10:17:30.782Z",
-  "collectedAt": "2026-12-23T10:17:30.782Z",
+  "generatedAt": "2026-12-23T11:17:47.760Z",
+  "collectedAt": "2026-12-23T11:17:47.760Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 75,
+  "sourcesUpdated": 71,
   "sourceErrors": [
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
+    },
+    {
+      "source": "n+1",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Asian Review of Books",
+      "error": "Source returned no recognizable stories"
+    },
+    {
+      "source": "Mekong Review",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Dense Discovery",
+      "error": "Source returned no recognizable stories"
     },
     {
       "source": "香港01",
@@ -41,15 +57,6 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=51020354"
-        },
-        {
-          "title": "Show HN: Rarewords – How rare is your voacbulary?",
-          "url": "https://pzlgames.com/games/rarewords/",
-          "publishedAt": "2026-12-23T08:34:17.000Z",
-          "excerpt": "",
-          "source": "Hacker News",
-          "category": "Technology",
-          "discussionUrl": "https://news.ycombinator.com/item?id=51020168"
         },
         {
           "title": "Tell HN: Claude Is Stopping My Everything",
@@ -203,9 +210,18 @@
           "source": "Hacker News",
           "category": "Technology",
           "discussionUrl": "https://news.ycombinator.com/item?id=51013015"
+        },
+        {
+          "title": "Verified ZDR",
+          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+          "publishedAt": "2026-12-22T20:33:31.000Z",
+          "excerpt": "",
+          "source": "Hacker News",
+          "category": "Technology",
+          "discussionUrl": "https://news.ycombinator.com/item?id=51012951"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Verge",
@@ -213,6 +229,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "This $99 phone has a vibe-codable OS",
+          "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+          "publishedAt": "2026-12-23T10:39:56.000Z",
+          "excerpt": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships wi",
+          "source": "The Verge",
+          "category": "Technology"
+        },
         {
           "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -364,17 +388,9 @@
           "excerpt": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99",
           "source": "The Verge",
           "category": "Technology"
-        },
-        {
-          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-          "publishedAt": "2026-12-21T17:22:16.000Z",
-          "excerpt": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The c",
-          "source": "The Verge",
-          "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "WIRED",
@@ -382,6 +398,46 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "The Waymo Wars Are Just Beginning",
+          "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+          "publishedAt": "2026-12-23T11:00:00.000Z",
+          "excerpt": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
+          "source": "WIRED",
+          "category": "Technology"
+        },
+        {
+          "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+          "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+          "publishedAt": "2026-12-23T11:00:00.000Z",
+          "excerpt": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
+          "source": "WIRED",
+          "category": "Technology"
+        },
+        {
+          "title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
+          "url": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
+          "publishedAt": "2026-12-23T10:45:00.000Z",
+          "excerpt": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing.",
+          "source": "WIRED",
+          "category": "Technology"
+        },
+        {
+          "title": "Best Dell Laptops and Monitors (2026)",
+          "url": "https://www.wired.com/story/best-dell-laptops-and-monitors/",
+          "publishedAt": "2026-12-23T10:31:00.000Z",
+          "excerpt": "Dell makes some of my favorite laptops and monitors, including picks from its gaming brand, Alienware.",
+          "source": "WIRED",
+          "category": "Technology"
+        },
+        {
+          "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+          "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+          "publishedAt": "2026-12-23T10:30:00.000Z",
+          "excerpt": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+          "source": "WIRED",
+          "category": "Technology"
+        },
         {
           "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
           "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
@@ -447,18 +503,18 @@
           "category": "Technology"
         },
         {
-          "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-          "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-          "publishedAt": "2026-12-22T11:00:00.000Z",
-          "excerpt": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-          "source": "WIRED",
-          "category": "Technology"
-        },
-        {
           "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
           "url": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
           "publishedAt": "2026-12-22T11:00:00.000Z",
           "excerpt": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
+          "source": "WIRED",
+          "category": "Technology"
+        },
+        {
+          "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+          "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+          "publishedAt": "2026-12-22T11:00:00.000Z",
+          "excerpt": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
           "source": "WIRED",
           "category": "Technology"
         },
@@ -501,49 +557,9 @@
           "excerpt": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
           "source": "WIRED",
           "category": "Technology"
-        },
-        {
-          "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-          "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-          "publishedAt": "2026-12-21T18:11:26.000Z",
-          "excerpt": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
-          "source": "WIRED",
-          "category": "Technology"
-        },
-        {
-          "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-          "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-          "publishedAt": "2026-12-21T16:23:31.000Z",
-          "excerpt": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
-          "source": "WIRED",
-          "category": "Technology"
-        },
-        {
-          "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-          "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-          "publishedAt": "2026-12-21T12:00:00.000Z",
-          "excerpt": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-          "source": "WIRED",
-          "category": "Technology"
-        },
-        {
-          "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
-          "url": "https://www.wired.com/story/best-smart-chess-boards/",
-          "publishedAt": "2026-12-21T11:45:00.000Z",
-          "excerpt": "I played the ultimate game of strategy on a variety of smart chess boards to find the best for online and in person matches.",
-          "source": "WIRED",
-          "category": "Technology"
-        },
-        {
-          "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
-          "url": "https://www.wired.com/story/winter-solstice/",
-          "publishedAt": "2026-12-21T11:30:00.000Z",
-          "excerpt": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
-          "source": "WIRED",
-          "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Ars Technica",
@@ -712,14 +728,22 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "MIT Technology Review",
       "category": "Technology",
       "kind": "rss",
-      "count": 19,
+      "count": 20,
       "stories": [
+        {
+          "title": "This astrophysicist’s techniques could reveal the very first stars",
+          "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+          "publishedAt": "2026-12-23T10:00:00.000Z",
+          "excerpt": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoct",
+          "source": "MIT Technology Review",
+          "category": "Technology"
+        },
         {
           "title": "The Download: The year’s worst tech and biology’s AI reckoning",
           "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
@@ -873,7 +897,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "TechCrunch",
@@ -1042,7 +1066,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Next Web",
@@ -1050,6 +1074,33 @@
       "kind": "rss",
       "count": 10,
       "stories": [
+        {
+          "title": "Trump tells the WSJ to shield only Blackwell chips and sell China the rest",
+          "url": "https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths",
+          "publishedAt": "2026-12-23T11:02:55.000Z",
+          "excerpt": "President Donald Trump has said the US should protect only Nvidia’s Blackwell and its future top chips, and sell China everything else. He made the case in a text message to The Wall Street Journal early on Wednesday, after an interview with its reporters Philip Wegmann and Reese Gorman the day befo",
+          "source": "The Next Web",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "SpaceX catches both Starship stages on one flight for the first time",
+          "url": "https://thenextweb.com/news/starship-double-catch-flight-16-full-recovery",
+          "publishedAt": "2026-12-23T10:45:40.000Z",
+          "excerpt": "SpaceX has recovered every part of an orbital rocket for the first time. Starship’s Flight 16 ended on Tuesday with a double catch: the launch tower at Starbase, Texas, caught the upper stage, a day after its arms caught the Super Heavy booster. No one had recovered an entire orbital launch system b",
+          "source": "The Next Web",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Occident and JYSK join Spain’s hacked firms as the W3C resets passwords",
+          "url": "https://thenextweb.com/news/occident-jysk-w3c-nestle-cyberattacks-us-military-alibaba-code",
+          "publishedAt": "2026-12-23T10:26:22.000Z",
+          "excerpt": "Spanish insurer Occident said on Tuesday that an intruder reached the names of some of its customers and the types of policies they hold. It is the latest Spanish company caught in a month-long wave of attacks. Furniture retailer JYSK has also warned business customers in Spain that hackers download",
+          "source": "The Next Web",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "GM starts rolling out its own OnStar AI Assistant to the Cadillac Lyriq",
           "url": "https://thenextweb.com/news/gm-onstar-ai-assistant-cadillac-lyriq-gemini-rollout",
@@ -1112,36 +1163,9 @@
           "source": "The Next Web",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Xbox blames a server ‘syncing error’ for a global sign-in outage",
-          "url": "https://thenextweb.com/news/xbox-live-outage-sign-in-syncing-error",
-          "publishedAt": "2026-12-22T17:23:12.000Z",
-          "excerpt": "Xbox players around the world could not sign in for most of Tuesday. Microsoft blamed a “syncing error” in its servers. The outage began at about 10:30 UTC (5:30am ET). Xbox said sign-in and its other online services had recovered just before 17:00 UTC, about six and a half hours later. Microsoft’s ",
-          "source": "The Next Web",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Quantum Systems hits an $11bn valuation as it extends its Series D",
-          "url": "https://thenextweb.com/news/quantum-systems-valuation-11bn-series-d-extension",
-          "publishedAt": "2026-12-22T17:12:17.000Z",
-          "excerpt": "Quantum Systems is now worth $11bn, up from about $8bn in July. The Munich drone maker has signed the first closing of an extension to its Series D funding round. That makes it, by Handelsblatt’s count, Germany’s fourth decacorn, a startup valued at more than $10bn, after Helsing, Trade Republic and",
-          "source": "The Next Web",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "FTC sues Roblox and its CEO over child safety ‘empty promises’",
-          "url": "https://thenextweb.com/news/ftc-sues-roblox-baszucki-child-safety-coppa",
-          "publishedAt": "2026-12-22T16:59:03.000Z",
-          "excerpt": "The US Federal Trade Commission has sued Roblox and its chief executive, David Baszucki. It accuses the gaming platform of telling parents it was safe for children while leaving them open to adult strangers and predators. Pennsylvania and Utah joined the FTC in the case, which it filed on Monday in ",
-          "source": "The Next Web",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Slashdot",
@@ -1285,7 +1309,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Techmeme",
@@ -1293,6 +1317,39 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "The US ODNI declassifies a March court ruling showing that the FBI had violated rules governing the contentious Section 702 surveillance program (Raphael Satter/Reuters)",
+          "url": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/",
+          "publishedAt": "2026-12-23T11:15:58.000Z",
+          "excerpt": "Raphael Satter / Reuters : The US ODNI declassifies a March court ruling showing that the FBI had violated rules governing the contentious Section 702 surveillance program &nbsp; &mdash;&nbsp; US intelligence officials released a court ruling showing that the FBI had violated rules governing a conte",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261223/p12#a261223p12",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
+        {
+          "title": "Sources: McKinsey is moving to curb consultants' \"mindless\" AI spending, including via a \"token optimizer\", after its usage jumped 30x from January to September (Financial Times)",
+          "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+          "publishedAt": "2026-12-23T11:01:22.000Z",
+          "excerpt": "Financial Times : Sources: McKinsey is moving to curb consultants' &ldquo;mindless&rdquo; AI spending, including via a &ldquo;token optimizer&rdquo;, after its usage jumped 30x from January to September &nbsp; &mdash;&nbsp; Move underlines dilemma between encouraging employees to embrace the technol",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261223/p11#a261223p11",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
+        {
+          "title": "Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 (New York Times)",
+          "url": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7&smid=url-share",
+          "publishedAt": "2026-12-23T10:45:39.000Z",
+          "excerpt": "New York Times : Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 &nbsp; &mdash;&nbsp; The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in priv",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261223/p10#a261223p10",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
         {
           "title": "Dealroom: Nvidia's 2026 investments hit $70B+ across 148 funding rounds, up from 97 in 2025; in the first nine months, Nvidia bought $58B of equity securities (Kai Nicol-Schwarz/CNBC)",
           "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
@@ -1424,42 +1481,9 @@
           "sourceUrl": "https://www.techmeme.com/261222/p53#a261222p53",
           "sourceRole": "curator",
           "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana's AG over its alleged role in creating a platform that harmed minors (Victoria Eavis/Montana Free Press)",
-          "url": "https://montanafreepress.org/2026/12/22/montana-attorney-general-seeks-to-route-millions-in-settlement-money-to-scrutinized-nonprofit/",
-          "publishedAt": "2026-12-23T03:15:26.000Z",
-          "excerpt": "Victoria Eavis / Montana Free Press : Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana's AG over its alleged role in creating a platform that harmed minors &nbsp; &mdash;&nbsp; The Montana Online Safety Council could control $11.1 million, but a judge is first",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261222/p52#a261222p52",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Sources: an interagency panel suggested 20-30 names for Commerce's Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 (Robbie Whelan/Wall Street Journal)",
-          "url": "https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43?st=7w5u2C",
-          "publishedAt": "2026-12-23T02:40:05.000Z",
-          "excerpt": "Robbie Whelan / Wall Street Journal : Sources: an interagency panel suggested 20-30 names for Commerce's Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 &nbsp; &mdash;&nbsp; Interagency panel recommended dozens of companies, but officials delayed action, ",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261222/p51#a261222p51",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with President Trump and his sons, including $256M+ to Trump himself (ProPublica)",
-          "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
-          "publishedAt": "2026-12-23T01:15:30.000Z",
-          "excerpt": "ProPublica : An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with President Trump and his sons, including $256M+ to Trump himself &nbsp; &mdash;&nbsp; Reporting Highlights&nbsp; &mdash; Almost Like Venmo: Newly uncovered transactions show how the Trumps' cry",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261222/p50#a261222p50",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Engadget",
@@ -1648,7 +1672,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "TechRadar",
@@ -1656,6 +1680,51 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "There's no one-size-fits-all approach to AI infrastructure",
+          "url": "https://www.techradar.com/pro/theres-no-one-size-fits-all-approach-to-ai-infrastructure",
+          "publishedAt": "2026-12-23T11:06:31.000Z",
+          "excerpt": "Discover why a flexible, hybrid approach to AI infrastructure matters, and whether your existing systems could suffice.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "'Exactly how AI will impact our economy, and what this means for tax, remains highly uncertain': Report warns layoffs caused by AI could lead to major tax shortfalls for governments everywhere — and that's just the start of problems",
+          "url": "https://www.techradar.com/pro/exactly-how-ai-will-impact-our-economy-and-what-this-means-for-tax-remains-highly-uncertain-report-warns-layoffs-caused-by-ai-could-lead-to-major-tax-shortfalls-for-governments-everywhere-and-thats-just-the-start-of-problems",
+          "publishedAt": "2026-12-23T11:05:00.000Z",
+          "excerpt": "Job cuts caused by AI adoption could lead to tax shortfalls for governments, so is it time for widespread reform?",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Still need a Christmas gift? These 12 digital gift cards can be delivered right now and include Amazon, Walmart, Etsy, Audible, and more",
+          "url": "https://www.techradar.com/seasonal-sales/still-need-a-christmas-gift-these-12-digital-gift-cards-can-be-delivered-right-now-and-include-amazon-walmart-etsy-audible-and-more",
+          "publishedAt": "2026-12-23T11:02:48.000Z",
+          "excerpt": "No time to shop? These digital gift cards make perfect last-minute Christmas presents if you're in a bind.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Maker of the Microlino unveils tiny SUV that doubles as a pick-up",
+          "url": "https://www.techradar.com/transport/hybrid-electric-vehicles/the-company-that-made-your-kids-scooter-just-unveiled-a-tiny-electric-suv-and-its-brilliant",
+          "publishedAt": "2026-12-23T11:01:51.000Z",
+          "excerpt": "Forget Slate, the Microverdi is the small, affordable electric pick-up truck the world needs right now",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "The Division 2: Echoes of Central Park composer reveals the instrument that created a 'signature sound' by accident and 'became one of the most unique and identifiable elements of the score'",
+          "url": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-reveals-the-instrument-that-created-a-signature-sound-by-accident-and-became-one-of-the-most-unique-and-identifiable-elements-of-the-score",
+          "publishedAt": "2026-12-23T11:00:00.000Z",
+          "excerpt": "The Division 2: Echoes of Central Park composer Cody Matthew Johnson has revealed how one instrument created an unexpected key element of the expansion score.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Travelling for Christmas? Watch your favorite shows with these VPNs — TechRadar’s top 3 streaming picks for festive travel",
           "url": "https://www.techradar.com/vpn/vpn-services/travelling-for-christmas-watch-your-favorite-shows-with-these-vpns-techradars-top-3-streaming-vpn-deals-and-picks-for-festive-travel",
@@ -1790,54 +1859,9 @@
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "The jobs market is so bad, candidates are now interviewing for jobs they don't even want",
-          "url": "https://www.techradar.com/pro/the-jobs-market-is-so-bad-candidates-are-now-interviewing-for-jobs-they-dont-even-want",
-          "publishedAt": "2026-12-22T19:05:00.000Z",
-          "excerpt": "Around one-third of jobseekers say they’ve taken an interview for a job just to get the relevant experience.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "How to watch The Cleaner Christmas special for free — stream from anywhere",
-          "url": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-the-cleaner-christmas-special-for-free-stream-from-anywhere",
-          "publishedAt": "2026-12-22T19:00:00.000Z",
-          "excerpt": "Greg Davies is back as crime scene cleaner Wicky for a festive special. Here's how to watch The Cleaner Christmas special online from anywhere, and for free in the UK.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "How to watch The Secret Diary of Adrian Mole Aged 13 ¾ for *FREE* from anywhere",
-          "url": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-the-secret-diary-of-adrian-mole-aged-13-3-4-for-free-from-anywhere",
-          "publishedAt": "2026-12-22T18:00:00.000Z",
-          "excerpt": "Here's how to watch The Secret Diary of Adrian Mole Aged 13 ¾ free from anywhere, as Sue Townsend's iconic hero navigates love, politics, work and culture.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "How to watch Inter Milan vs Lazio: Free streams, TV channels & kick-off time for Supercoppa Italiana Final 2026, team news",
-          "url": "https://www.techradar.com/entertainment/football/inter-milan-vs-lazio-free-supercoppa-italiana-final-2026-free",
-          "publishedAt": "2026-12-22T18:00:00.000Z",
-          "excerpt": "How you can watch Inter Milan vs Lazio in the Supercoppa Italiana Final for free online from anywhere in the world with TV channels, kick-off time included.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "LastPass warns users a dangerous new phishing attack is now targeting master passwords",
-          "url": "https://www.techradar.com/pro/security/lastpass-warns-users-a-dangerous-new-phishing-attack-is-now-targeting-master-passwords",
-          "publishedAt": "2026-12-22T17:05:00.000Z",
-          "excerpt": "LimoLane is particularly dangerous because it references actual LastPass features. But it can be spotted just as easily.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "9to5Mac",
@@ -2026,7 +2050,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Humanist Review",
@@ -2215,7 +2239,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "It’s Nice That",
@@ -2404,7 +2428,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Fast Company",
@@ -2548,7 +2572,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Creative Bloq",
@@ -2556,6 +2580,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Thankfully, 2027's creative tech trends won’t just be about AI",
+          "url": "https://www.creativebloq.com/news/thankfully-2027s-creative-tech-trends-wont-just-be-about-ai",
+          "publishedAt": "2026-12-23T11:00:00.000Z",
+          "excerpt": "Here's what experts think is coming.",
+          "source": "Creative Bloq",
+          "category": "Design",
+          "sourceRole": "publisher"
+        },
         {
           "title": "How to make origami stars (just in time for Christmas!)",
           "url": "https://www.creativebloq.com/how-to/how-to-make-origami-stars",
@@ -2566,19 +2599,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "2026 was the year the logo took a back seat in brand design",
-          "url": "https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design",
+          "title": "How Lord of the Rings: The Rings of Power brought Middle-earth to life",
+          "url": "https://www.creativebloq.com/features/how-dneg-brought-middle-earth-to-life-in-lord-of-the-rings-the-rings-of-power",
           "publishedAt": "2026-12-23T09:00:00.000Z",
-          "excerpt": "From Coca-Cola to Tinder, brands overhauled their identities without touching their logos.",
+          "excerpt": "DNEG's VFX Supervisor Greg Butler reveals the secrets behind Season 3's incredible effects.",
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
         },
         {
-          "title": "How Lord of the Rings: The Rings of Power brought Middle-earth to life",
-          "url": "https://www.creativebloq.com/features/how-dneg-brought-middle-earth-to-life-in-lord-of-the-rings-the-rings-of-power",
+          "title": "2026 was the year the logo took a back seat in brand design",
+          "url": "https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design",
           "publishedAt": "2026-12-23T09:00:00.000Z",
-          "excerpt": "DNEG's VFX Supervisor Greg Butler reveals the secrets behind Season 3's incredible effects.",
+          "excerpt": "From Coca-Cola to Tinder, brands overhauled their identities without touching their logos.",
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
@@ -2726,18 +2759,9 @@
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "2026 was the year Apple finally became fun again",
-          "url": "https://www.creativebloq.com/news/2026-was-the-year-apple-finally-became-fun-again",
-          "publishedAt": "2026-12-21T09:00:00.000Z",
-          "excerpt": "From the iPhone Duo to the MacBook Neo, Apple finally flipped the hardware script this year.",
-          "source": "Creative Bloq",
-          "category": "Design",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Sidebar",
@@ -2946,7 +2970,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Creative Boom",
@@ -3115,7 +3139,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3284,7 +3308,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Creative Independent",
@@ -3373,7 +3397,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3542,7 +3566,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "A List Apart",
@@ -3711,7 +3735,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Them",
@@ -3900,7 +3924,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4089,7 +4113,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Atlantic",
@@ -4278,7 +4302,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The New Yorker",
@@ -4286,6 +4310,42 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "When the Grateful Dead Found Transcendence",
+          "url": "https://www.newyorker.com/books/under-review/when-the-grateful-dead-found-transcendence",
+          "publishedAt": "2026-12-23T11:00:00.000Z",
+          "excerpt": "A new book argues that the group’s members were not just a jam band but stewards of a unique brand of “American dharma.”",
+          "source": "The New Yorker",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Where to Drink Eggnog When It’s Seventy Degrees Out",
+          "url": "https://www.newyorker.com/magazine/2027/01/04/where-to-drink-eggnog-when-its-seventy-degrees-out",
+          "publishedAt": "2026-12-23T11:00:00.000Z",
+          "excerpt": "During the holidays, Angelenos compete for reservations at Genghis Cohen, eat prime rib at the campy institutions of Old Hollywood, and drink cups of ponche on Olvera Street.",
+          "source": "The New Yorker",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "A Year in Zohran Mamdani’s New York",
+          "url": "https://www.newyorker.com/culture/2026-in-review/a-year-in-zohran-mamdanis-new-york",
+          "publishedAt": "2026-12-23T11:00:00.000Z",
+          "excerpt": "The mayor has presided over a rent freeze, a Knicks championship, and a string of tragedies in the subways. Will his vision for the city hold?",
+          "source": "The New Yorker",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Elizabeth Metzger Reads Jean Valentine",
+          "url": "https://www.newyorker.com/podcast/poetry/elizabeth-metzger-reads-jean-valentine",
+          "publishedAt": "2026-12-23T11:00:00.000Z",
+          "excerpt": "The poet joins Kevin Young to read and discuss “The Cricket,” by Jean Valentine, and her own poem “As We Made Him.”",
+          "source": "The New Yorker",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Justin Timberlake Can’t Stop Talking About His Controversies",
           "url": "https://www.newyorker.com/culture/on-television/justin-timberlake-cant-stop-talking-about-his-controversies",
@@ -4429,45 +4489,9 @@
           "source": "The New Yorker",
           "category": "Culture",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "America!: “Gilded Age” Greeting Cards",
-          "url": "https://www.newyorker.com/humor/shouts-murmurs/america-gilded-age-greeting-cards",
-          "publishedAt": "2026-12-19T11:00:00.000Z",
-          "excerpt": "Merry Christmas from Ellis Island, where my new legal name is . . . Molly McNippler?",
-          "source": "The New Yorker",
-          "category": "Culture",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "The Remarkable “La Gradiva” Finds Beauty and Despair in the Ashes of Pompeii",
-          "url": "https://www.newyorker.com/culture/the-current-cinema/the-remarkable-la-gradiva-finds-beauty-and-despair-in-the-ashes-of-pompeii",
-          "publishedAt": "2026-12-19T11:00:00.000Z",
-          "excerpt": "In Marine Atlan’s coming-of-age drama, a high-school trip to Italy excavates unexpected pleasures and painful truths.",
-          "source": "The New Yorker",
-          "category": "Culture",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "The Year in Romance",
-          "url": "https://www.newyorker.com/culture/2026-in-review/the-year-in-romance",
-          "publishedAt": "2026-12-19T11:00:00.000Z",
-          "excerpt": "The most striking cinematic love stories of 2026 investigated the troubled relationship between romance and reality.",
-          "source": "The New Yorker",
-          "category": "Culture",
-          "sourceRole": "publisher"
-        },
-        {
-          "title": "Olivia Reavey’s Aggressively Bodily Portraits",
-          "url": "https://www.newyorker.com/culture/photo-booth/olivia-reaveys-aggressively-bodily-portraits",
-          "publishedAt": "2026-12-19T11:00:00.000Z",
-          "excerpt": "Reavey contorts her own form and others’ into perverse, disturbing, sometimes peculiarly erotic tableaux.",
-          "source": "The New Yorker",
-          "category": "Culture",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Hyperallergic",
@@ -4702,7 +4726,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Vox",
@@ -4891,7 +4915,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5080,7 +5104,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Conversation",
@@ -5249,7 +5273,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Pew Research Center",
@@ -5418,7 +5442,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "404 Media",
@@ -5547,7 +5571,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Undark",
@@ -5646,7 +5670,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5835,7 +5859,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Noema",
@@ -6024,7 +6048,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "n+1",
@@ -6213,6 +6237,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
     },
     {
@@ -6221,6 +6246,14 @@
       "kind": "rss",
       "count": 12,
       "stories": [
+        {
+          "title": "How grassroots workers are taking back AI power",
+          "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+          "publishedAt": "2026-12-23T11:00:00.000Z",
+          "excerpt": "Workers from Brazil to Kenya are building ethical, cooperatively owned AI infrastructure to challenge Big Tech dominance, one local model at a time.",
+          "source": "Rest of World",
+          "category": "Society"
+        },
         {
           "title": "OpenAI faces first lawsuit over teen suicide outside the U.S.",
           "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
@@ -6308,17 +6341,9 @@
           "excerpt": "Platform companies are luring doctors, lawyers, and Ph.D.s with top rates, but then use the same tactics of pay cuts and sudden ghosting that have plagued global data workers.",
           "source": "Rest of World",
           "category": "Society"
-        },
-        {
-          "title": "The small African lab sounding the alarm on AI bioweapons",
-          "url": "https://restofworld.org/2026/ghana-ai-lab-minohealth-bioweapons-threat-dna-synthesis-regulation/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-          "publishedAt": "2026-11-16T11:00:23.000Z",
-          "excerpt": "MinoHealth researchers in Ghana jailbroke their own LLM as a test. What emerged were thousands of toxin recipes—and an urgent push for regulation.",
-          "source": "Rest of World",
-          "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Quietus",
@@ -6487,7 +6512,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "BFI",
@@ -6500,6 +6525,14 @@
           "url": "https://www.bfi.org.uk/features/clint-eastwood-obituary-giant-american-cinema",
           "publishedAt": "2026-12-23T00:00:00.000Z",
           "excerpt": "From the Man with No Name to Unforgiven and beyond, Clint Eastwood forged one of Hollywood’s most remarkable careers, evolving from an iconic screen presence into a director of extraordinary range, subtlety and ambition.",
+          "source": "BFI",
+          "category": "Arts"
+        },
+        {
+          "title": "“Clint Eastwood’s best Western since The Outlaw Josey Wales”: Unforgiven reviewed by Christopher Frayling in 1992",
+          "url": "https://www.bfi.org.uk/sight-and-sound/reviews/clint-eastwoods-best-western-since-outlaw-josey-wales-unforgiven-reviewed-christopher-frayling-1992",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "excerpt": "To mark the death of the great actor and director, best known as a titan of the Western, we republish our original reckoning with Unforgiven, a film “punctuated with direct visual and verbal references to past Hollywood Westerns”.",
           "source": "BFI",
           "category": "Arts"
         },
@@ -6646,17 +6679,9 @@
           "excerpt": "A snowbound hotel, an asteroid hurtling towards India and a squid with dreams of stardom: the year ahead promises new films from Martin Scorsese, S.S. Rajamouli and Bong Joon Ho, not to mention the return of Shane Meadows, Alice Rohrwacher, Justine Triet and Whit Stillman.",
           "source": "BFI",
           "category": "Arts"
-        },
-        {
-          "title": "“The gods of cinema were with us”: Denis Villeneuve on crafting Dune: Part Three",
-          "url": "https://www.bfi.org.uk/sight-and-sound/interviews/gods-cinema-were-with-us-denis-villeneuve-crafting-dune-part-three",
-          "publishedAt": "2026-12-15T00:00:00.000Z",
-          "excerpt": "Five years after Dune launched Denis Villeneuve's sweeping adaptations of Frank Herbert's 1960s sci-fi novels, the writer-director concludes his saga with Dune: Part Three, again set on the harsh, despoiled sand planet of Arrakis. Here Villeneuve discusses his native feeling for landscape and enviro",
-          "source": "BFI",
-          "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6825,7 +6850,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -6994,7 +7019,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Colossal",
@@ -7183,7 +7208,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Pudding",
@@ -7352,7 +7377,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7521,7 +7546,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7650,6 +7675,7 @@
           "category": "Books"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
     },
     {
@@ -7819,7 +7845,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Book Marks",
@@ -7988,7 +8014,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "London Review of Books",
@@ -8177,7 +8203,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Millions",
@@ -8346,7 +8372,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Literary Hub",
@@ -8515,7 +8541,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Rumpus",
@@ -8704,7 +8730,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8873,7 +8899,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Electric Literature",
@@ -9042,7 +9068,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Paris Review",
@@ -9131,7 +9157,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "The Offing",
@@ -9320,7 +9346,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Words Without Borders",
@@ -9509,7 +9535,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Mekong Review",
@@ -9698,6 +9724,7 @@
           "sourceRole": "publisher"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
     },
     {
@@ -9867,7 +9894,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Daily Nous",
@@ -10036,7 +10063,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Aeon",
@@ -10044,6 +10071,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Penny, here",
+          "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+          "publishedAt": "2026-12-23T11:01:00.000Z",
+          "excerpt": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
+          "source": "Aeon",
+          "category": "Philosophy"
+        },
         {
           "title": "Mapping our dynamic minds",
           "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
@@ -10195,17 +10230,9 @@
           "excerpt": "Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Watch on Aeon",
           "source": "Aeon",
           "category": "Philosophy"
-        },
-        {
-          "title": "Should women be kings?",
-          "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-          "publishedAt": "2026-12-03T11:00:00.000Z",
-          "excerpt": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon",
-          "source": "Aeon",
-          "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Psyche",
@@ -10213,6 +10240,24 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Understanding seasonal affective disorder",
+          "url": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
+          "publishedAt": "2026-12-23T11:01:00.000Z",
+          "excerpt": "As the days shorten, about one per cent of people fall into depression. A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche",
+          "source": "Psyche",
+          "category": "Philosophy",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "The last heresy",
+          "url": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
+          "publishedAt": "2026-12-23T11:00:00.000Z",
+          "excerpt": "When my fiancé pulled away from the new puppy, I saw a red flag. But I’m the one with the problem - by Olivia Richter Read on Psyche",
+          "source": "Psyche",
+          "category": "Philosophy",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Grinding is making you worse",
           "url": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
@@ -10232,19 +10277,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Still attached",
-          "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+          "title": "Afterimages",
+          "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
           "publishedAt": "2026-12-21T11:00:00.000Z",
-          "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+          "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
         },
         {
-          "title": "Afterimages",
-          "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+          "title": "Still attached",
+          "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
           "publishedAt": "2026-12-21T11:00:00.000Z",
-          "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+          "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
@@ -10277,19 +10322,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "How to become dirtbag rich",
-          "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+          "title": "Why catharsis isn’t the answer to anger",
+          "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
           "publishedAt": "2026-12-16T11:00:00.000Z",
-          "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
+          "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
         },
         {
-          "title": "Why catharsis isn’t the answer to anger",
-          "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+          "title": "How to become dirtbag rich",
+          "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
           "publishedAt": "2026-12-16T11:00:00.000Z",
-          "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
+          "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
@@ -10367,15 +10412,6 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Your daydreams are stranger than you think",
-          "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
-          "publishedAt": "2026-12-08T11:00:00.000Z",
-          "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
-          "source": "Psyche",
-          "category": "Philosophy",
-          "sourceRole": "publisher"
-        },
-        {
           "title": "Someone else’s war",
           "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
           "publishedAt": "2026-12-08T11:00:00.000Z",
@@ -10383,18 +10419,9 @@
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "The neuroscience of how gaslighting makes you doubt your own mind",
-          "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
-          "publishedAt": "2026-12-07T11:00:00.000Z",
-          "excerpt": "Freudian theories are rich but unscientific. A new explanation hints at a way for victims to recover their sense of reality - by Willis Klein Read on Psyche",
-          "source": "Psyche",
-          "category": "Philosophy",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Tricycle",
@@ -10563,7 +10590,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10724,7 +10751,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Kottke",
@@ -10933,7 +10960,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Longreads",
@@ -11142,7 +11169,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Waxy",
@@ -11371,7 +11398,7 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "MetaFilter",
@@ -11452,7 +11479,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11641,7 +11668,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Dense Discovery",
@@ -11850,6 +11877,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
     },
     {
@@ -12029,6 +12057,38 @@
       "count": 20,
       "stories": [
         {
+          "title": "粵車南下｜陳美寶：實施一年逾2.2萬車次訪港 港車北上亦深受歡迎",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/538541/%E7%B2%B5%E8%BB%8A%E5%8D%97%E4%B8%8B-%E9%99%B3%E7%BE%8E%E5%AF%B6-%E5%AF%A6%E6%96%BD%E4%B8%80%E5%B9%B4%E9%80%BE2-2%E8%90%AC%E8%BB%8A%E6%AC%A1%E8%A8%AA%E6%B8%AF-%E6%B8%AF",
+          "publishedAt": "2026-12-23T11:10:40.000Z",
+          "excerpt": "【有線新聞】「粵車南下」入境市區實施一周年，有逾2.2萬車次訪港。 運輸及物流局局長陳美寶訪問廣州，與廣東省交",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "焦點財經 23/12/2026 恒指四連升 金管局：深港、粵澳數據驗證平台相互接通",
+          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/538525/%E7%84%A6%E9%BB%9E%E8%B2%A1%E7%B6%93-23-12-2026-%E6%81%92%E6%8C%87%E5%9B%9B%E9%80%A3%E5%8D%87%E9%87%91%E7%AE%A1%E5%B1%80-%E6%B7%B1%E6%B8%AF-%E7%B2%B5%E6%BE%B3%E6%95%B8%E6%93%9A",
+          "publishedAt": "2026-12-23T10:54:40.000Z",
+          "excerpt": "焦點財經 23/12/2026 。恒指四連升，曾揚逾600點收升362點 金管局：深港、粵澳數據驗證平台相互接",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "周守仁發表聖誕文告 指過度強調國安致市民焦慮挫敗 籲社會勿只以空泛承諾回應年輕人",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/538492/%E5%91%A8%E5%AE%88%E4%BB%81%E7%99%BC%E8%A1%A8%E8%81%96%E8%AA%95%E6%96%87%E5%91%8A-%E6%8C%87%E9%81%8E%E5%BA%A6%E5%BC%B7%E8%AA%BF%E5%9C%8B%E5%AE%89%E8%87%B4%E5%B8%82%E6%B0%91%E7%84%A6%E6%85%AE-2",
+          "publishedAt": "2026-12-23T10:28:09.000Z",
+          "excerpt": "【有線新聞】天主教香港教區主教周守仁樞機發表聖誕文告，指過度強調國家安全令市民焦慮，需妥善平衡「安全」和「和平",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "黎家盈︰從來沒想到自己這年紀還能轉軌道成為航天員",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/538520/%E9%BB%8E%E5%AE%B6%E7%9B%88%EF%B8%B0%E5%BE%9E%E4%BE%86%E6%B2%92%E6%83%B3%E5%88%B0%E8%87%AA%E5%B7%B1%E9%80%99%E5%B9%B4%E7%B4%80%E9%82%84%E8%83%BD%E8%BD%89%E8%BB%8C%E9%81%93%E6%88%90%E7%82%BA%E8%88%AA",
+          "publishedAt": "2026-12-23T10:19:09.000Z",
+          "excerpt": "【有線新聞】航天員張志遠、黎家盈和穆罕默德齊尚阿里返回地球後首次公開亮相，其中黎家盈分享了任務期間的經歷和感受",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
           "title": "將軍澳公屋地盤奪命工傷 51歲工人疑被捲入移動機件 工權會料溝通失誤",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/538515/%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%85%AC%E5%B1%8B%E5%9C%B0%E7%9B%A4%E5%A5%AA%E5%91%BD%E5%B7%A5%E5%82%B7-51%E6%AD%B2%E5%B7%A5%E4%BA%BA%E7%96%91%E8%A2%AB%E6%8D%B2%E5%85%A5%E7%A7%BB%E5%8B%95%E6%A9%9F",
           "publishedAt": "2026-12-23T10:16:30.000Z",
@@ -12053,7 +12113,7 @@
           "category": "Hong Kong"
         },
         {
-          "title": "奇連伊士活逝世｜演而優則導、成就多位演員獲獎 曾當兵 電影作流露對戰爭反思",
+          "title": "奇連伊士活逝世｜演而優則導、成就多位演員獲獎 當兵經歷讓作品流露戰爭反思",
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/538490/%E5%A5%87%E9%80%A3%E4%BC%8A%E5%A3%AB%E6%B4%BB%E9%80%9D%E4%B8%96-%E6%BC%94%E8%80%8C%E5%84%AA%E5%89%87%E5%B0%8E-%E6%88%90%E5%B0%B1%E5%A4%9A%E4%BD%8D%E6%BC%94%E5%93%A1%E7%8D%B2%E7%8D%8E",
           "publishedAt": "2026-12-23T09:42:11.000Z",
           "excerpt": "【有線新聞】美國傳奇影星兼導演奇連伊士活逝世，享年96歲。他以西部牛仔、辣手神探等硬漢角色風靡全球影迷，轉戰幕",
@@ -12155,41 +12215,9 @@
           "excerpt": "【有線新聞】半山私家車飛墮意外，涉事的內地製車款部分的士車隊亦有採用，運輸署已指示車隊要提醒司機小心駕駛。 涉",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "返回地球後首次公開亮相 黎家盈︰仍在恢復期、感覺良好",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/538419/%E8%BF%94%E5%9B%9E%E5%9C%B0%E7%90%83%E5%BE%8C%E9%A6%96%E6%AC%A1%E5%85%AC%E9%96%8B%E4%BA%AE%E7%9B%B8-%E9%BB%8E%E5%AE%B6%E7%9B%88%EF%B8%B0%E4%BB%8D%E5%9C%A8%E6%81%A2%E5%BE%A9%E6%9C%9F",
-          "publishedAt": "2026-12-23T08:48:05.000Z",
-          "excerpt": "【有線新聞】香港首位航天員黎家盈返回地球後首次公開亮相，她提到自己仍在恢復期，但感覺良好，又用「感恩」、「值得",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "聖誕｜天文台下調周日市區最低溫至10度 打鼓嶺清晨僅6度 新界多區8度",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/538440/%E8%81%96%E8%AA%95-%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%8B%E8%AA%BF%E5%91%A8%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E%E6%BA%AB%E8%87%B310%E5%BA%A6-%E6%89%93%E9%BC%93%E5%B6%BA%E6%B8%85",
-          "publishedAt": "2026-12-23T08:45:50.000Z",
-          "excerpt": "【有線新聞】天文台預測，一道冷鋒會在聖誕節初時橫過華南沿岸，本港北風增強，氣溫顯著下降；周末至下周初受強烈冬季",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "財經HOY視野｜南韓升明年經濟增長預測至3.9% 押注半導體出口熱潮",
-          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/538383/%E8%B2%A1%E7%B6%93hoy%E8%A6%96%E9%87%8E-%E5%8D%97%E9%9F%93%E5%8D%87%E6%98%8E%E5%B9%B4%E7%B6%93%E6%BF%9F%E5%A2%9E%E9%95%B7%E9%A0%90%E6%B8%AC%E8%87%B33-9-%E6%8A%BC%E6%B3%A8%E5%8D%8A",
-          "publishedAt": "2026-12-23T08:44:11.000Z",
-          "excerpt": "主持：黃健臻 嘉賓主持：天富資產管理環球首席投資總監植耀輝 焦點： 。南韓大幅上調明年經濟增長預測至3.9%，",
-          "source": "有線新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "匯金天下｜中東衝突持續期油升逾3% 料明年1月加息機率達82%",
-          "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/538384/%E5%8C%AF%E9%87%91%E5%A4%A9%E4%B8%8B-%E4%B8%AD%E6%9D%B1%E8%A1%9D%E7%AA%81%E6%8C%81%E7%BA%8C%E6%9C%9F%E6%B2%B9%E5%8D%87%E9%80%BE3-%E6%96%99%E6%98%8E%E5%B9%B41%E6%9C%88%E5%8A%A0%E6%81%AF",
-          "publishedAt": "2026-12-23T08:42:32.000Z",
-          "excerpt": "主持：黃健臻 嘉賓主持：資深外匯評論員陳健豪 焦點： 。中東區域衝突持續，紐油84美元/桶徘徊 。市場觀望美國",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Now 新聞",
@@ -12197,6 +12225,14 @@
       "kind": "nownews",
       "count": 20,
       "stories": [
+        {
+          "title": "將軍澳百勝角地盤男工被困起重機不治 房屋署：已即時要求承建商停止相關工序",
+          "url": "https://news.now.com/home/local/player?newsId=674328",
+          "publishedAt": "2026-12-23T10:30:26.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "MIFA 7涉半山飛墮意外 運輸署提醒的士車隊司機須小心駕駛",
           "url": "https://news.now.com/home/local/player?newsId=674278",
@@ -12206,7 +12242,7 @@
           "category": "Hong Kong"
         },
         {
-          "title": "黎家盈：夢想無標準時間表 人生哪個階段都要勇敢接受挑戰(張曼琳報道)",
+          "title": "黎家盈：夢想無標準時間表 人生哪個階段都要勇敢接受挑戰",
           "url": "https://news.now.com/home/local/player?newsId=674323",
           "publishedAt": "2026-12-23T09:13:25.000Z",
           "excerpt": "",
@@ -12230,7 +12266,7 @@
           "category": "Hong Kong"
         },
         {
-          "title": "聖誕及元旦假883萬人次出入境 崔定邦：每日逾千團往內地",
+          "title": "聖誕及元旦假883萬人次陸路出入境 崔定邦：每日逾千團往內地",
           "url": "https://news.now.com/home/local/player?newsId=674320",
           "publishedAt": "2026-12-23T09:05:25.000Z",
           "excerpt": "",
@@ -12348,17 +12384,9 @@
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "時事全方位｜小學合併匯流升級計劃(二)",
-          "url": "https://news.now.com/home/local/player?newsId=674266",
-          "publishedAt": "2026-12-23T05:44:00.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12527,7 +12555,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12535,6 +12563,30 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "將軍澳工業意外地盤為公營房屋項目 署方要求承建商停止相關工序",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882620-20261223.htm",
+          "publishedAt": "2026-12-23T10:55:00.000Z",
+          "excerpt": "將軍澳百勝角路一個地盤，發生致命工業意外，一名男工人死亡。房屋署回覆查詢時證實，有關地盤為房委會的公營房屋發展地基工程項目，署方高度關注意外，事發後已即時要求承建商惠保（香港）有限公司停止相關工序，並責成承建商妥善處理後續工作。 房屋署對有工友離世深感難過，並向死者家屬致以深切慰問，亦已要求承建商向死者家屬提供一切所需協助及支援。 房屋署說，正嚴肅跟進事件，會全面配合勞工處及警方調查，並根據調查結果向承建商採取適當行動。 編輯：任順熙",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "陳美寶訪廣州與當地官員會面 稱港車北上及粵車南下受兩地歡迎",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882619-20261223.htm",
+          "publishedAt": "2026-12-23T10:45:28.000Z",
+          "excerpt": "運輸及物流局局長陳美寶訪問廣州，與廣東省官員會面交流，並考察當地企業。她表示，適逢「粵車南下」入境市區部分實施一周年，截至上月底，已有超過2.2萬車次透過計劃預約訪港，另有接近1.6萬車次使用口岸停車場服務，認為「港車北上」及「粵車南下」廣受兩地市民歡迎。 陳美寶抵埗後先與廣東省交通運輸廳廳長林飛鳴會晤，就多個議題包括港口發展、跨境陸路貨物運輸和自動駕駛技術應用等交流。雙方積極推動粵港港口協同發展，亦與廣東省港航集團和廣州港集團代表深入交流。 她表示，香港特別行政區政府多年來與廣東省政府合作無間，包括推動「港車北上」及「粵車南下」，在促進粵港交通運輸互聯互通方面取得堅實成果。她說，港珠澳大橋上",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "消防處稱「氣氛棒」燃點時火花四濺易燒著易燃物 提醒勿胡亂使用",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882618-20261223.htm",
+          "publishedAt": "2026-12-23T10:34:38.000Z",
+          "excerpt": "消防處提醒，慶祝時切勿胡亂使用高溫噴火式打火機「氣氛棒」，因氣氛棒燃點時火花四濺，很容易燒著易燃物，引發火災。 消防處在社交專頁表示，「氣氛棒」噴口溫度接近300度；入面的鈦金屬粉燃燒時會噴出大量火花，有高溫灼傷和起火風險。另外，「仙女棒」即煙火花棒，又名「滴滴金」，同樣高溫易燃，呼籲切勿使用。 處方指，除上述物品，派對撒麵粉或彩粉等助興同樣危險。大量粉塵懸浮在空氣，一旦遇上蠟燭、靜電等火源，可能引發粉塵爆炸，造成嚴重傷亡，切勿嘗試。 處方又提醒持牌處所負責人，節日期間人流密集，火警風險較高。負責人應加強巡查，嚴禁顧客攜帶或使用派對高危物品，如有發現，應即時勸止。 編輯：任順熙",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "衞生防護中心預料流感季節或長逾七個月",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1882613-20261223.htm",
@@ -12552,10 +12604,10 @@
           "category": "Hong Kong"
         },
         {
-          "title": "海關檢查美國進口包裹發現六隻懷疑瀕危活龜",
+          "title": "海關檢查美國進口包裹發現6隻懷疑瀕危活龜",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1882614-20261223.htm",
           "publishedAt": "2026-12-23T09:28:24.000Z",
-          "excerpt": "海關在機場檢獲六隻懷疑受管制屬瀕危物種的活龜，估計市值共約17000元。 透過風險評估，海關檢查一件由美國進口至香港，報稱載有男裝長褲的包裹。經檢查後，於紙箱中發現懷疑受管制屬瀕危物種的活龜。 案件已轉交漁護署跟進。 編輯：譚佩貞",
+          "excerpt": "海關在機場檢獲6隻懷疑受管制屬瀕危物種的活龜，估計市值共約17000元。 透過風險評估，海關檢查一件由美國進口至香港，報稱載有男裝長褲的包裹。經檢查後，於紙箱中發現懷疑受管制屬瀕危物種的活龜。 案件已轉交漁護署跟進。 編輯：譚佩貞",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
         },
@@ -12595,7 +12647,7 @@
           "title": "港股高收362點 科技及金融股支持大市",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1882603-20261223.htm",
           "publishedAt": "2026-12-23T08:46:25.000Z",
-          "excerpt": "港股連升4日，恒生指數一度升逾600點，高見22858點。收市報22593點，高收362點，升幅1.63%。 大市成交額近1826億元。 科技指數收報3592點，升1.32%。ATMXJ升近1%至近5%，騰訊升幅最顯著。網易升逾5%，是表現最好藍籌股。 手機設備股逆市偏軟，舜宇跌近4%，比亞迪電子、瑞聲科技跌近3%。AI概念股個別發展，MiniMax先跌後升，高收逾6%，智譜急挫近7%。 重磅股滙控同友邦升近2%，港交所升逾3%。內銀及內險股亦強勢。三桶油升近1%至逾2%。 編輯：宋家樑",
+          "excerpt": "港股連升4日，恒生指數一度升逾600點，高見22858點。收市報22593點，高收362點，升幅1.63%。 大市成交額近1826億元。 科技指數收報3592點，升1.32%。ATMXJ升近1%至近5%，騰訊升幅最顯著。網易升逾5%，是表現最好藍籌股。 手機設備股逆市偏軟，舜宇跌近4%，比亞迪電子、瑞聲科技跌近3%。AI概念股個別發展，MiniMax先跌後升，高收逾6%，智譜急挫近7%。 重磅股滙控同友邦升近2%，港交所升逾1%。內銀及內險股亦強勢。三桶油升近1%至逾2%。 編輯：宋家樑",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
         },
@@ -12670,33 +12722,9 @@
           "excerpt": "將軍澳百勝角路1號一個地盤下午發生致命工業意外，一名男工人死亡。勞工處已派員到現場，就意外原因展開調查。 警方表示，下午近1時半接報，指地盤內一名男工人被困在重型機器並昏迷，當場證實死亡。 編輯：任順熙",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "黎家盈：看到祖國航天事業不斷發展突破 感到十分驕傲自豪",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882589-20261223.htm",
-          "publishedAt": "2026-12-23T07:15:35.000Z",
-          "excerpt": "國務院新聞辦舉行中外記者見面會。來自本港的神舟二十三號飛行任務乘組航天員黎家盈表示，能代表香港參加國家任務，是全體香港市民的光榮，通過今次飛天之旅，深深感受到，祖國永遠是最溫暖、最堅實的靠山，希望港澳青年抬頭追夢、埋頭努力，一起為祖國、為港澳努力拼搏。 黎家盈表示，在軌駐留的189日，和隊友密切配合，完成出艙活動，及大量的空間科學實驗與應用試驗等任務，其中最深刻是主講「天宮課堂．港澳專場」，以自己的親身經歷點亮更多青少年的航天夢。她又表示，目前仍在恢復期，感覺良好。 她表示，在香港長大、讀書及工作，作為中國人，看到祖國航天事業不斷發展、不斷突破，感到十分驕傲自豪。 編輯：任順熙",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "黎家盈等航天員及航天專家於北京與記者會面交流",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882587-20261223.htm",
-          "publishedAt": "2026-12-23T07:01:15.000Z",
-          "excerpt": "本港航天員黎家盈等航天員及航天專家下午在北京國新辦與記者見面交流。 神舟二十三號載人飛行任務乘組航天員張志遠表示，今年5月24日與朱楊柱、黎家盈搭乘飛船進入天宮空間站，在軌工作6個月，圓滿完成各項任務，並見證中外航天員太空握手的歷史時刻。返回時，自己作為任務指令長，帶領黎家盈和巴基斯坦籍的阿里，於11月30日平安順利返回地球家園。 他表示，任務期間非常榮幸能與香港籍航天員黎家盈在軌工作6個月，亦非常自豪參與首次中外聯合短期飛行任務，返回後的三個星期進行隔離後恢復等相關工作，目前三人身心狀態良好。 巴基斯坦籍航天員阿里表示，自己既是首位進入地球軌道的巴基斯坦航天員，也是全球首位進駐中國空間站的外",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "私隱公署近兩個多月接173宗精準詐騙投訴涉損失2千至150萬",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882586-20261223.htm",
-          "publishedAt": "2026-12-23T07:00:43.000Z",
-          "excerpt": "私隱專員公署表示，由今年10月1日至12月18日，就「精準詐騙」個案共接獲173宗投訴和141宗查詢，涉及金錢損失由約2000元至超過150萬元不等。 私隱專員公署表示，近期環球網絡攻擊風險加劇，留意到多間機構接連發生資料外洩事故，有不法分子涉嫌利用外洩的個人資料進行「精準詐騙」，涉及的行業包括電器零售、家品零售、航空、超級市場等。 公署提醒市民提防騙徒可能利用外洩的個人資料，製作逼真的釣魚訊息或電郵，或冒充相關機構職員或客服，向受外洩事故影響客戶進行「精準詐騙」，例如利用外洩的購物資料或航班資料，訛稱可安排退貨或退款，誘使市民提供銀行戶口號碼、信用卡號碼及密碼，或進行轉賬。 公署呼籲市民，若",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "South China Morning Post",
@@ -12716,7 +12744,7 @@
           "title": "Workplace deaths fall by a fifth but families struggle to get compensation: group",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379132/workplace-deaths-fall-fifth-families-struggle-get-compensation-group",
           "publishedAt": "2026-12-23T09:58:12.000Z",
-          "excerpt": "The number of workplace deaths in Hong Kong this year fell by a fifth to 100, according to a labour rights group, which said families of victims were struggling to claim work-related compensation. The Association for the Rights of Industrial Accident Victims said on Wednesday that 54 out of the deat",
+          "excerpt": "The number of workplace deaths in Hong Kong this year fell by a fifth to 100, according to a labour rights group, which said families of victims were struggling to claim work-related compensation. The Association for the Rights of Industrial Accident Victims said on Wednesday that 54 of the deaths w",
           "source": "South China Morning Post",
           "category": "Hong Kong"
         },
@@ -12865,7 +12893,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -12873,6 +12901,22 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "流感活躍度持續攀升 市民應盡快接種疫苗 減低重症和死亡風險",
+          "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300578.htm",
+          "publishedAt": "2026-12-23T11:13:00.000Z",
+          "excerpt": "衞生署衞生防護中心（中心）今日（十二月二十三日）提醒市民，本港仍然處於流感季節，流感活躍程度自十一月底持續快速上升。仍未接種二○二六／二七年度季節性流感疫苗的人士，特別是孕婦、長者、兒童及長期病患者等高危群組人士，應盡快接種疫苗，以減低因感染流感而出現併發症和死亡的風險。 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 中心總監徐樂堅醫生說：「本港在今年六月下旬進入夏季流感季節，流感活躍程度在九月初達到高峰後曾輕微波動下降，但在十一月底再次快速回升，至今已連續上升四個星期，資料顯示本港已進入冬季流感季節。最新監測數據顯示，呼吸道樣本中季節性流感病毒的每周檢測陽性比率在",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "平安夜及聖誕節特別交通安排",
+          "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300594.htm",
+          "publishedAt": "2026-12-23T10:31:39.000Z",
+          "excerpt": "警方今日（十二月二十三日）宣布，為配合聖誕節慶祝活動，將於十二月二十四日至二十五日在港島及九龍實施特別交通安排，呼籲市民應及早規劃行程，並盡量使用公共交通服務。 港島 －－ 甲、道路封閉 第一階段 以下道路將會由十二月二十四日下午二時至十二月二十五日上午五時封閉，禁止所有車輛駛入，直至道路重開為止： － 介乎威靈頓街與雲咸街的德己立街； － 蘭桂坊； － 榮華里； － 和安里； － 介乎雲咸街與德己立街的威靈頓街；及 － 安蘭街。 第二階段 視乎實際情況，以下位於中區的道路或會由十二月二十四日晚上七時至十二月二十五日上午五時封閉，禁止所有車輛駛入，直至道路重開為止： － 介乎畢打街與砵典乍街的",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
         {
           "title": "運輸及物流局局長訪問廣州（附圖）",
           "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300437.htm",
@@ -13016,25 +13060,9 @@
           "excerpt": "下稿代香港金融管理局發出︰ 廣東省、深圳市、香港及澳門四地今日（十二月二十三日）共同宣布，深港跨境數據驗證平台（深港平台）與粵澳跨境數據驗證平台（粵澳平台）正式接通，服務全面覆蓋粵港澳大灣區（大灣區）「9+2」所有城市。 &nbsp; 《行政長官2026年施政報告》提出探討優化深港平台，香港金融管理局（金管局）一直就此與大灣區多個部委及監管機構緊密協作，探討擴展平台的覆蓋範圍，進一步促進跨境數據流動，以便利區內企業和個人享用跨境金融與民生服務。 &nbsp; 深港平台投入運作至今使用次數超過60 000次，並獲得銀行積極應用，協助企業和個人完成開戶、匯款及貸款業務等多元驗證場景，以及支援跨境徵",
           "source": "香港政府新聞公報",
           "category": "Hong Kong"
-        },
-        {
-          "title": "香港海關「護航者」行動檢獲約七百二十萬元懷疑冒牌物品（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300271.htm",
-          "publishedAt": "2026-12-23T04:10:00.000Z",
-          "excerpt": "香港海關十一月三十日至十二月十八日一連三周採取代號「護航者」的執法行動，打擊跨境轉運冒牌電子產品活動。行動中，海關偵破八宗相關案件，檢獲約二萬五千件懷疑冒牌貨物，估計市值共約七百二十萬元。 海關透過情報分析及深入調查，於多間本地物流公司及快件中心偵破相關案件。跟進調查後，海關相信檢獲的懷疑冒牌貨物，全部均轉口至海外地區。 海關呼籲消費者應光顧信譽良好的店鋪或網站，以免購入冒牌或侵權物品。物流業界亦應遵守《商品說明條例》的規定，在處理貨物時，如有懷疑，應先向有關商標持有人或其代理商查詢。商戶於採購物品時亦應小心謹慎，售賣冒牌物品屬嚴重罪行，須負上刑責。 海關會繼續加強巡查，並透過情報分析採取執法",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "特區政府節慶安排跨部門工作小組發放最新資訊：聖誕節及元旦假期期間經陸路往返內地的旅客流量預測及有關安排",
-          "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300190.htm",
-          "publishedAt": "2026-12-23T03:40:00.000Z",
-          "excerpt": "由政務司司長領導的節慶安排跨部門工作小組今日（十二月二十三日），就今年聖誕節及元旦假期的最新情況及安排，發放以下最新資訊： &nbsp; 今年聖誕節及元旦假期期間（即二○二六年十二月二十四日至二○二六年十二月二十七日及二○二六年十二月三十一日至二○二七年一月三日），入境事務處（入境處）預計約有1 038萬人次（包括香港居民及訪客）經各海、陸、空管制站進出香港。經入境處與深圳出入境邊防檢查總站（邊檢總站）等內地部門協商後，預計約有883萬人次會經各陸路邊境管制站進出香港。預計陸路出境高峰期為十二月二十五日（星期五），出境人次約76.9萬，而入境高峰期為十二月二十七日（星期日），入境人次約74.4",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-23T10:17:30.782Z"
+      "lastSuccessfulAt": "2026-12-23T11:17:47.760Z"
     }
   ],
   "stories": [
@@ -13055,15 +13083,6 @@
       "source": "Hacker News",
       "category": "Technology",
       "discussionUrl": "https://news.ycombinator.com/item?id=51020354"
-    },
-    {
-      "title": "Show HN: Rarewords – How rare is your voacbulary?",
-      "url": "https://pzlgames.com/games/rarewords/",
-      "publishedAt": "2026-12-23T08:34:17.000Z",
-      "excerpt": "",
-      "source": "Hacker News",
-      "category": "Technology",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51020168"
     },
     {
       "title": "Tell HN: Claude Is Stopping My Everything",
@@ -13219,6 +13238,23 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=51013015"
     },
     {
+      "title": "Verified ZDR",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "publishedAt": "2026-12-22T20:33:31.000Z",
+      "excerpt": "",
+      "source": "Hacker News",
+      "category": "Technology",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51012951"
+    },
+    {
+      "title": "This $99 phone has a vibe-codable OS",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "publishedAt": "2026-12-23T10:39:56.000Z",
+      "excerpt": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships wi",
+      "source": "The Verge",
+      "category": "Technology"
+    },
+    {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "publishedAt": "2026-12-22T22:54:35.000Z",
@@ -13371,11 +13407,43 @@
       "category": "Technology"
     },
     {
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "publishedAt": "2026-12-21T17:22:16.000Z",
-      "excerpt": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The c",
-      "source": "The Verge",
+      "title": "The Waymo Wars Are Just Beginning",
+      "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "excerpt": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
+      "source": "WIRED",
+      "category": "Technology"
+    },
+    {
+      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+      "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "excerpt": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
+      "source": "WIRED",
+      "category": "Technology"
+    },
+    {
+      "title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
+      "url": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
+      "publishedAt": "2026-12-23T10:45:00.000Z",
+      "excerpt": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing.",
+      "source": "WIRED",
+      "category": "Technology"
+    },
+    {
+      "title": "Best Dell Laptops and Monitors (2026)",
+      "url": "https://www.wired.com/story/best-dell-laptops-and-monitors/",
+      "publishedAt": "2026-12-23T10:31:00.000Z",
+      "excerpt": "Dell makes some of my favorite laptops and monitors, including picks from its gaming brand, Alienware.",
+      "source": "WIRED",
+      "category": "Technology"
+    },
+    {
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "publishedAt": "2026-12-23T10:30:00.000Z",
+      "excerpt": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "source": "WIRED",
       "category": "Technology"
     },
     {
@@ -13443,18 +13511,18 @@
       "category": "Technology"
     },
     {
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "publishedAt": "2026-12-22T11:00:00.000Z",
-      "excerpt": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-      "source": "WIRED",
-      "category": "Technology"
-    },
-    {
       "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
       "url": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
       "publishedAt": "2026-12-22T11:00:00.000Z",
       "excerpt": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
+      "source": "WIRED",
+      "category": "Technology"
+    },
+    {
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "excerpt": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
       "source": "WIRED",
       "category": "Technology"
     },
@@ -13495,46 +13563,6 @@
       "url": "https://www.wired.com/story/best-tech-gifts-2026/",
       "publishedAt": "2026-12-21T20:15:00.000Z",
       "excerpt": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
-      "source": "WIRED",
-      "category": "Technology"
-    },
-    {
-      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-      "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-      "publishedAt": "2026-12-21T18:11:26.000Z",
-      "excerpt": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
-      "source": "WIRED",
-      "category": "Technology"
-    },
-    {
-      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-      "publishedAt": "2026-12-21T16:23:31.000Z",
-      "excerpt": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
-      "source": "WIRED",
-      "category": "Technology"
-    },
-    {
-      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "publishedAt": "2026-12-21T12:00:00.000Z",
-      "excerpt": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-      "source": "WIRED",
-      "category": "Technology"
-    },
-    {
-      "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
-      "url": "https://www.wired.com/story/best-smart-chess-boards/",
-      "publishedAt": "2026-12-21T11:45:00.000Z",
-      "excerpt": "I played the ultimate game of strategy on a variety of smart chess boards to find the best for online and in person matches.",
-      "source": "WIRED",
-      "category": "Technology"
-    },
-    {
-      "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
-      "url": "https://www.wired.com/story/winter-solstice/",
-      "publishedAt": "2026-12-21T11:30:00.000Z",
-      "excerpt": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
       "source": "WIRED",
       "category": "Technology"
     },
@@ -13696,6 +13724,14 @@
       "publishedAt": "2026-12-21T15:19:10.000Z",
       "excerpt": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
       "source": "Ars Technica",
+      "category": "Technology"
+    },
+    {
+      "title": "This astrophysicist’s techniques could reveal the very first stars",
+      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "excerpt": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoct",
+      "source": "MIT Technology Review",
       "category": "Technology"
     },
     {
@@ -14011,6 +14047,33 @@
       "category": "Technology"
     },
     {
+      "title": "Trump tells the WSJ to shield only Blackwell chips and sell China the rest",
+      "url": "https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths",
+      "publishedAt": "2026-12-23T11:02:55.000Z",
+      "excerpt": "President Donald Trump has said the US should protect only Nvidia’s Blackwell and its future top chips, and sell China everything else. He made the case in a text message to The Wall Street Journal early on Wednesday, after an interview with its reporters Philip Wegmann and Reese Gorman the day befo",
+      "source": "The Next Web",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "SpaceX catches both Starship stages on one flight for the first time",
+      "url": "https://thenextweb.com/news/starship-double-catch-flight-16-full-recovery",
+      "publishedAt": "2026-12-23T10:45:40.000Z",
+      "excerpt": "SpaceX has recovered every part of an orbital rocket for the first time. Starship’s Flight 16 ended on Tuesday with a double catch: the launch tower at Starbase, Texas, caught the upper stage, a day after its arms caught the Super Heavy booster. No one had recovered an entire orbital launch system b",
+      "source": "The Next Web",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Occident and JYSK join Spain’s hacked firms as the W3C resets passwords",
+      "url": "https://thenextweb.com/news/occident-jysk-w3c-nestle-cyberattacks-us-military-alibaba-code",
+      "publishedAt": "2026-12-23T10:26:22.000Z",
+      "excerpt": "Spanish insurer Occident said on Tuesday that an intruder reached the names of some of its customers and the types of policies they hold. It is the latest Spanish company caught in a month-long wave of attacks. Furniture retailer JYSK has also warned business customers in Spain that hackers download",
+      "source": "The Next Web",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "GM starts rolling out its own OnStar AI Assistant to the Cadillac Lyriq",
       "url": "https://thenextweb.com/news/gm-onstar-ai-assistant-cadillac-lyriq-gemini-rollout",
       "publishedAt": "2026-12-22T21:42:26.000Z",
@@ -14069,33 +14132,6 @@
       "url": "https://thenextweb.com/news/ai-costs-negative-gross-margins-rogo-sierra-harvey-perplexity-bloomberg",
       "publishedAt": "2026-12-22T17:41:23.000Z",
       "excerpt": "Rogo sells AI that bankers use for research and financial models. It spent far more running that service than it earned. Its gross margin was negative 167% at the end of the third quarter, Bloomberg reported on Tuesday, citing a document it reviewed. Rogo is not alone. Sierra, Harvey and Perplexity ",
-      "source": "The Next Web",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Xbox blames a server ‘syncing error’ for a global sign-in outage",
-      "url": "https://thenextweb.com/news/xbox-live-outage-sign-in-syncing-error",
-      "publishedAt": "2026-12-22T17:23:12.000Z",
-      "excerpt": "Xbox players around the world could not sign in for most of Tuesday. Microsoft blamed a “syncing error” in its servers. The outage began at about 10:30 UTC (5:30am ET). Xbox said sign-in and its other online services had recovered just before 17:00 UTC, about six and a half hours later. Microsoft’s ",
-      "source": "The Next Web",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Quantum Systems hits an $11bn valuation as it extends its Series D",
-      "url": "https://thenextweb.com/news/quantum-systems-valuation-11bn-series-d-extension",
-      "publishedAt": "2026-12-22T17:12:17.000Z",
-      "excerpt": "Quantum Systems is now worth $11bn, up from about $8bn in July. The Munich drone maker has signed the first closing of an extension to its Series D funding round. That makes it, by Handelsblatt’s count, Germany’s fourth decacorn, a startup valued at more than $10bn, after Helsing, Trade Republic and",
-      "source": "The Next Web",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "FTC sues Roblox and its CEO over child safety ‘empty promises’",
-      "url": "https://thenextweb.com/news/ftc-sues-roblox-baszucki-child-safety-coppa",
-      "publishedAt": "2026-12-22T16:59:03.000Z",
-      "excerpt": "The US Federal Trade Commission has sued Roblox and its chief executive, David Baszucki. It accuses the gaming platform of telling parents it was safe for children while leaving them open to adult strangers and predators. Pennsylvania and Utah joined the FTC in the case, which it filed on Monday in ",
       "source": "The Next Web",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -14236,6 +14272,39 @@
       "sourceRole": "community"
     },
     {
+      "title": "The US ODNI declassifies a March court ruling showing that the FBI had violated rules governing the contentious Section 702 surveillance program (Raphael Satter/Reuters)",
+      "url": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/",
+      "publishedAt": "2026-12-23T11:15:58.000Z",
+      "excerpt": "Raphael Satter / Reuters : The US ODNI declassifies a March court ruling showing that the FBI had violated rules governing the contentious Section 702 surveillance program &nbsp; &mdash;&nbsp; US intelligence officials released a court ruling showing that the FBI had violated rules governing a conte",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261223/p12#a261223p12",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
+      "title": "Sources: McKinsey is moving to curb consultants' \"mindless\" AI spending, including via a \"token optimizer\", after its usage jumped 30x from January to September (Financial Times)",
+      "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+      "publishedAt": "2026-12-23T11:01:22.000Z",
+      "excerpt": "Financial Times : Sources: McKinsey is moving to curb consultants' &ldquo;mindless&rdquo; AI spending, including via a &ldquo;token optimizer&rdquo;, after its usage jumped 30x from January to September &nbsp; &mdash;&nbsp; Move underlines dilemma between encouraging employees to embrace the technol",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261223/p11#a261223p11",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
+      "title": "Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 (New York Times)",
+      "url": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7&smid=url-share",
+      "publishedAt": "2026-12-23T10:45:39.000Z",
+      "excerpt": "New York Times : Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 &nbsp; &mdash;&nbsp; The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in priv",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261223/p10#a261223p10",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
       "title": "Dealroom: Nvidia's 2026 investments hit $70B+ across 148 funding rounds, up from 97 in 2025; in the first nine months, Nvidia bought $58B of equity securities (Kai Nicol-Schwarz/CNBC)",
       "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
       "publishedAt": "2026-12-23T09:45:47.000Z",
@@ -14364,39 +14433,6 @@
       "source": "Techmeme",
       "category": "Technology",
       "sourceUrl": "https://www.techmeme.com/261222/p53#a261222p53",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana's AG over its alleged role in creating a platform that harmed minors (Victoria Eavis/Montana Free Press)",
-      "url": "https://montanafreepress.org/2026/12/22/montana-attorney-general-seeks-to-route-millions-in-settlement-money-to-scrutinized-nonprofit/",
-      "publishedAt": "2026-12-23T03:15:26.000Z",
-      "excerpt": "Victoria Eavis / Montana Free Press : Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana's AG over its alleged role in creating a platform that harmed minors &nbsp; &mdash;&nbsp; The Montana Online Safety Council could control $11.1 million, but a judge is first",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261222/p52#a261222p52",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Sources: an interagency panel suggested 20-30 names for Commerce's Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 (Robbie Whelan/Wall Street Journal)",
-      "url": "https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43?st=7w5u2C",
-      "publishedAt": "2026-12-23T02:40:05.000Z",
-      "excerpt": "Robbie Whelan / Wall Street Journal : Sources: an interagency panel suggested 20-30 names for Commerce's Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 &nbsp; &mdash;&nbsp; Interagency panel recommended dozens of companies, but officials delayed action, ",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261222/p51#a261222p51",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with President Trump and his sons, including $256M+ to Trump himself (ProPublica)",
-      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
-      "publishedAt": "2026-12-23T01:15:30.000Z",
-      "excerpt": "ProPublica : An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with President Trump and his sons, including $256M+ to Trump himself &nbsp; &mdash;&nbsp; Reporting Highlights&nbsp; &mdash; Almost Like Venmo: Newly uncovered transactions show how the Trumps' cry",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261222/p50#a261222p50",
       "sourceRole": "curator",
       "discoveryChannel": "curator:Techmeme"
     },
@@ -14581,6 +14617,51 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "There's no one-size-fits-all approach to AI infrastructure",
+      "url": "https://www.techradar.com/pro/theres-no-one-size-fits-all-approach-to-ai-infrastructure",
+      "publishedAt": "2026-12-23T11:06:31.000Z",
+      "excerpt": "Discover why a flexible, hybrid approach to AI infrastructure matters, and whether your existing systems could suffice.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "'Exactly how AI will impact our economy, and what this means for tax, remains highly uncertain': Report warns layoffs caused by AI could lead to major tax shortfalls for governments everywhere — and that's just the start of problems",
+      "url": "https://www.techradar.com/pro/exactly-how-ai-will-impact-our-economy-and-what-this-means-for-tax-remains-highly-uncertain-report-warns-layoffs-caused-by-ai-could-lead-to-major-tax-shortfalls-for-governments-everywhere-and-thats-just-the-start-of-problems",
+      "publishedAt": "2026-12-23T11:05:00.000Z",
+      "excerpt": "Job cuts caused by AI adoption could lead to tax shortfalls for governments, so is it time for widespread reform?",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Still need a Christmas gift? These 12 digital gift cards can be delivered right now and include Amazon, Walmart, Etsy, Audible, and more",
+      "url": "https://www.techradar.com/seasonal-sales/still-need-a-christmas-gift-these-12-digital-gift-cards-can-be-delivered-right-now-and-include-amazon-walmart-etsy-audible-and-more",
+      "publishedAt": "2026-12-23T11:02:48.000Z",
+      "excerpt": "No time to shop? These digital gift cards make perfect last-minute Christmas presents if you're in a bind.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Maker of the Microlino unveils tiny SUV that doubles as a pick-up",
+      "url": "https://www.techradar.com/transport/hybrid-electric-vehicles/the-company-that-made-your-kids-scooter-just-unveiled-a-tiny-electric-suv-and-its-brilliant",
+      "publishedAt": "2026-12-23T11:01:51.000Z",
+      "excerpt": "Forget Slate, the Microverdi is the small, affordable electric pick-up truck the world needs right now",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "The Division 2: Echoes of Central Park composer reveals the instrument that created a 'signature sound' by accident and 'became one of the most unique and identifiable elements of the score'",
+      "url": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-reveals-the-instrument-that-created-a-signature-sound-by-accident-and-became-one-of-the-most-unique-and-identifiable-elements-of-the-score",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "excerpt": "The Division 2: Echoes of Central Park composer Cody Matthew Johnson has revealed how one instrument created an unexpected key element of the expansion score.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Travelling for Christmas? Watch your favorite shows with these VPNs — TechRadar’s top 3 streaming picks for festive travel",
       "url": "https://www.techradar.com/vpn/vpn-services/travelling-for-christmas-watch-your-favorite-shows-with-these-vpns-techradars-top-3-streaming-vpn-deals-and-picks-for-festive-travel",
       "publishedAt": "2026-12-23T10:00:00.000Z",
@@ -14711,51 +14792,6 @@
       "url": "https://www.techradar.com/pro/apple-starts-shipping-its-first-us-made-mac-minis-in-what-it-says-marks-a-new-chapter-in-its-american-manufacturing",
       "publishedAt": "2026-12-22T20:25:00.000Z",
       "excerpt": "Houston-assembled units reach US customers this week, but Apple still won't say how many it is building, and buyers shouldn't expect a Texas discount in the making.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "The jobs market is so bad, candidates are now interviewing for jobs they don't even want",
-      "url": "https://www.techradar.com/pro/the-jobs-market-is-so-bad-candidates-are-now-interviewing-for-jobs-they-dont-even-want",
-      "publishedAt": "2026-12-22T19:05:00.000Z",
-      "excerpt": "Around one-third of jobseekers say they’ve taken an interview for a job just to get the relevant experience.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How to watch The Cleaner Christmas special for free — stream from anywhere",
-      "url": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-the-cleaner-christmas-special-for-free-stream-from-anywhere",
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "excerpt": "Greg Davies is back as crime scene cleaner Wicky for a festive special. Here's how to watch The Cleaner Christmas special online from anywhere, and for free in the UK.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How to watch The Secret Diary of Adrian Mole Aged 13 ¾ for *FREE* from anywhere",
-      "url": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-the-secret-diary-of-adrian-mole-aged-13-3-4-for-free-from-anywhere",
-      "publishedAt": "2026-12-22T18:00:00.000Z",
-      "excerpt": "Here's how to watch The Secret Diary of Adrian Mole Aged 13 ¾ free from anywhere, as Sue Townsend's iconic hero navigates love, politics, work and culture.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How to watch Inter Milan vs Lazio: Free streams, TV channels & kick-off time for Supercoppa Italiana Final 2026, team news",
-      "url": "https://www.techradar.com/entertainment/football/inter-milan-vs-lazio-free-supercoppa-italiana-final-2026-free",
-      "publishedAt": "2026-12-22T18:00:00.000Z",
-      "excerpt": "How you can watch Inter Milan vs Lazio in the Supercoppa Italiana Final for free online from anywhere in the world with TV channels, kick-off time included.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "LastPass warns users a dangerous new phishing attack is now targeting master passwords",
-      "url": "https://www.techradar.com/pro/security/lastpass-warns-users-a-dangerous-new-phishing-attack-is-now-targeting-master-passwords",
-      "publishedAt": "2026-12-22T17:05:00.000Z",
-      "excerpt": "LimoLane is particularly dangerous because it references actual LastPass features. But it can be spotted just as easily.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -15436,6 +15472,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Thankfully, 2027's creative tech trends won’t just be about AI",
+      "url": "https://www.creativebloq.com/news/thankfully-2027s-creative-tech-trends-wont-just-be-about-ai",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "excerpt": "Here's what experts think is coming.",
+      "source": "Creative Bloq",
+      "category": "Design",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "How to make origami stars (just in time for Christmas!)",
       "url": "https://www.creativebloq.com/how-to/how-to-make-origami-stars",
       "publishedAt": "2026-12-23T10:00:00.000Z",
@@ -15445,19 +15490,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "2026 was the year the logo took a back seat in brand design",
-      "url": "https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design",
+      "title": "How Lord of the Rings: The Rings of Power brought Middle-earth to life",
+      "url": "https://www.creativebloq.com/features/how-dneg-brought-middle-earth-to-life-in-lord-of-the-rings-the-rings-of-power",
       "publishedAt": "2026-12-23T09:00:00.000Z",
-      "excerpt": "From Coca-Cola to Tinder, brands overhauled their identities without touching their logos.",
+      "excerpt": "DNEG's VFX Supervisor Greg Butler reveals the secrets behind Season 3's incredible effects.",
       "source": "Creative Bloq",
       "category": "Design",
       "sourceRole": "publisher"
     },
     {
-      "title": "How Lord of the Rings: The Rings of Power brought Middle-earth to life",
-      "url": "https://www.creativebloq.com/features/how-dneg-brought-middle-earth-to-life-in-lord-of-the-rings-the-rings-of-power",
+      "title": "2026 was the year the logo took a back seat in brand design",
+      "url": "https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design",
       "publishedAt": "2026-12-23T09:00:00.000Z",
-      "excerpt": "DNEG's VFX Supervisor Greg Butler reveals the secrets behind Season 3's incredible effects.",
+      "excerpt": "From Coca-Cola to Tinder, brands overhauled their identities without touching their logos.",
       "source": "Creative Bloq",
       "category": "Design",
       "sourceRole": "publisher"
@@ -15602,15 +15647,6 @@
       "url": "https://www.creativebloq.com/features/from-street-fighter-to-black-panther-this-artists-pencil-sketches-reveal-a-different-side-of-famous-characters",
       "publishedAt": "2026-12-21T09:00:00.000Z",
       "excerpt": "Il Kwang Kim specialises in drawing warriors.",
-      "source": "Creative Bloq",
-      "category": "Design",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "2026 was the year Apple finally became fun again",
-      "url": "https://www.creativebloq.com/news/2026-was-the-year-apple-finally-became-fun-again",
-      "publishedAt": "2026-12-21T09:00:00.000Z",
-      "excerpt": "From the iPhone Duo to the MacBook Neo, Apple finally flipped the hardware script this year.",
       "source": "Creative Bloq",
       "category": "Design",
       "sourceRole": "publisher"
@@ -17076,6 +17112,42 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "When the Grateful Dead Found Transcendence",
+      "url": "https://www.newyorker.com/books/under-review/when-the-grateful-dead-found-transcendence",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "excerpt": "A new book argues that the group’s members were not just a jam band but stewards of a unique brand of “American dharma.”",
+      "source": "The New Yorker",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Where to Drink Eggnog When It’s Seventy Degrees Out",
+      "url": "https://www.newyorker.com/magazine/2027/01/04/where-to-drink-eggnog-when-its-seventy-degrees-out",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "excerpt": "During the holidays, Angelenos compete for reservations at Genghis Cohen, eat prime rib at the campy institutions of Old Hollywood, and drink cups of ponche on Olvera Street.",
+      "source": "The New Yorker",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "A Year in Zohran Mamdani’s New York",
+      "url": "https://www.newyorker.com/culture/2026-in-review/a-year-in-zohran-mamdanis-new-york",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "excerpt": "The mayor has presided over a rent freeze, a Knicks championship, and a string of tragedies in the subways. Will his vision for the city hold?",
+      "source": "The New Yorker",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "Elizabeth Metzger Reads Jean Valentine",
+      "url": "https://www.newyorker.com/podcast/poetry/elizabeth-metzger-reads-jean-valentine",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "excerpt": "The poet joins Kevin Young to read and discuss “The Cricket,” by Jean Valentine, and her own poem “As We Made Him.”",
+      "source": "The New Yorker",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Justin Timberlake Can’t Stop Talking About His Controversies",
       "url": "https://www.newyorker.com/culture/on-television/justin-timberlake-cant-stop-talking-about-his-controversies",
       "publishedAt": "2026-12-23T02:00:00.000Z",
@@ -17215,42 +17287,6 @@
       "url": "https://www.newyorker.com/culture/the-weekend-essay/what-i-learned-from-dying",
       "publishedAt": "2026-12-19T11:00:00.000Z",
       "excerpt": "At forty-three, I was diagnosed with a rare, terminal condition. I had to decide what I wanted to do with the short time I had left.",
-      "source": "The New Yorker",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "America!: “Gilded Age” Greeting Cards",
-      "url": "https://www.newyorker.com/humor/shouts-murmurs/america-gilded-age-greeting-cards",
-      "publishedAt": "2026-12-19T11:00:00.000Z",
-      "excerpt": "Merry Christmas from Ellis Island, where my new legal name is . . . Molly McNippler?",
-      "source": "The New Yorker",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "The Remarkable “La Gradiva” Finds Beauty and Despair in the Ashes of Pompeii",
-      "url": "https://www.newyorker.com/culture/the-current-cinema/the-remarkable-la-gradiva-finds-beauty-and-despair-in-the-ashes-of-pompeii",
-      "publishedAt": "2026-12-19T11:00:00.000Z",
-      "excerpt": "In Marine Atlan’s coming-of-age drama, a high-school trip to Italy excavates unexpected pleasures and painful truths.",
-      "source": "The New Yorker",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "The Year in Romance",
-      "url": "https://www.newyorker.com/culture/2026-in-review/the-year-in-romance",
-      "publishedAt": "2026-12-19T11:00:00.000Z",
-      "excerpt": "The most striking cinematic love stories of 2026 investigated the troubled relationship between romance and reality.",
-      "source": "The New Yorker",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Olivia Reavey’s Aggressively Bodily Portraits",
-      "url": "https://www.newyorker.com/culture/photo-booth/olivia-reaveys-aggressively-bodily-portraits",
-      "publishedAt": "2026-12-19T11:00:00.000Z",
-      "excerpt": "Reavey contorts her own form and others’ into perverse, disturbing, sometimes peculiarly erotic tableaux.",
       "source": "The New Yorker",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -18902,6 +18938,14 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "How grassroots workers are taking back AI power",
+      "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "excerpt": "Workers from Brazil to Kenya are building ethical, cooperatively owned AI infrastructure to challenge Big Tech dominance, one local model at a time.",
+      "source": "Rest of World",
+      "category": "Society"
+    },
+    {
       "title": "OpenAI faces first lawsuit over teen suicide outside the U.S.",
       "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
       "publishedAt": "2026-12-21T11:00:00.000Z",
@@ -18986,14 +19030,6 @@
       "url": "https://restofworld.org/2026/ai-jobs-skills-gig-work/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
       "publishedAt": "2026-11-19T11:00:00.000Z",
       "excerpt": "Platform companies are luring doctors, lawyers, and Ph.D.s with top rates, but then use the same tactics of pay cuts and sudden ghosting that have plagued global data workers.",
-      "source": "Rest of World",
-      "category": "Society"
-    },
-    {
-      "title": "The small African lab sounding the alarm on AI bioweapons",
-      "url": "https://restofworld.org/2026/ghana-ai-lab-minohealth-bioweapons-threat-dna-synthesis-regulation/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "publishedAt": "2026-11-16T11:00:23.000Z",
-      "excerpt": "MinoHealth researchers in Ghana jailbroke their own LLM as a test. What emerged were thousands of toxin recipes—and an urgent push for regulation.",
       "source": "Rest of World",
       "category": "Society"
     },
@@ -19166,6 +19202,14 @@
       "category": "Arts"
     },
     {
+      "title": "“Clint Eastwood’s best Western since The Outlaw Josey Wales”: Unforgiven reviewed by Christopher Frayling in 1992",
+      "url": "https://www.bfi.org.uk/sight-and-sound/reviews/clint-eastwoods-best-western-since-outlaw-josey-wales-unforgiven-reviewed-christopher-frayling-1992",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "excerpt": "To mark the death of the great actor and director, best known as a titan of the Western, we republish our original reckoning with Unforgiven, a film “punctuated with direct visual and verbal references to past Hollywood Westerns”.",
+      "source": "BFI",
+      "category": "Arts"
+    },
+    {
       "title": "In search of the locations for BBC ghost story The Signalman, 50 years on",
       "url": "https://www.bfi.org.uk/features/search-locations-bbc-ghost-story-signalman-50-years",
       "publishedAt": "2026-12-21T00:00:00.000Z",
@@ -19306,14 +19350,6 @@
       "url": "https://www.bfi.org.uk/sight-and-sound/features/77-films-watch-out-2027",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "excerpt": "A snowbound hotel, an asteroid hurtling towards India and a squid with dreams of stardom: the year ahead promises new films from Martin Scorsese, S.S. Rajamouli and Bong Joon Ho, not to mention the return of Shane Meadows, Alice Rohrwacher, Justine Triet and Whit Stillman.",
-      "source": "BFI",
-      "category": "Arts"
-    },
-    {
-      "title": "“The gods of cinema were with us”: Denis Villeneuve on crafting Dune: Part Three",
-      "url": "https://www.bfi.org.uk/sight-and-sound/interviews/gods-cinema-were-with-us-denis-villeneuve-crafting-dune-part-three",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "excerpt": "Five years after Dune launched Denis Villeneuve's sweeping adaptations of Frank Herbert's 1960s sci-fi novels, the writer-director concludes his saga with Dune: Part Three, again set on the harsh, despoiled sand planet of Arrakis. Here Villeneuve discusses his native feeling for landscape and enviro",
       "source": "BFI",
       "category": "Arts"
     },
@@ -22518,6 +22554,14 @@
       "category": "Philosophy"
     },
     {
+      "title": "Penny, here",
+      "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+      "publishedAt": "2026-12-23T11:01:00.000Z",
+      "excerpt": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
+      "source": "Aeon",
+      "category": "Philosophy"
+    },
+    {
       "title": "Mapping our dynamic minds",
       "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
       "publishedAt": "2026-12-22T11:00:00.000Z",
@@ -22670,12 +22714,22 @@
       "category": "Philosophy"
     },
     {
-      "title": "Should women be kings?",
-      "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-      "publishedAt": "2026-12-03T11:00:00.000Z",
-      "excerpt": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon",
-      "source": "Aeon",
-      "category": "Philosophy"
+      "title": "Understanding seasonal affective disorder",
+      "url": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
+      "publishedAt": "2026-12-23T11:01:00.000Z",
+      "excerpt": "As the days shorten, about one per cent of people fall into depression. A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche",
+      "source": "Psyche",
+      "category": "Philosophy",
+      "sourceRole": "publisher"
+    },
+    {
+      "title": "The last heresy",
+      "url": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "excerpt": "When my fiancé pulled away from the new puppy, I saw a red flag. But I’m the one with the problem - by Olivia Richter Read on Psyche",
+      "source": "Psyche",
+      "category": "Philosophy",
+      "sourceRole": "publisher"
     },
     {
       "title": "Grinding is making you worse",
@@ -22696,19 +22750,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Still attached",
-      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "title": "Afterimages",
+      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
       "publishedAt": "2026-12-21T11:00:00.000Z",
-      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
     },
     {
-      "title": "Afterimages",
-      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "title": "Still attached",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
       "publishedAt": "2026-12-21T11:00:00.000Z",
-      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -22741,19 +22795,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "How to become dirtbag rich",
-      "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+      "title": "Why catharsis isn’t the answer to anger",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
       "publishedAt": "2026-12-16T11:00:00.000Z",
-      "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
     },
     {
-      "title": "Why catharsis isn’t the answer to anger",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "title": "How to become dirtbag rich",
+      "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
       "publishedAt": "2026-12-16T11:00:00.000Z",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
+      "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -22831,28 +22885,10 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Your daydreams are stranger than you think",
-      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
-      "publishedAt": "2026-12-08T11:00:00.000Z",
-      "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
-      "source": "Psyche",
-      "category": "Philosophy",
-      "sourceRole": "publisher"
-    },
-    {
       "title": "Someone else’s war",
       "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
       "publishedAt": "2026-12-08T11:00:00.000Z",
       "excerpt": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
-      "source": "Psyche",
-      "category": "Philosophy",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "The neuroscience of how gaslighting makes you doubt your own mind",
-      "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
-      "publishedAt": "2026-12-07T11:00:00.000Z",
-      "excerpt": "Freudian theories are rich but unscientific. A new explanation hints at a way for victims to recover their sense of reality - by Willis Klein Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -24402,6 +24438,38 @@
       "category": "Hong Kong"
     },
     {
+      "title": "粵車南下｜陳美寶：實施一年逾2.2萬車次訪港 港車北上亦深受歡迎",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/538541/%E7%B2%B5%E8%BB%8A%E5%8D%97%E4%B8%8B-%E9%99%B3%E7%BE%8E%E5%AF%B6-%E5%AF%A6%E6%96%BD%E4%B8%80%E5%B9%B4%E9%80%BE2-2%E8%90%AC%E8%BB%8A%E6%AC%A1%E8%A8%AA%E6%B8%AF-%E6%B8%AF",
+      "publishedAt": "2026-12-23T11:10:40.000Z",
+      "excerpt": "【有線新聞】「粵車南下」入境市區實施一周年，有逾2.2萬車次訪港。 運輸及物流局局長陳美寶訪問廣州，與廣東省交",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "焦點財經 23/12/2026 恒指四連升 金管局：深港、粵澳數據驗證平台相互接通",
+      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/538525/%E7%84%A6%E9%BB%9E%E8%B2%A1%E7%B6%93-23-12-2026-%E6%81%92%E6%8C%87%E5%9B%9B%E9%80%A3%E5%8D%87%E9%87%91%E7%AE%A1%E5%B1%80-%E6%B7%B1%E6%B8%AF-%E7%B2%B5%E6%BE%B3%E6%95%B8%E6%93%9A",
+      "publishedAt": "2026-12-23T10:54:40.000Z",
+      "excerpt": "焦點財經 23/12/2026 。恒指四連升，曾揚逾600點收升362點 金管局：深港、粵澳數據驗證平台相互接",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "周守仁發表聖誕文告 指過度強調國安致市民焦慮挫敗 籲社會勿只以空泛承諾回應年輕人",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/538492/%E5%91%A8%E5%AE%88%E4%BB%81%E7%99%BC%E8%A1%A8%E8%81%96%E8%AA%95%E6%96%87%E5%91%8A-%E6%8C%87%E9%81%8E%E5%BA%A6%E5%BC%B7%E8%AA%BF%E5%9C%8B%E5%AE%89%E8%87%B4%E5%B8%82%E6%B0%91%E7%84%A6%E6%85%AE-2",
+      "publishedAt": "2026-12-23T10:28:09.000Z",
+      "excerpt": "【有線新聞】天主教香港教區主教周守仁樞機發表聖誕文告，指過度強調國家安全令市民焦慮，需妥善平衡「安全」和「和平",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "黎家盈︰從來沒想到自己這年紀還能轉軌道成為航天員",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/538520/%E9%BB%8E%E5%AE%B6%E7%9B%88%EF%B8%B0%E5%BE%9E%E4%BE%86%E6%B2%92%E6%83%B3%E5%88%B0%E8%87%AA%E5%B7%B1%E9%80%99%E5%B9%B4%E7%B4%80%E9%82%84%E8%83%BD%E8%BD%89%E8%BB%8C%E9%81%93%E6%88%90%E7%82%BA%E8%88%AA",
+      "publishedAt": "2026-12-23T10:19:09.000Z",
+      "excerpt": "【有線新聞】航天員張志遠、黎家盈和穆罕默德齊尚阿里返回地球後首次公開亮相，其中黎家盈分享了任務期間的經歷和感受",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "將軍澳公屋地盤奪命工傷 51歲工人疑被捲入移動機件 工權會料溝通失誤",
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/538515/%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%85%AC%E5%B1%8B%E5%9C%B0%E7%9B%A4%E5%A5%AA%E5%91%BD%E5%B7%A5%E5%82%B7-51%E6%AD%B2%E5%B7%A5%E4%BA%BA%E7%96%91%E8%A2%AB%E6%8D%B2%E5%85%A5%E7%A7%BB%E5%8B%95%E6%A9%9F",
       "publishedAt": "2026-12-23T10:16:30.000Z",
@@ -24426,7 +24494,7 @@
       "category": "Hong Kong"
     },
     {
-      "title": "奇連伊士活逝世｜演而優則導、成就多位演員獲獎 曾當兵 電影作流露對戰爭反思",
+      "title": "奇連伊士活逝世｜演而優則導、成就多位演員獲獎 當兵經歷讓作品流露戰爭反思",
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/538490/%E5%A5%87%E9%80%A3%E4%BC%8A%E5%A3%AB%E6%B4%BB%E9%80%9D%E4%B8%96-%E6%BC%94%E8%80%8C%E5%84%AA%E5%89%87%E5%B0%8E-%E6%88%90%E5%B0%B1%E5%A4%9A%E4%BD%8D%E6%BC%94%E5%93%A1%E7%8D%B2%E7%8D%8E",
       "publishedAt": "2026-12-23T09:42:11.000Z",
       "excerpt": "【有線新聞】美國傳奇影星兼導演奇連伊士活逝世，享年96歲。他以西部牛仔、辣手神探等硬漢角色風靡全球影迷，轉戰幕",
@@ -24530,35 +24598,11 @@
       "category": "Hong Kong"
     },
     {
-      "title": "返回地球後首次公開亮相 黎家盈︰仍在恢復期、感覺良好",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/%e4%b8%ad%e5%9c%8b%e5%9c%a8%e7%b7%9a/538419/%E8%BF%94%E5%9B%9E%E5%9C%B0%E7%90%83%E5%BE%8C%E9%A6%96%E6%AC%A1%E5%85%AC%E9%96%8B%E4%BA%AE%E7%9B%B8-%E9%BB%8E%E5%AE%B6%E7%9B%88%EF%B8%B0%E4%BB%8D%E5%9C%A8%E6%81%A2%E5%BE%A9%E6%9C%9F",
-      "publishedAt": "2026-12-23T08:48:05.000Z",
-      "excerpt": "【有線新聞】香港首位航天員黎家盈返回地球後首次公開亮相，她提到自己仍在恢復期，但感覺良好，又用「感恩」、「值得",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "聖誕｜天文台下調周日市區最低溫至10度 打鼓嶺清晨僅6度 新界多區8度",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/538440/%E8%81%96%E8%AA%95-%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%8B%E8%AA%BF%E5%91%A8%E6%97%A5%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E%E6%BA%AB%E8%87%B310%E5%BA%A6-%E6%89%93%E9%BC%93%E5%B6%BA%E6%B8%85",
-      "publishedAt": "2026-12-23T08:45:50.000Z",
-      "excerpt": "【有線新聞】天文台預測，一道冷鋒會在聖誕節初時橫過華南沿岸，本港北風增強，氣溫顯著下降；周末至下周初受強烈冬季",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "財經HOY視野｜南韓升明年經濟增長預測至3.9% 押注半導體出口熱潮",
-      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/538383/%E8%B2%A1%E7%B6%93hoy%E8%A6%96%E9%87%8E-%E5%8D%97%E9%9F%93%E5%8D%87%E6%98%8E%E5%B9%B4%E7%B6%93%E6%BF%9F%E5%A2%9E%E9%95%B7%E9%A0%90%E6%B8%AC%E8%87%B33-9-%E6%8A%BC%E6%B3%A8%E5%8D%8A",
-      "publishedAt": "2026-12-23T08:44:11.000Z",
-      "excerpt": "主持：黃健臻 嘉賓主持：天富資產管理環球首席投資總監植耀輝 焦點： 。南韓大幅上調明年經濟增長預測至3.9%，",
-      "source": "有線新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "匯金天下｜中東衝突持續期油升逾3% 料明年1月加息機率達82%",
-      "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/538384/%E5%8C%AF%E9%87%91%E5%A4%A9%E4%B8%8B-%E4%B8%AD%E6%9D%B1%E8%A1%9D%E7%AA%81%E6%8C%81%E7%BA%8C%E6%9C%9F%E6%B2%B9%E5%8D%87%E9%80%BE3-%E6%96%99%E6%98%8E%E5%B9%B41%E6%9C%88%E5%8A%A0%E6%81%AF",
-      "publishedAt": "2026-12-23T08:42:32.000Z",
-      "excerpt": "主持：黃健臻 嘉賓主持：資深外匯評論員陳健豪 焦點： 。中東區域衝突持續，紐油84美元/桶徘徊 。市場觀望美國",
-      "source": "有線新聞",
+      "title": "將軍澳百勝角地盤男工被困起重機不治 房屋署：已即時要求承建商停止相關工序",
+      "url": "https://news.now.com/home/local/player?newsId=674328",
+      "publishedAt": "2026-12-23T10:30:26.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
@@ -24570,7 +24614,7 @@
       "category": "Hong Kong"
     },
     {
-      "title": "黎家盈：夢想無標準時間表 人生哪個階段都要勇敢接受挑戰(張曼琳報道)",
+      "title": "黎家盈：夢想無標準時間表 人生哪個階段都要勇敢接受挑戰",
       "url": "https://news.now.com/home/local/player?newsId=674323",
       "publishedAt": "2026-12-23T09:13:25.000Z",
       "excerpt": "",
@@ -24594,7 +24638,7 @@
       "category": "Hong Kong"
     },
     {
-      "title": "聖誕及元旦假883萬人次出入境 崔定邦：每日逾千團往內地",
+      "title": "聖誕及元旦假883萬人次陸路出入境 崔定邦：每日逾千團往內地",
       "url": "https://news.now.com/home/local/player?newsId=674320",
       "publishedAt": "2026-12-23T09:05:25.000Z",
       "excerpt": "",
@@ -24709,14 +24753,6 @@
       "title": "時事全方位｜黑客襲券商(一)",
       "url": "https://news.now.com/home/local/player?newsId=674267",
       "publishedAt": "2026-12-23T05:45:00.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "時事全方位｜小學合併匯流升級計劃(二)",
-      "url": "https://news.now.com/home/local/player?newsId=674266",
-      "publishedAt": "2026-12-23T05:44:00.000Z",
       "excerpt": "",
       "source": "Now 新聞",
       "category": "Hong Kong"
@@ -24882,6 +24918,30 @@
       "category": "Hong Kong"
     },
     {
+      "title": "將軍澳工業意外地盤為公營房屋項目 署方要求承建商停止相關工序",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882620-20261223.htm",
+      "publishedAt": "2026-12-23T10:55:00.000Z",
+      "excerpt": "將軍澳百勝角路一個地盤，發生致命工業意外，一名男工人死亡。房屋署回覆查詢時證實，有關地盤為房委會的公營房屋發展地基工程項目，署方高度關注意外，事發後已即時要求承建商惠保（香港）有限公司停止相關工序，並責成承建商妥善處理後續工作。 房屋署對有工友離世深感難過，並向死者家屬致以深切慰問，亦已要求承建商向死者家屬提供一切所需協助及支援。 房屋署說，正嚴肅跟進事件，會全面配合勞工處及警方調查，並根據調查結果向承建商採取適當行動。 編輯：任順熙",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "陳美寶訪廣州與當地官員會面 稱港車北上及粵車南下受兩地歡迎",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882619-20261223.htm",
+      "publishedAt": "2026-12-23T10:45:28.000Z",
+      "excerpt": "運輸及物流局局長陳美寶訪問廣州，與廣東省官員會面交流，並考察當地企業。她表示，適逢「粵車南下」入境市區部分實施一周年，截至上月底，已有超過2.2萬車次透過計劃預約訪港，另有接近1.6萬車次使用口岸停車場服務，認為「港車北上」及「粵車南下」廣受兩地市民歡迎。 陳美寶抵埗後先與廣東省交通運輸廳廳長林飛鳴會晤，就多個議題包括港口發展、跨境陸路貨物運輸和自動駕駛技術應用等交流。雙方積極推動粵港港口協同發展，亦與廣東省港航集團和廣州港集團代表深入交流。 她表示，香港特別行政區政府多年來與廣東省政府合作無間，包括推動「港車北上」及「粵車南下」，在促進粵港交通運輸互聯互通方面取得堅實成果。她說，港珠澳大橋上",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "消防處稱「氣氛棒」燃點時火花四濺易燒著易燃物 提醒勿胡亂使用",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882618-20261223.htm",
+      "publishedAt": "2026-12-23T10:34:38.000Z",
+      "excerpt": "消防處提醒，慶祝時切勿胡亂使用高溫噴火式打火機「氣氛棒」，因氣氛棒燃點時火花四濺，很容易燒著易燃物，引發火災。 消防處在社交專頁表示，「氣氛棒」噴口溫度接近300度；入面的鈦金屬粉燃燒時會噴出大量火花，有高溫灼傷和起火風險。另外，「仙女棒」即煙火花棒，又名「滴滴金」，同樣高溫易燃，呼籲切勿使用。 處方指，除上述物品，派對撒麵粉或彩粉等助興同樣危險。大量粉塵懸浮在空氣，一旦遇上蠟燭、靜電等火源，可能引發粉塵爆炸，造成嚴重傷亡，切勿嘗試。 處方又提醒持牌處所負責人，節日期間人流密集，火警風險較高。負責人應加強巡查，嚴禁顧客攜帶或使用派對高危物品，如有發現，應即時勸止。 編輯：任順熙",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "衞生防護中心預料流感季節或長逾七個月",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882613-20261223.htm",
       "publishedAt": "2026-12-23T09:50:06.000Z",
@@ -24898,10 +24958,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "海關檢查美國進口包裹發現六隻懷疑瀕危活龜",
+      "title": "海關檢查美國進口包裹發現6隻懷疑瀕危活龜",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882614-20261223.htm",
       "publishedAt": "2026-12-23T09:28:24.000Z",
-      "excerpt": "海關在機場檢獲六隻懷疑受管制屬瀕危物種的活龜，估計市值共約17000元。 透過風險評估，海關檢查一件由美國進口至香港，報稱載有男裝長褲的包裹。經檢查後，於紙箱中發現懷疑受管制屬瀕危物種的活龜。 案件已轉交漁護署跟進。 編輯：譚佩貞",
+      "excerpt": "海關在機場檢獲6隻懷疑受管制屬瀕危物種的活龜，估計市值共約17000元。 透過風險評估，海關檢查一件由美國進口至香港，報稱載有男裝長褲的包裹。經檢查後，於紙箱中發現懷疑受管制屬瀕危物種的活龜。 案件已轉交漁護署跟進。 編輯：譚佩貞",
       "source": "香港電台中文本地新聞",
       "category": "Hong Kong"
     },
@@ -24941,7 +25001,7 @@
       "title": "港股高收362點 科技及金融股支持大市",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882603-20261223.htm",
       "publishedAt": "2026-12-23T08:46:25.000Z",
-      "excerpt": "港股連升4日，恒生指數一度升逾600點，高見22858點。收市報22593點，高收362點，升幅1.63%。 大市成交額近1826億元。 科技指數收報3592點，升1.32%。ATMXJ升近1%至近5%，騰訊升幅最顯著。網易升逾5%，是表現最好藍籌股。 手機設備股逆市偏軟，舜宇跌近4%，比亞迪電子、瑞聲科技跌近3%。AI概念股個別發展，MiniMax先跌後升，高收逾6%，智譜急挫近7%。 重磅股滙控同友邦升近2%，港交所升逾3%。內銀及內險股亦強勢。三桶油升近1%至逾2%。 編輯：宋家樑",
+      "excerpt": "港股連升4日，恒生指數一度升逾600點，高見22858點。收市報22593點，高收362點，升幅1.63%。 大市成交額近1826億元。 科技指數收報3592點，升1.32%。ATMXJ升近1%至近5%，騰訊升幅最顯著。網易升逾5%，是表現最好藍籌股。 手機設備股逆市偏軟，舜宇跌近4%，比亞迪電子、瑞聲科技跌近3%。AI概念股個別發展，MiniMax先跌後升，高收逾6%，智譜急挫近7%。 重磅股滙控同友邦升近2%，港交所升逾1%。內銀及內險股亦強勢。三桶油升近1%至逾2%。 編輯：宋家樑",
       "source": "香港電台中文本地新聞",
       "category": "Hong Kong"
     },
@@ -25018,30 +25078,6 @@
       "category": "Hong Kong"
     },
     {
-      "title": "黎家盈：看到祖國航天事業不斷發展突破 感到十分驕傲自豪",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882589-20261223.htm",
-      "publishedAt": "2026-12-23T07:15:35.000Z",
-      "excerpt": "國務院新聞辦舉行中外記者見面會。來自本港的神舟二十三號飛行任務乘組航天員黎家盈表示，能代表香港參加國家任務，是全體香港市民的光榮，通過今次飛天之旅，深深感受到，祖國永遠是最溫暖、最堅實的靠山，希望港澳青年抬頭追夢、埋頭努力，一起為祖國、為港澳努力拼搏。 黎家盈表示，在軌駐留的189日，和隊友密切配合，完成出艙活動，及大量的空間科學實驗與應用試驗等任務，其中最深刻是主講「天宮課堂．港澳專場」，以自己的親身經歷點亮更多青少年的航天夢。她又表示，目前仍在恢復期，感覺良好。 她表示，在香港長大、讀書及工作，作為中國人，看到祖國航天事業不斷發展、不斷突破，感到十分驕傲自豪。 編輯：任順熙",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "黎家盈等航天員及航天專家於北京與記者會面交流",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882587-20261223.htm",
-      "publishedAt": "2026-12-23T07:01:15.000Z",
-      "excerpt": "本港航天員黎家盈等航天員及航天專家下午在北京國新辦與記者見面交流。 神舟二十三號載人飛行任務乘組航天員張志遠表示，今年5月24日與朱楊柱、黎家盈搭乘飛船進入天宮空間站，在軌工作6個月，圓滿完成各項任務，並見證中外航天員太空握手的歷史時刻。返回時，自己作為任務指令長，帶領黎家盈和巴基斯坦籍的阿里，於11月30日平安順利返回地球家園。 他表示，任務期間非常榮幸能與香港籍航天員黎家盈在軌工作6個月，亦非常自豪參與首次中外聯合短期飛行任務，返回後的三個星期進行隔離後恢復等相關工作，目前三人身心狀態良好。 巴基斯坦籍航天員阿里表示，自己既是首位進入地球軌道的巴基斯坦航天員，也是全球首位進駐中國空間站的外",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "私隱公署近兩個多月接173宗精準詐騙投訴涉損失2千至150萬",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882586-20261223.htm",
-      "publishedAt": "2026-12-23T07:00:43.000Z",
-      "excerpt": "私隱專員公署表示，由今年10月1日至12月18日，就「精準詐騙」個案共接獲173宗投訴和141宗查詢，涉及金錢損失由約2000元至超過150萬元不等。 私隱專員公署表示，近期環球網絡攻擊風險加劇，留意到多間機構接連發生資料外洩事故，有不法分子涉嫌利用外洩的個人資料進行「精準詐騙」，涉及的行業包括電器零售、家品零售、航空、超級市場等。 公署提醒市民提防騙徒可能利用外洩的個人資料，製作逼真的釣魚訊息或電郵，或冒充相關機構職員或客服，向受外洩事故影響客戶進行「精準詐騙」，例如利用外洩的購物資料或航班資料，訛稱可安排退貨或退款，誘使市民提供銀行戶口號碼、信用卡號碼及密碼，或進行轉賬。 公署呼籲市民，若",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
       "title": "Hong Kong’s Cathay Pacific to further cut fuel surcharges by 18% from January 1",
       "url": "https://www.scmp.com/news/hong-kong/transport/article/3379137/hong-kongs-cathay-pacific-further-cut-fuel-surcharges-18-january-1",
       "publishedAt": "2026-12-23T10:01:53.000Z",
@@ -25053,7 +25089,7 @@
       "title": "Workplace deaths fall by a fifth but families struggle to get compensation: group",
       "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379132/workplace-deaths-fall-fifth-families-struggle-get-compensation-group",
       "publishedAt": "2026-12-23T09:58:12.000Z",
-      "excerpt": "The number of workplace deaths in Hong Kong this year fell by a fifth to 100, according to a labour rights group, which said families of victims were struggling to claim work-related compensation. The Association for the Rights of Industrial Accident Victims said on Wednesday that 54 out of the deat",
+      "excerpt": "The number of workplace deaths in Hong Kong this year fell by a fifth to 100, according to a labour rights group, which said families of victims were struggling to claim work-related compensation. The Association for the Rights of Industrial Accident Victims said on Wednesday that 54 of the deaths w",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },
@@ -25202,6 +25238,22 @@
       "category": "Hong Kong"
     },
     {
+      "title": "流感活躍度持續攀升 市民應盡快接種疫苗 減低重症和死亡風險",
+      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300578.htm",
+      "publishedAt": "2026-12-23T11:13:00.000Z",
+      "excerpt": "衞生署衞生防護中心（中心）今日（十二月二十三日）提醒市民，本港仍然處於流感季節，流感活躍程度自十一月底持續快速上升。仍未接種二○二六／二七年度季節性流感疫苗的人士，特別是孕婦、長者、兒童及長期病患者等高危群組人士，應盡快接種疫苗，以減低因感染流感而出現併發症和死亡的風險。 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 中心總監徐樂堅醫生說：「本港在今年六月下旬進入夏季流感季節，流感活躍程度在九月初達到高峰後曾輕微波動下降，但在十一月底再次快速回升，至今已連續上升四個星期，資料顯示本港已進入冬季流感季節。最新監測數據顯示，呼吸道樣本中季節性流感病毒的每周檢測陽性比率在",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "平安夜及聖誕節特別交通安排",
+      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300594.htm",
+      "publishedAt": "2026-12-23T10:31:39.000Z",
+      "excerpt": "警方今日（十二月二十三日）宣布，為配合聖誕節慶祝活動，將於十二月二十四日至二十五日在港島及九龍實施特別交通安排，呼籲市民應及早規劃行程，並盡量使用公共交通服務。 港島 －－ 甲、道路封閉 第一階段 以下道路將會由十二月二十四日下午二時至十二月二十五日上午五時封閉，禁止所有車輛駛入，直至道路重開為止： － 介乎威靈頓街與雲咸街的德己立街； － 蘭桂坊； － 榮華里； － 和安里； － 介乎雲咸街與德己立街的威靈頓街；及 － 安蘭街。 第二階段 視乎實際情況，以下位於中區的道路或會由十二月二十四日晚上七時至十二月二十五日上午五時封閉，禁止所有車輛駛入，直至道路重開為止： － 介乎畢打街與砵典乍街的",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
       "title": "運輸及物流局局長訪問廣州（附圖）",
       "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300437.htm",
       "publishedAt": "2026-12-23T09:26:00.000Z",
@@ -25342,22 +25394,6 @@
       "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122200444.htm",
       "publishedAt": "2026-12-23T07:00:00.000Z",
       "excerpt": "下稿代香港金融管理局發出︰ 廣東省、深圳市、香港及澳門四地今日（十二月二十三日）共同宣布，深港跨境數據驗證平台（深港平台）與粵澳跨境數據驗證平台（粵澳平台）正式接通，服務全面覆蓋粵港澳大灣區（大灣區）「9+2」所有城市。 &nbsp; 《行政長官2026年施政報告》提出探討優化深港平台，香港金融管理局（金管局）一直就此與大灣區多個部委及監管機構緊密協作，探討擴展平台的覆蓋範圍，進一步促進跨境數據流動，以便利區內企業和個人享用跨境金融與民生服務。 &nbsp; 深港平台投入運作至今使用次數超過60 000次，並獲得銀行積極應用，協助企業和個人完成開戶、匯款及貸款業務等多元驗證場景，以及支援跨境徵",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "香港海關「護航者」行動檢獲約七百二十萬元懷疑冒牌物品（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300271.htm",
-      "publishedAt": "2026-12-23T04:10:00.000Z",
-      "excerpt": "香港海關十一月三十日至十二月十八日一連三周採取代號「護航者」的執法行動，打擊跨境轉運冒牌電子產品活動。行動中，海關偵破八宗相關案件，檢獲約二萬五千件懷疑冒牌貨物，估計市值共約七百二十萬元。 海關透過情報分析及深入調查，於多間本地物流公司及快件中心偵破相關案件。跟進調查後，海關相信檢獲的懷疑冒牌貨物，全部均轉口至海外地區。 海關呼籲消費者應光顧信譽良好的店鋪或網站，以免購入冒牌或侵權物品。物流業界亦應遵守《商品說明條例》的規定，在處理貨物時，如有懷疑，應先向有關商標持有人或其代理商查詢。商戶於採購物品時亦應小心謹慎，售賣冒牌物品屬嚴重罪行，須負上刑責。 海關會繼續加強巡查，並透過情報分析採取執法",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "特區政府節慶安排跨部門工作小組發放最新資訊：聖誕節及元旦假期期間經陸路往返內地的旅客流量預測及有關安排",
-      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300190.htm",
-      "publishedAt": "2026-12-23T03:40:00.000Z",
-      "excerpt": "由政務司司長領導的節慶安排跨部門工作小組今日（十二月二十三日），就今年聖誕節及元旦假期的最新情況及安排，發放以下最新資訊： &nbsp; 今年聖誕節及元旦假期期間（即二○二六年十二月二十四日至二○二六年十二月二十七日及二○二六年十二月三十一日至二○二七年一月三日），入境事務處（入境處）預計約有1 038萬人次（包括香港居民及訪客）經各海、陸、空管制站進出香港。經入境處與深圳出入境邊防檢查總站（邊檢總站）等內地部門協商後，預計約有883萬人次會經各陸路邊境管制站進出香港。預計陸路出境高峰期為十二月二十五日（星期五），出境人次約76.9萬，而入境高峰期為十二月二十七日（星期日），入境人次約74.4",
       "source": "香港政府新聞公報",
       "category": "Hong Kong"
     }

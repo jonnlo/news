@@ -2,31 +2,19 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T08:55:04.360Z",
-  "collectedAt": "2026-12-27T08:55:04.360Z",
+  "generatedAt": "2026-12-27T09:17:31.709Z",
+  "collectedAt": "2026-12-27T09:17:31.709Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 71,
+  "sourcesUpdated": 74,
   "sourceErrors": [
+    {
+      "source": "Hacker News",
+      "error": "HTTP 502"
+    },
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
-    },
-    {
-      "source": "n+1",
-      "error": "Source returned no recognizable stories"
-    },
-    {
-      "source": "Asian Review of Books",
-      "error": "Source returned no recognizable stories"
-    },
-    {
-      "source": "Mekong Review",
-      "error": "fetch failed"
-    },
-    {
-      "source": "Dense Discovery",
-      "error": "Source returned no recognizable stories"
     },
     {
       "source": "香港01",
@@ -221,6 +209,7 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=51061657"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
     },
     {
@@ -390,7 +379,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "WIRED",
@@ -559,7 +548,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Ars Technica",
@@ -728,7 +717,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "MIT Technology Review",
@@ -897,7 +886,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "TechCrunch",
@@ -1066,7 +1055,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Next Web",
@@ -1165,7 +1154,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Slashdot",
@@ -1173,6 +1162,15 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "Debian Anacron Backdoor Discovered In Recent Security Audit",
+          "url": "https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+          "publishedAt": "2026-12-27T08:52:00.000Z",
+          "excerpt": "BleepingComputer reports: Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. The backdoor, tracked as CVE-2026-159651, affects Anacron versions 2.3-46 t",
+          "source": "Slashdot",
+          "category": "Technology",
+          "sourceRole": "community"
+        },
         {
           "title": "How Flock Pushed Its Cameras To 40% of America's Law Enforcement Agencies",
           "url": "https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed",
@@ -1298,18 +1296,9 @@
           "source": "Slashdot",
           "category": "Technology",
           "sourceRole": "community"
-        },
-        {
-          "title": "US Shoppers are Using AI to Shop for Things Online - and Sometimes Even to Pay For Them",
-          "url": "https://entertainment.slashdot.org/story/26/12/22/1952219/us-shoppers-are-using-ai-to-shop-for-things-online---and-sometimes-even-to-pay-for-them?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "publishedAt": "2026-12-24T22:00:00.000Z",
-          "excerpt": "\"Roughly 20% of shoppers surveyed by Salesforce say they are using AI to shop,\" reports CNN, \"up from just 5% last year....\" Consumers are turning to online agents like Meta's Muse, which launched in September, as well as OpenAI's ChatGPT, Anthropic's Claude and AI agents built-in to company website",
-          "source": "Slashdot",
-          "category": "Technology",
-          "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Techmeme",
@@ -1332,7 +1321,7 @@
           "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
           "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
           "publishedAt": "2026-12-27T06:30:45.000Z",
-          "excerpt": "Bloomberg : Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan &nbsp; &mdash;&nbsp; Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institution",
+          "excerpt": "Bloomberg : Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan &nbsp; &mdash;&nbsp; From China's payment systems to Japanese government data, hackers attacked new targets over the holiday we",
           "source": "Techmeme",
           "category": "Technology",
           "sourceUrl": "https://www.techmeme.com/261227/p5#a261227p5",
@@ -1483,7 +1472,7 @@
           "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Engadget",
@@ -1672,7 +1661,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "TechRadar",
@@ -1680,6 +1669,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Unboxed a robot vacuum this Christmas? 6 essential steps before its first clean",
+          "url": "https://www.techradar.com/home/robot-vacuums/got-a-new-robot-vacuum-for-christmas-dont-send-it-out-on-a-run-just-yet-here-are-6-quick-things-to-do-first-for-smarter-snag-free-cleaning",
+          "publishedAt": "2026-12-27T09:00:00.000Z",
+          "excerpt": "Take these simple steps, and your new robovac will soon be making light work of all those Christmas snack crumbs.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
           "url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
@@ -1850,18 +1848,9 @@
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Elon Musk’s 2026 report card — SpaceX and Starlink take off, but Tesla gets a 'C'",
-          "url": "https://www.techradar.com/tech/elon-musks-2026-report-card-spacex-and-starlink-take-off-but-tesla-gets-a-c-amid-an-uncertain-future",
-          "publishedAt": "2026-12-26T14:00:00.000Z",
-          "excerpt": "From catching Starship stages mid-air and clearing major FDA hurdles to winding down the Cybertruck and facing regulatory probes over Grok, we grade every major Elon Musk company on how it performed in 2026.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "9to5Mac",
@@ -2050,7 +2039,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Humanist Review",
@@ -2239,7 +2228,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "It’s Nice That",
@@ -2428,7 +2417,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Fast Company",
@@ -2572,7 +2561,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Creative Bloq",
@@ -2761,7 +2750,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Sidebar",
@@ -2970,7 +2959,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Creative Boom",
@@ -3139,7 +3128,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3308,7 +3297,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Creative Independent",
@@ -3397,7 +3386,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3566,7 +3555,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "A List Apart",
@@ -3735,7 +3724,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Them",
@@ -3924,7 +3913,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4113,7 +4102,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Atlantic",
@@ -4194,19 +4183,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Seriously, Buy a Road Atlas",
-          "url": "https://www.theatlantic.com/technology/2026/12/road-atlas-return/689960/?utm_source=feed",
+          "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+          "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/?utm_source=feed",
           "publishedAt": "2026-12-24T13:00:00.000Z",
-          "excerpt": "Hear me out.",
+          "excerpt": "The tech industry seems convinced that a “handover” is coming.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
         },
         {
-          "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
-          "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/?utm_source=feed",
+          "title": "Seriously, Buy a Road Atlas",
+          "url": "https://www.theatlantic.com/technology/2026/12/road-atlas-return/689960/?utm_source=feed",
           "publishedAt": "2026-12-24T13:00:00.000Z",
-          "excerpt": "The tech industry seems convinced that a “handover” is coming.",
+          "excerpt": "Hear me out.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -4221,19 +4210,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Christianity Is Becoming a Minority Religion",
-          "url": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/?utm_source=feed",
+          "title": "Trusting God Through the Fire",
+          "url": "https://www.theatlantic.com/ideas/2026/12/house-fire-faith-lessons/689888/?utm_source=feed",
           "publishedAt": "2026-12-24T12:00:00.000Z",
-          "excerpt": "That’s not necessarily a bad thing for the faith.",
+          "excerpt": "How our Christian faith saved my family in a trying year",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
         },
         {
-          "title": "Trusting God Through the Fire",
-          "url": "https://www.theatlantic.com/ideas/2026/12/house-fire-faith-lessons/689888/?utm_source=feed",
+          "title": "Christianity Is Becoming a Minority Religion",
+          "url": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/?utm_source=feed",
           "publishedAt": "2026-12-24T12:00:00.000Z",
-          "excerpt": "How our Christian faith saved my family in a trying year",
+          "excerpt": "That’s not necessarily a bad thing for the faith.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -4302,7 +4291,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The New Yorker",
@@ -4482,16 +4471,16 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "A Toymaker Questions a Life Making Nutcrackers, in “The Chimney Sweeper”",
-          "url": "https://www.newyorker.com/culture/the-new-yorker-documentary/a-toymaker-questions-a-life-making-nutcrackers-in-the-chimney-sweeper",
+          "title": "Robert Ryman’s Reality",
+          "url": "https://www.newyorker.com/magazine/2026/12/28/the-real-thing-robert-ryman-art-review",
           "publishedAt": "2026-12-21T11:00:00.000Z",
-          "excerpt": "In Jack Raese’s documentary short, Markus Füchtner runs the family business, making the traditional toys by hand.",
+          "excerpt": "How the unprecious physicality of the artist’s paintings can offer a form of grace.",
           "source": "The New Yorker",
           "category": "Culture",
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Hyperallergic",
@@ -4726,7 +4715,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Vox",
@@ -4915,7 +4904,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5104,7 +5093,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Conversation",
@@ -5273,7 +5262,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Pew Research Center",
@@ -5442,7 +5431,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "404 Media",
@@ -5571,7 +5560,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Undark",
@@ -5670,7 +5659,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5859,7 +5848,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Noema",
@@ -6048,7 +6037,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "n+1",
@@ -6237,8 +6226,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "retained": true,
-      "lastSuccessfulAt": "2026-12-27T08:17:36.307Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Rest of World",
@@ -6343,7 +6331,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Quietus",
@@ -6512,7 +6500,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "BFI",
@@ -6681,7 +6669,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6850,7 +6838,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -7019,7 +7007,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Colossal",
@@ -7208,7 +7196,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Pudding",
@@ -7377,7 +7365,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7546,7 +7534,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7675,8 +7663,7 @@
           "category": "Books"
         }
       ],
-      "retained": true,
-      "lastSuccessfulAt": "2026-12-27T08:17:36.307Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Five Books",
@@ -7845,7 +7832,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Book Marks",
@@ -8014,7 +8001,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "London Review of Books",
@@ -8203,7 +8190,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Millions",
@@ -8372,7 +8359,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Literary Hub",
@@ -8541,7 +8528,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Rumpus",
@@ -8730,7 +8717,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8899,7 +8886,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Electric Literature",
@@ -9068,7 +9055,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Paris Review",
@@ -9157,7 +9144,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Offing",
@@ -9346,7 +9333,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Words Without Borders",
@@ -9535,7 +9522,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Mekong Review",
@@ -9724,8 +9711,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "retained": true,
-      "lastSuccessfulAt": "2026-12-27T08:17:36.307Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "The Marginalian",
@@ -9894,7 +9880,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Daily Nous",
@@ -10063,7 +10049,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Aeon",
@@ -10232,7 +10218,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Psyche",
@@ -10421,7 +10407,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Tricycle",
@@ -10590,7 +10576,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10751,7 +10737,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Kottke",
@@ -10960,7 +10946,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Longreads",
@@ -11169,7 +11155,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Waxy",
@@ -11398,13 +11384,13 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "MetaFilter",
       "category": "Discover",
       "kind": "rss",
-      "count": 10,
+      "count": 9,
       "stories": [
         {
           "title": "Zelda is the Baddie",
@@ -11486,18 +11472,9 @@
           "source": "MetaFilter",
           "category": "Discover",
           "sourceRole": "community"
-        },
-        {
-          "title": "\"We'll only eat the gravlax when we get home at noon\"",
-          "url": "https://www.metafilter.com/215663/Well-only-eat-the-gravlax-when-we-get-home-at-noon",
-          "publishedAt": "2026-12-26T09:08:18.000Z",
-          "excerpt": "Guardian, You be the judge : Michael : My wife, Jane, is a rector, and on Christmas Day it's difficult to time our meals around her services. We usually have a mid-morning salmon gravlax, which is served far too late and ends up unsettling my whole day ... If Jane could think about changing her serv",
-          "source": "MetaFilter",
-          "category": "Discover",
-          "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11686,7 +11663,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Dense Discovery",
@@ -11895,8 +11872,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "retained": true,
-      "lastSuccessfulAt": "2026-12-27T08:17:36.307Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "香港01",
@@ -12075,10 +12051,10 @@
       "count": 20,
       "stories": [
         {
-          "title": "澳洲女子職業足球聯賽 墨爾本城5比0大勝FC悉尼",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/539579/%E6%BE%B3%E6%B4%B2%E5%A5%B3%E5%AD%90%E8%81%B7%E6%A5%AD%E8%B6%B3%E7%90%83%E8%81%AF%E8%B3%BD-%E5%A2%A8%E7%88%BE%E6%9C%AC%E5%9F%8E5%E6%AF%940%E5%A4%A7%E5%8B%9Dfc%E6%82%89%E5%B0%BC",
-          "publishedAt": "2026-12-27T08:33:43.000Z",
-          "excerpt": "【有線新聞】澳洲女子職業足球聯賽，墨爾本城主場5比0大勝FC悉尼。 史托芝一個直線打穿FC悉尼防線，蘿絲芭根傳",
+          "title": "澳洲女子職業足球聯賽 阿德萊德聯2比1反勝中岸水手",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/539603/%E6%BE%B3%E6%B4%B2%E5%A5%B3%E5%AD%90%E8%81%B7%E6%A5%AD%E8%B6%B3%E7%90%83%E8%81%AF%E8%B3%BD-%E9%98%BF%E5%BE%B7%E8%90%8A%E5%BE%B7%E8%81%AF2%E6%AF%941%E5%8F%8D%E5%8B%9D%E4%B8%AD%E5%B2%B8%E6%B0%B4",
+          "publishedAt": "2026-12-27T09:03:22.000Z",
+          "excerpt": "【有線新聞】紅衫阿德萊德聯主場2比1反勝中岸水手。 瑪姬絲單刀中柱，想再起腳就被門將沒收。中岸水手大難不死有後",
           "source": "有線新聞",
           "category": "Hong Kong"
         },
@@ -12119,6 +12095,14 @@
           "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/539588/%E6%97%A5%E6%9C%AC%E5%A4%A7%E9%9B%AA-%E5%8C%97%E6%B5%B7%E9%81%93%E6%9D%B1%E9%83%A8%E8%B7%8C%E8%87%B3%E9%9B%B6%E4%B8%8B32%E5%BA%A6-%E6%9D%B1%E4%BA%AC%E6%9C%80%E4%BD%8E%E8%B2%A01",
           "publishedAt": "2026-12-27T08:16:02.000Z",
           "excerpt": "【有線新聞】受強烈冷空氣影響，日本海沿岸廣泛地區持續下大雪，北海道東部氣溫跌破零下32度，札幌積雪超過50厘米",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "澳洲女子職業足球聯賽 墨爾本城5比0大勝FC悉尼",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/539579/%E6%BE%B3%E6%B4%B2%E5%A5%B3%E5%AD%90%E8%81%B7%E6%A5%AD%E8%B6%B3%E7%90%83%E8%81%AF%E8%B3%BD-%E5%A2%A8%E7%88%BE%E6%9C%AC%E5%9F%8E5%E6%AF%940%E5%A4%A7%E5%8B%9Dfc%E6%82%89%E5%B0%BC",
+          "publishedAt": "2026-12-27T08:03:43.000Z",
+          "excerpt": "【有線新聞】澳洲女子職業足球聯賽，墨爾本城主場5比0大勝FC悉尼。 史托芝一個直線打穿FC悉尼防線，蘿絲芭根傳",
           "source": "有線新聞",
           "category": "Hong Kong"
         },
@@ -12225,17 +12209,9 @@
           "excerpt": "【有線新聞】寒冷天氣警告生效，天文台早上錄得最低溫度8.8度，是入冬以來的最低紀錄。另外強烈季候風信號現正生效",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "家國天下｜劇團九度公演的歷史劇 透過沉浸式體驗帶領觀眾探索大歷史觀下的王朝興衰",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/539516/%E5%AE%B6%E5%9C%8B%E5%A4%A9%E4%B8%8B-%E5%8A%87%E5%9C%98%E4%B9%9D%E5%BA%A6%E5%85%AC%E6%BC%94%E7%9A%84%E6%AD%B7%E5%8F%B2%E5%8A%87-%E9%80%8F%E9%81%8E%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%AB%94",
-          "publishedAt": "2026-12-27T02:03:54.000Z",
-          "excerpt": "【有線新聞】有劇團早前九度公演一齣歷史劇，帶領觀眾探索大歷史觀下的王朝興衰，負責人相信透過情感共嗚有助深化觀眾",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Now 新聞",
@@ -12243,6 +12219,14 @@
       "kind": "nownews",
       "count": 20,
       "stories": [
+        {
+          "title": "天文台早上錄最低8.8度 有運輸業指寒風送凍肉雙手凍僵（劉曼姿報道）",
+          "url": "https://news.now.com/home/local/player?newsId=674670",
+          "publishedAt": "2026-12-27T09:03:32.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "啟德體育園大型卡通IP氣球展覽吸引市民入場",
           "url": "https://news.now.com/home/local/player?newsId=674669",
@@ -12394,17 +12378,9 @@
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "男乘客黃竹坑坐巴士被大頭釘刺傷",
-          "url": "https://news.now.com/home/local/player?newsId=674617",
-          "publishedAt": "2026-12-26T14:12:41.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12573,7 +12549,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12581,6 +12557,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
+          "publishedAt": "2026-12-27T09:09:16.000Z",
+          "excerpt": "洪水橋洪亮路一個車庫早上發生一級火，消防將火救熄後，在車庫內一個貨櫃，發現6個油缸及一批入油工具，懷疑現場是一個非法加油站；至於起火原因仍在調查。 消防處消防隊長徐銘生表示，消防在早上9時22分接報，5分鐘內到達洪亮路的火場，共調派8輛消防車輛和1輛救護車，動用41名消防及救護人員，以及動用一條喉及一隊煙帽隊進行撲救。火警在早上10時03分救熄，消防人員事後在火場旁邊一個40呎貨櫃內，發現油缸和入油工具，懷疑油缸是用作非法燃油轉注。 徐銘生表示，火警中無人需要疏散，但在早上9時52分接獲報案，救護人員在火場外600米，發現一名男子面部熏黑，身上多處燒傷，被送往屯門醫院治理，警方正調查是否與今次",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "天文台發出霜凍警告 明早新界部分內陸地區或出現地面霜",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1882991-20261227.htm",
@@ -12732,17 +12716,9 @@
           "excerpt": "天文台在凌晨3時50分發出的特別天氣提示中指出，本港天氣寒冷，今早市區最低氣溫在9度左右，新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者。 編輯：羅宇光",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "強烈季候風信號取消",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882953-20261227.htm",
-          "publishedAt": "2026-12-26T19:57:30.000Z",
-          "excerpt": "天文台在凌晨3時45分，取消強烈季候風信號。 編輯：羅宇光",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "South China Morning Post",
@@ -12750,6 +12726,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks",
+          "url": "https://www.scmp.com/business/article/3379314/new-property-taxes-roll-out-uk-hong-kong-mainland-investors-face-returns-risks",
+          "publishedAt": "2026-12-27T09:00:06.000Z",
+          "excerpt": "Overseas investors in UK residential property – including buyers from Hong Kong and mainland China – face a wave of tax and regulatory reforms in 2027 and 2028 that analysts warn could further erode returns, particularly in England. Starting April 6, 2027, rental profits in England, Wales and Northe",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
         {
           "title": "Hong Kong rolls out nearly 20 of 30 first-batch AI projects to boost public services",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3379445/hong-kong-rolls-out-nearly-20-30-first-batch-ai-projects-boost-public-services",
@@ -12901,17 +12885,9 @@
           "excerpt": "The number of visitors to Hong Kong on Christmas Eve and Christmas Day increased by 18 per cent from the same period last year, with arrivals from mainland China up by 22 per cent. On Saturday, more than 206,500 inbound trips by non-residents were recorded by 9pm, with mainlanders making 158,707 of ",
           "source": "South China Morning Post",
           "category": "Hong Kong"
-        },
-        {
-          "title": "Driver killed, pedestrian injured in 2 separate accidents on Christmas, Boxing Day",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379377/driver-killed-pedestrian-injured-2-separate-accidents-christmas-boxing-day",
-          "publishedAt": "2026-12-26T03:12:11.000Z",
-          "excerpt": "A driver was killed and a pedestrian injured in two separate road accidents that took place within 12 hours over Christmas Day and Boxing Day. In the first accident, a private car was travelling along Tsing Long Highway towards Yuen Long at 8.22pm on Friday when the 52-year-old driver lost control o",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -13080,7 +13056,7 @@
           "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-27T08:55:04.360Z"
+      "lastSuccessfulAt": "2026-12-27T09:17:31.709Z"
     }
   ],
   "stories": [
@@ -14155,6 +14131,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Debian Anacron Backdoor Discovered In Recent Security Audit",
+      "url": "https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "publishedAt": "2026-12-27T08:52:00.000Z",
+      "excerpt": "BleepingComputer reports: Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. The backdoor, tracked as CVE-2026-159651, affects Anacron versions 2.3-46 t",
+      "source": "Slashdot",
+      "category": "Technology",
+      "sourceRole": "community"
+    },
+    {
       "title": "How Flock Pushed Its Cameras To 40% of America's Law Enforcement Agencies",
       "url": "https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "publishedAt": "2026-12-27T04:52:00.000Z",
@@ -14281,15 +14266,6 @@
       "sourceRole": "community"
     },
     {
-      "title": "US Shoppers are Using AI to Shop for Things Online - and Sometimes Even to Pay For Them",
-      "url": "https://entertainment.slashdot.org/story/26/12/22/1952219/us-shoppers-are-using-ai-to-shop-for-things-online---and-sometimes-even-to-pay-for-them?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "publishedAt": "2026-12-24T22:00:00.000Z",
-      "excerpt": "\"Roughly 20% of shoppers surveyed by Salesforce say they are using AI to shop,\" reports CNN, \"up from just 5% last year....\" Consumers are turning to online agents like Meta's Muse, which launched in September, as well as OpenAI's ChatGPT, Anthropic's Claude and AI agents built-in to company website",
-      "source": "Slashdot",
-      "category": "Technology",
-      "sourceRole": "community"
-    },
-    {
       "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
       "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&smid=url-share",
       "publishedAt": "2026-12-27T07:01:41.000Z",
@@ -14304,7 +14280,7 @@
       "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
       "publishedAt": "2026-12-27T06:30:45.000Z",
-      "excerpt": "Bloomberg : Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan &nbsp; &mdash;&nbsp; Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institution",
+      "excerpt": "Bloomberg : Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan &nbsp; &mdash;&nbsp; From China's payment systems to Japanese government data, hackers attacked new targets over the holiday we",
       "source": "Techmeme",
       "category": "Technology",
       "sourceUrl": "https://www.techmeme.com/261227/p5#a261227p5",
@@ -14635,6 +14611,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Unboxed a robot vacuum this Christmas? 6 essential steps before its first clean",
+      "url": "https://www.techradar.com/home/robot-vacuums/got-a-new-robot-vacuum-for-christmas-dont-send-it-out-on-a-run-just-yet-here-are-6-quick-things-to-do-first-for-smarter-snag-free-cleaning",
+      "publishedAt": "2026-12-27T09:00:00.000Z",
+      "excerpt": "Take these simple steps, and your new robovac will soon be making light work of all those Christmas snack crumbs.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
       "url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
       "publishedAt": "2026-12-27T00:20:00.000Z",
@@ -14801,15 +14786,6 @@
       "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
       "publishedAt": "2026-12-26T14:30:00.000Z",
       "excerpt": "No speakers for your record player? Just record the spinning LPs with your iPhone and GPT-6.3 Astra will take care of the rest.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Elon Musk’s 2026 report card — SpaceX and Starlink take off, but Tesla gets a 'C'",
-      "url": "https://www.techradar.com/tech/elon-musks-2026-report-card-spacex-and-starlink-take-off-but-tesla-gets-a-c-amid-an-uncertain-future",
-      "publishedAt": "2026-12-26T14:00:00.000Z",
-      "excerpt": "From catching Starship stages mid-air and clearing major FDA hurdles to winding down the Cybertruck and facing regulatory probes over Grok, we grade every major Elon Musk company on how it performed in 2026.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -17022,19 +16998,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Seriously, Buy a Road Atlas",
-      "url": "https://www.theatlantic.com/technology/2026/12/road-atlas-return/689960/?utm_source=feed",
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/?utm_source=feed",
       "publishedAt": "2026-12-24T13:00:00.000Z",
-      "excerpt": "Hear me out.",
+      "excerpt": "The tech industry seems convinced that a “handover” is coming.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
     },
     {
-      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
-      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/?utm_source=feed",
+      "title": "Seriously, Buy a Road Atlas",
+      "url": "https://www.theatlantic.com/technology/2026/12/road-atlas-return/689960/?utm_source=feed",
       "publishedAt": "2026-12-24T13:00:00.000Z",
-      "excerpt": "The tech industry seems convinced that a “handover” is coming.",
+      "excerpt": "Hear me out.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -17049,19 +17025,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Christianity Is Becoming a Minority Religion",
-      "url": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/?utm_source=feed",
+      "title": "Trusting God Through the Fire",
+      "url": "https://www.theatlantic.com/ideas/2026/12/house-fire-faith-lessons/689888/?utm_source=feed",
       "publishedAt": "2026-12-24T12:00:00.000Z",
-      "excerpt": "That’s not necessarily a bad thing for the faith.",
+      "excerpt": "How our Christian faith saved my family in a trying year",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
     },
     {
-      "title": "Trusting God Through the Fire",
-      "url": "https://www.theatlantic.com/ideas/2026/12/house-fire-faith-lessons/689888/?utm_source=feed",
+      "title": "Christianity Is Becoming a Minority Religion",
+      "url": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/?utm_source=feed",
       "publishedAt": "2026-12-24T12:00:00.000Z",
-      "excerpt": "How our Christian faith saved my family in a trying year",
+      "excerpt": "That’s not necessarily a bad thing for the faith.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -17301,10 +17277,10 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "A Toymaker Questions a Life Making Nutcrackers, in “The Chimney Sweeper”",
-      "url": "https://www.newyorker.com/culture/the-new-yorker-documentary/a-toymaker-questions-a-life-making-nutcrackers-in-the-chimney-sweeper",
+      "title": "Robert Ryman’s Reality",
+      "url": "https://www.newyorker.com/magazine/2026/12/28/the-real-thing-robert-ryman-art-review",
       "publishedAt": "2026-12-21T11:00:00.000Z",
-      "excerpt": "In Jack Raese’s documentary short, Markus Füchtner runs the family business, making the traditional toys by hand.",
+      "excerpt": "How the unprecious physicality of the artist’s paintings can offer a form of grace.",
       "source": "The New Yorker",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -23925,15 +23901,6 @@
       "sourceRole": "community"
     },
     {
-      "title": "\"We'll only eat the gravlax when we get home at noon\"",
-      "url": "https://www.metafilter.com/215663/Well-only-eat-the-gravlax-when-we-get-home-at-noon",
-      "publishedAt": "2026-12-26T09:08:18.000Z",
-      "excerpt": "Guardian, You be the judge : Michael : My wife, Jane, is a rector, and on Christmas Day it's difficult to time our meals around her services. We usually have a mid-morning salmon gravlax, which is served far too late and ends up unsettling my whole day ... If Jane could think about changing her serv",
-      "source": "MetaFilter",
-      "category": "Discover",
-      "sourceRole": "community"
-    },
-    {
       "title": "The Year Mathematics Changed Forever",
       "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
       "publishedAt": "2026-12-23T15:18:59.000Z",
@@ -24474,10 +24441,10 @@
       "category": "Hong Kong"
     },
     {
-      "title": "澳洲女子職業足球聯賽 墨爾本城5比0大勝FC悉尼",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/539579/%E6%BE%B3%E6%B4%B2%E5%A5%B3%E5%AD%90%E8%81%B7%E6%A5%AD%E8%B6%B3%E7%90%83%E8%81%AF%E8%B3%BD-%E5%A2%A8%E7%88%BE%E6%9C%AC%E5%9F%8E5%E6%AF%940%E5%A4%A7%E5%8B%9Dfc%E6%82%89%E5%B0%BC",
-      "publishedAt": "2026-12-27T08:33:43.000Z",
-      "excerpt": "【有線新聞】澳洲女子職業足球聯賽，墨爾本城主場5比0大勝FC悉尼。 史托芝一個直線打穿FC悉尼防線，蘿絲芭根傳",
+      "title": "澳洲女子職業足球聯賽 阿德萊德聯2比1反勝中岸水手",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/539603/%E6%BE%B3%E6%B4%B2%E5%A5%B3%E5%AD%90%E8%81%B7%E6%A5%AD%E8%B6%B3%E7%90%83%E8%81%AF%E8%B3%BD-%E9%98%BF%E5%BE%B7%E8%90%8A%E5%BE%B7%E8%81%AF2%E6%AF%941%E5%8F%8D%E5%8B%9D%E4%B8%AD%E5%B2%B8%E6%B0%B4",
+      "publishedAt": "2026-12-27T09:03:22.000Z",
+      "excerpt": "【有線新聞】紅衫阿德萊德聯主場2比1反勝中岸水手。 瑪姬絲單刀中柱，想再起腳就被門將沒收。中岸水手大難不死有後",
       "source": "有線新聞",
       "category": "Hong Kong"
     },
@@ -24518,6 +24485,14 @@
       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/539588/%E6%97%A5%E6%9C%AC%E5%A4%A7%E9%9B%AA-%E5%8C%97%E6%B5%B7%E9%81%93%E6%9D%B1%E9%83%A8%E8%B7%8C%E8%87%B3%E9%9B%B6%E4%B8%8B32%E5%BA%A6-%E6%9D%B1%E4%BA%AC%E6%9C%80%E4%BD%8E%E8%B2%A01",
       "publishedAt": "2026-12-27T08:16:02.000Z",
       "excerpt": "【有線新聞】受強烈冷空氣影響，日本海沿岸廣泛地區持續下大雪，北海道東部氣溫跌破零下32度，札幌積雪超過50厘米",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "澳洲女子職業足球聯賽 墨爾本城5比0大勝FC悉尼",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/539579/%E6%BE%B3%E6%B4%B2%E5%A5%B3%E5%AD%90%E8%81%B7%E6%A5%AD%E8%B6%B3%E7%90%83%E8%81%AF%E8%B3%BD-%E5%A2%A8%E7%88%BE%E6%9C%AC%E5%9F%8E5%E6%AF%940%E5%A4%A7%E5%8B%9Dfc%E6%82%89%E5%B0%BC",
+      "publishedAt": "2026-12-27T08:03:43.000Z",
+      "excerpt": "【有線新聞】澳洲女子職業足球聯賽，墨爾本城主場5比0大勝FC悉尼。 史托芝一個直線打穿FC悉尼防線，蘿絲芭根傳",
       "source": "有線新聞",
       "category": "Hong Kong"
     },
@@ -24626,11 +24601,11 @@
       "category": "Hong Kong"
     },
     {
-      "title": "家國天下｜劇團九度公演的歷史劇 透過沉浸式體驗帶領觀眾探索大歷史觀下的王朝興衰",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/539516/%E5%AE%B6%E5%9C%8B%E5%A4%A9%E4%B8%8B-%E5%8A%87%E5%9C%98%E4%B9%9D%E5%BA%A6%E5%85%AC%E6%BC%94%E7%9A%84%E6%AD%B7%E5%8F%B2%E5%8A%87-%E9%80%8F%E9%81%8E%E6%B2%89%E6%B5%B8%E5%BC%8F%E9%AB%94",
-      "publishedAt": "2026-12-27T02:03:54.000Z",
-      "excerpt": "【有線新聞】有劇團早前九度公演一齣歷史劇，帶領觀眾探索大歷史觀下的王朝興衰，負責人相信透過情感共嗚有助深化觀眾",
-      "source": "有線新聞",
+      "title": "天文台早上錄最低8.8度 有運輸業指寒風送凍肉雙手凍僵（劉曼姿報道）",
+      "url": "https://news.now.com/home/local/player?newsId=674670",
+      "publishedAt": "2026-12-27T09:03:32.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
@@ -24781,14 +24756,6 @@
       "title": "中環大館及嘉年華吸引市民 拆禮物日無懼寒風外出遊玩",
       "url": "https://news.now.com/home/local/player?newsId=674618",
       "publishedAt": "2026-12-26T14:22:41.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "男乘客黃竹坑坐巴士被大頭釘刺傷",
-      "url": "https://news.now.com/home/local/player?newsId=674617",
-      "publishedAt": "2026-12-26T14:12:41.000Z",
       "excerpt": "",
       "source": "Now 新聞",
       "category": "Hong Kong"
@@ -24954,6 +24921,14 @@
       "category": "Hong Kong"
     },
     {
+      "title": "洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
+      "publishedAt": "2026-12-27T09:09:16.000Z",
+      "excerpt": "洪水橋洪亮路一個車庫早上發生一級火，消防將火救熄後，在車庫內一個貨櫃，發現6個油缸及一批入油工具，懷疑現場是一個非法加油站；至於起火原因仍在調查。 消防處消防隊長徐銘生表示，消防在早上9時22分接報，5分鐘內到達洪亮路的火場，共調派8輛消防車輛和1輛救護車，動用41名消防及救護人員，以及動用一條喉及一隊煙帽隊進行撲救。火警在早上10時03分救熄，消防人員事後在火場旁邊一個40呎貨櫃內，發現油缸和入油工具，懷疑油缸是用作非法燃油轉注。 徐銘生表示，火警中無人需要疏散，但在早上9時52分接獲報案，救護人員在火場外600米，發現一名男子面部熏黑，身上多處燒傷，被送往屯門醫院治理，警方正調查是否與今次",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "天文台發出霜凍警告 明早新界部分內陸地區或出現地面霜",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882991-20261227.htm",
       "publishedAt": "2026-12-27T08:44:50.000Z",
@@ -25106,11 +25081,11 @@
       "category": "Hong Kong"
     },
     {
-      "title": "強烈季候風信號取消",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882953-20261227.htm",
-      "publishedAt": "2026-12-26T19:57:30.000Z",
-      "excerpt": "天文台在凌晨3時45分，取消強烈季候風信號。 編輯：羅宇光",
-      "source": "香港電台中文本地新聞",
+      "title": "As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks",
+      "url": "https://www.scmp.com/business/article/3379314/new-property-taxes-roll-out-uk-hong-kong-mainland-investors-face-returns-risks",
+      "publishedAt": "2026-12-27T09:00:06.000Z",
+      "excerpt": "Overseas investors in UK residential property – including buyers from Hong Kong and mainland China – face a wave of tax and regulatory reforms in 2027 and 2028 that analysts warn could further erode returns, particularly in England. Starting April 6, 2027, rental profits in England, Wales and Northe",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
@@ -25262,14 +25237,6 @@
       "url": "https://www.scmp.com/news/hong-kong/society/article/3379381/over-331000-visitors-hong-kong-first-2-days-christmas-holiday-18-increase",
       "publishedAt": "2026-12-26T04:40:35.000Z",
       "excerpt": "The number of visitors to Hong Kong on Christmas Eve and Christmas Day increased by 18 per cent from the same period last year, with arrivals from mainland China up by 22 per cent. On Saturday, more than 206,500 inbound trips by non-residents were recorded by 9pm, with mainlanders making 158,707 of ",
-      "source": "South China Morning Post",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "Driver killed, pedestrian injured in 2 separate accidents on Christmas, Boxing Day",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379377/driver-killed-pedestrian-injured-2-separate-accidents-christmas-boxing-day",
-      "publishedAt": "2026-12-26T03:12:11.000Z",
-      "excerpt": "A driver was killed and a pedestrian injured in two separate road accidents that took place within 12 hours over Christmas Day and Boxing Day. In the first accident, a private car was travelling along Tsing Long Highway towards Yuen Long at 8.22pm on Friday when the 52-year-old driver lost control o",
       "source": "South China Morning Post",
       "category": "Hong Kong"
     },

@@ -2,12 +2,16 @@
   "version": 2,
   "collectionMode": "source-led",
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T03:17:40.583Z",
-  "collectedAt": "2026-12-31T03:17:40.583Z",
+  "generatedAt": "2026-12-31T04:17:34.210Z",
+  "collectedAt": "2026-12-31T04:17:34.210Z",
   "timezone": "Asia/Hong_Kong",
   "sourcesChecked": 77,
-  "sourcesUpdated": 75,
+  "sourcesUpdated": 74,
   "sourceErrors": [
+    {
+      "source": "Hacker News",
+      "error": "HTTP 502"
+    },
     {
       "source": "Hyperallergic",
       "error": "HTTP 404"
@@ -205,6 +209,7 @@
           "discussionUrl": "https://news.ycombinator.com/item?id=51118740"
         }
       ],
+      "retained": true,
       "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
     },
     {
@@ -374,7 +379,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "WIRED",
@@ -543,7 +548,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Ars Technica",
@@ -712,7 +717,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "MIT Technology Review",
@@ -881,7 +886,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "TechCrunch",
@@ -1050,7 +1055,7 @@
           "category": "Technology"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Next Web",
@@ -1149,7 +1154,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Slashdot",
@@ -1157,6 +1162,15 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "NIST Issues Guidance On Migrating To Post-Quantum Cryptography",
+          "url": "https://it.slashdot.org/story/26/12/31/0142228/nist-issues-guidance-on-migrating-to-post-quantum-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+          "publishedAt": "2026-12-31T03:30:00.000Z",
+          "excerpt": "An anonymous reader quotes a report from Crypto Briefing: The National Institute of Standards and Technology (NIST) has issued guidance on how organizations should migrate to post-quantum cryptography. The Cybersecurity and Infrastructure Security Agency published the joint statement together with N",
+          "source": "Slashdot",
+          "category": "Technology",
+          "sourceRole": "community"
+        },
         {
           "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
           "url": "https://tech.slashdot.org/story/26/12/30/1815225/artificial-is-the-true-terrifying-sequel-to-the-social-network?utm_source=rss1.0mainlinkanon&utm_medium=feed",
@@ -1282,18 +1296,9 @@
           "source": "Slashdot",
           "category": "Technology",
           "sourceRole": "community"
-        },
-        {
-          "title": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models",
-          "url": "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-          "publishedAt": "2026-12-29T17:00:00.000Z",
-          "excerpt": "Google has confirmed that an attacker stole code from its Gemini 4 Hydrogen and Carbon AI models after exploiting a vulnerability over Christmas. In an SEC filing, parent company Alphabet said it found \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or tr",
-          "source": "Slashdot",
-          "category": "Technology",
-          "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Techmeme",
@@ -1301,6 +1306,28 @@
       "kind": "rss",
       "count": 15,
       "stories": [
+        {
+          "title": "Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food (Achol Arok/The Guardian)",
+          "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+          "publishedAt": "2026-12-31T04:15:01.000Z",
+          "excerpt": "Achol Arok / The Guardian : Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food &nbsp; &mdash;&nbsp; Embattled retailer David Jones pauses gift card and reward points redemption after &lsquo;su",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261230/p38#a261230p38",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
+        {
+          "title": "A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency's authority over prediction markets and on challenging US state regulations (Bloomberg)",
+          "url": "https://www.bloomberg.com/news/features/2026-12-29/trump-s-cftc-chairman-serves-as-prediction-markets-chief-cheerleader?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODU4MjAzNSwiZXhwIjoxNzk5MTg2ODM1LCJhcnRpY2xlSWQiOiJUUVRVR1FSS1YyVFgwMCIsImJjb25uZWN0SWQiOiJBOTI0NjhGNTJFMkE0NDI3ODg1RUIzRTVDNkFCNzMxRSJ9.r2zyDQMFIRXtT1NcLIKkzJ4ICpU0YyviOq_EXVmbgtU&leadSource=article-gifting",
+          "publishedAt": "2026-12-31T03:55:00.000Z",
+          "excerpt": "Bloomberg : A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency's authority over prediction markets and on challenging US state regulations &nbsp; &mdash;&nbsp; Michael Selig wields unprecedented power to reshape how the world trades.&nbsp; As chairman of the CFTC, he's",
+          "source": "Techmeme",
+          "category": "Technology",
+          "sourceUrl": "https://www.techmeme.com/261230/p37#a261230p37",
+          "sourceRole": "curator",
+          "discoveryChannel": "curator:Techmeme"
+        },
         {
           "title": "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei)",
           "url": "https://x.com/darioamodei/status/2138418069097906601",
@@ -1443,31 +1470,9 @@
           "sourceUrl": "https://www.techmeme.com/261230/p24#a261230p24",
           "sourceRole": "curator",
           "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "Sources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development (The Information)",
-          "url": "https://www.theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump",
-          "publishedAt": "2026-12-30T14:25:02.000Z",
-          "excerpt": "The Information : Sources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development &nbsp; &mdash;&nbsp; When Intel CEO Lip-Bu Tan was interviewed on stage last month by investor Gavin Baker, Tan talked about p",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261230/p23#a261230p23",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
-        },
-        {
-          "title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)",
-          "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink",
-          "publishedAt": "2026-12-30T14:10:14.000Z",
-          "excerpt": "Jonathan Weil / Wall Street Journal : How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks &nbsp; &mdash;&nbsp; Circular deals and chip-smuggling probes have made customer names vital, yet company",
-          "source": "Techmeme",
-          "category": "Technology",
-          "sourceUrl": "https://www.techmeme.com/261230/p22#a261230p22",
-          "sourceRole": "curator",
-          "discoveryChannel": "curator:Techmeme"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Engadget",
@@ -1656,7 +1661,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "TechRadar",
@@ -1664,6 +1669,15 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Save big on Fitbits right now, including a lowest-ever price on this year’s trending Google Fitbit Air",
+          "url": "https://www.techradar.com/health-fitness/fitness-trackers/starting-a-new-years-fitness-regimen-save-big-on-fitbits-right-now-including-the-lowest-ever-price-on-this-years-trending-google-fitbit-air",
+          "publishedAt": "2026-12-31T03:37:17.000Z",
+          "excerpt": "Amazon is running some great Fitbit deals in the US and UK, with savings on the Air, Edge and Charge 6.",
+          "source": "TechRadar",
+          "category": "Technology",
+          "sourceRole": "publisher"
+        },
         {
           "title": "Now we've heard everything — tech firms including OpenAI are reportedly hiring witches, psychics and astrologers to help boost their fortunes",
           "url": "https://www.techradar.com/pro/now-weve-heard-everything-tech-firms-including-openai-are-reportedly-hiring-witches-psychics-and-astrologers-to-help-boost-their-fortunes",
@@ -1834,18 +1848,9 @@
           "source": "TechRadar",
           "category": "Technology",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "How to watch 'The Secret Genius of The Traitors' online from anywhere – stream for free",
-          "url": "https://www.techradar.com/how-to-watch-the-secret-genius-of-the-traitors-online",
-          "publishedAt": "2026-12-30T18:00:00.000Z",
-          "excerpt": "Professor Hannah Fry puts trust, betrayal and deception under the microscope. Here's how to watch 'The Secret Genius of the Traitors' online from anywhere, and for free in the UK.",
-          "source": "TechRadar",
-          "category": "Technology",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "9to5Mac",
@@ -2034,7 +2039,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Humanist Review",
@@ -2223,7 +2228,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "It’s Nice That",
@@ -2412,7 +2417,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Fast Company",
@@ -2556,7 +2561,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Creative Bloq",
@@ -2592,19 +2597,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Master how to draw a mouth with these simple steps",
-          "url": "https://www.creativebloq.com/how-to/master-how-to-draw-a-mouth-with-these-simple-steps",
+          "title": "A year in review: 2026 was a strange year to be a digital artist, and AI wasn't the only reason",
+          "url": "https://www.creativebloq.com/news/a-year-in-review-2026-was-a-strange-year-to-be-a-digital-artist-and-ai-wasnt-the-only-reason",
           "publishedAt": "2026-12-30T10:00:00.000Z",
-          "excerpt": "Follow this step-by-step guide to master drawing a mouth.",
+          "excerpt": "From AI-generated briefs and disappearing junior jobs to artists crossing into 3D, it's been a year of big changes for digital creativity.",
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
         },
         {
-          "title": "A year in review: 2026 was a strange year to be a digital artist, and AI wasn't the only reason",
-          "url": "https://www.creativebloq.com/news/a-year-in-review-2026-was-a-strange-year-to-be-a-digital-artist-and-ai-wasnt-the-only-reason",
+          "title": "Master how to draw a mouth with these simple steps",
+          "url": "https://www.creativebloq.com/how-to/master-how-to-draw-a-mouth-with-these-simple-steps",
           "publishedAt": "2026-12-30T10:00:00.000Z",
-          "excerpt": "From AI-generated briefs and disappearing junior jobs to artists crossing into 3D, it's been a year of big changes for digital creativity.",
+          "excerpt": "Follow this step-by-step guide to master drawing a mouth.",
           "source": "Creative Bloq",
           "category": "Design",
           "sourceRole": "publisher"
@@ -2745,7 +2750,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Sidebar",
@@ -2954,7 +2959,7 @@
           "discoveryChannel": "curator:Sidebar"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Creative Boom",
@@ -3123,7 +3128,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Nielsen Norman Group",
@@ -3292,7 +3297,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Creative Independent",
@@ -3381,7 +3386,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Smashing Magazine",
@@ -3550,7 +3555,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "A List Apart",
@@ -3719,7 +3724,7 @@
           "category": "Design"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Them",
@@ -3768,6 +3773,15 @@
           "url": "https://www.them.us/news/nyc-gay-bar-apology-harry-potter-series",
           "publishedAt": "2026-12-30T18:30:19.000Z",
           "excerpt": "This story originally appeared on Out . A New York City queer bar is facing extreme backlash after a bartender played the new HBO Max Harry Potter television series during happy hour. The owners of Phoenix Bar — a fixture of the East Village’s LGBTQ+ nightlife scene — have apologized to their transg",
+          "source": "Them",
+          "category": "Culture",
+          "sourceRole": "publisher"
+        },
+        {
+          "title": "Gay Kiss Receives Homophobic Backlash at Soccer Stadium, Boyfriends Respond",
+          "url": "https://www.them.us/news/gay-kiss-soccer-stadium",
+          "publishedAt": "2026-12-30T18:26:03.000Z",
+          "excerpt": "This story originally appeared on Out . A social media post of a gay couple's kiss at a soccer match in Bilbao, Spain set off fireworks, but not the good kind. \"I posted it like any straight couple might,\" one of the boyfriends told a reporter. \"It's a kiss, we're not having sex.\" Nearly a million p",
           "source": "Them",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -3897,18 +3911,9 @@
           "source": "Them",
           "category": "Culture",
           "sourceRole": "publisher"
-        },
-        {
-          "title": "Americans Not Following the News Is Bad, Well, News for Queer People",
-          "url": "https://www.them.us/news/americans-not-reading-news",
-          "publishedAt": "2026-12-24T16:10:20.000Z",
-          "excerpt": "Extra, extra! We need more people to read all about it. In a new analysis released earlier this week, Pew Research Center found that the number of Americans who read the news daily has fallen a whopping 20 percentage points from 2016, from about 51% to 31%. Of course, that means that this steep dive",
-          "source": "Them",
-          "category": "Culture",
-          "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "New York Magazine (Intelligencer)",
@@ -4097,7 +4102,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Atlantic",
@@ -4124,19 +4129,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
-          "url": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/?utm_source=feed",
+          "title": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
+          "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/?utm_source=feed",
           "publishedAt": "2026-12-30T12:00:00.000Z",
-          "excerpt": "America’s financial health is deteriorating, but at such a slow rate that voters might not notice until it’s too late.",
+          "excerpt": "Prepare to supervise your own AI doppelgänger.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
         },
         {
-          "title": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
-          "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/?utm_source=feed",
+          "title": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
+          "url": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/?utm_source=feed",
           "publishedAt": "2026-12-30T12:00:00.000Z",
-          "excerpt": "Prepare to supervise your own AI doppelgänger.",
+          "excerpt": "America’s financial health is deteriorating, but at such a slow rate that voters might not notice until it’s too late.",
           "source": "The Atlantic",
           "category": "Culture",
           "sourceRole": "publisher"
@@ -4286,7 +4291,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The New Yorker",
@@ -4475,7 +4480,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Hyperallergic",
@@ -4710,7 +4715,7 @@
           "category": "Culture"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Vox",
@@ -4899,7 +4904,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Public Domain Review",
@@ -5088,7 +5093,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Conversation",
@@ -5257,7 +5262,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Pew Research Center",
@@ -5426,7 +5431,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "404 Media",
@@ -5555,7 +5560,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Undark",
@@ -5654,7 +5659,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "JSTOR Daily",
@@ -5843,7 +5848,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Noema",
@@ -6032,7 +6037,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "n+1",
@@ -6221,7 +6226,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Rest of World",
@@ -6326,7 +6331,7 @@
           "category": "Society"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Quietus",
@@ -6495,7 +6500,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "BFI",
@@ -6664,7 +6669,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "MUBI Notebook",
@@ -6833,7 +6838,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Bandcamp Daily",
@@ -7002,7 +7007,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Colossal",
@@ -7191,7 +7196,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Pudding",
@@ -7360,7 +7365,7 @@
           "category": "Arts"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Publishers Weekly",
@@ -7529,7 +7534,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Asian Review of Books",
@@ -7658,7 +7663,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Five Books",
@@ -7827,7 +7832,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Book Marks",
@@ -7996,7 +8001,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "London Review of Books",
@@ -8185,7 +8190,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Millions",
@@ -8354,7 +8359,7 @@
           "category": "Books"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Literary Hub",
@@ -8523,7 +8528,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Rumpus",
@@ -8712,7 +8717,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Poetry Foundation",
@@ -8881,7 +8886,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Electric Literature",
@@ -9050,7 +9055,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Paris Review",
@@ -9139,7 +9144,7 @@
           "category": "Literature"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Offing",
@@ -9328,7 +9333,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Words Without Borders",
@@ -9517,7 +9522,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Mekong Review",
@@ -9706,7 +9711,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "The Marginalian",
@@ -9875,7 +9880,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Daily Nous",
@@ -10044,7 +10049,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Aeon",
@@ -10213,7 +10218,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Psyche",
@@ -10267,19 +10272,19 @@
           "sourceRole": "publisher"
         },
         {
-          "title": "Still attached",
-          "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+          "title": "Afterimages",
+          "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
           "publishedAt": "2026-12-21T11:00:00.000Z",
-          "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+          "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
         },
         {
-          "title": "Afterimages",
-          "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+          "title": "Still attached",
+          "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
           "publishedAt": "2026-12-21T11:00:00.000Z",
-          "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+          "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
           "source": "Psyche",
           "category": "Philosophy",
           "sourceRole": "publisher"
@@ -10402,7 +10407,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Tricycle",
@@ -10571,7 +10576,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Lion’s Roar",
@@ -10732,7 +10737,7 @@
           "category": "Philosophy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Kottke",
@@ -10941,7 +10946,7 @@
           "discoveryChannel": "curator:Kottke"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Longreads",
@@ -11150,7 +11155,7 @@
           "discoveryChannel": "curator:Longreads"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Waxy",
@@ -11379,14 +11384,23 @@
           "discoveryChannel": "curator:Waxy"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "MetaFilter",
       "category": "Discover",
       "kind": "rss",
-      "count": 11,
+      "count": 12,
       "stories": [
+        {
+          "title": "Scientists rush to protect endangered frogs isolated on mountains",
+          "url": "https://www.metafilter.com/215713/Scientists-rush-to-protect-endangered-frogs-isolated-on-mountains",
+          "publishedAt": "2026-12-31T03:32:13.000Z",
+          "excerpt": "Scientists rush to protect endangered frogs isolated on mountains. Scattered across the tips of Far North Queensland's tallest mountains live rare frog species that scientists are hoping to protect.",
+          "source": "MetaFilter",
+          "category": "Discover",
+          "sourceRole": "community"
+        },
         {
           "title": "Psst! There's a few pentagons mixed in",
           "url": "https://www.metafilter.com/215712/Psst-Theres-a-few-pentagons-mixed-in",
@@ -11487,7 +11501,7 @@
           "sourceRole": "community"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Quanta Magazine",
@@ -11676,7 +11690,7 @@
           "sourceRole": "publisher"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Dense Discovery",
@@ -11885,7 +11899,7 @@
           "discoveryChannel": "curator:Dense Discovery"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "香港01",
@@ -12064,6 +12078,14 @@
       "count": 20,
       "stories": [
         {
+          "title": "天文台：本港下午及今晚大致多雲、有陣雨 晚上氣溫開始顯著下降",
+          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/540985/540985",
+          "publishedAt": "2026-12-31T04:05:00.000Z",
+          "excerpt": "【有線新聞】天文台發出特別天氣提示，指本港下午及今晚大致多雲，有一兩陣雨，部分地區能見度頗低。預料一道冷鋒會在",
+          "source": "有線新聞",
+          "category": "Hong Kong"
+        },
+        {
           "title": "中國12月製造業PMI升至49.5 非製造業重返盛衰分界線",
           "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/540961/%E4%B8%AD%E5%9C%8B12%E6%9C%88%E8%A3%BD%E9%80%A0%E6%A5%ADpmi%E5%8D%87%E8%87%B349-5-%E9%9D%9E%E8%A3%BD%E9%80%A0%E6%A5%AD%E9%87%8D%E8%BF%94%E7%9B%9B%E8%A1%B0%E5%88%86%E7%95%8C%E7%B7%9A",
           "publishedAt": "2026-12-31T03:10:04.000Z",
@@ -12214,17 +12236,9 @@
           "excerpt": "【有線新聞】美國總統特朗普與俄羅斯總統普京通電話，討論俄烏戰爭，稱強烈感覺到普京希望結束衝突，實現和平。 俄烏",
           "source": "有線新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "SpaceX擬建「月鏈」LunarLink 通訊服務覆蓋月球及地月空間",
-          "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/540888/spacex%E6%93%AC%E5%BB%BA-%E6%9C%88%E9%8F%88-lunarlink-%E9%80%9A%E8%A8%8A%E6%9C%8D%E5%8B%99%E8%A6%86%E8%93%8B%E6%9C%88%E7%90%83%E5%8F%8A%E5%9C%B0%E6%9C%88%E7%A9%BA%E9%96%93",
-          "publishedAt": "2026-12-30T15:29:51.000Z",
-          "excerpt": "【有線新聞】SpaceX向美國政府提交申請，計劃打造月球版星鏈，在地球與月球之間建立衛星通訊網絡，為月球表面以",
-          "source": "有線新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Now 新聞",
@@ -12232,6 +12246,38 @@
       "kind": "nownews",
       "count": 20,
       "stories": [
+        {
+          "title": "除夕不少市民離境跨年 旅議會：燃油附加費推高高鐵團客(劉曼姿報道)",
+          "url": "https://news.now.com/home/local/player?newsId=675150",
+          "publishedAt": "2026-12-31T04:09:43.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "飛鵝山黑工致命意外 五名雙程證工人違逗留條件還柙候訊",
+          "url": "https://news.now.com/home/local/player?newsId=675144",
+          "publishedAt": "2026-12-31T03:42:37.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "啟德郵輪碼頭營運管理權將易手 有旅客冀改善周邊設施",
+          "url": "https://news.now.com/home/local/player?newsId=675143",
+          "publishedAt": "2026-12-31T03:36:55.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "2026除夕及元旦特別通關安排交通及公共運輸一文睇晒",
+          "url": "https://news.now.com/home/local/player?newsId=674773",
+          "publishedAt": "2026-12-31T03:30:00.000Z",
+          "excerpt": "",
+          "source": "Now 新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "修訂社工守則｜收717份意見書 註冊局：主流意見支持修訂方向",
           "url": "https://news.now.com/home/local/player?newsId=675115",
@@ -12359,41 +12405,9 @@
           "excerpt": "",
           "source": "Now 新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "金管局接獲十多宗網絡安全事故通報 八成涉直接針對銀行系統攻擊",
-          "url": "https://news.now.com/home/local/player?newsId=675069",
-          "publishedAt": "2026-12-30T11:15:26.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "6歲男童感染甲型流感併發腦病變 未有接種流感疫苗 情況危殆",
-          "url": "https://news.now.com/home/local/player?newsId=675068",
-          "publishedAt": "2026-12-30T11:12:26.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "元旦假期將至 深圳各口岸準備應對出入境人流 羅湖口岸除夕通關時間延長至翌日凌晨3時",
-          "url": "https://news.now.com/home/local/player?newsId=675065",
-          "publishedAt": "2026-12-30T10:26:26.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "一錯再錯｜據悉九龍塘站「詐彈」實為鋰電池 日籍留學生疑犯不忿早前電動單車被捕而犯案",
-          "url": "https://news.now.com/home/local/player?newsId=675064",
-          "publishedAt": "2026-12-30T10:09:35.000Z",
-          "excerpt": "",
-          "source": "Now 新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "Hong Kong Free Press",
@@ -12401,6 +12415,14 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Hong Kong social work board claims ‘mainstream’ support for code overhaul despite union pushback",
+          "url": "https://hongkongfp.com/2026/12/31/hong-kong-social-work-board-claims-mainstream-support-for-code-overhaul-despite-union-pushback/",
+          "publishedAt": "2026-12-31T04:05:15.000Z",
+          "excerpt": "Hong Kong’s social work licensing board has said that proposed amendments to its code of practice have been met with “mainstream” approval, citing 60 per cent of consultation submissions in support of the move despite pushback from local social workers. The Social Workers Registration Board released",
+          "source": "Hong Kong Free Press",
+          "category": "Hong Kong"
+        },
         {
           "title": "‘Dune’ to show in China after Dalai Lama spat spoils premiere",
           "url": "https://hongkongfp.com/2026/12/31/dune-to-show-in-china-after-dalai-lama-spat-spoils-premiere/",
@@ -12552,17 +12574,9 @@
           "excerpt": "Taipei issued a rebuke against “false remarks” on Monday after US President Donald Trump reportedly said new chip export controls by Washington will result in a Chinese invasion of Taiwan. Trump said on Sunday he would not sign a bill passed overwhelmingly by the Congress that would tighten chip exp",
           "source": "Hong Kong Free Press",
           "category": "Hong Kong"
-        },
-        {
-          "title": "Nearly a third of Po Pin Chau trail bookings go unused over Christmas weekend despite new penalty system",
-          "url": "https://hongkongfp.com/2026/12/28/nearly-a-third-of-po-pin-chau-trail-bookings-go-unused-over-christmas-weekend-despite-new-penalty-system/",
-          "publishedAt": "2026-12-28T06:01:02.000Z",
-          "excerpt": "Almost 2,000 people have failed to show up for bookings to enter a Sai Kung trail popular among tourists since a penalty system designed to curb no-shows took effect on Christmas Day, accounting for almost a third of all the reservations over the weekend. About 5,530 visitors were expected at Sai Ku",
-          "source": "Hong Kong Free Press",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "香港電台中文本地新聞",
@@ -12570,6 +12584,38 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "運輸署於內地社交平台提醒跨年倒數留意尾班車 不要坐非法黑車",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883506-20261231.htm",
+          "publishedAt": "2026-12-31T04:07:19.000Z",
+          "excerpt": "今日是除夕，運輸署在內地社交平台表示，為迎接歷來最大規模的跨年煙花倒數，公眾應提前計劃行程，預留充足交通時間，選好過關口岸，留意尾班車時間，同時不要坐非法「黑車」，以免冒風險。 運輸署提到，下午起港島和九龍多個地區分階段封路，部分巴士和小巴改道、調整或加強服務，港鐵大部分本地線通宵運行，亦會加密班次。 另外，羅湖口岸延長通關至元旦凌晨3時，東鐵往羅湖尾班車凌晨1時56分由金鐘開出，在維港兩岸看完煙花、於紅館或啟德看完演唱會都可乘搭港鐵。公眾亦可搭港鐵到元朗、天水圍或屯門，分別換乘NB2或NB3巴士到深圳灣口岸，或在上水換乘NB73到皇崗口岸過關。 至於灣仔、太子、油麻地、佐敦以及西九高鐵站外，",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "工廈單位未獲批准改建成迷你倉 業主不遵從清拆令罰款6萬多元",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883501-20261231.htm",
+          "publishedAt": "2026-12-31T03:43:14.000Z",
+          "excerpt": "一名業主不遵從《建築物條例》發出的清拆令及修葺令，昨日在西九龍裁判法院被定罪及判罰款合共68000多元，當中36000多元是因應罪行持續的日數而判處的罰款。 有關個䅁涉及荃灣半山街一幢工業大廈改建成迷你倉單位。有關改建及加建工程未有事先獲屋宇署批准及同意，並阻礙逃生途徑及消防和救援進出途徑，同時影響樓宇的耐火結構。屋宇署根據《建築物條例》向業主發出一張清拆令及一張修葺令，但業主沒有履行法定命令，遭屋宇署檢控。 屋宇署發言人說，違例改建引致阻礙逃生途徑及消防和救援進出途徑，或影響樓宇的耐火結構，可導致嚴重後果，業主必須盡快遵從清拆令及修葺令。對於未有遵從清拆令及修葺令的業主，屋宇署會繼續採取執法",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "粉嶺軍地北村有倉庫起火 消防到場灌救",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883499-20261231.htm",
+          "publishedAt": "2026-12-31T03:37:02.000Z",
+          "excerpt": "粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定。 編輯：譚佩貞",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "芙蓉泌村斜坡倒塌5名被捕非法勞工提堂 案件押後",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883498-20261231.htm",
+          "publishedAt": "2026-12-31T03:34:34.000Z",
+          "excerpt": "飛鵝山芙蓉泌村一幅私人斜坡周一倒塌，一名懷疑非法勞工死亡。警方暫拘捕17人，其中5名持雙程證男子涉嫌違反逗留條件，案件在觀塘裁判法院提堂。 5名福建籍被告，任職地盤工人，年齡介乎47至56歲，暫時毋須答辯。控方指被告以來港工作為目的而非旅遊，違反逗留條件。申請押後案件8星期，以等候警方進一步調查。署理主任裁判官將案件押後至明年2月12日再提堂，又表示各被告缺乏本地聯繫，拒絕各人擔保，需繼續還押候訊。 警方另外拘捕7名外籍家庭傭工，同樣涉嫌違反逗留條件，並以誤殺及僱用不可合法受僱的人罪名，拘捕涉事公司的49歲男董事。 編輯：譚佩貞",
+          "source": "香港電台中文本地新聞",
+          "category": "Hong Kong"
+        },
         {
           "title": "漁護署推出10條特色路線 鼓勵探索漁農業及鄉郊文化",
           "url": "https://news.rthk.hk/rthk/ch/component/k2/1883494-20261231.htm",
@@ -12697,41 +12743,9 @@
           "excerpt": "詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。",
           "source": "香港電台中文本地新聞",
           "category": "Hong Kong"
-        },
-        {
-          "title": "醫管局：瑪麗醫院升降機交付後曾有4宗輕微事故",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883423-20261230.htm",
-          "publishedAt": "2026-12-30T11:43:07.000Z",
-          "excerpt": "瑪麗醫院下月11日起 分階段，將臨床服務遷入新大樓。醫管局指大樓的升降機 月中交付至今，曾有4宗輕微事故，強調運作大致安全和暢順，沒有影響醫院服務。 編輯：龐倩茹",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "土瓜灣炮仗街有單位起火 消防正灌救 約20人疏散",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883429-20261230.htm",
-          "publishedAt": "2026-12-30T11:35:43.000Z",
-          "excerpt": "土瓜灣炮仗街立基大廈一個單位傍晚發生火警，消防出動一條喉及一隊煙帽隊灌救，約20人自行疏散。 消防在傍晚6時41分接報，現場冒出大量濃煙，消防員開喉向起火樓層射水，救護車到場戒備。 編輯：鍾慧儀",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "政府周五起調整骨灰龕位配額 四場地每月共增逾1500個龕位",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883425-20261230.htm",
-          "publishedAt": "2026-12-30T11:00:37.000Z",
-          "excerpt": "食環署宣布，考慮到過往數月市民申請個別骨灰安置所骨灰龕位的需求，以及預期冬季前後需求較大，決定明年一月一日起動態調整個別骨灰安置所每月編配配額，以及為連續三個月申請同一骨灰安置所但未獲成功編配的申請人，增加日後中籤機會，應對未來數月的預期需求。 食環署表示，今年八月推出全新每月編配安排，每月合共提供超過1600個可續期骨灰龕位，涵蓋屯門曾咀靈灰安置所、粉嶺和合石第六期靈灰安置所、柴灣哥連臣角新廈靈灰安置所，以及沙田石門靈灰安置所，以全面取代以往年度編配安排。若申請人未獲成功編配其選定骨灰安置所，食環署會自動為其編配曾咀靈灰安置所的龕位，以確保每名申請者均獲編配一個龕位。申請人可自行決定是否接受",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "六歲男童感染甲型流感併發腦病變 情況危殆",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883419-20261230.htm",
-          "publishedAt": "2026-12-30T10:02:30.000Z",
-          "excerpt": "一名過往健康良好的6歲男童感染甲型流感併發腦病變，現時情況危殆，他未有接種流感疫苗。 患者本月27日出現發燒、肌肉疼痛、疲倦、流鼻水、咳嗽和喉嚨痛，同日被帶到私家診所求醫，翌日因急性聽力受損和暈眩，被帶到伊利沙伯醫院急症室求診，入院後出現步伐不穩和神志紊亂，獲安排在該院的兒童深切治療部留醫。 衞生防護中心初步調查顯示，男童潛伏期內沒有外遊，就讀的學校已於10月舉行外展流感疫苗接種活動，但男童沒有參加，其後亦沒有自行到診所接種疫苗。他的家居接觸者沒有出現病徵。 中心表示，本地及北半球大部分地區的流感活躍程度近日大幅上升，感染流感的機會正在增加，因此接種季節性流感疫苗刻不容緩，呼籲仍未接種流感疫苗",
-          "source": "香港電台中文本地新聞",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "South China Morning Post",
@@ -12739,6 +12753,30 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "Numbers game: the records set in Hong Kong in 2026",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379887/numbers-game-records-set-hong-kong-2026",
+          "publishedAt": "2026-12-31T04:00:17.000Z",
+          "excerpt": "Records were broken in Hong Kong on several fronts this year, from the economy and tourism to extreme weather events intensified by a super El Nino. As 2026 draws to a close, fundraising from new listings in the city is on track to hit a 16-year peak and the number of start-ups has never been higher",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "Police arrest Hong Kong man with HK$4.76 million of suspected drugs in his flat",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379885/police-arrest-hong-kong-man-hk476-million-suspected-drugs-his-flat",
+          "publishedAt": "2026-12-31T03:51:49.000Z",
+          "excerpt": "Hong Kong police have arrested a man on suspicion of trafficking dangerous drugs and seized about HK$4.76 million (US$607,000) worth of illegal narcotics in his Tseung Kwan O flat. The force said on Thursday that officers from Tsuen Wan district special duty squad, following intelligence analysis, a",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "Cold front to sweep Hong Kong overnight on New Year’s Eve, bringing 16-degree Celsius low",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3379882/cold-front-sweep-hong-kong-overnight-new-years-eve-bringing-16-degree-low",
+          "publishedAt": "2026-12-31T03:36:28.000Z",
+          "excerpt": "Hong Kong temperatures are expected to fall noticeably overnight on New Year’s Eve as a cold front sweeps across the coast of southern China, the city’s forecaster has said. The Hong Kong Observatory said on Thursday that the cold front had formed over the northern parts of southern China and was gr",
+          "source": "South China Morning Post",
+          "category": "Hong Kong"
+        },
         {
           "title": "Scent of a city: the incense maker fighting to save Hong Kong’s fading craft",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3379856/scent-city-incense-maker-fighting-save-hong-kongs-fading-craft",
@@ -12874,33 +12912,9 @@
           "excerpt": "Hong Kong has awarded a 10-year contract to run Kai Tak Cruise Terminal to a joint venture between a global port operator and a maritime services heavyweight, setting stricter performance targets for the consortium when it takes over in 2028. The new operator, Hong Kong Cruise Terminal Management Co",
           "source": "South China Morning Post",
           "category": "Hong Kong"
-        },
-        {
-          "title": "Hong Kong prepares for peak number of inbound travellers on Sunday",
-          "url": "https://www.scmp.com/news/hong-kong/transport/article/3379768/hong-kong-prepares-peak-number-inbound-travellers-sunday",
-          "publishedAt": "2026-12-30T04:42:44.000Z",
-          "excerpt": "The number of travellers entering Hong Kong is expected to peak on Sunday afternoon and evening, local authorities have warned as they bolster transport arrangements for people preparing to ring in the new year. An interdepartmental working group on festival arrangements, led by Chief Secretary Eric",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "University student, 28, arrested over Kowloon Tong MTR bomb hoax",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379767/kowloon-tong-station-partly-closed-over-suspicious-luggage-bomb-squad-called",
-          "publishedAt": "2026-12-30T04:35:38.000Z",
-          "excerpt": "A university student has been arrested on suspicion of making a bomb hoax in Hong Kong, after a suitcase containing two large lithium batteries shut parts of Kowloon Tong MTR station for about three hours. According to a police source, a passenger spotted the unattended suitcase near an escalator by",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "The lives Hong Kong lost in 2026",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379762/lives-hong-kong-lost-2026",
-          "publishedAt": "2026-12-30T04:13:30.000Z",
-          "excerpt": "From political heavyweights and outspoken advocates to famous artists, Hong Kong lost more than a dozen well-known figures in 2026. Whether they shaped the city’s institutions, challenged its conventions or defined its culture, their departures leave gaps that are hard to measure – and harder still ",
-          "source": "South China Morning Post",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     },
     {
       "name": "香港政府新聞公報",
@@ -12908,6 +12922,70 @@
       "kind": "rss",
       "count": 20,
       "stories": [
+        {
+          "title": "政府委任禁毒常務委員會主席和委員",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100244.htm",
+          "publishedAt": "2026-12-31T04:00:00.000Z",
+          "excerpt": "政府今日（十二月三十一日）宣布，行政長官委任吳守基接替李國棟醫生出任禁毒常務委員會（禁常會）主席，並委任陳國基博士、陳國齡醫生、陳少棠和彭穎生為新委員。此外，15名委員獲再度委任。 &nbsp; 主席、所有新委員和獲再度委任的委員任期為兩年，由二○二七年一月一日起至二○二八年十二月三十一日止。 &nbsp; 就禁常會主席及委員的委任，保安局局長鄧炳強說：「吳守基是香港商界人士，他在體育界、文化藝術界、慈善服務及不同政府諮詢委員會中擔任多項要職，經驗豐富。吳先生於過去兩年出任禁常會禁毒教育及宣傳小組委員會（小組委員會）主席，他帶領小組委員會舉辦多項受歡迎的禁毒教育及宣傳活動，成功將禁毒訊息帶入社",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "政府委任兒童事務委員會委員",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100202.htm",
+          "publishedAt": "2026-12-31T04:00:00.000Z",
+          "excerpt": "政府今日（十二月三十一日）宣布委任兒童事務委員會四名新非官方委員，分別為賴翠茵、李非凡、麥潤芸和葉鍁婷。他們的任期於二○二七年一月一日生效，為期兩年。 &nbsp; 政務司司長兼兒童事務委員會主席陳國基歡迎上述委任，並期待與他們緊密合作，就兒童發展及福祉的相關議題提供寶貴意見，攜手促進兒童健康成長，共建關愛兒童的共融社會。 &nbsp; 兒童事務委員會於二○一八年六月一日成立，主要就有關兒童發展及成長的事宜制定政策、訂定策略及工作優次，並監察有關政策及服務的實施情況，以及推廣兒童權利及資助公眾教育項目計劃等。 &nbsp; 由二○二七年一月一日起的委員會成員名單如下： 主席 &mdash;&m",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "政府委任香港演藝學院校董會成員",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100186.htm",
+          "publishedAt": "2026-12-31T04:00:00.000Z",
+          "excerpt": "政府今日（十二月三十一日）宣布，行政長官委任鄺美雲、林琳和楊焯興為香港演藝學院校董會新成員；同時再度委任高志森為香港演藝學院校董會成員。上述委任為期兩年，由二○二七年一月一日至二○二八年十二月三十一日止。 文化體育及旅遊局（文體旅局）發言人歡迎三名新成員加入校董會，並期待獲再度委任的成員繼續向校董會提供寶貴意見。 由二○二七年一月一日起，香港演藝學院校董會的成員名單如下： 黃汝榮（主席） 任達榮（副主席） 陳遠秀（司庫） 高志森 鄺美雲 林琳 李曠怡 梁蘊莊 伍婉婷 鄧宛霞博士 黃詩岸 胡偉成 楊焯興 劉燕玲教授（教職員代表） 姚桑琳教授（教職員代表） 文化體育及旅遊局局長或其代表 教育局局長",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "政府公布藝術發展諮詢委員會任命",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100184.htm",
+          "publishedAt": "2026-12-31T04:00:00.000Z",
+          "excerpt": "文化體育及旅遊局（文體旅局）今日（十二月三十一日）公布，委任楊偉誠教授為新一屆藝術發展諮詢委員會（藝諮會）主席和區君儀為藝諮會副主席。文體旅局亦公布再度委任和新委任的藝諮會成員。新一屆委員會的任期為兩年，由二○二七年一月一日至二○二八年十二月三十一日。 ​藝諮會新一屆委員名單如下： 主席 －－ 楊偉誠教授 副主席 －－－ 區君儀 委員 －－ 鄭泳舜 方圓明 馮英偉 何聞達 林凱琪 林詩棋 劉文邦 梁寶華教授 吳傑莊博士 蘇彰德教授 孫康喬 黃光耀 嚴徐玉珊 當然委員 －－－－ 文化體育及旅遊局代表 康樂及文化事務署代表 香港藝術發展局代表 文體旅局局長羅淑佩表示：「再度獲委任和新獲委任的成員均",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "政府委任新一屆非物質文化遺產諮詢委員會",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100182.htm",
+          "publishedAt": "2026-12-31T04:00:00.000Z",
+          "excerpt": "文化體育及旅遊局（文體旅局）今日（十二月三十一日）公布新一屆非物質文化遺產（非遺）諮詢委員會及其下兩個專責委員會（非遺資助計劃委員會及非遺項目委員會）的任命，包括委任莫家豪教授為非遺諮詢委員會主席，以及分別委任譚家齊教授和彭淑敏博士為非遺資助計劃委員會和非遺項目委員會主席。所有任期均為兩年，由二○二七年一月一日至二○二八年十二月三十一日。 非遺諮詢委員會及其專責委員會由本地學者、專家和社區人士組成，就非遺的研究、保存、推廣和傳承等向香港特別行政區（特區）政府提供意見。 文體旅局發言人感謝非遺諮詢委員會及兩個專責委員會即將完成任期的主席及各委員在任內的貢獻和支持。 ​新一屆非遺諮詢委員會的成員名",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "粉嶺火警特別通知",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100314.htm",
+          "publishedAt": "2026-12-31T03:40:00.000Z",
+          "excerpt": "​電台及電視台當值宣布員注意，請盡快播出以下信息，並適時重播： ​消防處今日（十二月三十一日）上午十時五十八分接獲報告，指粉嶺軍地北村一個貨倉發生火警。消防人員正進行滅火行動。 如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定。",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "保育歷史建築基金公眾參與項目資助計劃批出四個新項目",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100278.htm",
+          "publishedAt": "2026-12-31T03:30:00.000Z",
+          "excerpt": "發展局今日（十二月三十一日）公布，保育歷史建築基金新一輪（第二期第二輪）公眾參與項目資助計劃批出四個項目，涉及金額共約800萬元。 四個獲資助項目以「區區好去處：香港的歷史建築」、「透過歷史建築說好香港故事」和「歷史建築與香港日常：健康、衞生、社會服務」為主題，將分別透過各種活動提升公眾對中上環的公共衞生歷史建築、太平山區的歷史建築、跑馬地民居與宗教建築，以及環沙頭角海鄉村教育場所的認識。 第二期公眾參與項目資助計劃共收到27份申請，保育歷史建築諮詢委員會審議所有申請後，向發展局建議資助其中四個項目。每個獲資助項目的資助額上限為200萬元，獲批四個項目的公眾參與活動預期於二○二七年第二季起陸續",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
+        {
+          "title": "​大埔海濱公園的香港回歸紀念塔暫停開放",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100228.htm",
+          "publishedAt": "2026-12-31T03:30:00.000Z",
+          "excerpt": "康樂及文化事務署今日（十二月三十一日）宣布，大埔海濱公園的香港回歸紀念塔將由明年一月五日至六月十五日暫停開放，以進行維修工程。",
+          "source": "香港政府新聞公報",
+          "category": "Hong Kong"
+        },
         {
           "title": "政府歡迎保險業監管局程序覆檢委員會發表周年報告",
           "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123000414.htm",
@@ -13003,73 +13081,9 @@
           "excerpt": "漁農自然護理署（漁護署）今日（十二月三十一日）正式推出十條「食・玩・買・學」特色路線，並聯同新界鄉議局舉辦「漁農十色・山海同遊」設計及創作比賽，鼓勵市民及旅客上山下海，探索香港漁農業、自然生態和鄉郊文化多姿多彩的一面。 十條特色路線分布於全港不同地區，涵蓋休閒漁業及農業、自然生態、鄉郊文化和本地漁農美食等元素，並按主題分為「文化美食」、「自然景致」及「季節專線」三個類別。每條路線均以「食・玩・買・學」為核心概念，將本地漁農業活動與周邊特色景點串連，讓遊人品嚐地道美食、參與特色活動、選購本地漁農產品，並從體驗中認識香港漁農業及自然生態。 漁護署發言人表示：「香港除了繁華的都市面貌，亦擁有豐富的漁",
           "source": "香港政府新聞公報",
           "category": "Hong Kong"
-        },
-        {
-          "title": "教育局局長在雲南參與教師專業交流活動（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000262.htm",
-          "publishedAt": "2026-12-30T13:20:00.000Z",
-          "excerpt": "教育局局長蔡若蓮博士今日（十二月三十日）與約80位來自香港不同中學、小學、幼稚園及特殊學校的校長和教師組成的代表團，在雲南大理參加國家教育部主辦的第31屆華夏園丁活動，並參與會旗交接儀式，象徵下一屆華夏園丁活動將於二○二七年由香港舉辦。 蔡若蓮博士致辭時感謝教育部對香港的信任及支持。她指出二○二七年適逢香港回歸祖國30周年，是「一國兩制」行穩致遠的重要里程碑，教育局將全力以赴做好籌備工作，讓海內外華人教育工作者通過這個重要平台交流教育理念、分享教學經驗、增進同胞情誼。 「30年來，在『一國兩制』的堅實保障下，香港充分發揮背靠祖國、聯通世界的獨特優勢。我們不單擁有良好的教育基建，更具有優質高度國",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "入境事務處舉行入境事務處青少年領袖團大會操暨隊員晉升典禮2026（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000607.htm",
-          "publishedAt": "2026-12-30T12:57:00.000Z",
-          "excerpt": "入境事務處（入境處）今日（十二月三十日）於屯門入境事務學院舉行入境事務處青少年領袖團（領袖團）大會操暨隊員晉升典禮2026。 是次大會操共有148名領袖團隊員參與，包括來自22間中學的中一至中六學生及就讀大專院校的隊員。領袖團總監鄭錦鐘博士擔任大會操的檢閱官並主持隊員的晉升典禮。入境處處長郭俊峯、領袖團顧問委員會委員，以及各會員學校的代表亦有出席並見證儀式。 為迎接香港特別行政區成立30周年，領袖團儀仗隊及會操隊伍以步操動作拼砌出數字「29」轉為「30」及轉動的風車圖案，祝願香港憑藉「一國兩制」下「背靠祖國、聯通世界」的獨特優勢，持續在各個領域發展，生生不息。此外，儀仗隊亦以無口令花式步操，拼",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "食環署完成「翡翠行動」第二階段專項聯合巡查",
-          "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000560.htm",
-          "publishedAt": "2026-12-30T11:00:00.000Z",
-          "excerpt": "食物環境衞生署（食環署）自十二月十四日起展開第二階段「翡翠行動」，加強巡查食物業處所，以進一步提高食物業界良好衞生意識，保障食物安全。食環署發言人今日（十二月三十日）表示，行動已順利完成。&nbsp; 承接首階段「翡翠行動」的成效，食環署食物安全中心（食安中心）及環境衞生部在第二階段聯合執法行動中，繼續按風險為本原則，突擊巡查全港各區較高風險的食物業處所。行動期間，衞生督察嚴格檢視食物業處所的食物貯存、處理程序和環境衞生情況，重點檢查食物的存放溫度是否符合規定，以及生熟食物有否妥善分開存放和處理，以防交叉污染。衞生督察亦提醒食物處理人員確保個人衞生，在處理食物前後必須徹底清潔雙手，並向業界派發",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "立法會內務委員會、財務委員會及其轄下小組委員會選出主席及副主席",
-          "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000551.htm",
-          "publishedAt": "2026-12-30T10:43:00.000Z",
-          "excerpt": "下稿代立法會秘書處發出： 立法會內務委員會、財務委員會及其轄下人事編制小組委員會和工務小組委員會，在二○二七年會期正副主席職位的提名期，已於今日（十二月三十日）下午五時結束。 上述各委員會和小組委員會的主席及副主席職位，各只有一&zwj;項有效提名。結果如下： &nbsp; &nbsp; 主席 副主席 內務委員會 陳振英 何君堯 財務委員會 吳永嘉 陳克勤 人事編制小組委員會 周浩鼎 陳家珮 工務小組委員會 陳紹雄 李惟宏 &nbsp;",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "匈牙利和波蘭部分地區禽肉及禽類產品暫停進口",
-          "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000490.htm",
-          "publishedAt": "2026-12-30T10:37:00.000Z",
-          "excerpt": "食物環境衞生署食物安全中心（中心）今日（十二月三十日）宣布，因應匈牙利農業部和世界動物衞生組織分別通報，指匈牙利亞斯&mdash;瑙吉孔&mdash;索爾諾克州和波蘭大波蘭省Szamotuły區爆發高致病性H5N1禽流感，中心即時指示業界暫停從上述地區進口禽肉及禽類產品（包括禽蛋），以保障本港公眾健康。&nbsp; 中心發言人說，香港目前與匈牙利只建立禽肉進口機制，並無禽蛋進口機制。根據政府統計處的資料，本港今年首九個月從匈牙利進口約三百六十公噸冰鮮和冷藏禽肉，以及從波蘭進口約一千九百公噸冷藏禽肉。&nbsp; 發言人說：「中心已就事件聯絡匈牙利和波蘭當局，並會繼續密切留意世界動物衞生組織及有",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "政府公布委任亞太經合組織商貿諮詢理事會中國香港代表",
-          "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000386.htm",
-          "publishedAt": "2026-12-30T10:00:00.000Z",
-          "excerpt": "​ 政府今日（十二月三十日）公布，行政長官分別再度委任禤惠儀和高鼎國為亞太區經濟合作組織（亞太經合組織）商貿諮詢理事會（理事會）的中國香港代表和替補代表，並同時委任羅正杰為替補代表，任期兩年，由二○二七年一月一日起生效。 與此同時，馮裕鈞將卸任理事會的中國香港替補代表。 商務及經濟發展局局長丘應樺說：「我衷心感謝禤惠儀和高鼎國繼續服務理事會，以及羅正杰接受任命為中國香港替補代表。我深信他們豐富的經驗、領導才幹和敏銳的市場觸覺，定能進一步推動理事會的工作，為亞太區的經濟發展帶來裨益。另外，我十分感謝馮裕鈞出任理事會中國香港替補代表期間對有關工作的寶貴支持。」 禤惠儀是渣打銀行（香港）有限公司香港",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "三間專營巴士營辦商路線一月三日起調整票價",
-          "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000196.htm",
-          "publishedAt": "2026-12-30T10:00:00.000Z",
-          "excerpt": "運輸署今日（十二月三十日）提醒市民，九龍巴士（一九三三）有限公司、城巴有限公司（市區及新界巴士網絡專營權）及新大嶼山巴士（1973）有限公司營辦的專營巴士路線，將於二○二七年一月三日（星期日）起調整票價。 營辦商已陸續在各巴士站、巴士總站及公共運輸交匯處張貼通告，通知乘客票價調整的安排。市民亦可瀏覽運輸署網頁（ www.td.gov.hk ）或各營辦商網頁（ www.kmb.hk 、 www.citybus.com.hk 及 www.nlb.com.hk ）查閱個別路線的新票價。",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
-        },
-        {
-          "title": "食環署動態調整每月編配骨灰龕位的額度及優化抽籤安排",
-          "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000515.htm",
-          "publishedAt": "2026-12-30T09:50:00.000Z",
-          "excerpt": "食物環境衞生署（食環署）今日（十二月三十日）宣布，考慮到過往數月市民申請個別骨灰安置所骨灰龕位的需求，以及預期冬季前後較大的需求，決定由二○二七年一月一日起動態調整個別骨灰安置所每月編配配額，以及為連續三個月申請同一骨灰安置所但未獲成功編配的申請人增加日後中籤機會，以應對未來數月的預期需求。 &nbsp; 食環署發言人表示：「部門今年八月推出全新每月編配安排，每月合共提供超過1 600個可續期骨灰龕位，涵蓋屯門曾咀靈灰安置所、粉嶺和合石第六期靈灰安置所、柴灣哥連臣角新廈靈灰安置所，以及沙田石門靈灰安置所，以全面取代以往年度編配安排。若申請人未獲成功編配其選定骨灰安置所，食環署會自動為其編配曾咀",
-          "source": "香港政府新聞公報",
-          "category": "Hong Kong"
         }
       ],
-      "lastSuccessfulAt": "2026-12-31T03:17:40.583Z"
+      "lastSuccessfulAt": "2026-12-31T04:17:34.210Z"
     }
   ],
   "stories": [
@@ -14144,6 +14158,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "NIST Issues Guidance On Migrating To Post-Quantum Cryptography",
+      "url": "https://it.slashdot.org/story/26/12/31/0142228/nist-issues-guidance-on-migrating-to-post-quantum-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "publishedAt": "2026-12-31T03:30:00.000Z",
+      "excerpt": "An anonymous reader quotes a report from Crypto Briefing: The National Institute of Standards and Technology (NIST) has issued guidance on how organizations should migrate to post-quantum cryptography. The Cybersecurity and Infrastructure Security Agency published the joint statement together with N",
+      "source": "Slashdot",
+      "category": "Technology",
+      "sourceRole": "community"
+    },
+    {
       "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
       "url": "https://tech.slashdot.org/story/26/12/30/1815225/artificial-is-the-true-terrifying-sequel-to-the-social-network?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "publishedAt": "2026-12-31T00:00:00.000Z",
@@ -14270,13 +14293,26 @@
       "sourceRole": "community"
     },
     {
-      "title": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models",
-      "url": "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "publishedAt": "2026-12-29T17:00:00.000Z",
-      "excerpt": "Google has confirmed that an attacker stole code from its Gemini 4 Hydrogen and Carbon AI models after exploiting a vulnerability over Christmas. In an SEC filing, parent company Alphabet said it found \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or tr",
-      "source": "Slashdot",
+      "title": "Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food (Achol Arok/The Guardian)",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+      "publishedAt": "2026-12-31T04:15:01.000Z",
+      "excerpt": "Achol Arok / The Guardian : Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food &nbsp; &mdash;&nbsp; Embattled retailer David Jones pauses gift card and reward points redemption after &lsquo;su",
+      "source": "Techmeme",
       "category": "Technology",
-      "sourceRole": "community"
+      "sourceUrl": "https://www.techmeme.com/261230/p38#a261230p38",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
+    },
+    {
+      "title": "A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency's authority over prediction markets and on challenging US state regulations (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/features/2026-12-29/trump-s-cftc-chairman-serves-as-prediction-markets-chief-cheerleader?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODU4MjAzNSwiZXhwIjoxNzk5MTg2ODM1LCJhcnRpY2xlSWQiOiJUUVRVR1FSS1YyVFgwMCIsImJjb25uZWN0SWQiOiJBOTI0NjhGNTJFMkE0NDI3ODg1RUIzRTVDNkFCNzMxRSJ9.r2zyDQMFIRXtT1NcLIKkzJ4ICpU0YyviOq_EXVmbgtU&leadSource=article-gifting",
+      "publishedAt": "2026-12-31T03:55:00.000Z",
+      "excerpt": "Bloomberg : A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency's authority over prediction markets and on challenging US state regulations &nbsp; &mdash;&nbsp; Michael Selig wields unprecedented power to reshape how the world trades.&nbsp; As chairman of the CFTC, he's",
+      "source": "Techmeme",
+      "category": "Technology",
+      "sourceUrl": "https://www.techmeme.com/261230/p37#a261230p37",
+      "sourceRole": "curator",
+      "discoveryChannel": "curator:Techmeme"
     },
     {
       "title": "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei)",
@@ -14418,28 +14454,6 @@
       "source": "Techmeme",
       "category": "Technology",
       "sourceUrl": "https://www.techmeme.com/261230/p24#a261230p24",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "Sources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development (The Information)",
-      "url": "https://www.theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump",
-      "publishedAt": "2026-12-30T14:25:02.000Z",
-      "excerpt": "The Information : Sources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development &nbsp; &mdash;&nbsp; When Intel CEO Lip-Bu Tan was interviewed on stage last month by investor Gavin Baker, Tan talked about p",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261230/p23#a261230p23",
-      "sourceRole": "curator",
-      "discoveryChannel": "curator:Techmeme"
-    },
-    {
-      "title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)",
-      "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink",
-      "publishedAt": "2026-12-30T14:10:14.000Z",
-      "excerpt": "Jonathan Weil / Wall Street Journal : How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks &nbsp; &mdash;&nbsp; Circular deals and chip-smuggling probes have made customer names vital, yet company",
-      "source": "Techmeme",
-      "category": "Technology",
-      "sourceUrl": "https://www.techmeme.com/261230/p22#a261230p22",
       "sourceRole": "curator",
       "discoveryChannel": "curator:Techmeme"
     },
@@ -14624,6 +14638,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Save big on Fitbits right now, including a lowest-ever price on this year’s trending Google Fitbit Air",
+      "url": "https://www.techradar.com/health-fitness/fitness-trackers/starting-a-new-years-fitness-regimen-save-big-on-fitbits-right-now-including-the-lowest-ever-price-on-this-years-trending-google-fitbit-air",
+      "publishedAt": "2026-12-31T03:37:17.000Z",
+      "excerpt": "Amazon is running some great Fitbit deals in the US and UK, with savings on the Air, Edge and Charge 6.",
+      "source": "TechRadar",
+      "category": "Technology",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Now we've heard everything — tech firms including OpenAI are reportedly hiring witches, psychics and astrologers to help boost their fortunes",
       "url": "https://www.techradar.com/pro/now-weve-heard-everything-tech-firms-including-openai-are-reportedly-hiring-witches-psychics-and-astrologers-to-help-boost-their-fortunes",
       "publishedAt": "2026-12-31T02:05:00.000Z",
@@ -14790,15 +14813,6 @@
       "url": "https://www.techradar.com/phones/robots-trypophobia-and-trump-2026-was-a-mix-of-weird-and-wonderful-phones-here-are-5-of-the-strangest-ranked",
       "publishedAt": "2026-12-30T18:00:00.000Z",
       "excerpt": "I've ranked the 5 weirdest smartphones of 2026, from the Honor Robot Phone to the Trump Mobile T1.",
-      "source": "TechRadar",
-      "category": "Technology",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "How to watch 'The Secret Genius of The Traitors' online from anywhere – stream for free",
-      "url": "https://www.techradar.com/how-to-watch-the-secret-genius-of-the-traitors-online",
-      "publishedAt": "2026-12-30T18:00:00.000Z",
-      "excerpt": "Professor Hannah Fry puts trust, betrayal and deception under the microscope. Here's how to watch 'The Secret Genius of the Traitors' online from anywhere, and for free in the UK.",
       "source": "TechRadar",
       "category": "Technology",
       "sourceRole": "publisher"
@@ -15506,19 +15520,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Master how to draw a mouth with these simple steps",
-      "url": "https://www.creativebloq.com/how-to/master-how-to-draw-a-mouth-with-these-simple-steps",
+      "title": "A year in review: 2026 was a strange year to be a digital artist, and AI wasn't the only reason",
+      "url": "https://www.creativebloq.com/news/a-year-in-review-2026-was-a-strange-year-to-be-a-digital-artist-and-ai-wasnt-the-only-reason",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "excerpt": "Follow this step-by-step guide to master drawing a mouth.",
+      "excerpt": "From AI-generated briefs and disappearing junior jobs to artists crossing into 3D, it's been a year of big changes for digital creativity.",
       "source": "Creative Bloq",
       "category": "Design",
       "sourceRole": "publisher"
     },
     {
-      "title": "A year in review: 2026 was a strange year to be a digital artist, and AI wasn't the only reason",
-      "url": "https://www.creativebloq.com/news/a-year-in-review-2026-was-a-strange-year-to-be-a-digital-artist-and-ai-wasnt-the-only-reason",
+      "title": "Master how to draw a mouth with these simple steps",
+      "url": "https://www.creativebloq.com/how-to/master-how-to-draw-a-mouth-with-these-simple-steps",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "excerpt": "From AI-generated briefs and disappearing junior jobs to artists crossing into 3D, it's been a year of big changes for digital creativity.",
+      "excerpt": "Follow this step-by-step guide to master drawing a mouth.",
       "source": "Creative Bloq",
       "category": "Design",
       "sourceRole": "publisher"
@@ -16624,6 +16638,15 @@
       "sourceRole": "publisher"
     },
     {
+      "title": "Gay Kiss Receives Homophobic Backlash at Soccer Stadium, Boyfriends Respond",
+      "url": "https://www.them.us/news/gay-kiss-soccer-stadium",
+      "publishedAt": "2026-12-30T18:26:03.000Z",
+      "excerpt": "This story originally appeared on Out . A social media post of a gay couple's kiss at a soccer match in Bilbao, Spain set off fireworks, but not the good kind. \"I posted it like any straight couple might,\" one of the boyfriends told a reporter. \"It's a kiss, we're not having sex.\" Nearly a million p",
+      "source": "Them",
+      "category": "Culture",
+      "sourceRole": "publisher"
+    },
+    {
       "title": "Pose Star Angelica Ross Calls Gay Harry Potter Fans “Overgrown Twinks”",
       "url": "https://www.them.us/entertainment/celebrity/angelica-ross-gay-harry-potter",
       "publishedAt": "2026-12-30T14:46:51.000Z",
@@ -16745,15 +16768,6 @@
       "url": "https://www.them.us/politics/nancy-mace-compliment-makeup-trans",
       "publishedAt": "2026-12-24T16:23:26.000Z",
       "excerpt": "This story originally appeared on The Advocate . For once, outgoing U.S. Rep. Nancy Mace found something nice to say about a member of the transgender community. If only she could have left it at that. Mace, a Republican from South Carolina who is leaving Congress after an unsuccessful gubernatorial",
-      "source": "Them",
-      "category": "Culture",
-      "sourceRole": "publisher"
-    },
-    {
-      "title": "Americans Not Following the News Is Bad, Well, News for Queer People",
-      "url": "https://www.them.us/news/americans-not-reading-news",
-      "publishedAt": "2026-12-24T16:10:20.000Z",
-      "excerpt": "Extra, extra! We need more people to read all about it. In a new analysis released earlier this week, Pew Research Center found that the number of Americans who read the news daily has fallen a whopping 20 percentage points from 2016, from about 51% to 31%. Of course, that means that this steep dive",
       "source": "Them",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -16957,19 +16971,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
-      "url": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/?utm_source=feed",
+      "title": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
+      "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/?utm_source=feed",
       "publishedAt": "2026-12-30T12:00:00.000Z",
-      "excerpt": "America’s financial health is deteriorating, but at such a slow rate that voters might not notice until it’s too late.",
+      "excerpt": "Prepare to supervise your own AI doppelgänger.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
     },
     {
-      "title": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
-      "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/?utm_source=feed",
+      "title": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
+      "url": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/?utm_source=feed",
       "publishedAt": "2026-12-30T12:00:00.000Z",
-      "excerpt": "Prepare to supervise your own AI doppelgänger.",
+      "excerpt": "America’s financial health is deteriorating, but at such a slow rate that voters might not notice until it’s too late.",
       "source": "The Atlantic",
       "category": "Culture",
       "sourceRole": "publisher"
@@ -22766,19 +22780,19 @@
       "sourceRole": "publisher"
     },
     {
-      "title": "Still attached",
-      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "title": "Afterimages",
+      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
       "publishedAt": "2026-12-21T11:00:00.000Z",
-      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
     },
     {
-      "title": "Afterimages",
-      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "title": "Still attached",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
       "publishedAt": "2026-12-21T11:00:00.000Z",
-      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
       "source": "Psyche",
       "category": "Philosophy",
       "sourceRole": "publisher"
@@ -23833,6 +23847,15 @@
       "discoveryChannel": "curator:Waxy"
     },
     {
+      "title": "Scientists rush to protect endangered frogs isolated on mountains",
+      "url": "https://www.metafilter.com/215713/Scientists-rush-to-protect-endangered-frogs-isolated-on-mountains",
+      "publishedAt": "2026-12-31T03:32:13.000Z",
+      "excerpt": "Scientists rush to protect endangered frogs isolated on mountains. Scattered across the tips of Far North Queensland's tallest mountains live rare frog species that scientists are hoping to protect.",
+      "source": "MetaFilter",
+      "category": "Discover",
+      "sourceRole": "community"
+    },
+    {
       "title": "Psst! There's a few pentagons mixed in",
       "url": "https://www.metafilter.com/215712/Psst-Theres-a-few-pentagons-mixed-in",
       "publishedAt": "2026-12-31T03:13:45.000Z",
@@ -24472,6 +24495,14 @@
       "category": "Hong Kong"
     },
     {
+      "title": "天文台：本港下午及今晚大致多雲、有陣雨 晚上氣溫開始顯著下降",
+      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/540985/540985",
+      "publishedAt": "2026-12-31T04:05:00.000Z",
+      "excerpt": "【有線新聞】天文台發出特別天氣提示，指本港下午及今晚大致多雲，有一兩陣雨，部分地區能見度頗低。預料一道冷鋒會在",
+      "source": "有線新聞",
+      "category": "Hong Kong"
+    },
+    {
       "title": "中國12月製造業PMI升至49.5 非製造業重返盛衰分界線",
       "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/540961/%E4%B8%AD%E5%9C%8B12%E6%9C%88%E8%A3%BD%E9%80%A0%E6%A5%ADpmi%E5%8D%87%E8%87%B349-5-%E9%9D%9E%E8%A3%BD%E9%80%A0%E6%A5%AD%E9%87%8D%E8%BF%94%E7%9B%9B%E8%A1%B0%E5%88%86%E7%95%8C%E7%B7%9A",
       "publishedAt": "2026-12-31T03:10:04.000Z",
@@ -24624,11 +24655,35 @@
       "category": "Hong Kong"
     },
     {
-      "title": "SpaceX擬建「月鏈」LunarLink 通訊服務覆蓋月球及地月空間",
-      "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/540888/spacex%E6%93%AC%E5%BB%BA-%E6%9C%88%E9%8F%88-lunarlink-%E9%80%9A%E8%A8%8A%E6%9C%8D%E5%8B%99%E8%A6%86%E8%93%8B%E6%9C%88%E7%90%83%E5%8F%8A%E5%9C%B0%E6%9C%88%E7%A9%BA%E9%96%93",
-      "publishedAt": "2026-12-30T15:29:51.000Z",
-      "excerpt": "【有線新聞】SpaceX向美國政府提交申請，計劃打造月球版星鏈，在地球與月球之間建立衛星通訊網絡，為月球表面以",
-      "source": "有線新聞",
+      "title": "除夕不少市民離境跨年 旅議會：燃油附加費推高高鐵團客(劉曼姿報道)",
+      "url": "https://news.now.com/home/local/player?newsId=675150",
+      "publishedAt": "2026-12-31T04:09:43.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "飛鵝山黑工致命意外 五名雙程證工人違逗留條件還柙候訊",
+      "url": "https://news.now.com/home/local/player?newsId=675144",
+      "publishedAt": "2026-12-31T03:42:37.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "啟德郵輪碼頭營運管理權將易手 有旅客冀改善周邊設施",
+      "url": "https://news.now.com/home/local/player?newsId=675143",
+      "publishedAt": "2026-12-31T03:36:55.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "2026除夕及元旦特別通關安排交通及公共運輸一文睇晒",
+      "url": "https://news.now.com/home/local/player?newsId=674773",
+      "publishedAt": "2026-12-31T03:30:00.000Z",
+      "excerpt": "",
+      "source": "Now 新聞",
       "category": "Hong Kong"
     },
     {
@@ -24760,35 +24815,11 @@
       "category": "Hong Kong"
     },
     {
-      "title": "金管局接獲十多宗網絡安全事故通報 八成涉直接針對銀行系統攻擊",
-      "url": "https://news.now.com/home/local/player?newsId=675069",
-      "publishedAt": "2026-12-30T11:15:26.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "6歲男童感染甲型流感併發腦病變 未有接種流感疫苗 情況危殆",
-      "url": "https://news.now.com/home/local/player?newsId=675068",
-      "publishedAt": "2026-12-30T11:12:26.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "元旦假期將至 深圳各口岸準備應對出入境人流 羅湖口岸除夕通關時間延長至翌日凌晨3時",
-      "url": "https://news.now.com/home/local/player?newsId=675065",
-      "publishedAt": "2026-12-30T10:26:26.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "一錯再錯｜據悉九龍塘站「詐彈」實為鋰電池 日籍留學生疑犯不忿早前電動單車被捕而犯案",
-      "url": "https://news.now.com/home/local/player?newsId=675064",
-      "publishedAt": "2026-12-30T10:09:35.000Z",
-      "excerpt": "",
-      "source": "Now 新聞",
+      "title": "Hong Kong social work board claims ‘mainstream’ support for code overhaul despite union pushback",
+      "url": "https://hongkongfp.com/2026/12/31/hong-kong-social-work-board-claims-mainstream-support-for-code-overhaul-despite-union-pushback/",
+      "publishedAt": "2026-12-31T04:05:15.000Z",
+      "excerpt": "Hong Kong’s social work licensing board has said that proposed amendments to its code of practice have been met with “mainstream” approval, citing 60 per cent of consultation submissions in support of the move despite pushback from local social workers. The Social Workers Registration Board released",
+      "source": "Hong Kong Free Press",
       "category": "Hong Kong"
     },
     {
@@ -24944,11 +24975,35 @@
       "category": "Hong Kong"
     },
     {
-      "title": "Nearly a third of Po Pin Chau trail bookings go unused over Christmas weekend despite new penalty system",
-      "url": "https://hongkongfp.com/2026/12/28/nearly-a-third-of-po-pin-chau-trail-bookings-go-unused-over-christmas-weekend-despite-new-penalty-system/",
-      "publishedAt": "2026-12-28T06:01:02.000Z",
-      "excerpt": "Almost 2,000 people have failed to show up for bookings to enter a Sai Kung trail popular among tourists since a penalty system designed to curb no-shows took effect on Christmas Day, accounting for almost a third of all the reservations over the weekend. About 5,530 visitors were expected at Sai Ku",
-      "source": "Hong Kong Free Press",
+      "title": "運輸署於內地社交平台提醒跨年倒數留意尾班車 不要坐非法黑車",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883506-20261231.htm",
+      "publishedAt": "2026-12-31T04:07:19.000Z",
+      "excerpt": "今日是除夕，運輸署在內地社交平台表示，為迎接歷來最大規模的跨年煙花倒數，公眾應提前計劃行程，預留充足交通時間，選好過關口岸，留意尾班車時間，同時不要坐非法「黑車」，以免冒風險。 運輸署提到，下午起港島和九龍多個地區分階段封路，部分巴士和小巴改道、調整或加強服務，港鐵大部分本地線通宵運行，亦會加密班次。 另外，羅湖口岸延長通關至元旦凌晨3時，東鐵往羅湖尾班車凌晨1時56分由金鐘開出，在維港兩岸看完煙花、於紅館或啟德看完演唱會都可乘搭港鐵。公眾亦可搭港鐵到元朗、天水圍或屯門，分別換乘NB2或NB3巴士到深圳灣口岸，或在上水換乘NB73到皇崗口岸過關。 至於灣仔、太子、油麻地、佐敦以及西九高鐵站外，",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "工廈單位未獲批准改建成迷你倉 業主不遵從清拆令罰款6萬多元",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883501-20261231.htm",
+      "publishedAt": "2026-12-31T03:43:14.000Z",
+      "excerpt": "一名業主不遵從《建築物條例》發出的清拆令及修葺令，昨日在西九龍裁判法院被定罪及判罰款合共68000多元，當中36000多元是因應罪行持續的日數而判處的罰款。 有關個䅁涉及荃灣半山街一幢工業大廈改建成迷你倉單位。有關改建及加建工程未有事先獲屋宇署批准及同意，並阻礙逃生途徑及消防和救援進出途徑，同時影響樓宇的耐火結構。屋宇署根據《建築物條例》向業主發出一張清拆令及一張修葺令，但業主沒有履行法定命令，遭屋宇署檢控。 屋宇署發言人說，違例改建引致阻礙逃生途徑及消防和救援進出途徑，或影響樓宇的耐火結構，可導致嚴重後果，業主必須盡快遵從清拆令及修葺令。對於未有遵從清拆令及修葺令的業主，屋宇署會繼續採取執法",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "粉嶺軍地北村有倉庫起火 消防到場灌救",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883499-20261231.htm",
+      "publishedAt": "2026-12-31T03:37:02.000Z",
+      "excerpt": "粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定。 編輯：譚佩貞",
+      "source": "香港電台中文本地新聞",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "芙蓉泌村斜坡倒塌5名被捕非法勞工提堂 案件押後",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883498-20261231.htm",
+      "publishedAt": "2026-12-31T03:34:34.000Z",
+      "excerpt": "飛鵝山芙蓉泌村一幅私人斜坡周一倒塌，一名懷疑非法勞工死亡。警方暫拘捕17人，其中5名持雙程證男子涉嫌違反逗留條件，案件在觀塘裁判法院提堂。 5名福建籍被告，任職地盤工人，年齡介乎47至56歲，暫時毋須答辯。控方指被告以來港工作為目的而非旅遊，違反逗留條件。申請押後案件8星期，以等候警方進一步調查。署理主任裁判官將案件押後至明年2月12日再提堂，又表示各被告缺乏本地聯繫，拒絕各人擔保，需繼續還押候訊。 警方另外拘捕7名外籍家庭傭工，同樣涉嫌違反逗留條件，並以誤殺及僱用不可合法受僱的人罪名，拘捕涉事公司的49歲男董事。 編輯：譚佩貞",
+      "source": "香港電台中文本地新聞",
       "category": "Hong Kong"
     },
     {
@@ -25080,35 +25135,27 @@
       "category": "Hong Kong"
     },
     {
-      "title": "醫管局：瑪麗醫院升降機交付後曾有4宗輕微事故",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883423-20261230.htm",
-      "publishedAt": "2026-12-30T11:43:07.000Z",
-      "excerpt": "瑪麗醫院下月11日起 分階段，將臨床服務遷入新大樓。醫管局指大樓的升降機 月中交付至今，曾有4宗輕微事故，強調運作大致安全和暢順，沒有影響醫院服務。 編輯：龐倩茹",
-      "source": "香港電台中文本地新聞",
+      "title": "Numbers game: the records set in Hong Kong in 2026",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379887/numbers-game-records-set-hong-kong-2026",
+      "publishedAt": "2026-12-31T04:00:17.000Z",
+      "excerpt": "Records were broken in Hong Kong on several fronts this year, from the economy and tourism to extreme weather events intensified by a super El Nino. As 2026 draws to a close, fundraising from new listings in the city is on track to hit a 16-year peak and the number of start-ups has never been higher",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
-      "title": "土瓜灣炮仗街有單位起火 消防正灌救 約20人疏散",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883429-20261230.htm",
-      "publishedAt": "2026-12-30T11:35:43.000Z",
-      "excerpt": "土瓜灣炮仗街立基大廈一個單位傍晚發生火警，消防出動一條喉及一隊煙帽隊灌救，約20人自行疏散。 消防在傍晚6時41分接報，現場冒出大量濃煙，消防員開喉向起火樓層射水，救護車到場戒備。 編輯：鍾慧儀",
-      "source": "香港電台中文本地新聞",
+      "title": "Police arrest Hong Kong man with HK$4.76 million of suspected drugs in his flat",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379885/police-arrest-hong-kong-man-hk476-million-suspected-drugs-his-flat",
+      "publishedAt": "2026-12-31T03:51:49.000Z",
+      "excerpt": "Hong Kong police have arrested a man on suspicion of trafficking dangerous drugs and seized about HK$4.76 million (US$607,000) worth of illegal narcotics in his Tseung Kwan O flat. The force said on Thursday that officers from Tsuen Wan district special duty squad, following intelligence analysis, a",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
-      "title": "政府周五起調整骨灰龕位配額 四場地每月共增逾1500個龕位",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883425-20261230.htm",
-      "publishedAt": "2026-12-30T11:00:37.000Z",
-      "excerpt": "食環署宣布，考慮到過往數月市民申請個別骨灰安置所骨灰龕位的需求，以及預期冬季前後需求較大，決定明年一月一日起動態調整個別骨灰安置所每月編配配額，以及為連續三個月申請同一骨灰安置所但未獲成功編配的申請人，增加日後中籤機會，應對未來數月的預期需求。 食環署表示，今年八月推出全新每月編配安排，每月合共提供超過1600個可續期骨灰龕位，涵蓋屯門曾咀靈灰安置所、粉嶺和合石第六期靈灰安置所、柴灣哥連臣角新廈靈灰安置所，以及沙田石門靈灰安置所，以全面取代以往年度編配安排。若申請人未獲成功編配其選定骨灰安置所，食環署會自動為其編配曾咀靈灰安置所的龕位，以確保每名申請者均獲編配一個龕位。申請人可自行決定是否接受",
-      "source": "香港電台中文本地新聞",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "六歲男童感染甲型流感併發腦病變 情況危殆",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883419-20261230.htm",
-      "publishedAt": "2026-12-30T10:02:30.000Z",
-      "excerpt": "一名過往健康良好的6歲男童感染甲型流感併發腦病變，現時情況危殆，他未有接種流感疫苗。 患者本月27日出現發燒、肌肉疼痛、疲倦、流鼻水、咳嗽和喉嚨痛，同日被帶到私家診所求醫，翌日因急性聽力受損和暈眩，被帶到伊利沙伯醫院急症室求診，入院後出現步伐不穩和神志紊亂，獲安排在該院的兒童深切治療部留醫。 衞生防護中心初步調查顯示，男童潛伏期內沒有外遊，就讀的學校已於10月舉行外展流感疫苗接種活動，但男童沒有參加，其後亦沒有自行到診所接種疫苗。他的家居接觸者沒有出現病徵。 中心表示，本地及北半球大部分地區的流感活躍程度近日大幅上升，感染流感的機會正在增加，因此接種季節性流感疫苗刻不容緩，呼籲仍未接種流感疫苗",
-      "source": "香港電台中文本地新聞",
+      "title": "Cold front to sweep Hong Kong overnight on New Year’s Eve, bringing 16-degree Celsius low",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379882/cold-front-sweep-hong-kong-overnight-new-years-eve-bringing-16-degree-low",
+      "publishedAt": "2026-12-31T03:36:28.000Z",
+      "excerpt": "Hong Kong temperatures are expected to fall noticeably overnight on New Year’s Eve as a cold front sweeps across the coast of southern China, the city’s forecaster has said. The Hong Kong Observatory said on Thursday that the cold front had formed over the northern parts of southern China and was gr",
+      "source": "South China Morning Post",
       "category": "Hong Kong"
     },
     {
@@ -25248,27 +25295,67 @@
       "category": "Hong Kong"
     },
     {
-      "title": "Hong Kong prepares for peak number of inbound travellers on Sunday",
-      "url": "https://www.scmp.com/news/hong-kong/transport/article/3379768/hong-kong-prepares-peak-number-inbound-travellers-sunday",
-      "publishedAt": "2026-12-30T04:42:44.000Z",
-      "excerpt": "The number of travellers entering Hong Kong is expected to peak on Sunday afternoon and evening, local authorities have warned as they bolster transport arrangements for people preparing to ring in the new year. An interdepartmental working group on festival arrangements, led by Chief Secretary Eric",
-      "source": "South China Morning Post",
+      "title": "政府委任禁毒常務委員會主席和委員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100244.htm",
+      "publishedAt": "2026-12-31T04:00:00.000Z",
+      "excerpt": "政府今日（十二月三十一日）宣布，行政長官委任吳守基接替李國棟醫生出任禁毒常務委員會（禁常會）主席，並委任陳國基博士、陳國齡醫生、陳少棠和彭穎生為新委員。此外，15名委員獲再度委任。 &nbsp; 主席、所有新委員和獲再度委任的委員任期為兩年，由二○二七年一月一日起至二○二八年十二月三十一日止。 &nbsp; 就禁常會主席及委員的委任，保安局局長鄧炳強說：「吳守基是香港商界人士，他在體育界、文化藝術界、慈善服務及不同政府諮詢委員會中擔任多項要職，經驗豐富。吳先生於過去兩年出任禁常會禁毒教育及宣傳小組委員會（小組委員會）主席，他帶領小組委員會舉辦多項受歡迎的禁毒教育及宣傳活動，成功將禁毒訊息帶入社",
+      "source": "香港政府新聞公報",
       "category": "Hong Kong"
     },
     {
-      "title": "University student, 28, arrested over Kowloon Tong MTR bomb hoax",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379767/kowloon-tong-station-partly-closed-over-suspicious-luggage-bomb-squad-called",
-      "publishedAt": "2026-12-30T04:35:38.000Z",
-      "excerpt": "A university student has been arrested on suspicion of making a bomb hoax in Hong Kong, after a suitcase containing two large lithium batteries shut parts of Kowloon Tong MTR station for about three hours. According to a police source, a passenger spotted the unattended suitcase near an escalator by",
-      "source": "South China Morning Post",
+      "title": "政府委任兒童事務委員會委員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100202.htm",
+      "publishedAt": "2026-12-31T04:00:00.000Z",
+      "excerpt": "政府今日（十二月三十一日）宣布委任兒童事務委員會四名新非官方委員，分別為賴翠茵、李非凡、麥潤芸和葉鍁婷。他們的任期於二○二七年一月一日生效，為期兩年。 &nbsp; 政務司司長兼兒童事務委員會主席陳國基歡迎上述委任，並期待與他們緊密合作，就兒童發展及福祉的相關議題提供寶貴意見，攜手促進兒童健康成長，共建關愛兒童的共融社會。 &nbsp; 兒童事務委員會於二○一八年六月一日成立，主要就有關兒童發展及成長的事宜制定政策、訂定策略及工作優次，並監察有關政策及服務的實施情況，以及推廣兒童權利及資助公眾教育項目計劃等。 &nbsp; 由二○二七年一月一日起的委員會成員名單如下： 主席 &mdash;&m",
+      "source": "香港政府新聞公報",
       "category": "Hong Kong"
     },
     {
-      "title": "The lives Hong Kong lost in 2026",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379762/lives-hong-kong-lost-2026",
-      "publishedAt": "2026-12-30T04:13:30.000Z",
-      "excerpt": "From political heavyweights and outspoken advocates to famous artists, Hong Kong lost more than a dozen well-known figures in 2026. Whether they shaped the city’s institutions, challenged its conventions or defined its culture, their departures leave gaps that are hard to measure – and harder still ",
-      "source": "South China Morning Post",
+      "title": "政府委任香港演藝學院校董會成員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100186.htm",
+      "publishedAt": "2026-12-31T04:00:00.000Z",
+      "excerpt": "政府今日（十二月三十一日）宣布，行政長官委任鄺美雲、林琳和楊焯興為香港演藝學院校董會新成員；同時再度委任高志森為香港演藝學院校董會成員。上述委任為期兩年，由二○二七年一月一日至二○二八年十二月三十一日止。 文化體育及旅遊局（文體旅局）發言人歡迎三名新成員加入校董會，並期待獲再度委任的成員繼續向校董會提供寶貴意見。 由二○二七年一月一日起，香港演藝學院校董會的成員名單如下： 黃汝榮（主席） 任達榮（副主席） 陳遠秀（司庫） 高志森 鄺美雲 林琳 李曠怡 梁蘊莊 伍婉婷 鄧宛霞博士 黃詩岸 胡偉成 楊焯興 劉燕玲教授（教職員代表） 姚桑琳教授（教職員代表） 文化體育及旅遊局局長或其代表 教育局局長",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "政府公布藝術發展諮詢委員會任命",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100184.htm",
+      "publishedAt": "2026-12-31T04:00:00.000Z",
+      "excerpt": "文化體育及旅遊局（文體旅局）今日（十二月三十一日）公布，委任楊偉誠教授為新一屆藝術發展諮詢委員會（藝諮會）主席和區君儀為藝諮會副主席。文體旅局亦公布再度委任和新委任的藝諮會成員。新一屆委員會的任期為兩年，由二○二七年一月一日至二○二八年十二月三十一日。 ​藝諮會新一屆委員名單如下： 主席 －－ 楊偉誠教授 副主席 －－－ 區君儀 委員 －－ 鄭泳舜 方圓明 馮英偉 何聞達 林凱琪 林詩棋 劉文邦 梁寶華教授 吳傑莊博士 蘇彰德教授 孫康喬 黃光耀 嚴徐玉珊 當然委員 －－－－ 文化體育及旅遊局代表 康樂及文化事務署代表 香港藝術發展局代表 文體旅局局長羅淑佩表示：「再度獲委任和新獲委任的成員均",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "政府委任新一屆非物質文化遺產諮詢委員會",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100182.htm",
+      "publishedAt": "2026-12-31T04:00:00.000Z",
+      "excerpt": "文化體育及旅遊局（文體旅局）今日（十二月三十一日）公布新一屆非物質文化遺產（非遺）諮詢委員會及其下兩個專責委員會（非遺資助計劃委員會及非遺項目委員會）的任命，包括委任莫家豪教授為非遺諮詢委員會主席，以及分別委任譚家齊教授和彭淑敏博士為非遺資助計劃委員會和非遺項目委員會主席。所有任期均為兩年，由二○二七年一月一日至二○二八年十二月三十一日。 非遺諮詢委員會及其專責委員會由本地學者、專家和社區人士組成，就非遺的研究、保存、推廣和傳承等向香港特別行政區（特區）政府提供意見。 文體旅局發言人感謝非遺諮詢委員會及兩個專責委員會即將完成任期的主席及各委員在任內的貢獻和支持。 ​新一屆非遺諮詢委員會的成員名",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "粉嶺火警特別通知",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100314.htm",
+      "publishedAt": "2026-12-31T03:40:00.000Z",
+      "excerpt": "​電台及電視台當值宣布員注意，請盡快播出以下信息，並適時重播： ​消防處今日（十二月三十一日）上午十時五十八分接獲報告，指粉嶺軍地北村一個貨倉發生火警。消防人員正進行滅火行動。 如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定。",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "保育歷史建築基金公眾參與項目資助計劃批出四個新項目",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100278.htm",
+      "publishedAt": "2026-12-31T03:30:00.000Z",
+      "excerpt": "發展局今日（十二月三十一日）公布，保育歷史建築基金新一輪（第二期第二輪）公眾參與項目資助計劃批出四個項目，涉及金額共約800萬元。 四個獲資助項目以「區區好去處：香港的歷史建築」、「透過歷史建築說好香港故事」和「歷史建築與香港日常：健康、衞生、社會服務」為主題，將分別透過各種活動提升公眾對中上環的公共衞生歷史建築、太平山區的歷史建築、跑馬地民居與宗教建築，以及環沙頭角海鄉村教育場所的認識。 第二期公眾參與項目資助計劃共收到27份申請，保育歷史建築諮詢委員會審議所有申請後，向發展局建議資助其中四個項目。每個獲資助項目的資助額上限為200萬元，獲批四個項目的公眾參與活動預期於二○二七年第二季起陸續",
+      "source": "香港政府新聞公報",
+      "category": "Hong Kong"
+    },
+    {
+      "title": "​大埔海濱公園的香港回歸紀念塔暫停開放",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100228.htm",
+      "publishedAt": "2026-12-31T03:30:00.000Z",
+      "excerpt": "康樂及文化事務署今日（十二月三十一日）宣布，大埔海濱公園的香港回歸紀念塔將由明年一月五日至六月十五日暫停開放，以進行維修工程。",
+      "source": "香港政府新聞公報",
       "category": "Hong Kong"
     },
     {
@@ -25364,70 +25451,6 @@
       "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123000409.htm",
       "publishedAt": "2026-12-31T02:00:00.000Z",
       "excerpt": "漁農自然護理署（漁護署）今日（十二月三十一日）正式推出十條「食・玩・買・學」特色路線，並聯同新界鄉議局舉辦「漁農十色・山海同遊」設計及創作比賽，鼓勵市民及旅客上山下海，探索香港漁農業、自然生態和鄉郊文化多姿多彩的一面。 十條特色路線分布於全港不同地區，涵蓋休閒漁業及農業、自然生態、鄉郊文化和本地漁農美食等元素，並按主題分為「文化美食」、「自然景致」及「季節專線」三個類別。每條路線均以「食・玩・買・學」為核心概念，將本地漁農業活動與周邊特色景點串連，讓遊人品嚐地道美食、參與特色活動、選購本地漁農產品，並從體驗中認識香港漁農業及自然生態。 漁護署發言人表示：「香港除了繁華的都市面貌，亦擁有豐富的漁",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "教育局局長在雲南參與教師專業交流活動（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000262.htm",
-      "publishedAt": "2026-12-30T13:20:00.000Z",
-      "excerpt": "教育局局長蔡若蓮博士今日（十二月三十日）與約80位來自香港不同中學、小學、幼稚園及特殊學校的校長和教師組成的代表團，在雲南大理參加國家教育部主辦的第31屆華夏園丁活動，並參與會旗交接儀式，象徵下一屆華夏園丁活動將於二○二七年由香港舉辦。 蔡若蓮博士致辭時感謝教育部對香港的信任及支持。她指出二○二七年適逢香港回歸祖國30周年，是「一國兩制」行穩致遠的重要里程碑，教育局將全力以赴做好籌備工作，讓海內外華人教育工作者通過這個重要平台交流教育理念、分享教學經驗、增進同胞情誼。 「30年來，在『一國兩制』的堅實保障下，香港充分發揮背靠祖國、聯通世界的獨特優勢。我們不單擁有良好的教育基建，更具有優質高度國",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "入境事務處舉行入境事務處青少年領袖團大會操暨隊員晉升典禮2026（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000607.htm",
-      "publishedAt": "2026-12-30T12:57:00.000Z",
-      "excerpt": "入境事務處（入境處）今日（十二月三十日）於屯門入境事務學院舉行入境事務處青少年領袖團（領袖團）大會操暨隊員晉升典禮2026。 是次大會操共有148名領袖團隊員參與，包括來自22間中學的中一至中六學生及就讀大專院校的隊員。領袖團總監鄭錦鐘博士擔任大會操的檢閱官並主持隊員的晉升典禮。入境處處長郭俊峯、領袖團顧問委員會委員，以及各會員學校的代表亦有出席並見證儀式。 為迎接香港特別行政區成立30周年，領袖團儀仗隊及會操隊伍以步操動作拼砌出數字「29」轉為「30」及轉動的風車圖案，祝願香港憑藉「一國兩制」下「背靠祖國、聯通世界」的獨特優勢，持續在各個領域發展，生生不息。此外，儀仗隊亦以無口令花式步操，拼",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "食環署完成「翡翠行動」第二階段專項聯合巡查",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000560.htm",
-      "publishedAt": "2026-12-30T11:00:00.000Z",
-      "excerpt": "食物環境衞生署（食環署）自十二月十四日起展開第二階段「翡翠行動」，加強巡查食物業處所，以進一步提高食物業界良好衞生意識，保障食物安全。食環署發言人今日（十二月三十日）表示，行動已順利完成。&nbsp; 承接首階段「翡翠行動」的成效，食環署食物安全中心（食安中心）及環境衞生部在第二階段聯合執法行動中，繼續按風險為本原則，突擊巡查全港各區較高風險的食物業處所。行動期間，衞生督察嚴格檢視食物業處所的食物貯存、處理程序和環境衞生情況，重點檢查食物的存放溫度是否符合規定，以及生熟食物有否妥善分開存放和處理，以防交叉污染。衞生督察亦提醒食物處理人員確保個人衞生，在處理食物前後必須徹底清潔雙手，並向業界派發",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "立法會內務委員會、財務委員會及其轄下小組委員會選出主席及副主席",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000551.htm",
-      "publishedAt": "2026-12-30T10:43:00.000Z",
-      "excerpt": "下稿代立法會秘書處發出： 立法會內務委員會、財務委員會及其轄下人事編制小組委員會和工務小組委員會，在二○二七年會期正副主席職位的提名期，已於今日（十二月三十日）下午五時結束。 上述各委員會和小組委員會的主席及副主席職位，各只有一&zwj;項有效提名。結果如下： &nbsp; &nbsp; 主席 副主席 內務委員會 陳振英 何君堯 財務委員會 吳永嘉 陳克勤 人事編制小組委員會 周浩鼎 陳家珮 工務小組委員會 陳紹雄 李惟宏 &nbsp;",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "匈牙利和波蘭部分地區禽肉及禽類產品暫停進口",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000490.htm",
-      "publishedAt": "2026-12-30T10:37:00.000Z",
-      "excerpt": "食物環境衞生署食物安全中心（中心）今日（十二月三十日）宣布，因應匈牙利農業部和世界動物衞生組織分別通報，指匈牙利亞斯&mdash;瑙吉孔&mdash;索爾諾克州和波蘭大波蘭省Szamotuły區爆發高致病性H5N1禽流感，中心即時指示業界暫停從上述地區進口禽肉及禽類產品（包括禽蛋），以保障本港公眾健康。&nbsp; 中心發言人說，香港目前與匈牙利只建立禽肉進口機制，並無禽蛋進口機制。根據政府統計處的資料，本港今年首九個月從匈牙利進口約三百六十公噸冰鮮和冷藏禽肉，以及從波蘭進口約一千九百公噸冷藏禽肉。&nbsp; 發言人說：「中心已就事件聯絡匈牙利和波蘭當局，並會繼續密切留意世界動物衞生組織及有",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "政府公布委任亞太經合組織商貿諮詢理事會中國香港代表",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000386.htm",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
-      "excerpt": "​ 政府今日（十二月三十日）公布，行政長官分別再度委任禤惠儀和高鼎國為亞太區經濟合作組織（亞太經合組織）商貿諮詢理事會（理事會）的中國香港代表和替補代表，並同時委任羅正杰為替補代表，任期兩年，由二○二七年一月一日起生效。 與此同時，馮裕鈞將卸任理事會的中國香港替補代表。 商務及經濟發展局局長丘應樺說：「我衷心感謝禤惠儀和高鼎國繼續服務理事會，以及羅正杰接受任命為中國香港替補代表。我深信他們豐富的經驗、領導才幹和敏銳的市場觸覺，定能進一步推動理事會的工作，為亞太區的經濟發展帶來裨益。另外，我十分感謝馮裕鈞出任理事會中國香港替補代表期間對有關工作的寶貴支持。」 禤惠儀是渣打銀行（香港）有限公司香港",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "三間專營巴士營辦商路線一月三日起調整票價",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000196.htm",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
-      "excerpt": "運輸署今日（十二月三十日）提醒市民，九龍巴士（一九三三）有限公司、城巴有限公司（市區及新界巴士網絡專營權）及新大嶼山巴士（1973）有限公司營辦的專營巴士路線，將於二○二七年一月三日（星期日）起調整票價。 營辦商已陸續在各巴士站、巴士總站及公共運輸交匯處張貼通告，通知乘客票價調整的安排。市民亦可瀏覽運輸署網頁（ www.td.gov.hk ）或各營辦商網頁（ www.kmb.hk 、 www.citybus.com.hk 及 www.nlb.com.hk ）查閱個別路線的新票價。",
-      "source": "香港政府新聞公報",
-      "category": "Hong Kong"
-    },
-    {
-      "title": "食環署動態調整每月編配骨灰龕位的額度及優化抽籤安排",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000515.htm",
-      "publishedAt": "2026-12-30T09:50:00.000Z",
-      "excerpt": "食物環境衞生署（食環署）今日（十二月三十日）宣布，考慮到過往數月市民申請個別骨灰安置所骨灰龕位的需求，以及預期冬季前後較大的需求，決定由二○二七年一月一日起動態調整個別骨灰安置所每月編配配額，以及為連續三個月申請同一骨灰安置所但未獲成功編配的申請人增加日後中籤機會，以應對未來數月的預期需求。 &nbsp; 食環署發言人表示：「部門今年八月推出全新每月編配安排，每月合共提供超過1 600個可續期骨灰龕位，涵蓋屯門曾咀靈灰安置所、粉嶺和合石第六期靈灰安置所、柴灣哥連臣角新廈靈灰安置所，以及沙田石門靈灰安置所，以全面取代以往年度編配安排。若申請人未獲成功編配其選定骨灰安置所，食環署會自動為其編配曾咀",
       "source": "香港政府新聞公報",
       "category": "Hong Kong"
     }
